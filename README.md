@@ -241,6 +241,9 @@ The Apostle Paul speaks of faith while "not working" (doing deeds), and so faith
 Even when a person is resting in faith, God is working (**[John 6:28-29](https://www.biblegateway.com/passage/?search=John%206%3A28-29&version=ESV)**), so long as that resting is truly done in faith (rather than, for example, a sin of omission" - see **[James 4:17](https://www.biblegateway.com/passage/?search=James%204%3A17&version=ESV)**, **[Matthew 25:41-46](https://www.biblegateway.com/passage/?search=Matthew%2025%3A41-46&version=ESV)**).
 
 So therefore, faith while resting from working is not alone because God still works.
+
+> **[John 6:28-29](https://www.biblegateway.com/passage/?search=John%206%3A28-29&version=ESV)** - Then they said to him, <ins>What must we do, to be doing the works of God?</ins> Jesus answered them, This is the work of God, that **you believe ([G4100 pisteuo](https://www.blueletterbible.org/lexicon/g4100/kjv/tr/0-1/)) in him whom he has sent.** (ESV)
+
 So it's not accurate to take **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)** and say this "faith without working" is faith that's alone without works.
 
 To make things confusing, people often talk about how a person is justified by "faith alone" while referring to Paul's writings.
@@ -750,7 +753,7 @@ Whoever is not pursuaded by Jesus Christ (whoever rejects Jesus) has the wrath o
 
 > **[John 3:3,16-17,36](https://www.biblegateway.com/passage/?search=John%203%3A3%2C16-17%2C36&version=ESV)** - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God. For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life. For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him. Whoever believes in the Son has eternal life; whoever does not obey the Son shall not see life, but the wrath of God remains on him. (ESV)
 
-God's wrath is coming but for those who work evil (which certainly includes those who reject Christ),there will be wrath and fury:
+God's wrath is coming but for those who work evil. For those who work evil (which certainly includes those who reject Christ), there will be wrath and fury:
 
 > **[Romans 2:5-8](https://www.biblegateway.com/passage/?search=Romans%202%3A5-8&version=ESV)** - But because of your hard and impenitent heart you are storing up wrath for yourself on the day of wrath when God's righteous judgment will be revealed. He will render to each one according to his works: to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life; but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and fury. (ESV)
 
@@ -1063,6 +1066,578 @@ After coming to faith in Jesus, we must continue in faith in Jesus, continuing t
 > **[John 15:9-14](https://www.biblegateway.com/passage/?search=John%2015%3A9-14&version=ESV)** - As the Father has loved me, so have I loved you. Abide in my love. If you keep my commandments, you will abide in my love, just as I have kept my Father's commandments and abide in his love. **These things I have spoken to you, that my joy may be in you, and that your joy may be full.** This is my commandment, that you love one another as I have loved you. Greater love has no one than this, that someone lays down his life for his friends. You are my friends if you do what I command you. (ESV)
 
 > **[I John 3:3-11](https://www.biblegateway.com/passage/?search=1%20John%203%3A3-11&version=ESV)** - And everyone who thus hopes in him purifies himself as he is pure. Everyone who makes a practice of sinning also practices lawlessness; sin is lawlessness. You know that he appeared to take away sins, and in him there is no sin. **No one who abides in him keeps on sinning;** no one who keeps on sinning has either seen him or known him. Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is righteous. Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. **No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of God.** By this it is evident who are the children of God, and who are the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. For this is the message that you have heard from the beginning, that we should love one another. (ESV)
+
+It's important to continue to abide in Jesus Christ's teachings. We should withdraw ourselves from those who do not receive the teaching of Jesus Christ which is to do with godliness which is behaviour fitting for knowledge of the truth (**[Titus 1:1-3](https://www.biblegateway.com/passage/?search=Titus%201%3A1-3&version=ESV)**, **[Isaiah 32:6](https://www.biblegateway.com/passage/?search=Isaiah%2032%3A6&version=ESV)**, **[Romans 1:18-22](https://www.biblegateway.com/passage/?search=Romans%201%3A18-22&version=ESV)**) such as the fear of God and love for God and for one's neighbour. This passage in [I Timothy 6:3-5](https://www.biblegateway.com/passage/?search=1%20Timothy%206%3A3-5&version=ESV) shows that to truly abide in Jesus Christ's teachings is to be agreeable to His teachings on godliness. And whose who are not agreeable to Jesus' teachings on godliness are "destitute of the truth" and we are instructed to withdraw ourselves from them. Those who call themselves Christians but who are unrepentant idolators, thieves, adulterers, greedy etc. we are instructed to not associate with, but also those who reject Jesus Christ's teachings on godliness we are instructed to withdraw ourselves from. To abide in Jesus Christ's teachings involves agreeing with His teachings and heeding His teachings producing godly behaviour:
+
+> **[I Timothy 6:3-5](https://www.biblegateway.com/passage/?search=1%20Timothy%206%3A3-5&version=ESV)** - [3](I Timothy 6:3 (KJV)) If any man teach otherwise, and consent not to wholesome words [(G3056 logos)](G3056), even the words of our Lord Jesus [(G2424 Iesous)](G2424) Christ [(G5547 Christos)](G5547), and to the doctrine which is according to godliness [(G2150 eusebeia)](G2150); [4](I Timothy 6:4 (KJV)) He is proud, knowing nothing, but doting about questions and strifes of words, whereof cometh envy, strife, railings, evil [(G4190 poneros)](G4190) surmisings, [5](I Timothy 6:5 (KJV)) Perverse disputings of men of corrupt minds, and destitute of the truth, supposing that gain is godliness: **from such withdraw thyself.** (KJV)
+
+> **[I Timothy 6:3-5](https://www.biblegateway.com/passage/?search=1%20Timothy%206%3A3-5&version=ESV)** - [3](I Timothy 6:3 (ESV)) If anyone teaches a different doctrine and does not agree with the sound words of our Lord Jesus Christ and the teaching that accords with godliness, [4](I Timothy 6:4 (ESV)) he is puffed up with conceit and understands nothing. He has an unhealthy craving for controversy and for quarrels about words, which produce envy, dissension, slander, evil suspicions, [5](I Timothy 6:5 (ESV)) and constant friction among people who are depraved in mind and deprived of the truth, **imagining that godliness is a means of gain.** (ESV)
+
+-   **[I Timothy 6:3](https://biblehub.com/interlinear/1_timothy/6-3.htm) (Interlinear):** <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+    
+    
+    <colgroup>
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    </colgroup>
+    <thead>
+    <tr>
+    <th scope="col" class="org-left">Strongs Code</th>
+    <th scope="col" class="org-left">Transliteration</th>
+    <th scope="col" class="org-left">Greek</th>
+    <th scope="col" class="org-left">Translation</th>
+    <th scope="col" class="org-left">Grammar</th>
+    </tr>
+    </thead>
+    
+    <tbody>
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1487/kjv/tr/0-1/">G1487</a></td>
+    <td class="org-left">ei</td>
+    <td class="org-left">εἴ</td>
+    <td class="org-left">If</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5100/kjv/tr/0-1/">G5100</a></td>
+    <td class="org-left">tis</td>
+    <td class="org-left">τις</td>
+    <td class="org-left">anyone</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/ipro-nms.htm">IPro-NMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2085/kjv/tr/0-1/">G2085</a></td>
+    <td class="org-left">heterodidaskalei</td>
+    <td class="org-left">ἑτεροδιδασκαλεῖ ,</td>
+    <td class="org-left">teaches another doctrine</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-pia-3s.htm">V-PIA-3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2532/kjv/tr/0-1/">G2532</a></td>
+    <td class="org-left">kai</td>
+    <td class="org-left">καὶ</td>
+    <td class="org-left">and</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3361/kjv/tr/0-1/">G3361</a></td>
+    <td class="org-left">mē</td>
+    <td class="org-left">μὴ</td>
+    <td class="org-left">not</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/adv.htm">Adv</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g4334/kjv/tr/0-1/">G4334</a></td>
+    <td class="org-left">proserchetai</td>
+    <td class="org-left">προσέρχεται</td>
+    <td class="org-left">draw near</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-pim%2Fp-3s.htm">V-PIM/P-3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5198/kjv/tr/0-1/">G5198</a></td>
+    <td class="org-left">hygiainousin</td>
+    <td class="org-left">ὑγιαίνουσιν</td>
+    <td class="org-left">being sound</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-ppa-dmp.htm">V-PPA-DMP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3056/kjv/tr/0-1/">G3056</a></td>
+    <td class="org-left">logois</td>
+    <td class="org-left">λόγοις ,</td>
+    <td class="org-left">in [the] words</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-dmp.htm">N-DMP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">tois</td>
+    <td class="org-left">τοῖς</td>
+    <td class="org-left">-</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-dmp.htm">Art-DMP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">tou</td>
+    <td class="org-left">τοῦ</td>
+    <td class="org-left">of the</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-gms.htm">Art-GMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2962/kjv/tr/0-1/">G2962</a></td>
+    <td class="org-left">Kyriou</td>
+    <td class="org-left">Κυρίου</td>
+    <td class="org-left">Lord</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-gms.htm">N-GMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1473/kjv/tr/0-1/">G1473</a></td>
+    <td class="org-left">hēmōn</td>
+    <td class="org-left">ἡμῶν ,</td>
+    <td class="org-left">of us</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/ppro-g1p.htm">PPro-G1P</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2424/kjv/tr/0-1/">G2424</a></td>
+    <td class="org-left">Iēsou</td>
+    <td class="org-left">Ἰησοῦ</td>
+    <td class="org-left">Jesus</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-gms.htm">N-GMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5547/kjv/tr/0-1/">G5547</a></td>
+    <td class="org-left">Christou</td>
+    <td class="org-left">Χριστοῦ ,</td>
+    <td class="org-left">Christ</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-gms.htm">N-GMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2532/kjv/tr/0-1/">G2532</a></td>
+    <td class="org-left">kai</td>
+    <td class="org-left">καὶ</td>
+    <td class="org-left">and</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">tē</td>
+    <td class="org-left">τῇ</td>
+    <td class="org-left">the</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-dfs.htm">Art-DFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2596/kjv/tr/0-1/">G2596</a></td>
+    <td class="org-left">kat’</td>
+    <td class="org-left">κατ’</td>
+    <td class="org-left">according to</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2150/kjv/tr/0-1/">G2150</a></td>
+    <td class="org-left">eusebeian</td>
+    <td class="org-left">εὐσέβειαν</td>
+    <td class="org-left">godliness</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-afs.htm">N-AFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1319/kjv/tr/0-1/">G1319</a></td>
+    <td class="org-left">didaskalia</td>
+    <td class="org-left">διδασκαλίᾳ ,</td>
+    <td class="org-left">teaching</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-dfs.htm">N-DFS</a></td>
+    </tr>
+    </tbody>
+    </table>
+
+-   **[I Timothy 6:4](https://biblehub.com/interlinear/1_timothy/6-4.htm) (Interlinear):** <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+    
+    
+    <colgroup>
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    </colgroup>
+    <thead>
+    <tr>
+    <th scope="col" class="org-left">Strongs Code</th>
+    <th scope="col" class="org-left">Transliteration</th>
+    <th scope="col" class="org-left">Greek</th>
+    <th scope="col" class="org-left">Translation</th>
+    <th scope="col" class="org-left">Grammar</th>
+    </tr>
+    </thead>
+    
+    <tbody>
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5187/kjv/tr/0-1/">G5187</a></td>
+    <td class="org-left">tetyphōtai</td>
+    <td class="org-left">τετύφωται ,</td>
+    <td class="org-left">he is puffed up</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-rim%2Fp-3s.htm">V-RIM/P-3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3367/kjv/tr/0-1/">G3367</a></td>
+    <td class="org-left">mēden</td>
+    <td class="org-left">μηδὲν</td>
+    <td class="org-left">nothing</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/adj-ans.htm">Adj-ANS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1987/kjv/tr/0-1/">G1987</a></td>
+    <td class="org-left">epistamenos</td>
+    <td class="org-left">ἐπιστάμενος ,</td>
+    <td class="org-left">knowing</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-ppm%2Fp-nms.htm">V-PPM/P-NMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g235/kjv/tr/0-1/">G235</a></td>
+    <td class="org-left">alla</td>
+    <td class="org-left">ἀλλὰ</td>
+    <td class="org-left">but</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3552/kjv/tr/0-1/">G3552</a></td>
+    <td class="org-left">nosōn</td>
+    <td class="org-left">νοσῶν</td>
+    <td class="org-left">unhealthy</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-ppa-nms.htm">V-PPA-NMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g4012/kjv/tr/0-1/">G4012</a></td>
+    <td class="org-left">peri</td>
+    <td class="org-left">περὶ</td>
+    <td class="org-left">about</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2214/kjv/tr/0-1/">G2214</a></td>
+    <td class="org-left">zētēseis</td>
+    <td class="org-left">ζητήσεις</td>
+    <td class="org-left">controversies</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-afp.htm">N-AFP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2532/kjv/tr/0-1/">G2532</a></td>
+    <td class="org-left">kai</td>
+    <td class="org-left">καὶ</td>
+    <td class="org-left">and</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3055/kjv/tr/0-1/">G3055</a></td>
+    <td class="org-left">logomachias</td>
+    <td class="org-left">λογομαχίας ,</td>
+    <td class="org-left">disputes about words</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-afp.htm">N-AFP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1537/kjv/tr/0-1/">G1537</a></td>
+    <td class="org-left">ex</td>
+    <td class="org-left">ἐξ</td>
+    <td class="org-left">out of</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3739/kjv/tr/0-1/">G3739</a></td>
+    <td class="org-left">hōn</td>
+    <td class="org-left">ὧν</td>
+    <td class="org-left">which</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/relpro-gfp.htm">RelPro-GFP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1096/kjv/tr/0-1/">G1096</a></td>
+    <td class="org-left">ginetai</td>
+    <td class="org-left">γίνεται</td>
+    <td class="org-left">come</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-pim%2Fp-3s.htm">V-PIM/P-3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5355/kjv/tr/0-1/">G5355</a></td>
+    <td class="org-left">phthonos</td>
+    <td class="org-left">φθόνος ,</td>
+    <td class="org-left">envy</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-nms.htm">N-NMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2054/kjv/tr/0-1/">G2054</a></td>
+    <td class="org-left">eris</td>
+    <td class="org-left">ἔρις ,</td>
+    <td class="org-left">strife</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-nfs.htm">N-NFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g988/kjv/tr/0-1/">G988</a></td>
+    <td class="org-left">blasphēmiai</td>
+    <td class="org-left">βλασφημίαι ,</td>
+    <td class="org-left">slander</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-nfp.htm">N-NFP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5283/kjv/tr/0-1/">G5283</a></td>
+    <td class="org-left">hyponoiai</td>
+    <td class="org-left">ὑπόνοιαι</td>
+    <td class="org-left">suspicions</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-nfp.htm">N-NFP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g4190/kjv/tr/0-1/">G4190</a></td>
+    <td class="org-left">ponērai</td>
+    <td class="org-left">πονηραί ,</td>
+    <td class="org-left">evil</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/adj-nfp.htm">Adj-NFP</a></td>
+    </tr>
+    </tbody>
+    </table>
+
+-   **[I Timothy 6:5](https://biblehub.com/interlinear/1_timothy/6-5.htm) (Interlinear):** <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+    
+    
+    <colgroup>
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    </colgroup>
+    <thead>
+    <tr>
+    <th scope="col" class="org-left">Strongs Code</th>
+    <th scope="col" class="org-left">Transliteration</th>
+    <th scope="col" class="org-left">Greek</th>
+    <th scope="col" class="org-left">Translation</th>
+    <th scope="col" class="org-left">Grammar</th>
+    </tr>
+    </thead>
+    
+    <tbody>
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3859/kjv/tr/0-1/">G3859</a></td>
+    <td class="org-left">diaparatribai</td>
+    <td class="org-left">διαπαρατριβαὶ</td>
+    <td class="org-left">[and] constant frictions</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-nfp.htm">N-NFP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1311/kjv/tr/0-1/">G1311</a></td>
+    <td class="org-left">diephtharmenōn</td>
+    <td class="org-left">διεφθαρμένων</td>
+    <td class="org-left">corrupted</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-rpm%2Fp-gmp.htm">V-RPM/P-GMP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g444/kjv/tr/0-1/">G444</a></td>
+    <td class="org-left">anthrōpōn</td>
+    <td class="org-left">ἀνθρώπων</td>
+    <td class="org-left">among men</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-gmp.htm">N-GMP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">ton</td>
+    <td class="org-left">τὸν</td>
+    <td class="org-left">-</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-ams.htm">Art-AMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3563/kjv/tr/0-1/">G3563</a></td>
+    <td class="org-left">noun</td>
+    <td class="org-left">νοῦν ,</td>
+    <td class="org-left">in mind</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-ams.htm">N-AMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2532/kjv/tr/0-1/">G2532</a></td>
+    <td class="org-left">kai</td>
+    <td class="org-left">καὶ</td>
+    <td class="org-left">and</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g650/kjv/tr/0-1/">G650</a></td>
+    <td class="org-left">apesterēmenōn</td>
+    <td class="org-left">ἀπεστερημένων</td>
+    <td class="org-left">destitute</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-rpm%2Fp-gmp.htm">V-RPM/P-GMP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">tēs</td>
+    <td class="org-left">τῆς</td>
+    <td class="org-left">of the</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-gfs.htm">Art-GFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g225/kjv/tr/0-1/">G225</a></td>
+    <td class="org-left">alētheias</td>
+    <td class="org-left">ἀληθείας ,</td>
+    <td class="org-left">truth</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-gfs.htm">N-GFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3543/kjv/tr/0-1/">G3543</a></td>
+    <td class="org-left">nomizontōn</td>
+    <td class="org-left">νομιζόντων</td>
+    <td class="org-left">holding</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-ppa-gmp.htm">V-PPA-GMP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g4200/kjv/tr/0-1/">G4200</a></td>
+    <td class="org-left">porismon</td>
+    <td class="org-left">πορισμὸν</td>
+    <td class="org-left">a means of gain</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-ams.htm">N-AMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1510/kjv/tr/0-1/">G1510</a></td>
+    <td class="org-left">einai</td>
+    <td class="org-left">εἶναι</td>
+    <td class="org-left">to be</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-pna.htm">V-PNA</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">tēn</td>
+    <td class="org-left">τὴν</td>
+    <td class="org-left">-</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-afs.htm">Art-AFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2150/kjv/tr/0-1/">G2150</a></td>
+    <td class="org-left">eusebeian</td>
+    <td class="org-left">εὐσέβειαν .</td>
+    <td class="org-left">godliness</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-afs.htm">N-AFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g868/kjv/tr/0-1/">G868</a></td>
+    <td class="org-left">Aphistaso</td>
+    <td class="org-left">⧼Ἀφίστασο</td>
+    <td class="org-left">Withdraw</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-pmm-2s.htm">V-PMM-2S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g575/kjv/tr/0-1/">G575</a></td>
+    <td class="org-left">apo</td>
+    <td class="org-left">ἀπὸ</td>
+    <td class="org-left">from</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">tōn</td>
+    <td class="org-left">τῶν</td>
+    <td class="org-left">from</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-gmp.htm">Art-GMP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5108/kjv/tr/0-1/">G5108</a></td>
+    <td class="org-left">toioutōn</td>
+    <td class="org-left">τοιούτων⧽</td>
+    <td class="org-left">such</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/dpro-gnp.htm">DPro-GNP</a></td>
+    </tr>
+    </tbody>
+    </table>
+
+> **[I Corinthians 5:7-13](https://www.biblegateway.com/passage/?search=1%20Corinthians%205%3A7-13&version=ESV)** - Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our Passover lamb, has been sacrificed. Let us therefore celebrate the festival, not with the old leaven, the leaven of malice and evil, but with the unleavened bread of sincerity and truth. I wrote to you in my letter not to associate with sexually immoral people— not at all meaning the sexually immoral of this world, or the greedy and swindlers, or idolaters, since then you would need to go out of the world. But now I am writing to you not to associate with anyone who bears the name of brother if he is guilty of sexual immorality or greed, or is an idolater, reviler, drunkard, or swindler—not even to eat with such a one. For what have I to do with judging outsiders? Is it not those inside the church whom you are to judge? God judges those outside. Purge the evil person from among you. (ESV)
 
 The Apostle Peter had denied Jesus but Jesus later reinstated him:
 
@@ -3670,7 +4245,7 @@ When someone begins and continues on by faith in Jesus Christ calling on God as 
 
 > **[I John 2:15-17](https://www.biblegateway.com/passage/?search=1%20John%202%3A15-17&version=ESV)** - Do not love the world or the things in the world. If anyone loves the world, the love of the Father is not in him. For all that is in the world—the desires of the flesh and the desires of the eyes and pride in possessions—is not from the Father but is from the world. And the world is passing away along with its desires, but whoever does the will of God abides forever. (ESV)
 
-> **[I Corinthians 7:28-35](https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A28-35&version=ESV)** - But if you do marry, you have not sinned, and if a betrothed woman marries, she has not sinned. Yet those who marry will have worldly troubles, and I would spare you that. This is what I mean, brothers: the appointed time has grown very short. From now on, let those who have wives live as though they had none, and those who mourn as though they were not mourning, and those who rejoice as though they were not rejoicing, and those who buy as though they had no goods, and those who deal with the world as though they had no dealings with it. For the present form of this world is passing away. I want you to be free from anxieties. The unmarried man is anxious about the things of the Lord, how to please the Lord. But the married man is anxious about worldly things, how to please his wife, and his interests are divided. And the unmarried or betrothed woman is anxious about the things of the Lord, how to be holy in body and spirit. But the married woman is anxious about worldly things, how to please her husband. I say this for your own benefit, not to lay any restraint upon you, but to promote good order and to secure your undivided devotion to the Lord. (ESV)
+> **[I Corinthians 7:28-35](https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A28-35&version=ESV)** - But if you do marry, you have not sinned, and if a betrothed woman marries, she has not sinned. **Yet those who marry will have worldly troubles, and I would spare you that. This is what I mean, brothers: the appointed time has grown very short. From now on, let those who have wives live as though they had none, and those who mourn as though they were not mourning, and those who rejoice as though they were not rejoicing, and those who buy as though they had no goods, and those who deal with the world as though they had no dealings with it. For the present form of this world is passing away. I want you to be free from anxieties. The unmarried man is anxious about the things of the Lord, how to please the Lord. But the married man is anxious about worldly things, how to please his wife, and his interests are divided.** And the unmarried or betrothed woman is anxious about the things of the Lord, how to be holy in body and spirit. But the married woman is anxious about worldly things, how to please her husband. I say this for your own benefit, not to lay any restraint upon you, but to promote good order and to secure your undivided devotion to the Lord. (ESV)
 
 To abide in Jesus means not only to be in Jesus but also it means to have not departed (See: [abiding.org](https://github.com/semiosis/thoughts-on-theology/blob/master/abiding.org)).
 
@@ -13434,6 +14009,8 @@ How people respond to the revelation of Jesus Christ though is the test of wheth
 > **[Hebrews 13:18](https://www.biblegateway.com/passage/?search=Hebrews%2013%3A18&version=ESV)** - Pray for us, for we are sure that we have a clear conscience, desiring to act honorably in all things. (ESV)
 
 > **[I John 5:1](https://www.biblegateway.com/passage/?search=1%20John%205%3A1&version=ESV)** - Everyone who believes that Jesus is the Christ has been born of God, and everyone who loves the Father loves whoever has been born of him. (ESV)
+
+> **[John 9:1-41](https://www.biblegateway.com/passage/?search=John%209%3A1-41&version=ESV)** - As he passed by, he saw a man blind from birth. And his disciples asked him, Rabbi, who sinned, this man or his parents, that he was born blind? Jesus answered, It was not that this man sinned, or his parents, but that the works of God might be displayed in him. We must work the works of him who sent me while it is day; night is coming, when no one can work. As long as I am in the world, I am the light of the world. Having said these things, he spat on the ground and made mud with the saliva. Then he anointed the man's eyes with the mud and said to him, Go, wash in the pool of Siloam (which means Sent). So he went and washed and came back seeing. The neighbors and those who had seen him before as a beggar were saying, Is this not the man who used to sit and beg? Some said, It is he. Others said, No, but he is like him. He kept saying, I am the man. So they said to him, Then how were your eyes opened? He answered, The man called Jesus made mud and anointed my eyes and said to me, Go to Siloam and wash. So I went and washed and received my sight. They said to him, Where is he? He said, I do not know. They brought to the Pharisees the man who had formerly been blind. Now it was a Sabbath day when Jesus made the mud and opened his eyes. So the Pharisees again asked him how he had received his sight. And he said to them, He put mud on my eyes, and I washed, and I see. Some of the Pharisees said, This man is not from God, for he does not keep the Sabbath. But others said, How can a man who is a sinner do such signs? And there was a division among them. So they said again to the blind man, What do you say about him, since he has opened your eyes? He said, He is a prophet. The Jews did not believe that he had been blind and had received his sight, until they called the parents of the man who had received his sight and asked them, Is this your son, who you say was born blind? How then does he now see? His parents answered, We know that this is our son and that he was born blind. But how he now sees we do not know, nor do we know who opened his eyes. Ask him; he is of age. He will speak for himself. (His parents said these things because they feared the Jews, for the Jews had already agreed that if anyone should confess Jesus to be Christ, he was to be put out of the synagogue.) Therefore his parents said, He is of age; ask him. So for the second time they called the man who had been blind and said to him, Give glory to God. We know that this man is a sinner. He answered, Whether he is a sinner I do not know. One thing I do know, that though I was blind, now I see. They said to him, What did he do to you? How did he open your eyes? He answered them, I have told you already, and you would not listen. Why do you want to hear it again? Do you also want to become his disciples? And they reviled him, saying, You are his disciple, but we are disciples of Moses. We know that God has spoken to Moses, but as for this man, we do not know where he comes from. The man answered, Why, this is an amazing thing! You do not know where he comes from, and yet he opened my eyes. We know that God does not listen to sinners, but if anyone is a worshiper of God and does his will, God listens to him. Never since the world began has it been heard that anyone opened the eyes of a man born blind. If this man were not from God, he could do nothing. They answered him, You were born in utter sin, and would you teach us? And they cast him out. Jesus heard that they had cast him out, and having found him he said, Do you believe in the Son of Man? He answered, And who is he, sir, that I may believe in him? Jesus said to him, You have seen him, and it is he who is speaking to you. He said, Lord, I believe, and he worshiped him. Jesus said, For judgment I came into this world, that those who do not see may see, and those who see may become blind. Some of the Pharisees near him heard these things, and said to him, Are we also blind? Jesus said to them, If you were blind, you would have no guilt; but now that you say, We see, your guilt remains. (ESV)
 
 Gal 6:2-6 is saying that in bearing one-another's burdens a person fulfills the law/commandments of Christ. So the type of law-fulfilling love of God that those who are in Christ have involves abiding in Jesus' commandments and bearing one-another's burdens:
 
@@ -23872,7 +24449,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org6644afc) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org42ef67e) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -30545,7 +31122,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org605cbef).
+I didn't know but it turned out to be the last day of my [sentence](#org096371e).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -57523,7 +58100,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org6f76485)
+See: [33.4.1](#org2e416b6)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -80886,7 +81463,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org6f76485)
+See: [33.4.1](#org2e416b6)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -83671,7 +84248,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#orgac837e8) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org7f1d24b) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -93072,7 +93649,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#orgac837e8) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org7f1d24b) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -94912,7 +95489,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgb9fe2a8)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org759f04f)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

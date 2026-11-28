@@ -523,8 +523,12 @@ faith keeping the Sabbath command to rest).
 Even when a person is resting in faith, God is working (John 6:28-29), so long as that resting is truly done in
 faith (rather than, for example, a sin of omission" - see James 4:17, Matthew 25:41-46).
 
-So therefore, faith while resting from working is not alone because God still works. So it's not accurate to take
-Romans 4:5 and say this "faith without working" is faith that's alone without works.
+So therefore, faith while resting from working is not alone because God still works.
+
+  John 6:28-29 - Then they said to him, What must we do, to be doing the works of God? Jesus answered them, This
+  is the work of God, that you believe (G4100 pisteuo) in him whom he has sent. (ESV)
+
+So it's not accurate to take Romans 4:5 and say this "faith without working" is faith that's alone without works.
 
 To make things confusing, people often talk about how a person is justified by "faith alone" while referring to
 Paul's writings. But Paul doesn't talk about faith alone (G3440 monon; only). Rather, Paul talks about faith
@@ -1478,8 +1482,8 @@ Whoever is not pursuaded by Jesus Christ (whoever rejects Jesus) has the wrath o
   that the world might be saved through him. Whoever believes in the Son has eternal life; whoever does not obey
   the Son shall not see life, but the wrath of God remains on him. (ESV)
 
-God's wrath is coming but for those who work evil (which certainly includes those who reject Christ),there will be
-wrath and fury:
+God's wrath is coming but for those who work evil. For those who work evil (which certainly includes those who
+reject Christ), there will be wrath and fury:
 
   Romans 2:5-8 - But because of your hard and impenitent heart you are storing up wrath for yourself on the day of
   wrath when God's righteous judgment will be revealed. He will render to each one according to his works: to
@@ -2113,6 +2117,114 @@ and must repent and return to the truth if they are to not perish:
   God. By this it is evident who are the children of God, and who are the children of the devil: whoever does not
   practice righteousness is not of God, nor is the one who does not love his brother. For this is the message that
   you have heard from the beginning, that we should love one another. (ESV)
+
+It's important to continue to abide in Jesus Christ's teachings. We should withdraw ourselves from those who do
+not receive the teaching of Jesus Christ which is to do with godliness which is behaviour fitting for knowledge of
+the truth (Titus 1:1-3, Isaiah 32:6, Romans 1:18-22) such as the fear of God and love for God and for one's
+neighbour. This passage in I Timothy 6:3-5 shows that to truly abide in Jesus Christ's teachings is to be
+agreeable to His teachings on godliness. And whose who are not agreeable to Jesus' teachings on godliness are
+"destitute of the truth" and we are instructed to withdraw ourselves from them. Those who call themselves
+Christians but who are unrepentant idolators, thieves, adulterers, greedy etc. we are instructed to not associate
+with, but also those who reject Jesus Christ's teachings on godliness we are instructed to withdraw ourselves
+from. To abide in Jesus Christ's teachings involves agreeing with His teachings and heeding His teachings
+producing godly behaviour:
+
+  I Timothy 6:3-5 - 3 If any man teach otherwise, and consent not to wholesome words (G3056 logos), even the words
+  of our Lord Jesus (G2424 Iesous) Christ (G5547 Christos), and to the doctrine which is according to godliness
+  (G2150 eusebeia); 4 He is proud, knowing nothing, but doting about questions and strifes of words, whereof
+  cometh envy, strife, railings, evil (G4190 poneros) surmisings, 5 Perverse disputings of men of corrupt minds,
+  and destitute of the truth, supposing that gain is godliness: from such withdraw thyself. (KJV)
+
+  I Timothy 6:3-5 - 3 If anyone teaches a different doctrine and does not agree with the sound words of our Lord
+  Jesus Christ and the teaching that accords with godliness, 4 he is puffed up with conceit and understands
+  nothing. He has an unhealthy craving for controversy and for quarrels about words, which produce envy,
+  dissension, slander, evil suspicions, 5 and constant friction among people who are depraved in mind and deprived
+  of the truth, imagining that godliness is a means of gain. (ESV)
+
+I Timothy 6:3 (Interlinear)
+
+─────────────────────────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration         Greek              Translation          Grammar
+─────────────────────────────────────────────────────────────────────────────────────────
+G1487         ei                εἴ                 If                        Conj
+G5100         tis               τις                anyone                    IPro-NMS
+G2085         heterodidaskalei  ἑτεροδιδασκαλεῖ ,  teaches another doctrine  V-PIA-3S
+G2532         kai               καὶ                and                       Conj
+G3361         mē                μὴ                 not                       Adv
+G4334         proserchetai      προσέρχεται        draw near                 V-PIM/P-3S
+G5198         hygiainousin      ὑγιαίνουσιν        being sound               V-PPA-DMP
+G3056         logois            λόγοις ,           in [the] words            N-DMP
+G3588         tois              τοῖς               -                         Art-DMP
+G3588         tou               τοῦ                of the                    Art-GMS
+G2962         Kyriou            Κυρίου             Lord                      N-GMS
+G1473         hēmōn             ἡμῶν ,             of us                     PPro-G1P
+G2424         Iēsou             Ἰησοῦ              Jesus                     N-GMS
+G5547         Christou          Χριστοῦ ,          Christ                    N-GMS
+G2532         kai               καὶ                and                       Conj
+G3588         tē                τῇ                 the                       Art-DFS
+G2596         kat’              κατ’               according to              Prep
+G2150         eusebeian         εὐσέβειαν          godliness                 N-AFS
+G1319         didaskalia        διδασκαλίᾳ ,       teaching                  N-DFS
+─────────────────────────────────────────────────────────────────────────────────────────
+
+I Timothy 6:4 (Interlinear)
+
+─────────────────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration      Greek          Translation         Grammar
+─────────────────────────────────────────────────────────────────────────────────
+G5187         tetyphōtai       τετύφωται ,    he is puffed up       V-RIM/P-3S
+G3367         mēden            μηδὲν          nothing               Adj-ANS
+G1987         epistamenos      ἐπιστάμενος ,  knowing               V-PPM/P-NMS
+G235          alla             ἀλλὰ           but                   Conj
+G3552         nosōn            νοσῶν          unhealthy             V-PPA-NMS
+G4012         peri             περὶ           about                 Prep
+G2214         zētēseis         ζητήσεις       controversies         N-AFP
+G2532         kai              καὶ            and                   Conj
+G3055         logomachias      λογομαχίας ,   disputes about words  N-AFP
+G1537         ex               ἐξ             out of                Prep
+G3739         hōn              ὧν             which                 RelPro-GFP
+G1096         ginetai          γίνεται        come                  V-PIM/P-3S
+G5355         phthonos         φθόνος ,       envy                  N-NMS
+G2054         eris             ἔρις ,         strife                N-NFS
+G988          blasphēmiai      βλασφημίαι ,   slander               N-NFP
+G5283         hyponoiai        ὑπόνοιαι       suspicions            N-NFP
+G4190         ponērai          πονηραί ,      evil                  Adj-NFP
+─────────────────────────────────────────────────────────────────────────────────
+
+I Timothy 6:5 (Interlinear)
+
+─────────────────────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration      Greek            Translation           Grammar
+─────────────────────────────────────────────────────────────────────────────────────
+G3859         diaparatribai    διαπαρατριβαὶ  [and] constant frictions  N-NFP
+G1311         diephtharmenōn   διεφθαρμένων   corrupted                 V-RPM/P-GMP
+G444          anthrōpōn        ἀνθρώπων       among men                 N-GMP
+G3588         ton              τὸν            -                         Art-AMS
+G3563         noun             νοῦν ,         in mind                   N-AMS
+G2532         kai              καὶ            and                       Conj
+G650          apesterēmenōn    ἀπεστερημένων  destitute                 V-RPM/P-GMP
+G3588         tēs              τῆς            of the                    Art-GFS
+G225          alētheias        ἀληθείας ,     truth                     N-GFS
+G3543         nomizontōn       νομιζόντων     holding                   V-PPA-GMP
+G4200         porismon         πορισμὸν       a means of gain           N-AMS
+G1510         einai            εἶναι          to be                     V-PNA
+G3588         tēn              τὴν            -                         Art-AFS
+G2150         eusebeian        εὐσέβειαν .    godliness                 N-AFS
+G868          Aphistaso        ⧼Ἀφίστασο      Withdraw                  V-PMM-2S
+G575          apo              ἀπὸ            from                      Prep
+G3588         tōn              τῶν            from                      Art-GMP
+G5108         toioutōn         τοιούτων⧽      such                      DPro-GNP
+─────────────────────────────────────────────────────────────────────────────────────
+
+  I Corinthians 5:7-13 - Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For
+  Christ, our Passover lamb, has been sacrificed. Let us therefore celebrate the festival, not with the old
+  leaven, the leaven of malice and evil, but with the unleavened bread of sincerity and truth. I wrote to you in
+  my letter not to associate with sexually immoral people— not at all meaning the sexually immoral of this world,
+  or the greedy and swindlers, or idolaters, since then you would need to go out of the world. But now I am
+  writing to you not to associate with anyone who bears the name of brother if he is guilty of sexual immorality
+  or greed, or is an idolater, reviler, drunkard, or swindler—not even to eat with such a one. For what have I to
+  do with judging outsiders? Is it not those inside the church whom you are to judge? God judges those outside.
+  Purge the evil person from among you. (ESV)
 
 The Apostle Peter had denied Jesus but Jesus later reinstated him:
 
@@ -22201,6 +22313,44 @@ evil to God:
 
   I John 5:1 - Everyone who believes that Jesus is the Christ has been born of God, and everyone who loves the
   Father loves whoever has been born of him. (ESV)
+
+  John 9:1-41 - As he passed by, he saw a man blind from birth. And his disciples asked him, Rabbi, who sinned,
+  this man or his parents, that he was born blind? Jesus answered, It was not that this man sinned, or his
+  parents, but that the works of God might be displayed in him. We must work the works of him who sent me while it
+  is day; night is coming, when no one can work. As long as I am in the world, I am the light of the world. Having
+  said these things, he spat on the ground and made mud with the saliva. Then he anointed the man's eyes with the
+  mud and said to him, Go, wash in the pool of Siloam (which means Sent). So he went and washed and came back
+  seeing. The neighbors and those who had seen him before as a beggar were saying, Is this not the man who used to
+  sit and beg? Some said, It is he. Others said, No, but he is like him. He kept saying, I am the man. So they
+  said to him, Then how were your eyes opened? He answered, The man called Jesus made mud and anointed my eyes and
+  said to me, Go to Siloam and wash. So I went and washed and received my sight. They said to him, Where is he? He
+  said, I do not know. They brought to the Pharisees the man who had formerly been blind. Now it was a Sabbath day
+  when Jesus made the mud and opened his eyes. So the Pharisees again asked him how he had received his sight. And
+  he said to them, He put mud on my eyes, and I washed, and I see. Some of the Pharisees said, This man is not
+  from God, for he does not keep the Sabbath. But others said, How can a man who is a sinner do such signs? And
+  there was a division among them. So they said again to the blind man, What do you say about him, since he has
+  opened your eyes? He said, He is a prophet. The Jews did not believe that he had been blind and had received his
+  sight, until they called the parents of the man who had received his sight and asked them, Is this your son, who
+  you say was born blind? How then does he now see? His parents answered, We know that this is our son and that he
+  was born blind. But how he now sees we do not know, nor do we know who opened his eyes. Ask him; he is of age.
+  He will speak for himself. (His parents said these things because they feared the Jews, for the Jews had already
+  agreed that if anyone should confess Jesus to be Christ, he was to be put out of the synagogue.) Therefore his
+  parents said, He is of age; ask him. So for the second time they called the man who had been blind and said to
+  him, Give glory to God. We know that this man is a sinner. He answered, Whether he is a sinner I do not know.
+  One thing I do know, that though I was blind, now I see. They said to him, What did he do to you? How did he
+  open your eyes? He answered them, I have told you already, and you would not listen. Why do you want to hear it
+  again? Do you also want to become his disciples? And they reviled him, saying, You are his disciple, but we are
+  disciples of Moses. We know that God has spoken to Moses, but as for this man, we do not know where he comes
+  from. The man answered, Why, this is an amazing thing! You do not know where he comes from, and yet he opened my
+  eyes. We know that God does not listen to sinners, but if anyone is a worshiper of God and does his will, God
+  listens to him. Never since the world began has it been heard that anyone opened the eyes of a man born blind.
+  If this man were not from God, he could do nothing. They answered him, You were born in utter sin, and would you
+  teach us? And they cast him out. Jesus heard that they had cast him out, and having found him he said, Do you
+  believe in the Son of Man? He answered, And who is he, sir, that I may believe in him? Jesus said to him, You
+  have seen him, and it is he who is speaking to you. He said, Lord, I believe, and he worshiped him. Jesus said,
+  For judgment I came into this world, that those who do not see may see, and those who see may become blind. Some
+  of the Pharisees near him heard these things, and said to him, Are we also blind? Jesus said to them, If you
+  were blind, you would have no guilt; but now that you say, We see, your guilt remains. (ESV)
 
 Gal 6:2-6 is saying that in bearing one-another's burdens a person fulfills the law/commandments of Christ. So the
 type of law-fulfilling love of God that those who are in Christ have involves abiding in Jesus' commandments and
@@ -147479,11 +147629,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-11-27 Fri 18:21
+Date: 2026-11-29 Sun 00:00
 
 Author: Shane Mulligan
 
-Created: 2026-11-27 Fri 18:26
+Created: 2026-11-29 Sun 10:23
 
 Validate
 
