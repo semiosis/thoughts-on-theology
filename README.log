@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.14159265-2.6-0.99999 (TeX Live 2019/dev/Debian) (preloaded format=xelatex 2023.12.17)  29 NOV 2026 10:51
+This is XeTeX, Version 3.14159265-2.6-0.99999 (TeX Live 2019/dev/Debian) (preloaded format=xelatex 2023.12.17)  29 NOV 2026 13:48
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -3166,7 +3166,7 @@ Overfull \hbox (12.76611pt too wide) in paragraph at lines 31565--31573
 
 [731] [732] [733]
 
-LaTeX Warning: Hyper reference `sec:org9de363e' on page 734 undefined on input 
+LaTeX Warning: Hyper reference `sec:org9ea6246' on page 734 undefined on input 
 line 31959.
 
 [734] [735] [736] [737] [738] [739]
@@ -4135,7 +4135,7 @@ Overfull \hbox (92.7463pt too wide) in paragraph at lines 40016--40019
 
 [914]
 
-LaTeX Warning: Hyper reference `sec:org4c1e8f9' on page 915 undefined on input 
+LaTeX Warning: Hyper reference `sec:orga5406c2' on page 915 undefined on input 
 line 40083.
 
 [915]
@@ -7678,7 +7678,7 @@ Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no υ in font [lmroman10-regular]:mapping=tex-text;!
  [1634] [1635]
 
-LaTeX Warning: Reference `sec:orgd4cc4c0' on page 1636 undefined on input line 
+LaTeX Warning: Reference `sec:orgc3d237f' on page 1636 undefined on input line 
 75716.
 
 [1636] [1637]
@@ -9664,7 +9664,7 @@ Overfull \hbox (3.58658pt too wide) in paragraph at lines 105636--105637
 
 [2247] [2248]
 
-LaTeX Warning: Reference `sec:orgd4cc4c0' on page 2249 undefined on input line 
+LaTeX Warning: Reference `sec:orgc3d237f' on page 2249 undefined on input line 
 105760.
 
 [2249] [2250] [2251]
@@ -9890,7 +9890,7 @@ Overfull \hbox (111.21167pt too wide) in paragraph at lines 109308--109311
 
 [2319] [2320] [2321] [2322] [2323]
 
-LaTeX Warning: Hyper reference `sec:org02dabe8' on page 2324 undefined on input
+LaTeX Warning: Hyper reference `sec:org1a488d4' on page 2324 undefined on input
  line 109602.
 
 
@@ -10883,7 +10883,7 @@ Overfull \hbox (20.4654pt too wide) in paragraph at lines 120956--120957
 
 [2542] [2543] [2544] [2545] [2546] [2547] [2548]
 
-LaTeX Warning: Hyper reference `sec:org02dabe8' on page 2549 undefined on input
+LaTeX Warning: Hyper reference `sec:org1a488d4' on page 2549 undefined on input
  line 121173.
 
 [2549] [2550] [2551]
@@ -11228,7 +11228,7 @@ Overfull \hbox (10.50821pt too wide) in paragraph at lines 122892--122899
 
 [2587] [2588]
 
-LaTeX Warning: Hyper reference `sec:org91fe397' on page 2589 undefined on input
+LaTeX Warning: Hyper reference `sec:org9517dca' on page 2589 undefined on input
  line 122983.
 
 
@@ -11515,7 +11515,7 @@ Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 130099.
 Here is how much of TeX's memory you used:
  11418 strings out of 494868
  161795 string characters out of 6175714
- 272308 words of memory out of 5000000
+ 271308 words of memory out of 5000000
  15244 multiletter control sequences out of 15000+600000
  10427 words of font info for 56 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191

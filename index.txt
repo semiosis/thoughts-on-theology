@@ -33029,9 +33029,9 @@ However, if someone was rejecting Jesus by denying that He is the Christ, for ex
 the Son of God, or by thinking that Jesus' works are evil, then they would not truly be desiring to be gentle. But
 if we receive Jesus, with love for Him believing that He has come from God, then Father God loves us.
 
-  John 8:42,16:27 - Jesus said to them, If God were your Father, you would love me, for I came from God and I am
-  here. I came not of my own accord, but he sent me. for the Father himself loves you, because you have loved me
-  and have believed that I came from God. (ESV)
+  John 8:42,16:27 - 42 Jesus said to them, If God were your Father, you would love me, for I came from God and I
+  am here. I came not of my own accord, but he sent me. 27 for the Father himself loves you, because you have
+  loved me and have believed that I came from God. (ESV)
 
   I John 4:7 - Beloved, let us love one another, for love is from God, and whoever loves has been born of God and
   knows God. (ESV)
@@ -100285,13 +100285,14 @@ be rebuked with sharpness. Also, sexual immorality should not be tolerated, but 
   Galatians 6:1 - Brothers, if anyone is caught in any transgression, you who are spiritual should restore him in
   a spirit of gentleness. Keep watch on yourself, lest you too be tempted. (ESV)
 
-  I Corinthians 4:21,5:1-5 - What do you wish? Shall I come to you with a rod, or with love in a spirit of
-  gentleness? It is actually reported that there is sexual immorality among you, and of a kind that is not
-  tolerated even among pagans, for a man has his father's wife. And you are arrogant! Ought you not rather to
-  mourn? Let him who has done this be removed from among you. For though absent in body, I am present in spirit;
-  and as if present, I have already pronounced judgment on the one who did such a thing. When you are assembled in
-  the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, you are to deliver this
-  man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of the Lord. (ESV)
+  I Corinthians 4:21,5:1-5 - 21 What do you wish? Shall I come to you with a rod, or with love in a spirit of
+  gentleness? 5:1 It is actually reported that there is sexual immorality among you, and of a kind that is not
+  tolerated even among pagans, for a man has his father's wife. 2 And you are arrogant! Ought you not rather to
+  mourn? Let him who has done this be removed from among you. 3 For though absent in body, I am present in spirit;
+  and as if present, I have already pronounced judgment on the one who did such a thing. 4 When you are assembled
+  in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, 5 you are to deliver
+  this man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of the Lord.
+  (ESV)
 
   I Corinthians 16:14 - Let all that you do be done in love. (ESV)
 
@@ -141343,13 +141344,14 @@ be rebuked with sharpness. Also, sexual immorality should not be tolerated, but 
   Galatians 6:1 - Brothers, if anyone is caught in any transgression, you who are spiritual should restore him in
   a spirit of gentleness. Keep watch on yourself, lest you too be tempted. (ESV)
 
-  I Corinthians 4:21,5:1-5 - What do you wish? Shall I come to you with a rod, or with love in a spirit of
-  gentleness? It is actually reported that there is sexual immorality among you, and of a kind that is not
-  tolerated even among pagans, for a man has his father's wife. And you are arrogant! Ought you not rather to
-  mourn? Let him who has done this be removed from among you. For though absent in body, I am present in spirit;
-  and as if present, I have already pronounced judgment on the one who did such a thing. When you are assembled in
-  the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, you are to deliver this
-  man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of the Lord. (ESV)
+  I Corinthians 4:21,5:1-5 - 21 What do you wish? Shall I come to you with a rod, or with love in a spirit of
+  gentleness? 5:1 It is actually reported that there is sexual immorality among you, and of a kind that is not
+  tolerated even among pagans, for a man has his father's wife. 2 And you are arrogant! Ought you not rather to
+  mourn? Let him who has done this be removed from among you. 3 For though absent in body, I am present in spirit;
+  and as if present, I have already pronounced judgment on the one who did such a thing. 4 When you are assembled
+  in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, 5 you are to deliver
+  this man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of the Lord.
+  (ESV)
 
   I Corinthians 16:14 - Let all that you do be done in love. (ESV)
 
@@ -145387,9 +145389,9 @@ apparent to them.
   John 8:47 - Whoever is of God hears the words of God. The reason why you do not hear them is that you are not of
   God. (ESV)
 
-  John 8:42,16:27 - Jesus said to them, If God were your Father, you would love me, for I came from God and I am
-  here. I came not of my own accord, but he sent me. for the Father himself loves you, because you have loved me
-  and have believed that I came from God. (ESV)
+  John 8:42,16:27 - 42 Jesus said to them, If God were your Father, you would love me, for I came from God and I
+  am here. I came not of my own accord, but he sent me. 27 for the Father himself loves you, because you have
+  loved me and have believed that I came from God. (ESV)
 
 But I have confidence that those who are 'of God' will naturally hear Jesus' words and they still have to come to
 believe/trust in Him:
@@ -145609,28 +145611,29 @@ permission, etc.:
   the weaker vessel, since they are heirs with you of the grace of life, so that your prayers may not be hindered.
   (ESV)
 
-  I Corinthians 7:10-28 - To the married I give this charge (not I, but the Lord): the wife should not separate
-  from her husband (but if she does, she should remain unmarried or else be reconciled to her husband), and the
-  husband should not divorce his wife. To the rest I say (I, not the Lord) that if any brother has a wife who is
-  an unbeliever, and she consents to live with him, he should not divorce her. If any woman has a husband who is
-  an unbeliever, and he consents to live with her, she should not divorce him. For the unbelieving husband is made
-  holy because of his wife, and the unbelieving wife is made holy because of her husband. Otherwise your children
-  would be unclean, but as it is, they are holy. But if the unbelieving partner separates, let it be so. In such
-  cases the brother or sister is not enslaved. God has called you to peace. Wife, how do you know whether you will
-  save your husband? Husband, how do you know whether you will save your wife? Only let each person lead the life
-  that the Lord has assigned to him, and to which God has called him. This is my rule in all the churches. Was
-  anyone at the time of his call already circumcised? Let him not seek to remove the marks of circumcision. Was
-  anyone at the time of his call uncircumcised? Let him not seek circumcision. For neither circumcision counts for
-  anything nor uncircumcision, but keeping the commandments of God. Each one should remain in the condition in
-  which he was called. Were you a slave when called? Do not be concerned about it. But if you can gain your
-  freedom, avail yourself of the opportunity. For he who was called in the Lord as a slave is a freedman of the
-  Lord. Likewise he who was free when called is a slave of Christ. You were bought with a price; do not become
-  slaves of men. So, brothers, in whatever condition each was called, there let him remain with God. Now
-  concerning the betrothed, I have no command from the Lord, but I give my judgment as one who by the Lord's mercy
-  is trustworthy. I think that in view of the present distress it is good for a person to remain as he is. Are you
-  bound to a wife? Do not seek to be free. Are you free from a wife? Do not seek a wife. But if you do marry, you
-  have not sinned, and if a betrothed woman marries, she has not sinned. Yet those who marry will have worldly
-  troubles, and I would spare you that. (ESV)
+  I Corinthians 7:10-28 - 10 To the married I give this charge (not I, but the Lord): the wife should not separate
+  from her husband 11 (but if she does, she should remain unmarried or else be reconciled to her husband), and the
+  husband should not divorce his wife. 12 To the rest I say (I, not the Lord) that if any brother has a wife who
+  is an unbeliever, and she consents to live with him, he should not divorce her. 13 If any woman has a husband
+  who is an unbeliever, and he consents to live with her, she should not divorce him. 14 For the unbelieving
+  husband is made holy because of his wife, and the unbelieving wife is made holy because of her husband.
+  Otherwise your children would be unclean, but as it is, they are holy. 15 But if the unbelieving partner
+  separates, let it be so. In such cases the brother or sister is not enslaved. God has called you to peace. 16
+  Wife, how do you know whether you will save your husband? Husband, how do you know whether you will save your
+  wife? 17 Only let each person lead the life that the Lord has assigned to him, and to which God has called him.
+  This is my rule in all the churches. 18 Was anyone at the time of his call already circumcised? Let him not seek
+  to remove the marks of circumcision. Was anyone at the time of his call uncircumcised? Let him not seek
+  circumcision. 19 For neither circumcision counts for anything nor uncircumcision, but keeping the commandments
+  of God. 20 Each one should remain in the condition in which he was called. 21 Were you a slave when called? Do
+  not be concerned about it. But if you can gain your freedom, avail yourself of the opportunity. 22 For he who
+  was called in the Lord as a slave is a freedman of the Lord. Likewise he who was free when called is a slave of
+  Christ. 23 You were bought with a price; do not become slaves of men. 24 So, brothers, in whatever condition
+  each was called, there let him remain with God. 25 Now concerning the betrothed, I have no command from the
+  Lord, but I give my judgment as one who by the Lord's mercy is trustworthy. 26 I think that in view of the
+  present distress it is good for a person to remain as he is. 27 Are you bound to a wife? Do not seek to be free.
+  Are you free from a wife? Do not seek a wife. 28 But if you do marry, you have not sinned, and if a betrothed
+  woman marries, she has not sinned. Yet those who marry will have worldly troubles, and I would spare you that.
+  (ESV)
 
   I Corinthians 9:5 - Do we not have the right to take along a believing wife, as do the other apostles and the
   brothers of the Lord and Cephas? (ESV)
@@ -147633,7 +147636,7 @@ Date: 2026-11-29 Sun 00:00
 
 Author: Shane Mulligan
 
-Created: 2026-11-29 Sun 10:23
+Created: 2026-11-29 Sun 13:33
 
 Validate
 
