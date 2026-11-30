@@ -297,6 +297,9 @@ after getting born-again, I believe it's important to abide in Christ's teaching
   Hebrews 2:1 - Therefore we must pay much closer attention to what we have heard, lest we drift away from it.
   (ESV)
 
+  Jude 1:5 - Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the
+  land of Egypt, afterward destroyed those who did not believe. (ESV)
+
 Being "made alive" is a gift that is gifted to us to save us from being enslaved to sin. This grace saves us:
 
   Ephesians 2:1-10 - And you were dead in the trespasses and sins in which you once walked, following the course
@@ -1023,6 +1026,9 @@ Both are true, that faith in Jesus Christ saves, and so does obedience to Jesus 
 
 But faith must continue (Hebrews 10:37-39), hence why those who with faith and patience inherit the promises
 (Hebrews 6:11-18).
+
+  Jude 1:5 - Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the
+  land of Egypt, afterward destroyed those who did not believe. (ESV)
 
 As while this faith is being held, one must be doing the will of God (Mark 3:35) which is to abstain from worldly
 desires (I John 2:17), to do good (I Peter 2:15), to abstain from the passions of the flesh (I Peter 4:2), to give
@@ -2558,6 +2564,16 @@ Father God drawing a person to Jesus coincides with a person being willing to co
   there are some of you who do not believe. (For Jesus knew from the beginning who those were who did not believe,
   and who it was who would betray him.) And he said, This is why I told you that no one can come to me unless it
   is granted him by the Father. (ESV)
+
+  Acts 2:36-42 - Let all the house of Israel therefore know for certain that God has made him both Lord and
+  Christ, this Jesus whom you crucified. Now when they heard this they were cut to the heart, and said to Peter
+  and the rest of the apostles, Brothers, what shall we do? And Peter said to them, Repent and be baptized every
+  one of you in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the
+  Holy Spirit. For the promise is for you and for your children and for all who are far off, everyone whom the
+  Lord our God calls to himself. And with many other words he bore witness and continued to exhort them, saying,
+  Save yourselves from this crooked generation. So those who received his word were baptized, and there were added
+  that day about three thousand souls. And they devoted themselves to the apostles' teaching and fellowship, to
+  the breaking of bread and the prayers. (ESV)
 
 Someone who is enslaved to sinful desires can't stay forever in house, and if someone commits sin then they become
 enslaved to that sin. There is an expectation to be cleaned up through faith in Jesus to no longer practice sin if
@@ -4107,6 +4123,9 @@ devil's will. Jesus instructed them to continue in His word to become set free f
   because I tell the truth, you do not believe me. Which one of you convicts me of sin? If I tell the truth, why
   do you not believe me? Whoever is of God hears the words of God. The reason why you do not hear them is that you
   are not of God. (ESV)
+
+  Jude 1:5 - Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the
+  land of Egypt, afterward destroyed those who did not believe. (ESV)
 
 So we need to be a "good soil believer" who is presently believing God's word, in order to get born-again in order
 to bear good fruit for God in Christ:
@@ -15542,6 +15561,9 @@ guard God's word in our heart (Luke 8:13):
   world and the deceitfulness of riches and the desires for other things enter in and choke the word, and it
   proves unfruitful. (ESV)
 
+  Jude 1:5 - Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the
+  land of Egypt, afterward destroyed those who did not believe. (ESV)
+
 We must be "trusting/believing" to receive the truth:
 
   John 20:27 - Then he said to Thomas, Put your finger here, and see my hands; and put out your hand, and place it
@@ -20273,6 +20295,9 @@ rock instead of speaking to it. But we must return to the love of the truth if w
   because I tell the truth, you do not believe me. Which one of you convicts me of sin? If I tell the truth, why
   do you not believe me? Whoever is of God hears the words of God. The reason why you do not hear them is that you
   are not of God. (ESV)
+
+  Jude 1:5 - Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the
+  land of Egypt, afterward destroyed those who did not believe. (ESV)
 
 Theorising about faith and justification and sin:
 
@@ -28287,6 +28312,9 @@ to overcome evil with good and put to death the deeds of the sinful flesh.
   For God has done what the law, weakened by the flesh, could not do. By sending his own Son in the likeness of
   sinful flesh and for sin, he condemned sin in the flesh, in order that the righteous requirement of the law
   might be fulfilled in us, who walk not according to the flesh but according to the Spirit. (ESV)
+
+  Jude 1:5 - Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the
+  land of Egypt, afterward destroyed those who did not believe. (ESV)
 
 We should never be frightened of perishing if we are unable to attend church on a Sunday. Congregation attendance
 does not equal church fellowship, and church fellowship flows from walking in the light, in the love of the truth.
@@ -116161,6 +116189,9 @@ The word has to remain.
   were sown on the good soil are the ones who hear the word and accept it and bear fruit, thirtyfold and sixtyfold
   and a hundredfold.
 
+  Jude 1:5 - Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the
+  land of Egypt, afterward destroyed those who did not believe. (ESV)
+
 Good soil:
 
 • Hears the word
@@ -141013,6 +141044,9 @@ particularly to believe in Him and love one another as He loved us.
   multiple ends) of the ages has come. Therefore let anyone who thinks that he stands take heed lest he fall.
   (ESV)
 
+  Jude 1:5 - Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the
+  land of Egypt, afterward destroyed those who did not believe. (ESV)
+
 Want to not die anymore? Have you considered never marrying?
 
   Luke 20:34-36 - And Jesus said to them, The sons of this age marry and are given in marriage, but those who are
@@ -146402,6 +146436,9 @@ following after false gods? I'd see no reason to trust that person is presently 
 witness that they are making is not to the truth. Real faith must continue. And we're all still accountable to God
 for our deeds (II Corinthians 5:9-12).
 
+  Jude 1:5 - Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the
+  land of Egypt, afterward destroyed those who did not believe. (ESV)
+
 A person's testimony to others is not given merely by their words. A person's deeds are also a witness to others.
 Jesus Christ's deeds did bear witness that God His Father was working through Him (John 10:37-38, John 14:12,
 Titus 1:16).
@@ -147632,11 +147669,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-11-29 Sun 00:00
+Date: 2026-12-01 Tue 00:00
 
 Author: Shane Mulligan
 
-Created: 2026-11-29 Sun 13:33
+Created: 2026-12-01 Tue 08:53
 
 Validate
 
