@@ -904,10 +904,11 @@ false witness; not rendering evil for evil or railing for railing or blow for bl
 Journal <2026-12-02 Wed 12:26>
 
 While a person can't "work their way to heaven on their own merit apart from Jesus' merit", I think that a person
-comes to Jesus by practicing the truth, and may also come to Jesus Christ doing the truth which may involve doing
-deeds and observing commandments, but upon encountering the Lord Jesus Christ must submit to God's righteousness
-and receive Jesus for who He is (the Christ, the Son of God, the Son of Man, God's only-begotten Son with whom He
-is pleased). Then Jesus Christ brings a person to Father God as they follow Jesus.
+comes to Jesus by practicing the truth, learning from Father God (John 6:45, John 5:46), and may also come to
+Jesus Christ doing the truth which may involve doing deeds and observing commandments (Acts 10:22), but upon
+encountering the Lord Jesus Christ must submit to God's righteousness and receive Jesus for who He is (the Christ,
+the Son of God, the Son of Man, God's only-begotten Son with whom He is pleased). Then Jesus Christ brings a
+person to Father God as they follow Jesus.
 
 But coming to faith in Jesus Christ is still not on the basis of our own works, but it is God's gift. Coming to
 faith in Jesus Christ one must recognise that they have a history of evil deeds. Anyone who has been saved is
@@ -920,8 +921,12 @@ God". That type of person, while they cannot give God the ransom for their own l
 to the light". But upon the revelation of Jesus Christ they must receive Him in order to still be practicing the
 truth.
 
-So a person can't "work their way to heaven" and certainly not on their own merit. Only through Jesus Christ can a
-person get to heaven. If someone is rejecting Jesus Christ then they are not saved.
+So a person can't "work their way to eternal life" at least not on their own merit alone. Only through Jesus
+Christ can a person come to Father God and have eternal life, and that means receiving Him. If someone is
+rejecting Jesus Christ then they are not saved. And the only way to eternal life is through Jesus Christ.
+
+And this "doing what is true" (John 3:21) would be practicing righteousness which could include both deeding and
+resting or learning from God.
 
 But the believer in Jesus Christ is promised to do the deeds of Jesus and is instructed to 'work out (carry out)
 their own salvation'. Even if a believer's works burn up, they will still be saved, but only as through fire as
@@ -148019,7 +148024,7 @@ Date: 2026-12-02 Wed 00:00
 
 Author: Shane Mulligan
 
-Created: 2026-12-02 Wed 18:19
+Created: 2026-12-02 Wed 21:31
 
 Validate
 
