@@ -1728,10 +1728,54 @@ commanded to):
   neighbor, but shall not incur sin because of him. You shall not take vengeance, nor bear any grudge against the
   sons of your people, but you shall love your neighbor as yourself; I am the LORD. (NASB)
 
+Agape love entails and begets faith and hope:
+
+  I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
+  does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
+  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
+  pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
+
 The fruit of the Spirit is the fruit of believing:
 
   Romans 15:13 - May the God of hope fill you with all joy and peace in believing, so that by the power of the
   Holy Spirit you may abound in hope. (ESV)
+
+Faith begets joy and peace, and this joy and peace begets hope:
+
+  Romans 15:13 - May the God of hope fill you with all joy and peace in believing, so that by the power of the
+  Holy Spirit you may abound in hope. (ESV)
+
+  John 14:1 - “Do not let your heart be troubled; believe in God, believe also in Me.
+
+  I Peter 1:20-23 - He was foreknown before the foundation of the world but was made manifest in the last times
+  for your sake, who through him are believers in God, who raised him from the dead and gave him glory, so that
+  your faith and hope are in God. Having purified your souls by your obedience to the truth for a sincere
+  brotherly love, love one another earnestly from a pure heart, since you have been born again, not of perishable
+  seed but of imperishable, through the living and abiding word of God; (ESV)
+
+God is the source of lasting hope.
+
+Agape love (for the truth) entails faith (in the truth) and entails hope in the truth, and so somebody who agape
+loves is someone who also trusts and hopes. And as a person is havintg faith in Him and His word (Romans 15:13),
+God fills them person with joy and peace and hope. So in this way by having faith in the truth a person receives
+more hope (in God) from God. And certainly that has been my experience that since placing my faith in God my hope
+is no longer in things that will fail but is now in Him and His promises:
+
+  I Corinthians 13:13 - So now faith, hope, and love abide, these three; but the greatest (G3173 meizōn; [the]
+  greatest, most preceeding) of these is love. (ESV)
+
+The grace of justification and peace with God are accessed by faith in Jesus Christ, and hope is produced
+downstream from this faith:
+
+  Romans 5:1-5 - Therefore, since we have been justified by faith, we have peace with God through our Lord Jesus
+  Christ. Through him we have also obtained access by faith into this grace in which we stand, and we rejoice in
+  hope of the glory of God. More than that, we rejoice in our sufferings, knowing that suffering produces
+  endurance, and endurance produces character, and character produces hope, and hope does not put us to shame,
+  because God's love has been poured into our hearts through the Holy Spirit who has been given to us. (ESV)
+
+Watch
+youtube.com: Romans 15 : 13 - 17 - " Abound in Hope and Boast in God " {@ pinevillepresbyterianchurc132 }
 
 If we are occupied with love towards God and our neighbour as commanded, by faith walking by the spirit, then we
 have fulfilled the commandment of righteousness and are not "under the law":
@@ -61926,8 +61970,10 @@ The Pharisees were focusing on external cleanliness but ignoring their own heart
 When we think of sin, it involves being enslaved to the practice of it, and it also involves the heart's desire of
 it. Sinful thoughts should be quickly disposed of and not allowed to be sown in the heart.
 
-If we focus on cleaning the heart through obedience to the Truth and the washing of the Word in our heart, then
-that's the most important thing. We can be justified by humbling ourselves before God.
+If we focus our faith on the Lord Jesus Christ then through faith in the truth the heart is purified by the
+washing of the Word. And if we focus on obedience to the Truth for the purifying of the soul, then that's the
+priority over trying to maintain the external appearance of godliness. The devil can take your job, but should not
+be allowed to take your obedience and faith and love for the Lord Jesus.
 
   Luke 18:11-14 - The Pharisee, standing by himself, prayed thus: God, I thank you that I am not like other men,
   extortioners, unjust, adulterers, or even like this tax collector. I fast twice a week; I give tithes of all
@@ -62036,11 +62082,23 @@ All glory to God:
 
 I've been given much grace. Everyone to whom much was given, of him much will be required (Luke 12:42-49).
 
-If we focus on cleaning the heart through obedience to the Truth and the washing of the Word, then that's the
+If we focus our faith on the Lord Jesus Christ then through faith in the truth the heart is purified by the
+washing of the Word. And if we focus on obedience to the Truth for the purifying of the soul, then that's the
 priority over trying to maintain the external appearance of godliness. The devil can take your job, but should not
-be allowed to take your obedience and faith and love for the Lord Jesus. It's good and glorifies God to keep
-obeying Jesus' commandments to serve Him, serving others, even if the devil puts pressure on you to make you fear
-for your own self-preservation.
+be allowed to take your obedience and faith and love for the Lord Jesus.
+
+• youtube.com: Can God Forgive any Sin ? Ray Comfort Challenges Shabbos | Theological {@ PragerU } @time: 13 min
+30 sec:: In Ray Comfort's video, this passage was quoted from the Pirkei Avot which, according to what is
+written on Wikipedia, "is a compilation of the Jewish theological and ethical teachings and maxims from
+Rabbinic Jewish tradition" dated around 200AD. And the passage bears a striking semblance (from what I can
+tell) to what I'm trying to describe. Yet the quote is surely not perfect. I can see that it doesn't factor in
+obedient rest, for example:
+
+Pirkei Avot 2:16
+He also used to say, "It is not our duty to complete the work, but neither art thou free to desist from it."
+
+It's good and glorifies God to keep obeying Jesus' commandments to serve Him, serving others, even if the devil
+puts pressure on you to make you fear for your own self-preservation.
 
 That doesn't mean we don't endeavour to meet the commandment of the Apostle Paul but we are baptised into Christ,
 not into Paul, and Christ is our Master, not Paul, nor the Law of Moses. We are enslaved to Christ who is our
@@ -148020,11 +148078,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-02 Wed 00:00
+Date: 2026-12-03 Thu 00:00
 
 Author: Shane Mulligan
 
-Created: 2026-12-02 Wed 21:31
+Created: 2026-12-03 Thu 12:20
 
 Validate
 
