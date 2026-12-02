@@ -432,6 +432,41 @@ Indeed, even after being born-again by God's grace, we are instructed to do God'
     money, evil speaking, false witness; not rendering evil for evil or
     railing for railing or blow for blow or cursing for cursing;
 
+-   **Journal <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-02 Wed 12:26&gt;</span></span>:** While a person can't "work their way to heaven on their own merit apart from Jesus' merit",
+    I think that a person comes to Jesus by practicing the truth,
+    and may also come to Jesus Christ doing the truth which may involve doing deeds and observing commandments,
+    but upon encountering the Lord Jesus Christ must submit to God's righteousness
+    and receive Jesus for who He is (the Christ, the Son of God, the Son of Man, God's only-begotten Son with whom He is pleased).
+    Then Jesus Christ brings a person to Father God as they follow Jesus.
+    
+    But coming to faith in Jesus Christ is still not on the basis of our own works, but it is God's gift.
+    Coming to faith in Jesus Christ one must recognise that they have a history of evil deeds.
+    Anyone who has been saved is saved from "going to hell as a consequnce of that history of evil deeds" but are saved into practicing righteousness from a love of the truth coinciding with faith in Jesus Christ meaning they are forgiven for that past history of doing evil deeds.
+    
+    So prior deeds (doing the truth) could be "turning away from sin and practicing righteousness from the fear of God". That type of person, while they cannot give God the ransom for their own life is still a person who "comes to the light".
+    But upon the revelation of Jesus Christ they must receive Him in order to still be practicing the truth.
+    
+    So a person can't "work their way to heaven" while having rejected Jesus Christ.
+    
+    > **[John 15:22-24](https://www.biblegateway.com/passage/?search=John%2015%3A22-24&version=ESV)** - If I had not come and spoken to them, they would not have been guilty of sin, but now they have no excuse for their sin. Whoever hates me hates my Father also. If I had not done among them the works that no one else did, they would not be guilty of sin, but now they have seen and hated both me and my Father. (ESV)
+    
+    The rest which Jesus gives is found in Jesus Christ, and Jesus gives the rest.
+    
+    "In Christ" a person would have faith in Jesus Christ, and would have to have abstained from committing sin to have properly rested from their works to have received forgiveness for past sin. And going forward a person carries out the works which have been prepared in advance for them to carry out:
+    
+    > **[Romans 4:3-8](https://www.biblegateway.com/passage/?search=Romans%204%3A3-8&version=ESV)** - For what does the Scripture say? Abraham believed God, and it was counted to him as righteousness. Now to the one who works, his wages are not counted as a gift but as his due. And to the one who does not work but trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing of the one to whom God counts righteousness apart from works: Blessed are those whose lawless deeds are forgiven, and whose sins are covered; blessed is the man against whom the Lord will not count his sin. (ESV)
+    
+    > **[Ephesians 2:4-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-10&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, **even when we were dead in our trespasses, \*made us alive together** with Christ—by grace you have been saved—\* and raised us up with him and <ins>seated us with him in the heavenly places in Christ Jesus</ins>, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+    
+    I think that a person in receiving Jesus recognises their need for Him,
+    and so even if someone has been practicing the truth, such as Cornelius, they still need to receive Jesus, lest they "stumble on the cornerstone". Someone presently holding faith in Jesus Christ has eternal life, but someone who rejects and is disbelieving in Jesus Christ is condemned:
+    
+    > **[Acts 10:2](https://www.biblegateway.com/passage/?search=Acts%2010%3A2&version=ESV)** - a devout man and one who feared God with all his household, and gave many alms to the Jewish people and prayed to God continually.  About the ninth hour of the day he clearly saw in a vision an angel of God who had just come in and said to him, “Cornelius!” And fixing his gaze on him and being much alarmed, he said, “What is it, Lord?” And he said to him, “Your prayers and alms have ascended as a memorial before God.
+
+> **[Acts 10:21-45](https://www.biblegateway.com/passage/?search=Acts%2010%3A21-45&version=ESV)** - And Peter went down to the men and said, I am the one you are looking for. What is the reason for your coming? And they said, Cornelius, a centurion, an upright and God-fearing man, who is well spoken of by the whole Jewish nation, was directed by a holy angel to send for you to come to his house and to hear what you have to say. So he invited them in to be his guests. The next day he rose and went away with them, and some of the brothers from Joppa accompanied him. And on the following day they entered Caesarea. Cornelius was expecting them and had called together his relatives and close friends. When Peter entered, Cornelius met him and fell down at his feet and worshiped him. But Peter lifted him up, saying, Stand up; I too am a man. And as he talked with him, he went in and found many persons gathered. And he said to them, You yourselves know how unlawful it is for a Jew to associate with or to visit anyone of another nation, but God has shown me that I should not call any person common or unclean. So when I was sent for, I came without objection. I ask then why you sent for me. And Cornelius said, Four days ago, about this hour, I was praying in my house at the ninth hour, and behold, a man stood before me in bright clothing and said, Cornelius, your prayer has been heard and your alms have been remembered before God. Send therefore to Joppa and ask for Simon who is called Peter. He is lodging in the house of Simon, a tanner, by the sea. So I sent for you at once, and you have been kind enough to come. Now therefore we are all here in the presence of God to hear all that you have been commanded by the Lord. So Peter opened his mouth and said: Truly I understand that God shows no partiality, but in every nation anyone who fears him and does what is right is acceptable to him. As for the word that he sent to Israel, preaching good news of peace through Jesus Christ (he is Lord of all), you yourselves know what happened throughout all Judea, beginning from Galilee after the baptism that John proclaimed: how God anointed Jesus of Nazareth with the Holy Spirit and with power. He went about doing good and healing all who were oppressed by the devil, for God was with him. And we are witnesses of all that he did both in the country of the Jews and in Jerusalem. They put him to death by hanging him on a tree, but God raised him on the third day and made him to appear, not to all the people but to us who had been chosen by God as witnesses, who ate and drank with him after he rose from the dead. And he commanded us to preach to the people and to testify that he is the one appointed by God to be judge of the living and the dead. To him all the prophets bear witness that everyone who believes in him receives forgiveness of sins through his name. While Peter was still saying these things, the Holy Spirit fell on all who heard the word. And the believers from among the circumcised who had come with Peter were amazed, because the gift of the Holy Spirit was poured out even on the Gentiles. (ESV)
+
+> **[Matthew 19:16-22](https://www.biblegateway.com/passage/?search=Matthew%2019%3A16-22&version=ESV)** - And behold, a man came up to him, saying, Teacher, **what good deed must I do to have eternal life? And he said to him, Why do you ask me about what is good? There is only one who is good. If you would enter life, keep the commandments.** He said to him, Which ones? And Jesus said, You shall not murder, You shall not commit adultery, You shall not steal, You shall not bear false witness, Honor your father and mother, and, You shall love your neighbor as yourself. The young man said to him, All these I have kept. What do I still lack? Jesus said to him, If you would be perfect, go, sell what you possess and give to the poor, and you will have treasure in heaven; and come, follow me. When the young man heard this he went away sorrowful, for he had great possessions. (ESV)
+
 > **[John 12:46](https://www.biblegateway.com/passage/?search=John%2012%3A46&version=ESV)** - I have come into the world as light, so that whoever believes in me may not remain in darkness. (ESV)
 
 > **[John 9:5](https://www.biblegateway.com/passage/?search=John%209%3A5&version=ESV)** - As long as I am in the world, I am the light of the world.
@@ -2387,6 +2422,10 @@ So the person who comes to Jesus is receiving the word of God and holding fast t
 
 > **[Titus 1:9-14](https://www.biblegateway.com/passage/?search=Titus%201%3A9-14&version=ESV)** - He must hold firm to the trustworthy word as taught, so that he may be able to give instruction in sound doctrine and also to rebuke those who contradict it. For there are many who are insubordinate, empty talkers and deceivers, especially those of the circumcision party. They must be silenced, since they are upsetting whole families by teaching for shameful gain what they ought not to teach. One of the Cretans, a prophet of their own, said, Cretans are always liars, evil beasts, lazy gluttons. This testimony is true. Therefore rebuke them sharply, that they may be sound in the faith, not devoting themselves to Jewish myths and the commands of people who turn away from the truth. (ESV)
 
+Consider the importance of affirming, treasuring and trusting God's word and holding it fast until (and beyond) arrival at the knowledge of the truth:
+
+> **[Luke 8:9-18](https://www.biblegateway.com/passage/?search=Luke%208%3A9-18&version=ESV)** - And when his disciples asked him what this parable meant, he said, To you it has been given to know <ins>the *secrets* of the kingdom of God,</ins> but for others they are in parables, so that seeing they may not see, and hearing they may not understand. Now the parable is this: The seed is the word of God. The ones along the path are those who have heard. Then the devil comes and takes away the word from their hearts, so that they may not believe and be saved. And the ones on the rock are those who, when they hear the word, receive it with joy. But these have no root; they believe for a while, and in time of testing fall away. And as for what fell among the thorns, they are those who hear, but as they go on their way they are choked by the cares and riches and pleasures of life, and their fruit does not mature. As for that in the good soil, they are those who, hearing the word, hold it fast in an honest and good heart, and bear fruit with patience. , No one after lighting a lamp covers it with a jar or puts it under a bed, but puts it on a stand, so that those who enter may see the light. <ins>For nothing is hidden that will not be made manifest, *nor is anything secret that will not be known and come to light.* Take care then how you hear, for to the one who has, more will be given, and from the one who has not, even what he thinks that he has will be taken away.</ins> (ESV)
+
 Hold fast to what we have attained already (**[Philippians 3:12-21](https://www.biblegateway.com/passage/?search=Philippians%203%3A12-21&version=ESV)**), and continue integrating more of the truth, taking captive every thought for obedience to Christ Jesus, until one's obedience is complete (**[II Corinthians 10:5-6](https://www.biblegateway.com/passage/?search=2%20Corinthians%2010%3A5-6&version=ESV)**, **[Matthew 5:43-48](https://www.biblegateway.com/passage/?search=Matthew%205%3A43-48&version=ESV)**), but continuing on also.
 
 The one born of God who is seated with Christ in heavenly places (**[Ephesians 2:6](https://www.biblegateway.com/passage/?search=Ephesians%202%3A6&version=ESV)**), far from sinners ([Hebrews 7:26](https://www.biblegateway.com/passage/?search=Hebrews%207%3A26&version=ESV)), simultaneously agrees with and speaks the truth about Jesus Christ (**[I John 4:15](https://www.biblegateway.com/passage/?search=1%20John%204%3A15&version=ESV)**, [I John 4:3](https://www.biblegateway.com/passage/?search=1%20John%204%3A3&version=ESV)), and they love as commanded and they do not sin ([I John 5:18](https://www.biblegateway.com/passage/?search=1%20John%205%3A18&version=ESV)). The one born of God is not a sinner by nature (**[I Peter 4:12-19](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A12-19&version=ESV)**, **[Ephesians 2:1-3](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-3&version=ESV)**, **[Ephesians 2:4-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-9&version=ESV)**). Those who continue sinning do so towards the death of their soul (**[James 5:19-20](https://www.biblegateway.com/passage/?search=James%205%3A19-20&version=ESV)**).
@@ -2445,6 +2484,8 @@ And I doubt a person such a person had ever been "born-again", as a person who h
 
 But it's clearly possible for a person to be a believer for a while and not end up bearing fruit.
 A person needs to be born-again in order to bear fruit.
+
+> **[Luke 8:11-15](https://www.biblegateway.com/passage/?search=Luke%208%3A11-15&version=ESV)** - Now the parable is this: The seed is the word of God. The ones along the path are those who have heard. Then the devil comes and takes away the word from their hearts, so that they may not believe and be saved. And the ones on the rock are those who, when they hear the word, receive it with joy. But these have no root; they believe for a while, and in time of testing fall away. And as for what fell among the thorns, they are those who hear, but as they go on their way they are choked by the cares and riches and pleasures of life, and their fruit does not mature. As for that in the good soil, they are those who, hearing the word, hold it fast in an honest and good heart, and bear fruit with patience. (ESV)
 
 That a person may "fall away" from faith is evident again here in **[John 8:31-47](https://www.biblegateway.com/passage/?search=John%208%3A31-47&version=ESV)**. Here we can see that there were some Jews who had believed in Jesus Christ but who went on to then hate Jesus and so not believe, and so in not believing anymore the devil had taken the word of God from their heart (**[Luke 8:12-15](https://www.biblegateway.com/passage/?search=Luke%208%3A12-15&version=ESV)**). They then desired to do the devil's will. Jesus instructed them to continue in His word to become set free from sin:
 
@@ -2922,12 +2963,22 @@ and may be terrified that God is not pleased with them because of their sinfulln
 One way I think Satan probably opposes the gospel of Jesus is when people disbelieve Jesus Christ's words such as
 His teachings on practicing righteousness (For example, these teachings **[Luke 6:45](https://www.biblegateway.com/passage/?search=Luke%206%3A45&version=ESV)**, **[Matthew 13:37-42](https://www.biblegateway.com/passage/?search=Matthew%2013%3A37-42&version=ESV)**, **[I John 3:6](https://www.biblegateway.com/passage/?search=1%20John%203%3A6&version=ESV)**).
 
+The rest which Jesus promises is found while doing God's will:
+
+> **[Jeremiah 6:16](https://www.biblegateway.com/passage/?search=Jeremiah%206%3A16&version=ESV)** - Thus says the Lord:Stand by the roads, and look, and ask for the ancient paths,where the good way is; and walk in it, and find rest for your souls.But they said, We will not walk in it. (ESV)
+
+> **[Matthew 11:28-30](https://www.biblegateway.com/passage/?search=Matthew%2011%3A28-30&version=ESV)** - Come to me, all who labor and are heavy laden, and I will give you rest. Take my yoke upon you, and learn from me, for I am gentle and lowly in heart, and you will find rest for your souls. For my yoke is easy, and my burden is light. (ESV)
+
 A person with a satanic and false 'humility' instead of believing the words of Jesus Christ would deny that Jesus's teachings are still true for
 the Christian (because they have believed a lie/lies from the devil {i.e. doctrines of demons} and have not understood God's word)
 the deceived person might say, "We're all sinners, and nothing we can do can please God." And this type of false doctrine is utterly satanic,
 and pitted against the knowledge of God. It does not lead to producing good fruit.
 
 > **[Jeremiah 7:8-11](https://www.biblegateway.com/passage/?search=Jeremiah%207%3A8-11&version=ESV)** - Behold, ye trust in lying words, that cannot profit. Will ye steal, murder, and commit adultery, and swear falsely, and burn incense unto Baal, and walk after other gods whom ye know not; And come and stand before me in this house, which is called by my name, and say, We are delivered to do all these abominations? Is this house, which is called by my name, become a den of robbers in your eyes? Behold, even I have seen it, saith the LORD. (KJV)
+
+The truth is that we can do that which pleases God:
+
+> **[I John 3:21-22](https://www.biblegateway.com/passage/?search=1%20John%203%3A21-22&version=ESV)** - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask we receive from him, because we keep his commandments and do what pleases him. (ESV)
 
 Satanic and false 'humility' says the lie that God justifes the one who does not have faith in an attempt to give themself the rest rather than follow Jesus in love, faith and obedience and allow Jesus to give the rest.
 Satanic and false 'humility' tries to "steal the rest" like a thief would, to try to enter into the sheepfold "some other way", refusing to believe in Jesus Christ and His words, rather than to do the will of God in order to enter that rest:
@@ -24463,7 +24514,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgfda3b4d) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org60c546b) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -31136,7 +31187,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org208aad4).
+I didn't know but it turned out to be the last day of my [sentence](#orge50135f).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -58114,7 +58165,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org5e536ca)
+See: [33.4.1](#orgae2906a)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -61868,7 +61919,7 @@ Actually, our faith and hope and heart's desire and our walking in faith should 
      6  
      7  Obedience = Submitting to the Righteousness of God * Turning from sin, loving, showing mercy, etc.
      8  
-     9  Fear-of-God = e.g. The poor in spirit recognise their need of God's mercy and tremble at His Word: "beat his breast, saying, God, be merciful to me, a sinner!"
+     9  Fear-of-God = e.g. The poor (G4434 ptōchoi; beggarly) in spirit recognise their need of God's mercy and tremble at His Word: "beat his breast, saying, God, be merciful to me, a sinner!"
     10                Fear of God is not only about having the heart to repent from sin and "beat hand on chest and ask God for mercy", but it is also having a changed heart,
     11                endeavoring to please Christ with our actions.
     12                godly grief produces a repentance that leads to salvation without regret
@@ -66499,7 +66550,7 @@ Obedience is intrinsic to faith, but the obedient also recognise that love comes
 
 > **[James 4:4-5](https://www.biblegateway.com/passage/?search=James%204%3A4-5&version=ESV)** - You adulterous people! Do you not know that friendship with the world is enmity with God? Therefore whoever wishes to be a friend of the world makes himself an enemy of God. Or do you suppose it is to no purpose that the Scripture says, He yearns jealously over the spirit that he has made to dwell in us? (ESV)
 
-> **[Matthew 5:3](https://www.biblegateway.com/passage/?search=Matthew%205%3A3&version=ESV)** - Blessed are the poor in spirit, for theirs is the kingdom of heaven.
+> **[Matthew 5:3](https://www.biblegateway.com/passage/?search=Matthew%205%3A3&version=ESV)** - Blessed are the poor [(G4434 ptōchoi; beggarly)](G4434) in spirit, for theirs is the kingdom of heaven.
 
 > **[Acts 10:34-35](https://www.biblegateway.com/passage/?search=Acts%2010%3A34-35&version=ESV)**: So Peter opened his mouth and said: Truly I understand that **God shows no partiality**, but in every nation anyone who fears him and does what is right is acceptable to him.
 
@@ -66532,7 +66583,7 @@ A <ins>key thing</ins> here is that the repentant sinner didn't value his presen
 > **[Luke 9:23-24](https://www.biblegateway.com/passage/?search=Luke%209%3A23-24&version=ESV)** - And he said to all, If anyone would come after me, let him deny himself and take up his cross daily and follow me. For whoever would save his life will lose it, but whoever loses his life for my sake will save it. (ESV)
 
 -   Fear of God
-    -   Fear-of-God = e.g. The poor in spirit recognise their need of God's mercy and tremble at His Word
+    -   Fear-of-God = e.g. The poor (G4434 ptōchoi; beggarly) in spirit recognise their need of God's mercy and tremble at His Word
     -   **[Luke 18:13](https://www.biblegateway.com/passage/?search=Luke%2018%3A13&version=ESV)** - But the tax collector, standing far off, would not even lift up his eyes to heaven, but beat his breast, saying, God, be merciful to me, a sinner! (ESV)
         -   And a sinner (with that attitude, I believe) who trusts God to justify him, that person's faith is counted as righteousness:
             -   **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)** - And to the one who does not work but trusts him who justifies the ungodly, his faith is counted as righteousness,
@@ -66662,7 +66713,7 @@ We need well-grounded (faith in Jesus), well-placed (on the right stuff) agape l
      6  
      7  Obedience = Submitting to the Righteousness of God * Turning from sin, loving, showing mercy, etc.
      8  
-     9  Fear-of-God = e.g. The poor in spirit recognise their need of God's mercy and tremble at His Word: "beat his breast, saying, God, be merciful to me, a sinner!"
+     9  Fear-of-God = e.g. The poor (G4434 ptōchoi; beggarly) in spirit recognise their need of God's mercy and tremble at His Word: "beat his breast, saying, God, be merciful to me, a sinner!"
     10                Fear of God is not only about having the heart to repent from sin and "beat hand on chest and ask God for mercy", but it is also having a changed heart,
     11                endeavoring to please Christ with our actions.
     12                godly grief produces a repentance that leads to salvation without regret
@@ -66746,9 +66797,9 @@ Mercy is available:
 
 Those who fear God inherit the Kingdom.
 
-> **[Matthew 5:3](https://www.biblegateway.com/passage/?search=Matthew%205%3A3&version=ESV)** - Blessed are the poor in spirit, for theirs is the kingdom of heaven.
+> **[Matthew 5:3](https://www.biblegateway.com/passage/?search=Matthew%205%3A3&version=ESV)** - Blessed are the poor [(G4434 ptōchoi; beggarly)](G4434) in spirit, for theirs is the kingdom of heaven.
 
--   **<ins>Condition:</ins> Those who are poor in spirit:** <ins>Promise:</ins> They will inherit the kingdom of Heaven
+-   **<ins>Condition:</ins> Those who are poor [(G4434 ptōchoi; beggarly)](G4434) in spirit:** <ins>Promise:</ins> They will inherit the kingdom of Heaven
 
 > **[Isaiah 66:2](https://www.biblegateway.com/passage/?search=Isaiah%2066%3A2&version=ESV)** - All these things my hand has made, and so all these things came to be, declares the LORD. But this is the one to whom I will look: he who is humble and contrite in spirit and trembles at my word. (ESV)
 
@@ -72116,7 +72167,7 @@ Please God, give me the righteousness required to enter the kingdom, and help me
 
 > **[Matthew 5:10](https://www.biblegateway.com/passage/?search=Matthew%205%3A10&version=ESV)** - Blessed are those who are persecuted for righteousness' sake, for **theirs** is the kingdom of heaven. (ESV)
 
-> **[Matthew 5:3-9](https://www.biblegateway.com/passage/?search=Matthew%205%3A3-9&version=ESV)** - Blessed are the poor in spirit, for theirs is the kingdom of heaven.
+> **[Matthew 5:3-9](https://www.biblegateway.com/passage/?search=Matthew%205%3A3-9&version=ESV)** - Blessed are the poor [(G4434 ptōchoi; beggarly)](G4434) in spirit, for theirs is the kingdom of heaven.
 
 > **[Matthew 19:23-26](https://www.biblegateway.com/passage/?search=Matthew%2019%3A23-26&version=ESV)** - And Jesus said to his disciples, Truly, I say to you, only with difficulty will a rich person enter the kingdom of heaven. Again I tell you, it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God. When the disciples heard this, they were greatly astonished, saying, Who then can be saved? But Jesus looked at them and said, With man this is impossible, but with God all things are possible. (ESV)
 
@@ -81479,7 +81530,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org5e536ca)
+See: [33.4.1](#orgae2906a)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -82748,7 +82799,7 @@ I put a bunch of concepts together to describe faith:
      6  
      7  Obedience = Submitting to the Righteousness of God * Turning from sin, loving, showing mercy, etc.
      8  
-     9  Fear-of-God = e.g. The poor in spirit recognise their need of God's mercy and tremble at His Word: "beat his breast, saying, God, be merciful to me, a sinner!"
+     9  Fear-of-God = e.g. The poor (G4434 ptōchoi; beggarly) in spirit recognise their need of God's mercy and tremble at His Word: "beat his breast, saying, God, be merciful to me, a sinner!"
     10                Fear of God is not only about having the heart to repent from sin and "beat hand on chest and ask God for mercy", but it is also having a changed heart,
     11                endeavoring to please Christ with our actions.
     12                godly grief produces a repentance that leads to salvation without regret
@@ -82865,11 +82916,11 @@ If anyone loves Jesus, they will keep His word, and Father God will love them, a
 > **[John 14:22-23](https://www.biblegateway.com/passage/?search=John%2014%3A22-23&version=ESV)** - Judas (not Iscariot) said to him, Lord, how is it that you will manifest yourself to us, and not to the world? Jesus answered him, If anyone loves me, he will keep my word, and <ins>my Father will love him, and we will come to him and make our home with him.</ins>
 
 
-### The kingdom of heaven belongs to people who are poor in spirit
+### The kingdom of heaven belongs to people who are poor (G4434 ptōchoi; beggarly) in spirit
 
-> **[Matthew 5:3](https://www.biblegateway.com/passage/?search=Matthew%205%3A3&version=ESV)** - Blessed are the poor in spirit, for theirs is the kingdom of heaven. (ESV)
+> **[Matthew 5:3](https://www.biblegateway.com/passage/?search=Matthew%205%3A3&version=ESV)** - Blessed are the poor [(G4434 ptōchoi; beggarly)](G4434) in spirit, for theirs is the kingdom of heaven. (ESV)
 
--   **<ins>Condition:</ins> Those who are poor in spirit:** <ins>Promise:</ins> They will inherit the kingdom of Heaven
+-   **<ins>Condition:</ins> Those who are poor [(G4434 ptōchoi; beggarly)](G4434) in spirit:** <ins>Promise:</ins> They will inherit the kingdom of Heaven
 
 -   **[youtube.com: Why The Kingdom of Heaven Is Only For THESE People In Matthew 5:1-10 | Jason Camacho {@AboveReproachMinistry}](https://www.youtube.com/watch?v=yHAwORp2yME):** The Kingdom of Heaven belongs to those who
     spiritually are desperate for God to
@@ -84264,7 +84315,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org8f5afd2) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org7d74416) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -93665,7 +93716,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org8f5afd2) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org7d74416) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -95505,7 +95556,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgc51ccdb)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org2d1b09b)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
@@ -96385,8 +96436,30 @@ Innovation should not be allowed to trample over human beings, and for what end?
 Who is in political power except people who have lots of money?
 The Kingdom of God is about serving one another through love, and rather than wealth redistribution, this drive to "innovate" with AI is driven by the love of money and is therefore, anti-God, and it tramples over human beings.
 It's an atheistic pursuit.
-The people who are in power in the Kingdom of God are actually the poor.
-It's a spiritual kingdom.
+
+God actually has ordained a cycle of wealth redistribution:
+
+> **[Proverbs 13:22](https://www.biblegateway.com/passage/?search=Proverbs%2013%3A22&version=ESV)** - A good man leaves an inheritance to his children's children, but **the sinner's wealth is laid up for the righteous.** (ESV)
+
+> **[Proverbs 3:27](https://www.biblegateway.com/passage/?search=Proverbs%203%3A27&version=ESV)** - Do not withhold good from those to whom it is due, when it is in your power to do it. (ESV)
+
+> **[Proverbs 28:8](https://www.biblegateway.com/passage/?search=Proverbs%2028%3A8&version=ESV)** - **Whoever multiplies his wealth by interest and profit gathers it for him who is generous to the poor.** (ESV)
+
+> **[Ecclesiastes 2:26](https://www.biblegateway.com/passage/?search=Ecclesiastes%202%3A26&version=ESV)** - For to the one who pleases him God has given wisdom and knowledge and joy, but **to the sinner he has given the business of gathering and collecting, only to give to one who pleases God.** This also is vanity and a striving after wind. (ESV)
+
+The people who are in power in the Kingdom of God are actually the poor of material/earthly wealth:
+
+> **[Luke 6:20](https://www.biblegateway.com/passage/?search=Luke%206%3A20&version=ESV)** - And he lifted up his eyes on his disciples, and said: Blessed are you who are poor, for yours is the **kingdom of God**. (ESV)
+
+> **[James 2:5](https://www.biblegateway.com/passage/?search=James%202%3A5&version=ESV)** - Listen, my beloved brothers, has not God chosen those who are poor in the world to be rich in faith and heirs of the kingdom, which he has promised to those who love him? (ESV)
+
+> **[I John 2:15-17](https://www.biblegateway.com/passage/?search=1%20John%202%3A15-17&version=ESV)** - Do not love the world or the things in the world. If anyone loves the world, the love of the Father is not in him. For all that is in the world—the desires of the flesh and the desires of the eyes and pride in possessions—is not from the Father but is from the world. And the world is passing away along with its desires, but whoever does the will of God abides forever. (ESV)
+
+Jesus' Kingdom is a spiritual kingdom:
+
+> **[John 18:36](https://www.biblegateway.com/passage/?search=John%2018%3A36&version=ESV)** - Jesus answered, My kingdom is not of this world. If my kingdom were of this world, my servants would have been fighting, that I might not be delivered over to the Jews. But my kingdom is not from the world. (ESV)
+
+> **[Romans 8:7-9](https://www.biblegateway.com/passage/?search=Romans%208%3A7-9&version=ESV)** - For the mind that is set on the flesh is hostile to God, for it does not submit to God's law; indeed, it cannot. Those who are in the flesh cannot please God. You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of Christ does not belong to him. (ESV)
 
 But we should not let our minds be coerced by the evil generation that is the 'world' that we are called to separate from (Biblical separation. i.e. while there might not be physical distancing, we distance ourselves by applied holy living).
 
@@ -98563,13 +98636,15 @@ Is it not those who are rich with worldly posessions who lay up riches on themse
 
 > **[James 2:6](https://www.biblegateway.com/passage/?search=James%202%3A6&version=ESV)** - But you have dishonored the poor man. Are not the rich the ones who oppress you, and the ones who drag you into court? (ESV)
 
-The money belongs to God and for giving to the poor. Let no-one tell you it is against Christ's teachings to give to the poor. If someone wants to and would if he had the world's goods leave an inheritance to his children and children's children, that is enough. (**[II Corinthians 8:1-10](https://www.biblegateway.com/passage/?search=2%20Corinthians%208%3A1-10&version=ESV)**):
+The money belongs to God and for giving to the poor. Let no-one tell you it is against Christ's teachings to give to the poor. If someone wants to and **would** (if he had the world's goods) be giving to the poor and leaving an inheritance to his children and children's children, that is enough, I think. The "willingness" is enough (**[II Corinthians 8:1-10](https://www.biblegateway.com/passage/?search=2%20Corinthians%208%3A1-10&version=ESV)**) as God sees the heart:
 
-> **[Proverbs 13:22](https://www.biblegateway.com/passage/?search=Proverbs%2013%3A22&version=ESV)** - A good man leaves an inheritance to his children's children, but the sinner's wealth is laid up for the righteous. (ESV)
+> **[Proverbs 13:22](https://www.biblegateway.com/passage/?search=Proverbs%2013%3A22&version=ESV)** - A good man leaves an inheritance to his children's children, but **the sinner's wealth is laid up for the righteous.** (ESV)
 
 > **[Proverbs 3:27](https://www.biblegateway.com/passage/?search=Proverbs%203%3A27&version=ESV)** - Do not withhold good from those to whom it is due, when it is in your power to do it. (ESV)
 
-> **[Proverbs 28:8](https://www.biblegateway.com/passage/?search=Proverbs%2028%3A8&version=ESV)** - Whoever multiplies his wealth by interest and profit gathers it for him who is generous to the poor. (ESV)
+> **[Proverbs 28:8](https://www.biblegateway.com/passage/?search=Proverbs%2028%3A8&version=ESV)** - **Whoever multiplies his wealth by interest and profit gathers it for him who is generous to the poor.** (ESV)
+
+> **[Ecclesiastes 2:26](https://www.biblegateway.com/passage/?search=Ecclesiastes%202%3A26&version=ESV)** - For to the one who pleases him God has given wisdom and knowledge and joy, but **to the sinner he has given the business of gathering and collecting, only to give to one who pleases God.** This also is vanity and a striving after wind. (ESV)
 
 If anyone disagrees with what Jesus says in Matt 19:21, then they are exercising a distrust of Jesus Christ. Rebuke and correct them when they lie and speak contrary to Jesus that they might stop doing the will of Satan by propagating Satan's lies:
 

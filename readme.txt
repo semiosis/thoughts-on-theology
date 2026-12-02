@@ -901,6 +901,100 @@ blood God will require of them that are disobedient unto Him.
 love the things which He loved, abstaining from all unrighteousness, covetousness, love of money, evil speaking,
 false witness; not rendering evil for evil or railing for railing or blow for blow or cursing for cursing;
 
+Journal <2026-12-02 Wed 12:26>
+
+While a person can't "work their way to heaven on their own merit apart from Jesus' merit", I think that a person
+comes to Jesus by practicing the truth, and may also come to Jesus Christ doing the truth which may involve doing
+deeds and observing commandments, but upon encountering the Lord Jesus Christ must submit to God's righteousness
+and receive Jesus for who He is (the Christ, the Son of God, the Son of Man, God's only-begotten Son with whom He
+is pleased). Then Jesus Christ brings a person to Father God as they follow Jesus.
+
+But coming to faith in Jesus Christ is still not on the basis of our own works, but it is God's gift. Coming to
+faith in Jesus Christ one must recognise that they have a history of evil deeds. Anyone who has been saved is
+saved from "going to hell as a consequnce of that history of evil deeds" but are saved into practicing
+righteousness from a love of the truth coinciding with faith in Jesus Christ meaning they are forgiven for that
+past history of doing evil deeds.
+
+So prior deeds (doing the truth) could be "turning away from sin and practicing righteousness from the fear of
+God". That type of person, while they cannot give God the ransom for their own life is still a person who "comes
+to the light". But upon the revelation of Jesus Christ they must receive Him in order to still be practicing the
+truth.
+
+So a person can't "work their way to heaven" while having rejected Jesus Christ.
+
+  John 15:22-24 - If I had not come and spoken to them, they would not have been guilty of sin, but now they have
+  no excuse for their sin. Whoever hates me hates my Father also. If I had not done among them the works that no
+  one else did, they would not be guilty of sin, but now they have seen and hated both me and my Father. (ESV)
+
+The rest which Jesus gives is found in Jesus Christ, and Jesus gives the rest.
+
+"In Christ" a person would have faith in Jesus Christ, and would have to have abstained from committing sin to
+have properly rested from their works to have received forgiveness for past sin. And going forward a person
+carries out the works which have been prepared in advance for them to carry out:
+
+  Romans 4:3-8 - For what does the Scripture say? Abraham believed God, and it was counted to him as
+  righteousness. Now to the one who works, his wages are not counted as a gift but as his due. And to the one who
+  does not work but trusts him who justifies the ungodly, his faith is counted as righteousness, just as David
+  also speaks of the blessing of the one to whom God counts righteousness apart from works: Blessed are those
+  whose lawless deeds are forgiven, and whose sins are covered; blessed is the man against whom the Lord will not
+  count his sin. (ESV)
+
+  Ephesians 2:4-10 - But God, being rich in mercy, because of the great love with which he loved us, even when we
+  were dead in our trespasses, *made us alive together with Christ—by grace you have been saved—* and raised us up
+  with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show
+  the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved
+  through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may
+  boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that
+  we should walk in them. (ESV)
+
+I think that a person in receiving Jesus recognises their need for Him, and so even if someone has been practicing
+the truth, such as Cornelius, they still need to receive Jesus, lest they "stumble on the cornerstone". Someone
+presently holding faith in Jesus Christ has eternal life, but someone who rejects and is disbelieving in Jesus
+Christ is condemned:
+
+  Acts 10:2 - a devout man and one who feared God with all his household, and gave many alms to the Jewish people
+  and prayed to God continually. About the ninth hour of the day he clearly saw in a vision an angel of God who
+  had just come in and said to him, “Cornelius!” And fixing his gaze on him and being much alarmed, he said, “What
+  is it, Lord?” And he said to him, “Your prayers and alms have ascended as a memorial before God.
+
+  Acts 10:21-45 - And Peter went down to the men and said, I am the one you are looking for. What is the reason
+  for your coming? And they said, Cornelius, a centurion, an upright and God-fearing man, who is well spoken of by
+  the whole Jewish nation, was directed by a holy angel to send for you to come to his house and to hear what you
+  have to say. So he invited them in to be his guests. The next day he rose and went away with them, and some of
+  the brothers from Joppa accompanied him. And on the following day they entered Caesarea. Cornelius was expecting
+  them and had called together his relatives and close friends. When Peter entered, Cornelius met him and fell
+  down at his feet and worshiped him. But Peter lifted him up, saying, Stand up; I too am a man. And as he talked
+  with him, he went in and found many persons gathered. And he said to them, You yourselves know how unlawful it
+  is for a Jew to associate with or to visit anyone of another nation, but God has shown me that I should not call
+  any person common or unclean. So when I was sent for, I came without objection. I ask then why you sent for me.
+  And Cornelius said, Four days ago, about this hour, I was praying in my house at the ninth hour, and behold, a
+  man stood before me in bright clothing and said, Cornelius, your prayer has been heard and your alms have been
+  remembered before God. Send therefore to Joppa and ask for Simon who is called Peter. He is lodging in the house
+  of Simon, a tanner, by the sea. So I sent for you at once, and you have been kind enough to come. Now therefore
+  we are all here in the presence of God to hear all that you have been commanded by the Lord. So Peter opened his
+  mouth and said: Truly I understand that God shows no partiality, but in every nation anyone who fears him and
+  does what is right is acceptable to him. As for the word that he sent to Israel, preaching good news of peace
+  through Jesus Christ (he is Lord of all), you yourselves know what happened throughout all Judea, beginning from
+  Galilee after the baptism that John proclaimed: how God anointed Jesus of Nazareth with the Holy Spirit and with
+  power. He went about doing good and healing all who were oppressed by the devil, for God was with him. And we
+  are witnesses of all that he did both in the country of the Jews and in Jerusalem. They put him to death by
+  hanging him on a tree, but God raised him on the third day and made him to appear, not to all the people but to
+  us who had been chosen by God as witnesses, who ate and drank with him after he rose from the dead. And he
+  commanded us to preach to the people and to testify that he is the one appointed by God to be judge of the
+  living and the dead. To him all the prophets bear witness that everyone who believes in him receives forgiveness
+  of sins through his name. While Peter was still saying these things, the Holy Spirit fell on all who heard the
+  word. And the believers from among the circumcised who had come with Peter were amazed, because the gift of the
+  Holy Spirit was poured out even on the Gentiles. (ESV)
+
+  Matthew 19:16-22 - And behold, a man came up to him, saying, Teacher, what good deed must I do to have eternal
+  life? And he said to him, Why do you ask me about what is good? There is only one who is good. If you would
+  enter life, keep the commandments. He said to him, Which ones? And Jesus said, You shall not murder, You shall
+  not commit adultery, You shall not steal, You shall not bear false witness, Honor your father and mother, and,
+  You shall love your neighbor as yourself. The young man said to him, All these I have kept. What do I still
+  lack? Jesus said to him, If you would be perfect, go, sell what you possess and give to the poor, and you will
+  have treasure in heaven; and come, follow me. When the young man heard this he went away sorrowful, for he had
+  great possessions. (ESV)
+
   John 12:46 - I have come into the world as light, so that whoever believes in me may not remain in darkness.
   (ESV)
 
@@ -3970,6 +4064,23 @@ hypocrites as they go, but actually doing the word in reality for God to see:
   Therefore rebuke them sharply, that they may be sound in the faith, not devoting themselves to Jewish myths and
   the commands of people who turn away from the truth. (ESV)
 
+Consider the importance of affirming, treasuring and trusting God's word and holding it fast until (and beyond)
+arrival at the knowledge of the truth:
+
+  Luke 8:9-18 - And when his disciples asked him what this parable meant, he said, To you it has been given to
+  know the secrets of the kingdom of God, but for others they are in parables, so that seeing they may not see,
+  and hearing they may not understand. Now the parable is this: The seed is the word of God. The ones along the
+  path are those who have heard. Then the devil comes and takes away the word from their hearts, so that they may
+  not believe and be saved. And the ones on the rock are those who, when they hear the word, receive it with joy.
+  But these have no root; they believe for a while, and in time of testing fall away. And as for what fell among
+  the thorns, they are those who hear, but as they go on their way they are choked by the cares and riches and
+  pleasures of life, and their fruit does not mature. As for that in the good soil, they are those who, hearing
+  the word, hold it fast in an honest and good heart, and bear fruit with patience. , No one after lighting a lamp
+  covers it with a jar or puts it under a bed, but puts it on a stand, so that those who enter may see the light.
+  For nothing is hidden that will not be made manifest, nor is anything secret that will not be known and come to
+  light. Take care then how you hear, for to the one who has, more will be given, and from the one who has not,
+  even what he thinks that he has will be taken away. (ESV)
+
 Hold fast to what we have attained already (Philippians 3:12-21), and continue integrating more of the truth,
 taking captive every thought for obedience to Christ Jesus, until one's obedience is complete (II Corinthians
 10:5-6, Matthew 5:43-48), but continuing on also.
@@ -4099,6 +4210,14 @@ will never die.
 
 But it's clearly possible for a person to be a believer for a while and not end up bearing fruit. A person needs
 to be born-again in order to bear fruit.
+
+  Luke 8:11-15 - Now the parable is this: The seed is the word of God. The ones along the path are those who have
+  heard. Then the devil comes and takes away the word from their hearts, so that they may not believe and be
+  saved. And the ones on the rock are those who, when they hear the word, receive it with joy. But these have no
+  root; they believe for a while, and in time of testing fall away. And as for what fell among the thorns, they
+  are those who hear, but as they go on their way they are choked by the cares and riches and pleasures of life,
+  and their fruit does not mature. As for that in the good soil, they are those who, hearing the word, hold it
+  fast in an honest and good heart, and bear fruit with patience. (ESV)
 
 That a person may "fall away" from faith is evident again here in John 8:31-47. Here we can see that there were
 some Jews who had believed in Jesus Christ but who went on to then hate Jesus and so not believe, and so in not
@@ -4802,6 +4921,15 @@ of their sinfullness.
 One way I think Satan probably opposes the gospel of Jesus is when people disbelieve Jesus Christ's words such as
 His teachings on practicing righteousness (For example, these teachings Luke 6:45, Matthew 13:37-42, I John 3:6).
 
+The rest which Jesus promises is found while doing God's will:
+
+  Jeremiah 6:16 - Thus says the Lord:Stand by the roads, and look, and ask for the ancient paths,where the good
+  way is; and walk in it, and find rest for your souls.But they said, We will not walk in it. (ESV)
+
+  Matthew 11:28-30 - Come to me, all who labor and are heavy laden, and I will give you rest. Take my yoke upon
+  you, and learn from me, for I am gentle and lowly in heart, and you will find rest for your souls. For my yoke
+  is easy, and my burden is light. (ESV)
+
 A person with a satanic and false 'humility' instead of believing the words of Jesus Christ would deny that
 Jesus's teachings are still true for the Christian (because they have believed a lie/lies from the devil {i.e.
 doctrines of demons} and have not understood God's word) the deceived person might say, "We're all sinners, and
@@ -4813,6 +4941,11 @@ knowledge of God. It does not lead to producing good fruit.
   and stand before me in this house, which is called by my name, and say, We are delivered to do all these
   abominations? Is this house, which is called by my name, become a den of robbers in your eyes? Behold, even I
   have seen it, saith the LORD. (KJV)
+
+The truth is that we can do that which pleases God:
+
+  I John 3:21-22 - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask
+  we receive from him, because we keep his commandments and do what pleases him. (ESV)
 
 Satanic and false 'humility' says the lie that God justifes the one who does not have faith in an attempt to give
 themself the rest rather than follow Jesus in love, faith and obedience and allow Jesus to give the rest. Satanic
@@ -92259,7 +92392,7 @@ and God's plan:
  |
  | Obedience = Submitting to the Righteousness of God * Turning from sin, loving, showing mercy, etc.
  |
- | Fear-of-God = e.g. The poor in spirit recognise their need of God's mercy and tremble at His Word: "beat his breast, saying, God, be merciful to me, a sinner!"
+ | Fear-of-God = e.g. The poor (G4434 ptōchoi; beggarly) in spirit recognise their need of God's mercy and tremble at His Word: "beat his breast, saying, God, be merciful to me, a sinner!"
  |                Fear of God is not only about having the heart to repent from sin and "beat hand on chest and ask God for mercy", but it is also having a changed heart,
  |                endeavoring to please Christ with our actions.
  |                godly grief produces a repentance that leads to salvation without regret
@@ -99259,7 +99392,7 @@ first through sending His Son to be the propitiation for our sins. Obedience lea
   Therefore whoever wishes to be a friend of the world makes himself an enemy of God. Or do you suppose it is to
   no purpose that the Scripture says, He yearns jealously over the spirit that he has made to dwell in us? (ESV)
 
-  Matthew 5:3 - Blessed are the poor in spirit, for theirs is the kingdom of heaven.
+  Matthew 5:3 - Blessed are the poor (G4434 ptōchoi; beggarly) in spirit, for theirs is the kingdom of heaven.
 
   Acts 10:34-35: So Peter opened his mouth and said: Truly I understand that God shows no partiality, but in every
   nation anyone who fears him and does what is right is acceptable to him.
@@ -99326,7 +99459,8 @@ being justly punished. And he had the heart to want to follow Jesus.
   save it. (ESV)
 
 • Fear of God
-• Fear-of-God = e.g. The poor in spirit recognise their need of God's mercy and tremble at His Word
+• Fear-of-God = e.g. The poor (G4434 ptōchoi; beggarly) in spirit recognise their need of God's mercy and
+tremble at His Word
 • Luke 18:13 - But the tax collector, standing far off, would not even lift up his eyes to heaven, but beat
 his breast, saying, God, be merciful to me, a sinner! (ESV)
 • And a sinner (with that attitude, I believe) who trusts God to justify him, that person's faith is
@@ -99513,7 +99647,7 @@ lusts:
  |
  | Obedience = Submitting to the Righteousness of God * Turning from sin, loving, showing mercy, etc.
  |
- | Fear-of-God = e.g. The poor in spirit recognise their need of God's mercy and tremble at His Word: "beat his breast, saying, God, be merciful to me, a sinner!"
+ | Fear-of-God = e.g. The poor (G4434 ptōchoi; beggarly) in spirit recognise their need of God's mercy and tremble at His Word: "beat his breast, saying, God, be merciful to me, a sinner!"
  |                Fear of God is not only about having the heart to repent from sin and "beat hand on chest and ask God for mercy", but it is also having a changed heart,
  |                endeavoring to please Christ with our actions.
  |                godly grief produces a repentance that leads to salvation without regret
@@ -99632,9 +99766,9 @@ Mercy is available:
 
 Those who fear God inherit the Kingdom.
 
-  Matthew 5:3 - Blessed are the poor in spirit, for theirs is the kingdom of heaven.
+  Matthew 5:3 - Blessed are the poor (G4434 ptōchoi; beggarly) in spirit, for theirs is the kingdom of heaven.
 
-Condition: Those who are poor in spirit
+Condition: Those who are poor (G4434 ptōchoi; beggarly) in spirit
 Promise: They will inherit the kingdom of Heaven
 
   Isaiah 66:2 - All these things my hand has made, and so all these things came to be, declares the LORD. But this
@@ -105778,7 +105912,7 @@ in Jesus, trusting, believing and obeying Him.
   Matthew 5:10 - Blessed are those who are persecuted for righteousness' sake, for theirs is the kingdom of
   heaven. (ESV)
 
-  Matthew 5:3-9 - Blessed are the poor in spirit, for theirs is the kingdom of heaven.
+  Matthew 5:3-9 - Blessed are the poor (G4434 ptōchoi; beggarly) in spirit, for theirs is the kingdom of heaven.
 
   Matthew 19:23-26 - And Jesus said to his disciples, Truly, I say to you, only with difficulty will a rich person
   enter the kingdom of heaven. Again I tell you, it is easier for a camel to go through the eye of a needle than
@@ -122534,7 +122668,7 @@ I put a bunch of concepts together to describe faith:
  |
  | Obedience = Submitting to the Righteousness of God * Turning from sin, loving, showing mercy, etc.
  |
- | Fear-of-God = e.g. The poor in spirit recognise their need of God's mercy and tremble at His Word: "beat his breast, saying, God, be merciful to me, a sinner!"
+ | Fear-of-God = e.g. The poor (G4434 ptōchoi; beggarly) in spirit recognise their need of God's mercy and tremble at His Word: "beat his breast, saying, God, be merciful to me, a sinner!"
  |                Fear of God is not only about having the heart to repent from sin and "beat hand on chest and ask God for mercy", but it is also having a changed heart,
  |                endeavoring to please Christ with our actions.
  |                godly grief produces a repentance that leads to salvation without regret
@@ -122675,11 +122809,12 @@ Son of God will come to them and make our home with them:
   to the world? Jesus answered him, If anyone loves me, he will keep my word, and my Father will love him, and we
   will come to him and make our home with him.
 
-55.11.1. The kingdom of heaven belongs to people who are poor in spirit
+55.11.1. The kingdom of heaven belongs to people who are poor (G4434 ptōchoi; beggarly) in spirit
 
-  Matthew 5:3 - Blessed are the poor in spirit, for theirs is the kingdom of heaven. (ESV)
+  Matthew 5:3 - Blessed are the poor (G4434 ptōchoi; beggarly) in spirit, for theirs is the kingdom of heaven.
+  (ESV)
 
-Condition: Those who are poor in spirit
+Condition: Those who are poor (G4434 ptōchoi; beggarly) in spirit
 Promise: They will inherit the kingdom of Heaven
 
 youtube.com: Why The Kingdom of Heaven Is Only For THESE People In Matthew 5:1-10 | Jason Camacho
@@ -140386,8 +140521,45 @@ tasks that belong to humans. Chatbots are not people. Innovation should not be a
 beings, and for what end? It's driven by greed. Who is in political power except people who have lots of money?
 The Kingdom of God is about serving one another through love, and rather than wealth redistribution, this drive to
 "innovate" with AI is driven by the love of money and is therefore, anti-God, and it tramples over human beings.
-It's an atheistic pursuit. The people who are in power in the Kingdom of God are actually the poor. It's a
-spiritual kingdom.
+It's an atheistic pursuit.
+
+God actually has ordained a cycle of wealth redistribution:
+
+  Proverbs 13:22 - A good man leaves an inheritance to his children's children, but the sinner's wealth is laid up
+  for the righteous. (ESV)
+
+  Proverbs 3:27 - Do not withhold good from those to whom it is due, when it is in your power to do it. (ESV)
+
+  Proverbs 28:8 - Whoever multiplies his wealth by interest and profit gathers it for him who is generous to the
+  poor. (ESV)
+
+  Ecclesiastes 2:26 - For to the one who pleases him God has given wisdom and knowledge and joy, but to the sinner
+  he has given the business of gathering and collecting, only to give to one who pleases God. This also is vanity
+  and a striving after wind. (ESV)
+
+The people who are in power in the Kingdom of God are actually the poor of material/earthly wealth:
+
+  Luke 6:20 - And he lifted up his eyes on his disciples, and said: Blessed are you who are poor, for yours is the
+  kingdom of God. (ESV)
+
+  James 2:5 - Listen, my beloved brothers, has not God chosen those who are poor in the world to be rich in faith
+  and heirs of the kingdom, which he has promised to those who love him? (ESV)
+
+  I John 2:15-17 - Do not love the world or the things in the world. If anyone loves the world, the love of the
+  Father is not in him. For all that is in the world—the desires of the flesh and the desires of the eyes and
+  pride in possessions—is not from the Father but is from the world. And the world is passing away along with its
+  desires, but whoever does the will of God abides forever. (ESV)
+
+Jesus' Kingdom is a spiritual kingdom:
+
+  John 18:36 - Jesus answered, My kingdom is not of this world. If my kingdom were of this world, my servants
+  would have been fighting, that I might not be delivered over to the Jews. But my kingdom is not from the world.
+  (ESV)
+
+  Romans 8:7-9 - For the mind that is set on the flesh is hostile to God, for it does not submit to God's law;
+  indeed, it cannot. Those who are in the flesh cannot please God. You, however, are not in the flesh but in the
+  Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of Christ does not
+  belong to him. (ESV)
 
 But we should not let our minds be coerced by the evil generation that is the 'world' that we are called to
 separate from (Biblical separation. i.e. while there might not be physical distancing, we distance ourselves by
@@ -144187,8 +144359,9 @@ oppress the poor, and try to control them through controlling "employment"?
   drag you into court? (ESV)
 
 The money belongs to God and for giving to the poor. Let no-one tell you it is against Christ's teachings to give
-to the poor. If someone wants to and would if he had the world's goods leave an inheritance to his children and
-children's children, that is enough. (II Corinthians 8:1-10):
+to the poor. If someone wants to and would (if he had the world's goods) be giving to the poor and leaving an
+inheritance to his children and children's children, that is enough, I think. The "willingness" is enough (II
+Corinthians 8:1-10) as God sees the heart:
 
   Proverbs 13:22 - A good man leaves an inheritance to his children's children, but the sinner's wealth is laid up
   for the righteous. (ESV)
@@ -144197,6 +144370,10 @@ children's children, that is enough. (II Corinthians 8:1-10):
 
   Proverbs 28:8 - Whoever multiplies his wealth by interest and profit gathers it for him who is generous to the
   poor. (ESV)
+
+  Ecclesiastes 2:26 - For to the one who pleases him God has given wisdom and knowledge and joy, but to the sinner
+  he has given the business of gathering and collecting, only to give to one who pleases God. This also is vanity
+  and a striving after wind. (ESV)
 
 If anyone disagrees with what Jesus says in Matt 19:21, then they are exercising a distrust of Jesus Christ.
 Rebuke and correct them when they lie and speak contrary to Jesus that they might stop doing the will of Satan by
@@ -147669,11 +147846,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-01 Tue 00:00
+Date: 2026-12-02 Wed 00:00
 
 Author: Shane Mulligan
 
-Created: 2026-12-01 Tue 08:53
+Created: 2026-12-02 Wed 12:54
 
 Validate
 
