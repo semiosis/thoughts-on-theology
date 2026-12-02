@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.14159265-2.6-0.99999 (TeX Live 2019/dev/Debian) (preloaded format=xelatex 2023.12.17)  2 DEC 2026 13:47
+This is XeTeX, Version 3.14159265-2.6-0.99999 (TeX Live 2019/dev/Debian) (preloaded format=xelatex 2023.12.17)  2 DEC 2026 15:59
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -3166,7 +3166,7 @@ Overfull \hbox (12.76611pt too wide) in paragraph at lines 31680--31688
 
 [734] [735] [736]
 
-LaTeX Warning: Hyper reference `sec:orgced99fb' on page 737 undefined on input 
+LaTeX Warning: Hyper reference `sec:orgb0f4a2c' on page 737 undefined on input 
 line 32074.
 
 [737] [738] [739] [740] [741] [742]
@@ -4135,7 +4135,7 @@ Overfull \hbox (92.7463pt too wide) in paragraph at lines 40131--40134
 
 [917]
 
-LaTeX Warning: Hyper reference `sec:orgcacc915' on page 918 undefined on input 
+LaTeX Warning: Hyper reference `sec:orga70e761' on page 918 undefined on input 
 line 40198.
 
 [918]
@@ -7678,7 +7678,7 @@ Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no υ in font [lmroman10-regular]:mapping=tex-text;!
  [1637] [1638]
 
-LaTeX Warning: Reference `sec:org268fc2e' on page 1639 undefined on input line 
+LaTeX Warning: Reference `sec:org4c39acd' on page 1639 undefined on input line 
 75831.
 
 [1639] [1640]
@@ -8406,38 +8406,38 @@ Overfull \hbox (0.39043pt too wide) in paragraph at lines 82354--82366
 
 [1765] [1766] [1767] [1768] [1769] [1770] [1771] [1772] [1773] [1774] [1775]
 [1776] [1777] [1778] [1779] [1780] [1781] [1782] [1783] [1784] [1785] [1786]
-[1787] [1788] [1789] [1790] [1791]
-Overfull \hbox (383.52354pt too wide) in paragraph at lines 83423--83423
+[1787] [1788] [1789] [1790] [1791] [1792] [1793]
+Overfull \hbox (383.52354pt too wide) in paragraph at lines 83507--83507
 []\TU/lmtt/m/n/10.95 4  I'm inundated, as this antichrist spirit continues to a
 ttack me, steal from me, take my joy, make things harder, and tries to take my 
 eyes away from You, God.[] 
  []
 
 
-Overfull \hbox (251.30232pt too wide) in paragraph at lines 83423--83423
+Overfull \hbox (251.30232pt too wide) in paragraph at lines 83507--83507
 []\TU/lmtt/m/n/10.95 5  Please help me and those around me to fulfill Christ's 
 law, which is to bear one another's burdens and not to lay up burdens on others
 .[] 
  []
 
 
-Overfull \hbox (854.92094pt too wide) in paragraph at lines 83423--83423
+Overfull \hbox (854.92094pt too wide) in paragraph at lines 83507--83507
 []\TU/lmtt/m/n/10.95 6  Please help people to learn from Jesus as He carried ou
 r burdens to the end, so that we can be strong and ought to carry one others' b
 urdens, and instead of giving each other sour wine when we thirst, to give one 
 another water out of mercy.[] 
  []
 
-[1792] [1793]
-Overfull \hbox (83.35109pt too wide) in paragraph at lines 83509--83510
+[1794] [1795]
+Overfull \hbox (83.35109pt too wide) in paragraph at lines 83593--83594
 [][]$[][][][][] [] [] [] [][][] [] [][][][][][][] [] [][][] [] [][][] [] [][][]
 [][][][][][][][][][][] [] [][][][][] [] [] [] [][][][][][][][][] [] [][][][][][
 ] [] [][] [] [][][][][] [] [][][][][][][][][][][][][][][][][][][][][][][][][]$[
 ] 
  []
 
-
-Overfull \hbox (89.09984pt too wide) in paragraph at lines 83521--83522
+[1796]
+Overfull \hbox (89.09984pt too wide) in paragraph at lines 83605--83606
 [][]$[][][][][] [] [] [] [][][] [] [][][][][][][] [] [][][] [] [][][] [] [][][]
 [][][][][][][][][][][] [] [][][][][] [] [] [] [][][][][][][][][] [] [][][][][][
 ] [] [][] [] [][][][][] [] [][][][][][][][][][][][][][][][][][][][][][][][][][]
@@ -8445,26 +8445,26 @@ $[]
  []
 
 
-Overfull \hbox (86.73108pt too wide) in paragraph at lines 83525--83526
+Overfull \hbox (86.73108pt too wide) in paragraph at lines 83609--83610
 [][]$[][][][][] [] [] [] [][][] [] [][][][][][][] [] [][][] [] [][][] [] [][][]
 [][][][][][][][][][][] [] [][][][][] [] [] [] [][][][][][][][][] [] [][][][][][
 ] [] [][] [] [][][][][] [] [][][][][][][][][][][][][][][][][][][]$[] 
  []
 
 
-Overfull \hbox (116.47482pt too wide) in paragraph at lines 83531--83532
+Overfull \hbox (116.47482pt too wide) in paragraph at lines 83615--83616
 [][]$[][][][][] [] [] [] [][][] [] [][][][][][][] [] [][][] [] [][][] [] [][][]
 [][][][][][][][][][][] [] [][][][][] [] [] [] [][][][][][][][][] [] [][][][][][
 ] [] [][] [] [][][][][] [] [][][][][][][][][][][][][][][][][][][][][][][][][][]
 $[] 
  []
 
-[1794] [1795] [1796]
-Overfull \hbox (15.76056pt too wide) in paragraph at lines 83665--83666
+[1797] [1798]
+Overfull \hbox (15.76056pt too wide) in paragraph at lines 83749--83750
 []\TU/lmr/m/n/10.95 These signs
  []
 
-[1797] [1798] [1799] [1800] [1801] [1802] [1803] [1804] [1805] [1806] [1807]
+[1799] [1800] [1801] [1802] [1803] [1804] [1805] [1806] [1807] [1808] [1809]
 
 ! LaTeX Error: Too deeply nested.
 
@@ -8472,7 +8472,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.84080 \begin{itemize}
+l.84164 \begin{itemize}
                        
 You're in trouble here.  Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -8484,7 +8484,20 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.84086 \begin{itemize}
+l.84170 \begin{itemize}
+                       
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[1810]
+
+! LaTeX Error: Too deeply nested.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.84198 \begin{itemize}
                        
 You're in trouble here.  Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -8496,42 +8509,29 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.84114 \begin{itemize}
+l.84206 \begin{itemize}
                        
 You're in trouble here.  Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-[1808]
-
-! LaTeX Error: Too deeply nested.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.84122 \begin{itemize}
-                       
-You're in trouble here.  Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-[1809] [1810] [1811] [1812] [1813] [1814] [1815] [1816] [1817] [1818] [1819]
-[1820] [1821] [1822] [1823] [1824] [1825] [1826]
-Overfull \hbox (282.68858pt too wide) in paragraph at lines 84979--84980
+[1811] [1812] [1813] [1814] [1815] [1816] [1817] [1818] [1819] [1820] [1821]
+[1822] [1823] [1824] [1825] [1826] [1827] [1828]
+Overfull \hbox (282.68858pt too wide) in paragraph at lines 85063--85064
 []
  []
 
-[1827] [1828] [1829] [1830] [1831] [1832] [1833]
-Overfull \hbox (0.2079pt too wide) in paragraph at lines 85336--85337
+[1829] [1830] [1831] [1832] [1833] [1834] [1835]
+Overfull \hbox (0.2079pt too wide) in paragraph at lines 85420--85421
 []\TU/lmr/m/n/10.95 This is
  []
 
-[1834]
+[1836]
 
 Package hyperref Warning: Difference (2) between bookmark levels is greater 
-(hyperref)                than one, level fixed on input line 85383.
+(hyperref)                than one, level fixed on input line 85467.
 
-[1835] [1836] [1837] [1838] [1839] [1840] [1841]
-Overfull \hbox (853.7967pt too wide) in paragraph at lines 85762--85763
+[1837] [1838] [1839] [1840] [1841] [1842] [1843] [1844]
+Overfull \hbox (853.7967pt too wide) in paragraph at lines 85846--85847
 []
  []
 
@@ -8615,7 +8615,7 @@ Missing character: There is no מ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ו in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ׃ in font [lmroman10-regular]:mapping=tex-text;!
 
-Overfull \hbox (16.00284pt too wide) in paragraph at lines 85765--85787
+Overfull \hbox (16.00284pt too wide) in paragraph at lines 85849--85871
  [] 
  []
 
@@ -8624,13 +8624,13 @@ Missing character: There is no ν in font [lmroman10-bold]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-bold]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman10-bold]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-bold]:mapping=tex-text;!
-[1842] [1843] [1844] [1845] [1846] [1847] [1848] [1849] [1850] [1851]
-Overfull \hbox (73.719pt too wide) in paragraph at lines 86295--86296
+[1845] [1846] [1847] [1848] [1849] [1850] [1851] [1852] [1853] [1854]
+Overfull \hbox (73.719pt too wide) in paragraph at lines 86379--86380
 [][]\TU/lmr/bx/n/10.95 Romans 11:32[] \TU/lmr/m/n/10.95 - For |   []   |   []  
  |   []   |   []   |   []   |   []   |   []   |   []   |   []
  []
 
-[1852] [1853] [1854]
+[1855] [1856]
 Missing character: There is no ἀ in font [lmmono10-regular]:!
 Missing character: There is no π in font [lmmono10-regular]:!
 Missing character: There is no ι in font [lmmono10-regular]:!
@@ -8641,27 +8641,27 @@ Missing character: There is no α in font [lmmono10-regular]:!
 Missing character: There is no α in font [lmmono10-regular]:!
 Missing character: There is no ς in font [lmmono10-regular]:!
 Missing character: There is no ἡ in font [lmmono10-regular]:!
- [1855] [1856] [1857] [1858] [1859] [1860]
-Overfull \hbox (176.56859pt too wide) in paragraph at lines 86774--86774
+ [1857] [1858] [1859] [1860] [1861] [1862]
+Overfull \hbox (176.56859pt too wide) in paragraph at lines 86858--86858
 [] \TU/lmtt/m/n/10.95 5  Work/Love/Walking-By-Faith = Obedience * Faithfulness 
 * Fear-of-God * Response-of-love-to-Jesus * Patient-Endurance(time)[] 
  []
 
 
-Overfull \hbox (44.34737pt too wide) in paragraph at lines 86774--86774
+Overfull \hbox (44.34737pt too wide) in paragraph at lines 86858--86858
 [] \TU/lmtt/m/n/10.95 7  Obedience = Submitting to the Righteousness of God * T
 urning from sin, loving, showing mercy, etc.[] 
  []
 
 
-Overfull \hbox (544.48851pt too wide) in paragraph at lines 86774--86774
+Overfull \hbox (544.48851pt too wide) in paragraph at lines 86858--86858
 [] \TU/lmtt/m/n/10.95 9  Fear-of-God = e.g. The poor (G4434 ptōchoi; beggarly) 
 in spirit recognise their need of God's mercy and tremble at His Word: "beat hi
 s breast, saying, God, be merciful to me, a sinner!"[] 
  []
 
 
-Overfull \hbox (435.26228pt too wide) in paragraph at lines 86774--86774
+Overfull \hbox (435.26228pt too wide) in paragraph at lines 86858--86858
 []\TU/lmtt/m/n/10.95 10                Fear of God is not only about having the
  heart to repent from sin and "beat hand on chest and ask God for mercy", but i
 t is also having a changed heart,[] 
@@ -8669,98 +8669,98 @@ t is also having a changed heart,[]
 
 Missing character: There is no ∝ in font [lmmono10-regular]:!
 Missing character: There is no ∝ in font [lmmono10-regular]:!
-[1861] [1862]
-Overfull \hbox (2.21361pt too wide) in paragraph at lines 86874--86875
+[1863] [1864]
+Overfull \hbox (2.21361pt too wide) in paragraph at lines 86958--86959
 []|   [] \TU/lmr/m/n/10.95 They will inherit the king-
  []
 
-[1863] [1864] [1865] [1866] [1867] [1868] [1869]
-Overfull \hbox (324.26573pt too wide) in paragraph at lines 87232--87233
+[1865] [1866] [1867] [1868] [1869] [1870] [1871]
+Overfull \hbox (324.26573pt too wide) in paragraph at lines 87316--87317
 []
  []
 
-[1870] [1871] [1872] [1873] [1874] [1875] [1876] [1877] [1878] [1879] [1880]
-[1881] [1882] [1883] [1884] [1885] [1886] [1887]
-Overfull \hbox (27.52448pt too wide) in paragraph at lines 88111--88112
+[1872] [1873] [1874] [1875] [1876] [1877] [1878] [1879] [1880] [1881] [1882]
+[1883] [1884] [1885] [1886] [1887] [1888] [1889] [1890]
+Overfull \hbox (27.52448pt too wide) in paragraph at lines 88195--88196
 []
  []
 
 
-Overfull \hbox (253.58435pt too wide) in paragraph at lines 88111--88112
+Overfull \hbox (253.58435pt too wide) in paragraph at lines 88195--88196
 \TU/lmr/m/n/10.95 The word of truth is free, and |   []   |   []   |   []   |  
  []   |   []
  []
 
-[1888] [1889]
+[1891]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 88141.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\@@underline' on input line 88141.
+(hyperref)                removing `math shift' on input line 88225.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\hbox' on input line 88141.
+(hyperref)                removing `\@@underline' on input line 88225.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\mathsurround' on input line 88141.
+(hyperref)                removing `\hbox' on input line 88225.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\z@' on input line 88141.
+(hyperref)                removing `\mathsurround' on input line 88225.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 88141.
+(hyperref)                removing `\z@' on input line 88225.
 
 
-Overfull \hbox (324.26573pt too wide) in paragraph at lines 88159--88160
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 88225.
+
+[1892]
+Overfull \hbox (324.26573pt too wide) in paragraph at lines 88243--88244
 []
  []
 
-[1890] [1891] [1892] [1893] [1894] [1895] [1896] [1897]
-Overfull \hbox (0.2079pt too wide) in paragraph at lines 88536--88537
+[1893] [1894] [1895] [1896] [1897] [1898] [1899] [1900]
+Overfull \hbox (0.2079pt too wide) in paragraph at lines 88620--88621
 []\TU/lmr/m/n/10.95 This is
  []
 
-[1898] [1899] [1900] [1901]
-Overfull \hbox (64.96521pt too wide) in paragraph at lines 88706--88707
+[1901] [1902] [1903] [1904]
+Overfull \hbox (64.96521pt too wide) in paragraph at lines 88790--88791
 []\TU/lmr/m/n/10.95 I like to think about faith in God as an equation like: \TU
 /lmtt/m/n/10.95 Believing-God * Obedience/Action/Work/Love/PatientEndurance\TU/
 lmr/m/n/10.95 . 
  []
 
-[1902] [1903] [1904] [1905] [1906] [1907] [1908] [1909]
-Overfull \hbox (546.19894pt too wide) in paragraph at lines 89123--89124
+[1905] [1906] [1907] [1908] [1909] [1910] [1911] [1912]
+Overfull \hbox (546.19894pt too wide) in paragraph at lines 89207--89208
 |   []   |   []   |   []   |   []   |   []   |   []   |   []
  []
 
-[1910] [1911] [1912] [1913] [1914]
-Overfull \hbox (41.05135pt too wide) in paragraph at lines 89362--89363
+[1913] [1914] [1915] [1916] [1917]
+Overfull \hbox (41.05135pt too wide) in paragraph at lines 89446--89447
 |   []   |   []   |   []
  []
 
-[1915]
+[1918]
 Missing character: There is no 􄌹 in font [lmroman10-regular]:mapping=tex-text;!
- [1916] [1917] [1918] [1919] [1920] [1921]
-Overfull \hbox (130.67924pt too wide) in paragraph at lines 89694--89699
+ [1919] [1920] [1921] [1922] [1923]
+Overfull \hbox (130.67924pt too wide) in paragraph at lines 89778--89783
 []
  []
 
-[1922] [1923]
-Overfull \hbox (66.9846pt too wide) in paragraph at lines 89815--89827
+[1924] [1925] [1926]
+Overfull \hbox (66.9846pt too wide) in paragraph at lines 89899--89911
 []
  []
 
-[1924] [1925]
-Overfull \hbox (55.44696pt too wide) in paragraph at lines 89954--89956
+[1927] [1928]
+Overfull \hbox (55.44696pt too wide) in paragraph at lines 90038--90040
 []
  []
 
-[1926] [1927] [1928] [1929] [1930] [1931] [1932] [1933] [1934] [1935]
+[1929] [1930] [1931] [1932] [1933] [1934] [1935] [1936] [1937] [1938]
 Missing character: There is no Ὥ in font [lmmono10-regular]:!
 Missing character: There is no σ in font [lmmono10-regular]:!
 Missing character: There is no τ in font [lmmono10-regular]:!
@@ -8852,7 +8852,6 @@ Missing character: There is no ἀ in font [lmmono10-regular]:!
 Missing character: There is no λ in font [lmmono10-regular]:!
 Missing character: There is no λ in font [lmmono10-regular]:!
 Missing character: There is no ὰ in font [lmmono10-regular]:!
- [1936]
 Missing character: There is no τ in font [lmmono10-regular]:!
 Missing character: There is no ο in font [lmmono10-regular]:!
 Missing character: There is no ῖ in font [lmmono10-regular]:!
@@ -8869,146 +8868,146 @@ Missing character: There is no σ in font [lmmono10-regular]:!
 Missing character: There is no ι in font [lmmono10-regular]:!
 Missing character: There is no ν in font [lmmono10-regular]:!
 
-Overfull \hbox (20.23183pt too wide) in paragraph at lines 91026--91033
+Overfull \hbox (20.23183pt too wide) in paragraph at lines 91110--91117
 []\TU/lmr/m/n/10.95 but it has been turned
  []
 
-[1937]
-Underfull \hbox (badness 3601) in paragraph at lines 91133--91133
+[1939] [1940]
+Underfull \hbox (badness 3601) in paragraph at lines 91217--91217
 []\TU/lmr/m/n/10.95 Messiah would be born of a
  []
 
-[1938]
-Underfull \hbox (badness 1824) in paragraph at lines 91142--91142
+
+Underfull \hbox (badness 1824) in paragraph at lines 91226--91226
 \TU/lmr/m/n/10.95 place to fulfill what the Lord
  []
 
-[1939] [1940]
-Underfull \hbox (badness 2005) in paragraph at lines 91174--91174
+[1941] [1942]
+Underfull \hbox (badness 2005) in paragraph at lines 91258--91258
 []\TU/lmr/m/n/10.95 Messiah would come from the
  []
 
 
-Underfull \hbox (badness 2529) in paragraph at lines 91190--91190
+Underfull \hbox (badness 2529) in paragraph at lines 91274--91274
 \TU/lmr/m/n/10.95 scepter of your kingdom is a
  []
 
 
-Underfull \hbox (badness 4479) in paragraph at lines 91190--91190
+Underfull \hbox (badness 4479) in paragraph at lines 91274--91274
 \TU/lmr/m/n/10.95 loved righteousness and hated
  []
 
-[1941]
-Underfull \hbox (badness 4647) in paragraph at lines 91198--91198
+[1943]
+Underfull \hbox (badness 4647) in paragraph at lines 91282--91282
 []\TU/lmr/m/n/10.95 Messiah would be called Im-
  []
 
 
-Underfull \hbox (badness 1163) in paragraph at lines 91206--91206
+Underfull \hbox (badness 1163) in paragraph at lines 91290--91290
 \TU/lmr/m/n/10.95 of Herod. This was to fulfill
  []
 
-[1942]
-Underfull \hbox (badness 10000) in paragraph at lines 91238--91238
+[1944]
+Underfull \hbox (badness 10000) in paragraph at lines 91322--91322
 [][]\TU/lmr/bx/n/10.95 Deuteronomy 18:15[] \TU/lmr/m/n/10.95 - The
  []
 
-[1943]
-Underfull \hbox (badness 10000) in paragraph at lines 91262--91262
+[1945]
+Underfull \hbox (badness 10000) in paragraph at lines 91346--91346
 []\TU/lmr/m/n/10.95 Messiah would be called a
  []
 
 
-Underfull \hbox (badness 1776) in paragraph at lines 91262--91262
+Underfull \hbox (badness 1776) in paragraph at lines 91346--91346
 \TU/lmr/m/n/10.95 that what was spoken by the
  []
 
 
-Underfull \hbox (badness 4144) in paragraph at lines 91270--91270
+Underfull \hbox (badness 4144) in paragraph at lines 91354--91354
 []\TU/lmr/m/n/10.95 Messiah would bring light to
  []
 
-[1944]
-Underfull \hbox (badness 1701) in paragraph at lines 91278--91278
+[1946]
+Underfull \hbox (badness 1701) in paragraph at lines 91362--91362
 \TU/lmr/m/n/10.95 the secrets of the kingdom of
  []
 
-[1945]
-Underfull \hbox (badness 1072) in paragraph at lines 91294--91294
+[1947]
+Underfull \hbox (badness 1072) in paragraph at lines 91378--91378
 \TU/lmr/m/n/10.95 sworn and will not change his
  []
 
-[1946]
-Underfull \hbox (badness 1360) in paragraph at lines 91302--91302
+[1948]
+Underfull \hbox (badness 1360) in paragraph at lines 91386--91386
 \TU/lmr/m/n/10.95 Rejoice greatly, O daughter of
  []
 
 
-Underfull \hbox (badness 1867) in paragraph at lines 91302--91302
+Underfull \hbox (badness 1867) in paragraph at lines 91386--91386
 \TU/lmr/m/n/10.95 colt to Jesus and threw their
  []
 
-[1947] [1948]
-Underfull \hbox (badness 1097) in paragraph at lines 91366--91366
+[1949] [1950]
+Underfull \hbox (badness 1097) in paragraph at lines 91450--91450
 \TU/lmr/m/n/10.95 he bore the sin of many, and
  []
 
 
-Underfull \hbox (badness 2922) in paragraph at lines 91374--91374
+Underfull \hbox (badness 2922) in paragraph at lines 91458--91458
 \TU/lmr/m/n/10.95 would not drink it. (ESV),
  []
 
 
-Underfull \hbox (badness 4582) in paragraph at lines 91382--91382
+Underfull \hbox (badness 4582) in paragraph at lines 91466--91466
 \TU/lmr/m/n/10.95 my hands and feet— (ESV),
  []
 
-[1949]
-Underfull \hbox (badness 1221) in paragraph at lines 91390--91390
+[1951]
+Underfull \hbox (badness 1221) in paragraph at lines 91474--91474
 []\TU/lmr/m/n/10.95 Messiah would be mocked and
  []
 
 
-Underfull \hbox (badness 1888) in paragraph at lines 91414--91414
+Underfull \hbox (badness 1888) in paragraph at lines 91498--91498
 []\TU/lmr/m/n/10.95 Messiah would be forsaken by
  []
 
-[1950]
-Underfull \hbox (badness 1237) in paragraph at lines 91430--91430
+[1952]
+Underfull \hbox (badness 1237) in paragraph at lines 91514--91514
 []\TU/lmr/m/n/10.95 Soldiers would pierce Messiah’s
  []
 
 
-Underfull \hbox (badness 6016) in paragraph at lines 91438--91438
+Underfull \hbox (badness 6016) in paragraph at lines 91522--91522
 \TU/lmr/m/n/10.95 man from Arimathea, named
  []
 
-[1951]
+[1953]
 Overfull \vbox (88.20033pt too high) has occurred while \output is active []
 
 
-[1952]
-Underfull \hbox (badness 1371) in paragraph at lines 91454--91454
+[1954]
+Underfull \hbox (badness 1371) in paragraph at lines 91538--91538
 \TU/lmr/m/n/10.95 Jesus, after he had spoken to
  []
 
 
-Underfull \hbox (badness 1371) in paragraph at lines 91462--91462
+Underfull \hbox (badness 1371) in paragraph at lines 91546--91546
 \TU/lmr/m/n/10.95 Jesus, after he had spoken to
  []
 
 
-Underfull \hbox (badness 1303) in paragraph at lines 91470--91470
+Underfull \hbox (badness 1303) in paragraph at lines 91554--91554
 [][]\TU/lmr/bx/n/10.95 Isaiah 53:5-12[] \TU/lmr/m/n/10.95 - But he was
  []
 
-[1953] [1954] [1955] [1956] [1957] [1958] [1959] [1960] [1961] [1962] [1963]
-[1964] [1965]
-Overfull \hbox (18.74628pt too wide) in paragraph at lines 92141--92142
+[1955] [1956] [1957] [1958] [1959] [1960] [1961] [1962] [1963] [1964] [1965]
+[1966] [1967]
+Overfull \hbox (18.74628pt too wide) in paragraph at lines 92225--92226
 []\TU/lmr/m/n/10.95 Imagine an infinite iden-
  []
 
-[1966] [1967] [1968] [1969] [1970]
+[1968] [1969] [1970] [1971] [1972]
 Missing character: There is no ζ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no σ in font [lmroman10-regular]:mapping=tex-text;!
@@ -9016,19 +9015,19 @@ Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
- [1971]
-Overfull \hbox (76.89072pt too wide) in paragraph at lines 92532--92539
+ [1973]
+Overfull \hbox (76.89072pt too wide) in paragraph at lines 92616--92623
 []
  []
 
-[1972] [1973] [1974]
+[1974] [1975] [1976]
 Missing character: There is no ṓ in font [lmroman10-bold]:mapping=tex-text;!
- [1975] [1976]
-Overfull \hbox (61.31995pt too wide) in paragraph at lines 92759--92760
+ [1977] [1978]
+Overfull \hbox (61.31995pt too wide) in paragraph at lines 92843--92844
 |   []
  []
 
-[1977] [1978] [1979] [1980] [1981] [1982]
+[1979] [1980] [1981] [1982] [1983] [1984]
 Missing character: There is no Ἀ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no κ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
@@ -9162,21 +9161,21 @@ Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ό in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
- [1983] [1984] [1985] [1986] [1987]
+ [1985] [1986] [1987] [1988] [1989]
 Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
 
-[1988]
-Overfull \hbox (5.61089pt too wide) in paragraph at lines 93314--93316
+[1990]
+Overfull \hbox (5.61089pt too wide) in paragraph at lines 93398--93400
 []\TU/lmr/m/n/10.95 I commented, There are limitations on what
  []
 
-[1989] [1990] [1991] [1992] [1993] [1994] [1995]
-Overfull \hbox (24.81111pt too wide) in paragraph at lines 93605--93605
+[1991] [1992] [1993] [1994] [1995] [1996] [1997]
+Overfull \hbox (24.81111pt too wide) in paragraph at lines 93689--93689
 []\TU/lmr/bx/n/10.95 After entering the Kingdom, we must still abstain from sin
  and keep Christ’s law/commandments 
  []
 
-[1996] [1997]
+[1998] [1999]
 Missing character: There is no π in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no σ in font [lmroman10-regular]:mapping=tex-text;!
@@ -9192,19 +9191,19 @@ Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ύ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ω in font [lmroman10-regular]:mapping=tex-text;!
- [1998] [1999]
-Overfull \hbox (8.48975pt too wide) in paragraph at lines 93813--93826
+ [2000] [2001]
+Overfull \hbox (8.48975pt too wide) in paragraph at lines 93897--93910
 []\TU/lmr/m/n/10.95 The Bible does
  []
 
-[2000] [2001] [2002] [2003] [2004] [2005]
-Overfull \hbox (65.31293pt too wide) in paragraph at lines 94167--94168
+[2002] [2003] [2004] [2005] [2006] [2007]
+Overfull \hbox (65.31293pt too wide) in paragraph at lines 94251--94252
 []
  []
 
-[2006] [2007] [2008] [2009] [2010] [2011] [2012] [2013] [2014] [2015] [2016]
-[2017] [2018] [2019] [2020] [2021] [2022] [2023] [2024] [2025] [2026] [2027]
-[2028] [2029] [2030] [2031] [2032] [2033]
+[2008] [2009] [2010] [2011] [2012] [2013] [2014] [2015] [2016] [2017] [2018]
+[2019] [2020] [2021] [2022] [2023] [2024] [2025] [2026] [2027] [2028] [2029]
+[2030] [2031] [2032] [2033] [2034] [2035]
 Missing character: There is no δ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
@@ -9213,8 +9212,8 @@ Missing character: There is no ρ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ί in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ω in font [lmroman10-regular]:mapping=tex-text;!
- [2034] [2035] [2036] [2037] [2038]
-[2039]
+ [2036] [2037] [2038] [2039] [2040]
+[2041]
 Missing character: There is no δ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
@@ -9223,56 +9222,56 @@ Missing character: There is no ρ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ί in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ω in font [lmroman10-regular]:mapping=tex-text;!
- [2040] [2041] [2042]
-Overfull \hbox (183.0327pt too wide) in paragraph at lines 95582--95583
+ [2042] [2043] [2044]
+Overfull \hbox (183.0327pt too wide) in paragraph at lines 95666--95667
 []
  []
 
 
-Overfull \hbox (14.60718pt too wide) in paragraph at lines 95600--95601
+Overfull \hbox (14.60718pt too wide) in paragraph at lines 95684--95685
 []\TU/lmr/m/n/10.95 Several extrabiblical sources
  []
 
-[2043]
-Overfull \hbox (105.82426pt too wide) in paragraph at lines 95602--95603
+[2045]
+Overfull \hbox (105.82426pt too wide) in paragraph at lines 95686--95687
 []
  []
 
 
-Overfull \hbox (15.08353pt too wide) in paragraph at lines 95621--95622
+Overfull \hbox (15.08353pt too wide) in paragraph at lines 95705--95706
 [][]\TU/lmr/m/n/10.95 bibleref.com 1-Corinthians-11-29.html: What does 1 Corint
 hians 11:29 mean? | BibleRef.com[] 
  []
 
-[2044] [2045] [2046] [2047] [2048] [2049] [2050]
-Overfull \hbox (8.48975pt too wide) in paragraph at lines 96028--96041
+[2046] [2047] [2048] [2049] [2050] [2051] [2052]
+Overfull \hbox (8.48975pt too wide) in paragraph at lines 96112--96125
 []\TU/lmr/m/n/10.95 The Bible does
  []
 
-[2051] [2052] [2053] [2054] [2055]
-Overfull \hbox (0.85379pt too wide) in paragraph at lines 96294--96295
+[2053] [2054] [2055] [2056] [2057]
+Overfull \hbox (0.85379pt too wide) in paragraph at lines 96378--96379
 [][]\TU/lmr/bx/n/10.95 Matthew 23:10[] \TU/lmr/m/n/10.95 - Neither be called in
 structors, for \TU/lmr/bx/n/10.95 you have one instructor (G2519. kathégétés),
  []
 
-[2056] [2057] [2058] [2059] [2060] [2061] [2062] [2063] [2064] [2065] [2066]
-[2067]
-Overfull \hbox (27.52448pt too wide) in paragraph at lines 96888--96889
+[2058] [2059] [2060] [2061] [2062] [2063] [2064] [2065] [2066] [2067] [2068]
+[2069]
+Overfull \hbox (27.52448pt too wide) in paragraph at lines 96972--96973
 []
  []
 
 
-Overfull \hbox (253.58435pt too wide) in paragraph at lines 96888--96889
+Overfull \hbox (253.58435pt too wide) in paragraph at lines 96972--96973
 \TU/lmr/m/n/10.95 The word of truth is free, and |   []   |   []   |   []   |  
  []   |   []
  []
 
 
-Overfull \hbox (27.52448pt too wide) in paragraph at lines 96900--96901
+Overfull \hbox (27.52448pt too wide) in paragraph at lines 96984--96985
 []
  []
 
-[2068]
+[2070]
 Missing character: There is no π in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no σ in font [lmroman10-regular]:mapping=tex-text;!
@@ -9288,47 +9287,47 @@ Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ύ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ω in font [lmroman10-regular]:mapping=tex-text;!
- [2069] [2070]
-Overfull \hbox (215.46703pt too wide) in paragraph at lines 97060--97060
+ [2071] [2072]
+Overfull \hbox (215.46703pt too wide) in paragraph at lines 97144--97144
 []\TU/lmr/bx/n/12 Not all religions are equal. There is only one true God, the 
 $[]$ 
  []
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 97060.
+(hyperref)                removing `math shift' on input line 97144.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\@@underline' on input line 97060.
+(hyperref)                removing `\@@underline' on input line 97144.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\hbox' on input line 97060.
+(hyperref)                removing `\hbox' on input line 97144.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\mathsurround' on input line 97060.
+(hyperref)                removing `\mathsurround' on input line 97144.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\z@' on input line 97060.
+(hyperref)                removing `\z@' on input line 97144.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 97060.
+(hyperref)                removing `math shift' on input line 97144.
 
-[2071] [2072]
-Overfull \hbox (87.12895pt too wide) in paragraph at lines 97116--97152
+[2073] [2074]
+Overfull \hbox (87.12895pt too wide) in paragraph at lines 97200--97236
 []
  []
 
-[2073]
-Overfull \hbox (93.4252pt too wide) in paragraph at lines 97203--97208
+[2075]
+Overfull \hbox (93.4252pt too wide) in paragraph at lines 97287--97292
 []
  []
 
-[2074] [2075]
+[2076] [2077]
 Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ז in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no כ in font [lmroman10-regular]:mapping=tex-text;!
@@ -9379,34 +9378,34 @@ Missing character: There is no ם in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ׃ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ס in font [lmroman10-regular]:mapping=tex-text;!
 
-Overfull \hbox (193.78555pt too wide) in paragraph at lines 97353--97385
+Overfull \hbox (193.78555pt too wide) in paragraph at lines 97437--97469
 []
  []
 
-[2076] [2077]
-Overfull \hbox (0.1371pt too wide) in paragraph at lines 97511--97515
+[2078] [2079]
+Overfull \hbox (0.1371pt too wide) in paragraph at lines 97595--97599
 []\TU/lmr/m/n/10.95 Now, in a natural human
  []
 
-[2078] [2079] [2080]
+[2080] [2081] [2082]
 Missing character: There is no י in font [lmmono10-regular]:!
 Missing character: There is no ָ in font [lmmono10-regular]:!
 Missing character: There is no ל in font [lmmono10-regular]:!
 Missing character: There is no ַ in font [lmmono10-regular]:!
 Missing character: There is no ד in font [lmmono10-regular]:!
- [2081] [2082]
-Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
-Missing character: There is no ḇ in font [lmroman10-regular]:mapping=tex-text;!
-Missing character: There is no ḇ in font [lmroman10-regular]:mapping=tex-text;!
-Missing character: There is no ḇ in font [lmroman10-regular]:mapping=tex-text;!
-Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
  [2083] [2084]
-Overfull \hbox (139.9015pt too wide) in paragraph at lines 97931--97932
+Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
+Missing character: There is no ḇ in font [lmroman10-regular]:mapping=tex-text;!
+Missing character: There is no ḇ in font [lmroman10-regular]:mapping=tex-text;!
+Missing character: There is no ḇ in font [lmroman10-regular]:mapping=tex-text;!
+Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
+ [2085] [2086]
+Overfull \hbox (139.9015pt too wide) in paragraph at lines 98015--98016
 \TU/lmr/m/n/10.95 Little children, |   []   |   []   |   []   |   []   |   []  
  |   []   |   []   |   []   |   []   |   []
  []
 
-[2085] [2086] [2087] [2088] [2089] [2090]
+[2087] [2088] [2089] [2090] [2091] [2092]
 Missing character: There is no מ in font [lmmono10-regular]:!
 Missing character: There is no ו in font [lmmono10-regular]:!
 Missing character: There is no ֹ in font [lmmono10-regular]:!
@@ -9422,78 +9421,78 @@ Missing character: There is no ֹ in font [lmmono10-regular]:!
 Missing character: There is no ז in font [lmmono10-regular]:!
 Missing character: There is no ֵ in font [lmmono10-regular]:!
 Missing character: There is no ר in font [lmmono10-regular]:!
- [2091] [2092] [2093] [2094]
-Overfull \hbox (7.06996pt too wide) in paragraph at lines 98393--98394
+ [2093] [2094] [2095] [2096]
+Overfull \hbox (7.06996pt too wide) in paragraph at lines 98477--98478
 []\TU/lmr/m/n/10.95 All the ordained ministers of the Latin Church,
  []
 
-[2095] [2096]
-Overfull \hbox (3.21872pt too wide) in paragraph at lines 98486--98487
+[2097] [2098]
+Overfull \hbox (3.21872pt too wide) in paragraph at lines 98570--98571
 [][]$[][][][][] [] [] [] [][][] [] [][][][][][][][] [] [][][] [] [][][][][] [] 
 [][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
 ][][][][][][][][][][][][][][][][][][][][]$[] \TU/lmr/m/n/10.95 <-
  []
 
-[2097] [2098] [2099] [2100] [2101] [2102] [2103] [2104] [2105] [2106] [2107]
-[2108] [2109] [2110] [2111] [2112] [2113] [2114] [2115] [2116] [2117] [2118]
-[2119] [2120] [2121] [2122] [2123] [2124] [2125] [2126] [2127] [2128] [2129]
-[2130]
+[2099] [2100] [2101] [2102] [2103] [2104] [2105] [2106] [2107] [2108] [2109]
+[2110] [2111] [2112] [2113] [2114] [2115] [2116] [2117] [2118] [2119] [2120]
+[2121] [2122] [2123] [2124] [2125] [2126] [2127] [2128] [2129] [2130] [2131]
+[2132]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 100137.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\@@underline' on input line 100137.
+(hyperref)                removing `math shift' on input line 100221.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\hbox' on input line 100137.
+(hyperref)                removing `\@@underline' on input line 100221.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\mathsurround' on input line 100137.
+(hyperref)                removing `\hbox' on input line 100221.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\z@' on input line 100137.
+(hyperref)                removing `\mathsurround' on input line 100221.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 100137.
+(hyperref)                removing `\z@' on input line 100221.
 
-[2131] [2132]
-Overfull \hbox (34.1419pt too wide) in paragraph at lines 100236--100237
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 100221.
+
+[2133] [2134]
+Overfull \hbox (34.1419pt too wide) in paragraph at lines 100320--100321
 []
  []
 
-[2133]
-Overfull \hbox (0.52913pt too wide) in paragraph at lines 100269--100279
+[2135]
+Overfull \hbox (0.52913pt too wide) in paragraph at lines 100353--100363
 []\TU/lmr/m/n/10.95 The video presenter said this towards
  []
 
-[2134] [2135] [2136]
-Overfull \hbox (41.68285pt too wide) in paragraph at lines 100352--100353
+[2136] [2137] [2138]
+Overfull \hbox (41.68285pt too wide) in paragraph at lines 100436--100437
 []
  []
 
-[2137] [2138]
-Overfull \hbox (57.33768pt too wide) in paragraph at lines 100440--100441
+[2139] [2140]
+Overfull \hbox (57.33768pt too wide) in paragraph at lines 100524--100525
 []
  []
 
-[2139] [2140] [2141] [2142] [2143] [2144] [2145] [2146]
-Overfull \hbox (94.38881pt too wide) in paragraph at lines 100688--100712
+[2141] [2142] [2143] [2144] [2145] [2146] [2147] [2148]
+Overfull \hbox (94.38881pt too wide) in paragraph at lines 100772--100796
 []
  []
 
-[2147] [2148] [2149] [2150] [2151] [2152] [2153] [2154] [2155] [2156] [2157]
-[2158] [2159] [2160]
-Overfull \hbox (281.67024pt too wide) in paragraph at lines 101303--101309
+[2149] [2150] [2151] [2152] [2153] [2154] [2155] [2156] [2157] [2158] [2159]
+[2160] [2161] [2162]
+Overfull \hbox (281.67024pt too wide) in paragraph at lines 101387--101393
 []
  []
 
-[2161] [2162]
+[2163] [2164]
 Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ז in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no כ in font [lmroman10-regular]:mapping=tex-text;!
@@ -9543,110 +9542,110 @@ Missing character: There is no א in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ם in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ׃ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ס in font [lmroman10-regular]:mapping=tex-text;!
- [2163]
-Overfull \hbox (45.00432pt too wide) in paragraph at lines 101432--101447
+ [2165]
+Overfull \hbox (45.00432pt too wide) in paragraph at lines 101516--101531
 []
  []
 
-[2164] [2165] [2166] [2167] [2168]
-Overfull \hbox (21.60612pt too wide) in paragraph at lines 101715--101716
+[2166] [2167] [2168] [2169] [2170]
+Overfull \hbox (21.60612pt too wide) in paragraph at lines 101799--101800
 [][]$[][][][][] [] [] [] [][][] [] [][][][][][][] [] [][][] [] [][][] [] [][][]
 [][][][][][][][][][][] [] [][][][][] [] [] [] [][][][][][][][][] [] [][][][][][
 ] [] [][] [] [][][][][] [] [][][][][][][][][][][][][][][][][][][]$[] 
  []
 
-[2169] [2170] [2171] [2172] [2173]
-Overfull \hbox (0.85379pt too wide) in paragraph at lines 101958--101959
+[2171] [2172] [2173] [2174] [2175]
+Overfull \hbox (0.85379pt too wide) in paragraph at lines 102042--102043
 [][]\TU/lmr/bx/n/10.95 Matthew 23:10[] \TU/lmr/m/n/10.95 - Neither be called in
 structors, for \TU/lmr/bx/n/10.95 you have one instructor (G2519. kathégétés),
  []
 
-[2174] [2175] [2176] [2177] [2178] [2179] [2180] [2181] [2182] [2183] [2184]
-[2185]
-Overfull \hbox (8.48975pt too wide) in paragraph at lines 102524--102537
+[2176] [2177] [2178] [2179] [2180] [2181] [2182] [2183] [2184] [2185] [2186]
+[2187]
+Overfull \hbox (8.48975pt too wide) in paragraph at lines 102608--102621
 []\TU/lmr/m/n/10.95 The Bible does
  []
 
-[2186] [2187] [2188] [2189] [2190] [2191] [2192] [2193] [2194] [2195]
+[2188] [2189] [2190] [2191] [2192] [2193] [2194] [2195] [2196] [2197]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 103076.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\@@underline' on input line 103076.
+(hyperref)                removing `math shift' on input line 103160.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\hbox' on input line 103076.
+(hyperref)                removing `\@@underline' on input line 103160.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\mathsurround' on input line 103076.
+(hyperref)                removing `\hbox' on input line 103160.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\z@' on input line 103076.
+(hyperref)                removing `\mathsurround' on input line 103160.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 103076.
+(hyperref)                removing `\z@' on input line 103160.
 
-[2196] [2197] [2198]
-Overfull \hbox (6.92758pt too wide) in paragraph at lines 103205--103223
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 103160.
+
+[2198] [2199] [2200]
+Overfull \hbox (6.92758pt too wide) in paragraph at lines 103289--103307
 []\TU/lmr/m/n/10.95 But let me first
  []
 
-[2199] [2200] [2201] [2202] [2203] [2204] [2205] [2206] [2207]
+[2201] [2202] [2203] [2204] [2205] [2206] [2207] [2208] [2209]
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman10-regular]:mapping=tex-text;!
- [2208] [2209]
-[2210] [2211] [2212] [2213]
-Overfull \hbox (17.23007pt too wide) in paragraph at lines 103944--103945
+ [2210] [2211]
+[2212] [2213] [2214] [2215]
+Overfull \hbox (17.23007pt too wide) in paragraph at lines 104028--104029
 \TU/lmr/bx/n/10.95 besides you\TU/lmr/m/n/10.95 . |   []   |   []   |   []   | 
   []   |   []   |   []   |   []   |   []   |   []
  []
 
-[2214] [2215] [2216]
-Overfull \hbox (0.52545pt too wide) in paragraph at lines 104109--104110
+[2216] [2217] [2218]
+Overfull \hbox (0.52545pt too wide) in paragraph at lines 104193--104194
 []\TU/lmr/m/it/10.95 You will
  []
 
-[2217] [2218] [2219]
-Overfull \hbox (720.36732pt too wide) in paragraph at lines 104229--104230
+[2219] [2220] [2221]
+Overfull \hbox (720.36732pt too wide) in paragraph at lines 104313--104314
 |   []
  []
 
-[2220] [2221] [2222] [2223] [2224] [2225] [2226] [2227] [2228] [2229] [2230]
-[2231] [2232] [2233] [2234] [2235] [2236] [2237] [2238] [2239] [2240] [2241]
-[2242] [2243] [2244] [2245]
+[2222] [2223] [2224] [2225] [2226] [2227] [2228] [2229] [2230] [2231] [2232]
+[2233] [2234] [2235] [2236] [2237] [2238] [2239] [2240] [2241] [2242] [2243]
+[2244] [2245] [2246] [2247]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 105535.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\@@underline' on input line 105535.
+(hyperref)                removing `math shift' on input line 105619.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\hbox' on input line 105535.
+(hyperref)                removing `\@@underline' on input line 105619.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\mathsurround' on input line 105535.
+(hyperref)                removing `\hbox' on input line 105619.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\z@' on input line 105535.
+(hyperref)                removing `\mathsurround' on input line 105619.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 105535.
+(hyperref)                removing `\z@' on input line 105619.
 
-[2246] [2247]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 105619.
+
+[2248] [2249]
 Missing character: There is no π in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no σ in font [lmroman10-regular]:mapping=tex-text;!
@@ -9662,17 +9661,17 @@ Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ύ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ω in font [lmroman10-regular]:mapping=tex-text;!
- [2248] [2249]
-Overfull \hbox (3.58658pt too wide) in paragraph at lines 105755--105756
+ [2250] [2251]
+Overfull \hbox (3.58658pt too wide) in paragraph at lines 105839--105840
 []\TU/lmr/m/n/10.95 I commented
  []
 
-[2250] [2251]
+[2252] [2253]
 
-LaTeX Warning: Reference `sec:org268fc2e' on page 2252 undefined on input line 
-105879.
+LaTeX Warning: Reference `sec:org4c39acd' on page 2254 undefined on input line 
+105963.
 
-[2252] [2253] [2254]
+[2254] [2255] [2256]
 Missing character: There is no ὥ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no σ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
@@ -9732,7 +9731,7 @@ Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ά in font [lmroman10-regular]:mapping=tex-text;!
- [2255] [2256] [2257] [2258] [2259] [2260] [2261]
+ [2257] [2258] [2259] [2260] [2261] [2262] [2263]
 Missing character: There is no ἀ in font [lmmono10-regular]:!
 Missing character: There is no π in font [lmmono10-regular]:!
 Missing character: There is no ι in font [lmmono10-regular]:!
@@ -9743,78 +9742,78 @@ Missing character: There is no α in font [lmmono10-regular]:!
 Missing character: There is no α in font [lmmono10-regular]:!
 Missing character: There is no ς in font [lmmono10-regular]:!
 Missing character: There is no ἡ in font [lmmono10-regular]:!
- [2262]
-[2263] [2264]
-Overfull \hbox (21.60612pt too wide) in paragraph at lines 106417--106418
+ [2264]
+[2265] [2266]
+Overfull \hbox (21.60612pt too wide) in paragraph at lines 106501--106502
 [][]$[][][][][] [] [] [] [][][] [] [][][][][][][] [] [][][] [] [][][] [] [][][]
 [][][][][][][][][][][] [] [][][][][] [] [] [] [][][][][][][][][] [] [][][][][][
 ] [] [][] [] [][][][][] [] [][][][][][][][][][][][][][][][][][][]$[] 
  []
 
 
-Overfull \hbox (51.34987pt too wide) in paragraph at lines 106453--106454
+Overfull \hbox (51.34987pt too wide) in paragraph at lines 106537--106538
 [][]$[][][][][] [] [] [] [][][] [] [][][][][][][] [] [][][] [] [][][] [] [][][]
 [][][][][][][][][][][] [] [][][][][] [] [] [] [][][][][][][][][] [] [][][][][][
 ] [] [][] [] [][][][][] [] [][][][][][][][][][][][][][][][][][][][][][][][][][]
 $[] 
  []
 
-[2265]
-Overfull \hbox (45.60112pt too wide) in paragraph at lines 106507--106508
+[2267]
+Overfull \hbox (45.60112pt too wide) in paragraph at lines 106591--106592
 [][]$[][][][][] [] [] [] [][][] [] [][][][][][][] [] [][][] [] [][][] [] [][][]
 [][][][][][][][][][][] [] [][][][][] [] [] [] [][][][][][][][][] [] [][][][][][
 ] [] [][] [] [][][][][] [] [][][][][][][][][][][][][][][][][][][][][][][][][]$[
 ] 
  []
 
-[2266]
-Overfull \hbox (34.34987pt too wide) in paragraph at lines 106526--106527
+[2268]
+Overfull \hbox (34.34987pt too wide) in paragraph at lines 106610--106611
 []$[][][][][] [] [] [] [][][] [] [][][][][][][] [] [][][] [] [][][] [] [][][][]
 [][][][][][][][][][] [] [][][][][] [] [] [] [][][][][][][][][] [] [][][][][][] 
 [] [][] [] [][][][][] [] [][][][][][][][][][][][][][][][][][][][][][][][][][]$[
 ] 
  []
 
-[2267]
-Overfull \hbox (110.33736pt too wide) in paragraph at lines 106600--106601
+[2269]
+Overfull \hbox (110.33736pt too wide) in paragraph at lines 106684--106685
 [][]$[][][][][] [] [] [] [][][] [] [][][][][][][] [] [][][] [] [][][] [] [][][]
 [][][][][][][][][][][] [] [][][][][] [] [] [] [][][][][][][][][] [] [][][][][][
 ] [] [][] [] [][][][][] [] [][][][][][][][][][][][][][][][][][][][][][][][][][]
 [][][][][][][][][][][][][]$[] 
  []
 
-[2268] [2269] [2270]
-Overfull \hbox (27.52448pt too wide) in paragraph at lines 106716--106717
+[2270] [2271] [2272]
+Overfull \hbox (27.52448pt too wide) in paragraph at lines 106800--106801
 []
  []
 
-[2271] [2272]
-Overfull \hbox (2.32132pt too wide) in paragraph at lines 106827--106828
+[2273] [2274]
+Overfull \hbox (2.32132pt too wide) in paragraph at lines 106911--106912
 []\TU/lmr/m/n/10.95 While deprecated software is no longer sup-
  []
 
-[2273] [2274] [2275] [2276] [2277] [2278] [2279] [2280] [2281] [2282] [2283]
-[2284] [2285] [2286] [2287] [2288]
-Overfull \hbox (176.56859pt too wide) in paragraph at lines 107656--107656
+[2275] [2276] [2277] [2278] [2279] [2280] [2281] [2282] [2283] [2284] [2285]
+[2286] [2287] [2288] [2289] [2290]
+Overfull \hbox (176.56859pt too wide) in paragraph at lines 107740--107740
 [] \TU/lmtt/m/n/10.95 5  Work/Love/Walking-By-Faith = Obedience * Faithfulness 
 * Fear-of-God * Response-of-love-to-Jesus * Patient-Endurance(time)[] 
  []
 
 
-Overfull \hbox (44.34737pt too wide) in paragraph at lines 107656--107656
+Overfull \hbox (44.34737pt too wide) in paragraph at lines 107740--107740
 [] \TU/lmtt/m/n/10.95 7  Obedience = Submitting to the Righteousness of God * T
 urning from sin, loving, showing mercy, etc.[] 
  []
 
 
-Overfull \hbox (544.48851pt too wide) in paragraph at lines 107656--107656
+Overfull \hbox (544.48851pt too wide) in paragraph at lines 107740--107740
 [] \TU/lmtt/m/n/10.95 9  Fear-of-God = e.g. The poor (G4434 ptōchoi; beggarly) 
 in spirit recognise their need of God's mercy and tremble at His Word: "beat hi
 s breast, saying, God, be merciful to me, a sinner!"[] 
  []
 
 
-Overfull \hbox (435.26228pt too wide) in paragraph at lines 107656--107656
+Overfull \hbox (435.26228pt too wide) in paragraph at lines 107740--107740
 []\TU/lmtt/m/n/10.95 10                Fear of God is not only about having the
  heart to repent from sin and "beat hand on chest and ask God for mercy", but i
 t is also having a changed heart,[] 
@@ -9822,98 +9821,98 @@ t is also having a changed heart,[]
 
 Missing character: There is no ∝ in font [lmmono10-regular]:!
 Missing character: There is no ∝ in font [lmmono10-regular]:!
-[2289] [2290] [2291]
-Overfull \hbox (2.21361pt too wide) in paragraph at lines 107795--107796
+[2291] [2292] [2293]
+Overfull \hbox (2.21361pt too wide) in paragraph at lines 107879--107880
 []|   [] \TU/lmr/m/n/10.95 They will inherit the king-
  []
 
 
-Overfull \hbox (228.54446pt too wide) in paragraph at lines 107797--107803
+Overfull \hbox (228.54446pt too wide) in paragraph at lines 107881--107887
 []
  []
 
-[2292] [2293]
-Overfull \hbox (8.86021pt too wide) in paragraph at lines 107909--107910
+[2294] [2295]
+Overfull \hbox (8.86021pt too wide) in paragraph at lines 107993--107994
 []|   [] \TU/lmr/m/n/10.95 The Son
  []
 
 
-Overfull \hbox (0.99814pt too wide) in paragraph at lines 107957--107958
+Overfull \hbox (0.99814pt too wide) in paragraph at lines 108041--108042
 []|   [] \TU/lmr/m/n/10.95 The end
  []
 
-[2294]
-Overfull \hbox (103.30942pt too wide) in paragraph at lines 107977--107978
+[2296]
+Overfull \hbox (103.30942pt too wide) in paragraph at lines 108061--108062
 []
  []
 
 
-Overfull \hbox (26.29262pt too wide) in paragraph at lines 108033--108034
+Overfull \hbox (26.29262pt too wide) in paragraph at lines 108117--108118
 []|   [] \TU/lmr/m/n/10.95 When Christ
  []
 
-[2295]
-Overfull \hbox (192.63947pt too wide) in paragraph at lines 108053--108054
-[]
- []
-
-
-Overfull \hbox (443.05136pt too wide) in paragraph at lines 108093--108094
-[]
- []
-
-[2296]
-Overfull \hbox (65.31293pt too wide) in paragraph at lines 108133--108134
-[]
- []
-
 [2297]
-Overfull \hbox (5.95848pt too wide) in paragraph at lines 108183--108184
+Overfull \hbox (192.63947pt too wide) in paragraph at lines 108137--108138
+[]
+ []
+
+
+Overfull \hbox (443.05136pt too wide) in paragraph at lines 108177--108178
+[]
+ []
+
+[2298]
+Overfull \hbox (65.31293pt too wide) in paragraph at lines 108217--108218
+[]
+ []
+
+[2299]
+Overfull \hbox (5.95848pt too wide) in paragraph at lines 108267--108268
 []|   [] \TU/lmr/m/n/10.95 Jesus will give
  []
 
 
-Overfull \hbox (17.31909pt too wide) in paragraph at lines 108203--108204
+Overfull \hbox (17.31909pt too wide) in paragraph at lines 108287--108288
 []|   []
  []
 
-[2298] [2299] [2300] [2301] [2302] [2303] [2304] [2305] [2306] [2307] [2308]
-[2309] [2310] [2311] [2312] [2313] [2314] [2315] [2316]
-Overfull \hbox (41.40114pt too wide) in paragraph at lines 109203--109204
+[2300] [2301] [2302] [2303] [2304] [2305] [2306] [2307] [2308] [2309] [2310]
+[2311] [2312] [2313] [2314] [2315] [2316] [2317] [2318]
+Overfull \hbox (41.40114pt too wide) in paragraph at lines 109287--109288
 []
  []
 
-[2317]
-Overfull \hbox (41.40114pt too wide) in paragraph at lines 109205--109206
-[]
- []
-
-[2318] [2319]
-Overfull \hbox (170.53722pt too wide) in paragraph at lines 109334--109366
+[2319]
+Overfull \hbox (41.40114pt too wide) in paragraph at lines 109289--109290
 []
  []
 
 [2320] [2321]
-Overfull \hbox (111.21167pt too wide) in paragraph at lines 109427--109430
+Overfull \hbox (170.53722pt too wide) in paragraph at lines 109418--109450
 []
  []
 
-[2322] [2323] [2324] [2325] [2326]
+[2322] [2323]
+Overfull \hbox (111.21167pt too wide) in paragraph at lines 109511--109514
+[]
+ []
 
-LaTeX Warning: Hyper reference `sec:orge366ed7' on page 2327 undefined on input
- line 109721.
+[2324] [2325] [2326] [2327] [2328]
+
+LaTeX Warning: Hyper reference `sec:orga08fcf5' on page 2329 undefined on input
+ line 109805.
 
 
-Overfull \hbox (3.92244pt too wide) in paragraph at lines 109730--109732
+Overfull \hbox (3.92244pt too wide) in paragraph at lines 109814--109816
 []\TU/lmr/m/n/10.95 I think the resurrection of Jesus does
  []
 
-[2327] [2328] [2329] [2330]
-Overfull \hbox (104.9373pt too wide) in paragraph at lines 109899--109909
+[2329] [2330] [2331] [2332]
+Overfull \hbox (104.9373pt too wide) in paragraph at lines 109983--109993
 []
  []
 
-[2331] [2332] [2333] [2334] [2335] [2336] [2337]
+[2333] [2334] [2335] [2336] [2337] [2338] [2339]
 Missing character: There is no Ἐ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὰ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
@@ -9987,10 +9986,10 @@ Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ς in font [lmroman10-regular]:mapping=tex-text;!
- [2338] [2339] [2340] [2341]
-[2342] [2343] [2344] [2345] [2346] [2347] [2348] [2349] [2350] [2351] [2352]
-[2353] [2354]
-Overfull \hbox (15.55983pt too wide) in paragraph at lines 111098--111099
+ [2340] [2341] [2342] [2343]
+[2344] [2345] [2346] [2347] [2348] [2349] [2350] [2351] [2352] [2353] [2354]
+[2355] [2356]
+Overfull \hbox (15.55983pt too wide) in paragraph at lines 111182--111183
 [][]$[][][][][] [] [] [] [][][][][][][][][][][][][][][][] [] [][] [] [][][][] [
 ] [][][][][][][][] [] [][][][][][][] [] [][] [] [][][] [] [][][][][][][][][][][
 ] [] [][][]$[]\TU/lmr/m/n/10.95 [Polycarp to the Philip-
@@ -10261,8 +10260,8 @@ Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ς in font [lmroman10-regular]:mapping=tex-text;!
-[2355] [2356] [2357] [2358] [2359] [2360] [2361]
-Overfull \hbox (0.85379pt too wide) in paragraph at lines 111539--111540
+[2357] [2358] [2359] [2360] [2361] [2362] [2363]
+Overfull \hbox (0.85379pt too wide) in paragraph at lines 111623--111624
 [][]\TU/lmr/bx/n/10.95 Matthew 23:10[] \TU/lmr/m/n/10.95 - Neither be called in
 structors, for \TU/lmr/bx/n/10.95 you have one instructor (G2519. kathégétés),
  []
@@ -10370,7 +10369,7 @@ Missing character: There is no ὑ in font [lmroman10-regular]:mapping=tex-text;
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ῶ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
-[2362]
+[2364]
 Missing character: There is no π in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no λ in font [lmroman10-regular]:mapping=tex-text;!
@@ -10441,20 +10440,20 @@ Missing character: There is no υ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no σ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
- [2363] [2364] [2365] [2366] [2367] [2368] [2369] [2370] [2371] [2372]
-[2373] [2374] [2375] [2376] [2377] [2378] [2379] [2380] [2381] [2382] [2383]
-[2384] [2385] [2386] [2387] [2388] [2389] [2390]
-Overfull \hbox (90.13289pt too wide) in paragraph at lines 113115--113130
+ [2365] [2366] [2367] [2368] [2369] [2370] [2371] [2372] [2373] [2374]
+[2375] [2376] [2377] [2378] [2379] [2380] [2381] [2382] [2383] [2384] [2385]
+[2386] [2387] [2388] [2389] [2390] [2391] [2392]
+Overfull \hbox (90.13289pt too wide) in paragraph at lines 113199--113214
 []
  []
 
-[2391] [2392]
-Overfull \hbox (35.90852pt too wide) in paragraph at lines 113201--113221
+[2393] [2394]
+Overfull \hbox (35.90852pt too wide) in paragraph at lines 113285--113305
 []
  []
 
-[2393] [2394] [2395] [2396] [2397] [2398] [2399] [2400] [2401] [2402] [2403]
-[2404] [2405] [2406] [2407] [2408]
+[2395] [2396] [2397] [2398] [2399] [2400] [2401] [2402] [2403] [2404] [2405]
+[2406] [2407] [2408] [2409] [2410]
 Missing character: There is no ע in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ש in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ה in font [lmroman10-regular]:mapping=tex-text;!
@@ -10536,19 +10535,19 @@ Missing character: There is no ו in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ׃ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ס in font [lmroman10-regular]:mapping=tex-text;!
 
-Overfull \hbox (54.63441pt too wide) in paragraph at lines 114020--114042
+Overfull \hbox (54.63441pt too wide) in paragraph at lines 114104--114126
  [] 
  []
 
-[2409] [2410] [2411] [2412] [2413] [2414] [2415] [2416]
-Overfull \hbox (110.33736pt too wide) in paragraph at lines 114378--114379
+[2411] [2412] [2413] [2414] [2415] [2416] [2417] [2418]
+Overfull \hbox (110.33736pt too wide) in paragraph at lines 114462--114463
 [][]$[][][][][] [] [] [] [][][] [] [][][][][][][] [] [][][] [] [][][] [] [][][]
 [][][][][][][][][][][] [] [][][][][] [] [] [] [][][][][][][][][] [] [][][][][][
 ] [] [][] [] [][][][][] [] [][][][][][][][][][][][][][][][][][][][][][][][][][]
 [][][][][][][][][][][][][]$[] 
  []
 
-[2417] [2418]
+[2419] [2420]
 Missing character: There is no א in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ד in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ם in font [lmroman10-regular]:mapping=tex-text;!
@@ -10559,7 +10558,7 @@ Missing character: There is no נ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ק in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ב in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ה in font [lmroman10-regular]:mapping=tex-text;!
- [2419] [2420] [2421]
+ [2421] [2422] [2423]
 Missing character: There is no א in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ד in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ם in font [lmroman10-regular]:mapping=tex-text;!
@@ -10570,28 +10569,28 @@ Missing character: There is no נ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ק in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ב in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ה in font [lmroman10-regular]:mapping=tex-text;!
- [2422] [2423] [2424] [2425] [2426] [2427]
-Overfull \hbox (8.48975pt too wide) in paragraph at lines 114892--114905
+ [2424] [2425] [2426] [2427] [2428] [2429]
+Overfull \hbox (8.48975pt too wide) in paragraph at lines 114976--114989
 []\TU/lmr/m/n/10.95 The Bible does
  []
 
-[2428] [2429] [2430] [2431] [2432] [2433] [2434] [2435] [2436] [2437] [2438]
-[2439] [2440] [2441] [2442] [2443] [2444]
-Overfull \hbox (17.53084pt too wide) in paragraph at lines 115726--115727
+[2430] [2431] [2432] [2433] [2434] [2435] [2436] [2437] [2438] [2439] [2440]
+[2441] [2442] [2443] [2444] [2445] [2446]
+Overfull \hbox (17.53084pt too wide) in paragraph at lines 115810--115811
 []\TU/lmr/m/n/10.95 When the devil
  []
 
-[2445]
-Overfull \hbox (22.6116pt too wide) in paragraph at lines 115768--115769
+[2447]
+Overfull \hbox (22.6116pt too wide) in paragraph at lines 115852--115853
 []
  []
 
-[2446] [2447] [2448] [2449] [2450]
-Overfull \hbox (22.6116pt too wide) in paragraph at lines 116078--116079
+[2448] [2449] [2450] [2451] [2452]
+Overfull \hbox (22.6116pt too wide) in paragraph at lines 116162--116163
 []
  []
 
-[2451] [2452] [2453] [2454] [2455] [2456]
+[2453] [2454] [2455] [2456] [2457] [2458]
 Missing character: There is no ό in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ξ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
@@ -10704,58 +10703,58 @@ Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no λ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
- [2457] [2458] [2459]
-Overfull \hbox (12.60695pt too wide) in paragraph at lines 116643--116644
+ [2459] [2460] [2461]
+Overfull \hbox (12.60695pt too wide) in paragraph at lines 116727--116728
 []\TU/lmr/m/n/10.95 As you feel
  []
 
-[2460] [2461]
-Overfull \hbox (3.64989pt too wide) in paragraph at lines 116727--116748
+[2462] [2463]
+Overfull \hbox (3.64989pt too wide) in paragraph at lines 116811--116832
 []\TU/lmr/m/n/10.95 What if you just decided,
  []
 
-[2462] [2463] [2464] [2465] [2466] [2467] [2468] [2469] [2470] [2471] [2472]
-[2473]
+[2464] [2465] [2466] [2467] [2468] [2469] [2470] [2471] [2472] [2473] [2474]
+[2475]
 Missing character: There is no ṓ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ṓ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ṓ in font [lmroman10-regular]:mapping=tex-text;!
- [2474]
-Overfull \hbox (14.33705pt too wide) in paragraph at lines 117468--117469
+ [2476]
+Overfull \hbox (14.33705pt too wide) in paragraph at lines 117552--117553
 []\TU/lmr/m/n/10.95 Jesus faced
  []
 
-[2475] [2476] [2477] [2478]
-Overfull \hbox (21.7976pt too wide) in paragraph at lines 117633--117634
+[2477] [2478] [2479] [2480]
+Overfull \hbox (21.7976pt too wide) in paragraph at lines 117717--117718
 []\TU/lmr/m/n/10.95 Christian hope,
  []
 
-[2479] [2480] [2481] [2482]
-Overfull \hbox (13.52673pt too wide) in paragraph at lines 117818--117825
+[2481] [2482] [2483] [2484]
+Overfull \hbox (13.52673pt too wide) in paragraph at lines 117902--117909
 []\TU/lmr/m/n/10.95 And so God
  []
 
 
-Overfull \hbox (9.11606pt too wide) in paragraph at lines 117826--117842
+Overfull \hbox (9.11606pt too wide) in paragraph at lines 117910--117926
 []\TU/lmr/m/n/10.95 Hosea, you
  []
 
-[2483] [2484] [2485]
-Overfull \hbox (2.00734pt too wide) in paragraph at lines 117983--117996
+[2485] [2486] [2487]
+Overfull \hbox (2.00734pt too wide) in paragraph at lines 118067--118080
 []
  []
 
-[2486]
-Overfull \hbox (1.8857pt too wide) in paragraph at lines 118009--118013
+[2488]
+Overfull \hbox (1.8857pt too wide) in paragraph at lines 118093--118097
 []\TU/lmr/m/n/10.95 I was lecturing on the
  []
 
 Missing character: There is no ḗ in font [lmroman10-regular]:mapping=tex-text;!
-[2487] [2488] [2489] [2490] [2491] [2492] [2493]
-Overfull \hbox (16.04202pt too wide) in paragraph at lines 118443--118444
+[2489] [2490] [2491] [2492] [2493] [2494] [2495]
+Overfull \hbox (16.04202pt too wide) in paragraph at lines 118527--118528
 []\TU/lmr/m/n/10.95 If Je-
  []
 
-[2494] [2495]
+[2496] [2497]
 Missing character: There is no ὁ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ἔ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no χ in font [lmroman10-regular]:mapping=tex-text;!
@@ -10811,22 +10810,22 @@ Missing character: There is no ἔ in font [lmroman10-regular]:mapping=tex-text;
 Missing character: There is no χ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
- [2496] [2497]
-Overfull \hbox (36.5582pt too wide) in paragraph at lines 118627--118628
+ [2498] [2499]
+Overfull \hbox (36.5582pt too wide) in paragraph at lines 118711--118712
 [][]\TU/lmr/bx/n/10.95 Galatians
  []
 
-[2498] [2499]
-Overfull \hbox (14.0049pt too wide) in paragraph at lines 118763--118764
+[2500] [2501]
+Overfull \hbox (14.0049pt too wide) in paragraph at lines 118847--118848
 []\TU/lmr/m/n/10.95 In Jesus Christ’s
  []
 
-[2500] [2501] [2502] [2503] [2504] [2505]
-Overfull \hbox (324.26573pt too wide) in paragraph at lines 119114--119115
+[2502] [2503] [2504] [2505] [2506] [2507]
+Overfull \hbox (324.26573pt too wide) in paragraph at lines 119198--119199
 []
  []
 
-[2506] [2507] [2508] [2509] [2510] [2511] [2512]
+[2508] [2509] [2510] [2511] [2512] [2513] [2514]
 Missing character: There is no מ in font [lmmono10-regular]:!
 Missing character: There is no ו in font [lmmono10-regular]:!
 Missing character: There is no ֹ in font [lmmono10-regular]:!
@@ -10842,32 +10841,32 @@ Missing character: There is no ֹ in font [lmmono10-regular]:!
 Missing character: There is no ז in font [lmmono10-regular]:!
 Missing character: There is no ֵ in font [lmmono10-regular]:!
 Missing character: There is no ר in font [lmmono10-regular]:!
- [2513]
-Overfull \hbox (3.8908pt too wide) in paragraph at lines 119461--119473
+ [2515]
+Overfull \hbox (3.8908pt too wide) in paragraph at lines 119545--119557
 []\TU/lmr/m/n/10.95 The global context of my suf-
  []
 
-[2514] [2515]
-Overfull \hbox (50.58153pt too wide) in paragraph at lines 119545--119548
+[2516] [2517]
+Overfull \hbox (50.58153pt too wide) in paragraph at lines 119629--119632
 []
  []
 
-[2516] [2517] [2518]
-Overfull \hbox (44.26335pt too wide) in paragraph at lines 119714--119715
+[2518] [2519] [2520]
+Overfull \hbox (44.26335pt too wide) in paragraph at lines 119798--119799
 []
  []
 
-[2519]
-Overfull \hbox (46.2818pt too wide) in paragraph at lines 119716--119720
+[2521]
+Overfull \hbox (46.2818pt too wide) in paragraph at lines 119800--119804
 []
  []
 
-[2520] [2521] [2522]
-Overfull \hbox (8.01892pt too wide) in paragraph at lines 120035--120050
+[2522] [2523] [2524]
+Overfull \hbox (8.01892pt too wide) in paragraph at lines 120119--120134
 []\TU/lmr/m/n/10.95 First things first,
  []
 
-[2523]
+[2525]
 Missing character: There is no ἑ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no κ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
@@ -10877,31 +10876,31 @@ Missing character: There is no ί in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ω in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ς in font [lmroman10-regular]:mapping=tex-text;!
 
-Overfull \hbox (136.12651pt too wide) in paragraph at lines 120096--120097
+Overfull \hbox (136.12651pt too wide) in paragraph at lines 120180--120181
 []
  []
 
-[2524] [2525] [2526] [2527] [2528] [2529] [2530] [2531] [2532] [2533]
-Overfull \hbox (2.99283pt too wide) in paragraph at lines 120537--120554
+[2526] [2527] [2528] [2529] [2530] [2531] [2532] [2533] [2534] [2535]
+Overfull \hbox (2.99283pt too wide) in paragraph at lines 120621--120638
 []
  []
 
-[2534] [2535] [2536] [2537] [2538] [2539] [2540] [2541] [2542] [2543] [2544]
-Overfull \hbox (20.4654pt too wide) in paragraph at lines 121075--121076
+[2536] [2537] [2538] [2539] [2540] [2541] [2542] [2543] [2544] [2545] [2546]
+Overfull \hbox (20.4654pt too wide) in paragraph at lines 121159--121160
 []
  []
 
-[2545] [2546] [2547] [2548] [2549] [2550] [2551]
+[2547] [2548] [2549] [2550] [2551] [2552] [2553]
 
-LaTeX Warning: Hyper reference `sec:orge366ed7' on page 2552 undefined on input
- line 121292.
+LaTeX Warning: Hyper reference `sec:orga08fcf5' on page 2554 undefined on input
+ line 121376.
 
-[2552] [2553] [2554]
-Overfull \hbox (11.86232pt too wide) in paragraph at lines 121412--121424
+[2554] [2555] [2556]
+Overfull \hbox (11.86232pt too wide) in paragraph at lines 121496--121508
 []\TU/lmr/m/n/10.95 God is love.
  []
 
-[2555] [2556] [2557] [2558]
+[2557] [2558] [2559] [2560]
 Missing character: There is no κ in font [lmmono10-regular]:!
 Missing character: There is no ύ in font [lmmono10-regular]:!
 Missing character: There is no ρ in font [lmmono10-regular]:!
@@ -10914,32 +10913,32 @@ Missing character: There is no σ in font [lmmono10-regular]:!
 Missing character: There is no τ in font [lmmono10-regular]:!
 Missing character: There is no ό in font [lmmono10-regular]:!
 Missing character: There is no ς in font [lmmono10-regular]:!
- [2559]
+ [2561]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 121614.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\@@underline' on input line 121614.
+(hyperref)                removing `math shift' on input line 121698.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\hbox' on input line 121614.
+(hyperref)                removing `\@@underline' on input line 121698.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\mathsurround' on input line 121614.
+(hyperref)                removing `\hbox' on input line 121698.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\z@' on input line 121614.
+(hyperref)                removing `\mathsurround' on input line 121698.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 121614.
+(hyperref)                removing `\z@' on input line 121698.
 
-[2560] [2561]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 121698.
+
+[2562] [2563]
 Missing character: There is no κ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὶ in font [lmroman10-regular]:mapping=tex-text;!
@@ -11076,7 +11075,7 @@ Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ῦ in font [lmroman10-regular]:mapping=tex-text;!
- [2562]
+ [2564]
 Missing character: There is no ὑ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
@@ -11215,110 +11214,110 @@ Missing character: There is no ῦ in font [lmroman10-regular]:mapping=tex-text;
 Missing character: There is no φ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ῶ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ς in font [lmroman10-regular]:mapping=tex-text;!
- [2563] [2564] [2565] [2566] [2567] [2568] [2569] [2570]
-[2571] [2572] [2573] [2574] [2575]
-Overfull \hbox (83.82571pt too wide) in paragraph at lines 122413--122456
+ [2565] [2566] [2567] [2568] [2569] [2570] [2571] [2572]
+[2573] [2574] [2575] [2576] [2577]
+Overfull \hbox (83.82571pt too wide) in paragraph at lines 122497--122540
 []
  []
 
-[2576] [2577] [2578] [2579] [2580] [2581] [2582] [2583] [2584] [2585]
-Overfull \hbox (27.52448pt too wide) in paragraph at lines 122812--122813
+[2578] [2579] [2580] [2581] [2582] [2583] [2584] [2585] [2586] [2587]
+Overfull \hbox (27.52448pt too wide) in paragraph at lines 122896--122897
 []
  []
 
-[2586]
-Overfull \hbox (123.74574pt too wide) in paragraph at lines 122866--122875
+[2588]
+Overfull \hbox (123.74574pt too wide) in paragraph at lines 122950--122959
 []
  []
 
-[2587] [2588] [2589]
-Overfull \hbox (10.50821pt too wide) in paragraph at lines 123011--123018
+[2589] [2590] [2591]
+Overfull \hbox (10.50821pt too wide) in paragraph at lines 123095--123102
 []\TU/lmr/m/n/10.95 Speaking
  []
 
-[2590] [2591]
+[2592] [2593]
 
-LaTeX Warning: Hyper reference `sec:org7d16986' on page 2592 undefined on input
- line 123102.
+LaTeX Warning: Hyper reference `sec:org34c0744' on page 2594 undefined on input
+ line 123186.
 
 
-Overfull \hbox (557.49702pt too wide) in paragraph at lines 123135--123136
+Overfull \hbox (557.49702pt too wide) in paragraph at lines 123219--123220
 []
  []
 
 
-Overfull \hbox (66.9846pt too wide) in paragraph at lines 123161--123163
+Overfull \hbox (66.9846pt too wide) in paragraph at lines 123245--123247
 []
  []
 
-[2592]
-Overfull \hbox (129.65149pt too wide) in paragraph at lines 123178--123184
-[]
- []
-
-[2593] [2594]
-Overfull \hbox (310.52348pt too wide) in paragraph at lines 123268--123273
-[]
- []
-
-
-Overfull \hbox (310.52348pt too wide) in paragraph at lines 123279--123286
+[2594]
+Overfull \hbox (129.65149pt too wide) in paragraph at lines 123262--123268
 []
  []
 
 [2595] [2596]
-Overfull \hbox (320.28731pt too wide) in paragraph at lines 123403--123403
+Overfull \hbox (310.52348pt too wide) in paragraph at lines 123352--123357
+[]
+ []
+
+
+Overfull \hbox (310.52348pt too wide) in paragraph at lines 123363--123370
+[]
+ []
+
+[2597] [2598]
+Overfull \hbox (320.28731pt too wide) in paragraph at lines 123487--123487
 []\TU/lmtt/m/n/10.95 3  please, LORD God, help those who when I unregenerate ha
 d been my friends according to the flesh, help them to see things through the e
 yes of faith,[] 
  []
 
 
-Overfull \hbox (27.10112pt too wide) in paragraph at lines 123403--123403
+Overfull \hbox (27.10112pt too wide) in paragraph at lines 123487--123487
 []\TU/lmtt/m/n/10.95 4  and to have faith in You, in Your word, in Your promise
 s, and to not be led astray by the world.[] 
  []
 
-[2597] [2598] [2599]
-Overfull \hbox (16.94315pt too wide) in paragraph at lines 123544--123545
+[2599] [2600] [2601]
+Overfull \hbox (16.94315pt too wide) in paragraph at lines 123628--123629
 []\TU/lmr/m/n/10.95 Amazing,
  []
 
-[2600] [2601] [2602]
-Overfull \hbox (262.79982pt too wide) in paragraph at lines 123707--123707
+[2602] [2603] [2604]
+Overfull \hbox (262.79982pt too wide) in paragraph at lines 123791--123791
 [] \TU/lmtt/m/n/10.95 5  Spreading disgusting perverted speech in a video game 
 especially when there may be young people reading, I hate with a righteous hatr
 ed.[] 
  []
 
 
-Overfull \hbox (147.82484pt too wide) in paragraph at lines 123707--123707
+Overfull \hbox (147.82484pt too wide) in paragraph at lines 123791--123791
 [] \TU/lmtt/m/n/10.95 8  I know that I must agape love my family in Christ, but
  if people love sin more that You, God, then I just hate that,[] 
  []
 
 
-Overfull \hbox (119.0811pt too wide) in paragraph at lines 123707--123707
+Overfull \hbox (119.0811pt too wide) in paragraph at lines 123791--123791
 [] \TU/lmtt/m/n/10.95 9  and I hate the fact that their actions influence other
  people and because I don't want people to perish, I want[] 
  []
 
 
-Overfull \hbox (216.80983pt too wide) in paragraph at lines 123707--123707
+Overfull \hbox (216.80983pt too wide) in paragraph at lines 123791--123791
 []\TU/lmtt/m/n/10.95 10  these people who love sin more than You to be stopped 
 particularly because it hurts other people, and spreads corrupt behaviour.[] 
  []
 
 
-Overfull \hbox (274.29732pt too wide) in paragraph at lines 123707--123707
+Overfull \hbox (274.29732pt too wide) in paragraph at lines 123791--123791
 []\TU/lmtt/m/n/10.95 12  But I hate what they're doing. Do I love them? In that
  I don't want them to perish, yes, but come to a love of and knowledge of the t
 ruth.[] 
  []
 
-[2603] [2604] [2605]
+[2605] [2606] [2607]
 Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
- [2606]
+ [2608]
 Missing character: There is no ש in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ְ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ׂ in font [lmroman10-regular]:mapping=tex-text;!
@@ -11330,75 +11329,75 @@ Missing character: There is no ִ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ֑ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no י in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ם in font [lmroman10-regular]:mapping=tex-text;!
- [2607] [2608] [2609] [2610] [2611] [2612] [2613]
-[2614] [2615] [2616]
-Overfull \hbox (107.65656pt too wide) in paragraph at lines 124372--124382
+ [2609] [2610] [2611] [2612] [2613] [2614] [2615]
+[2616] [2617] [2618]
+Overfull \hbox (107.65656pt too wide) in paragraph at lines 124456--124466
 []
  []
 
-[2617] [2618] [2619] [2620] [2621] [2622] [2623] [2624] [2625] [2626] [2627]
+[2619] [2620] [2621] [2622] [2623] [2624] [2625] [2626] [2627] [2628] [2629]
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman10-regular]:mapping=tex-text;!
 
-[2628]
+[2630]
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman10-regular]:mapping=tex-text;!
- [2629] [2630] [2631] [2632] [2633] [2634] [2635] [2636] [2637] [2638]
-[2639] [2640] [2641] [2642] [2643] [2644] [2645] [2646] [2647] [2648] [2649]
-[2650] [2651] [2652] [2653] [2654] [2655] [2656] [2657] [2658] [2659] [2660]
-[2661] [2662] [2663] [2664]
-Overfull \hbox (151.04413pt too wide) in paragraph at lines 126398--126399
+ [2631] [2632] [2633] [2634] [2635] [2636] [2637] [2638] [2639] [2640]
+[2641] [2642] [2643] [2644] [2645] [2646] [2647] [2648] [2649] [2650] [2651]
+[2652] [2653] [2654] [2655] [2656] [2657] [2658] [2659] [2660] [2661] [2662]
+[2663] [2664] [2665] [2666]
+Overfull \hbox (151.04413pt too wide) in paragraph at lines 126482--126483
 [][]\TU/lmr/m/n/10.95 youtube.com UgwhjGieoW0cFd1EOc94AaABAg.ARPjDDohS3fARQ-
  []
 
-[2665] [2666] [2667] [2668] [2669] [2670] [2671]
-Overfull \hbox (190.68675pt too wide) in paragraph at lines 126652--126653
+[2667] [2668] [2669] [2670] [2671] [2672] [2673]
+Overfull \hbox (190.68675pt too wide) in paragraph at lines 126736--126737
 []
  []
 
-[2672] [2673] [2674]
+[2674] [2675] [2676]
 Missing character: There is no ḇ in font [lmroman10-regular]:mapping=tex-text;!
- [2675] [2676]
+ [2677] [2678]
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman10-regular]:mapping=tex-text;!
- [2677] [2678] [2679] [2680] [2681] [2682]
-[2683] [2684] [2685] [2686] [2687] [2688] [2689] [2690] [2691]
-Overfull \hbox (765.97401pt too wide) in paragraph at lines 127593--127594
+ [2679] [2680] [2681] [2682] [2683] [2684]
+[2685] [2686] [2687] [2688] [2689] [2690] [2691] [2692] [2693]
+Overfull \hbox (765.97401pt too wide) in paragraph at lines 127677--127678
 []
  []
 
-[2692]
-Overfull \hbox (17.77896pt too wide) in paragraph at lines 127687--127691
+[2694]
+Overfull \hbox (17.77896pt too wide) in paragraph at lines 127771--127775
 []\TU/lmr/m/it/10.95 1 \TU/lmr/m/n/10.95 My
  []
 
-[2693] [2694] [2695] [2696]
-Overfull \hbox (5.73035pt too wide) in paragraph at lines 127825--127826
+[2695] [2696] [2697] [2698]
+Overfull \hbox (5.73035pt too wide) in paragraph at lines 127909--127910
 []\TU/lmr/m/n/10.95 He calls us by name.
  []
 
-[2697]
-Overfull \hbox (5.67924pt too wide) in paragraph at lines 127900--127901
+[2699]
+Overfull \hbox (5.67924pt too wide) in paragraph at lines 127984--127985
 []\TU/lmr/m/n/10.95 ”and Christians are confined
  []
 
-[2698]
-Overfull \hbox (16.2971pt too wide) in paragraph at lines 127921--127922
+[2700]
+Overfull \hbox (16.2971pt too wide) in paragraph at lines 128005--128006
 []\TU/lmr/m/n/10.95 Customer ser-
  []
 
 
-Overfull \hbox (15.60722pt too wide) in paragraph at lines 127923--127924
+Overfull \hbox (15.60722pt too wide) in paragraph at lines 128007--128008
 []\TU/lmr/m/n/10.95 There
  []
 
-[2699] [2700] [2701] [2702] [2703] [2704] [2705] [2706] [2707]
+[2701] [2702] [2703] [2704] [2705] [2706] [2707] [2708] [2709]
 Missing character: There is no 细 in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no 罗 in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no 音 in font [lmroman10-regular]:mapping=tex-text;!
@@ -11406,11 +11405,11 @@ Missing character: There is no 乐 in font [lmroman10-regular]:mapping=tex-text;
 Missing character: There is no 小 in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no 组 in font [lmroman10-regular]:mapping=tex-text;!
 
-Overfull \hbox (86.83698pt too wide) in paragraph at lines 128339--128350
+Overfull \hbox (86.83698pt too wide) in paragraph at lines 128423--128434
 []
  []
 
-[2708] [2709] [2710] [2711]
+[2710] [2711] [2712] [2713]
 Missing character: There is no ἑ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
@@ -11445,67 +11444,67 @@ Missing character: There is no ί in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 
-Overfull \hbox (16.53288pt too wide) in paragraph at lines 128514--128520
+Overfull \hbox (16.53288pt too wide) in paragraph at lines 128598--128604
 []\TU/lmr/m/n/10.95 ἑτεροζυγέω, ἑτεροζύγῳ; (ἑτερόζυγος yoked
  []
 
-[2712] [2713] [2714]
-Overfull \hbox (10.49722pt too wide) in paragraph at lines 128666--128676
+[2714] [2715] [2716]
+Overfull \hbox (10.49722pt too wide) in paragraph at lines 128750--128760
 []\TU/lmr/m/n/10.95 When it hurts,
  []
 
-[2715] [2716] [2717]
-Overfull \hbox (29.92625pt too wide) in paragraph at lines 128799--128800
+[2717] [2718] [2719]
+Overfull \hbox (29.92625pt too wide) in paragraph at lines 128883--128884
 \TU/lmr/m/n/10.95 tance to Israel and forgiveness of sins. |   []   |   []   | 
   []   |   []
  []
 
-[2718] [2719] [2720] [2721] [2722] [2723]
-Overfull \hbox (1981.00023pt too wide) in paragraph at lines 129069--129070
+[2720] [2721] [2722] [2723] [2724] [2725]
+Overfull \hbox (1981.00023pt too wide) in paragraph at lines 129153--129154
 []
  []
 
-[2724] [2725] [2726] [2727] [2728] [2729] [2730] [2731]
+[2726] [2727] [2728] [2729] [2730] [2731] [2732] [2733]
 Missing character: There is no ḇ in font [lmroman10-regular]:mapping=tex-text;!
- [2732] [2733] [2734]
-[2735] [2736]
+ [2734] [2735] [2736]
+[2737] [2738]
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman10-regular]:mapping=tex-text;!
- [2737] [2738]
+ [2739] [2740]
 Missing character: There is no י in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ה in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ו in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ה in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ׀ in font [lmroman10-regular]:mapping=tex-text;!
- [2739] [2740] [2741] [2742] [2743] [2744] [2745]
-[2746] [2747]
-Overfull \hbox (61.59361pt too wide) in paragraph at lines 130222--130222
+ [2741] [2742] [2743] [2744] [2745] [2746] [2747]
+[2748] [2749]
+Overfull \hbox (61.59361pt too wide) in paragraph at lines 130306--130306
 [] \TU/lmtt/m/n/10.95 6  Thank You Father God for making a way for us to be rec
 onciled with You through Your Son Jesus Christ![] 
  []
 
 
-Overfull \hbox (222.55858pt too wide) in paragraph at lines 130222--130222
+Overfull \hbox (222.55858pt too wide) in paragraph at lines 130306--130306
 []\TU/lmtt/m/n/10.95 11  And I'm going to do my best to prepare myself to be ho
 ly and blameless for the day of Christ Jesus and to honor You with my life.[] 
  []
 
 
-Overfull \hbox (61.59361pt too wide) in paragraph at lines 130235--130235
+Overfull \hbox (61.59361pt too wide) in paragraph at lines 130319--130319
 [] \TU/lmtt/m/n/10.95 8  Nevertheless, I live to serve You, God, and to be conf
 ormed into the image of Your Son, Jesus Christ.[] 
  []
 
-[2748]
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 130270.
- [2749]
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 130270.
+[2750]
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 130354.
+ [2751]
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 130354.
  (./README.aux)
-Package atveryend Info: Empty hook `AtVeryEndDocument' on input line 130270.
-Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 13027
-0.
+Package atveryend Info: Empty hook `AtVeryEndDocument' on input line 130354.
+Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 13035
+4.
 
 
 Package rerunfilecheck Warning: File `README.out' has changed.
@@ -11521,15 +11520,15 @@ LaTeX Warning: There were undefined references.
 
 LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
 
-Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 130270.
+Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 130354.
  ) 
 Here is how much of TeX's memory you used:
  11418 strings out of 494868
  161795 string characters out of 6175714
- 271308 words of memory out of 5000000
+ 262308 words of memory out of 5000000
  15244 multiletter control sequences out of 15000+600000
  10427 words of font info for 56 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  28i,9n,45p,6363b,1515s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on ./README.pdf (2749 pages).
+Output written on ./README.pdf (2751 pages).

@@ -24522,7 +24522,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org4d6873b) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgc1c4188) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -31195,7 +31195,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org0f5a136).
+I didn't know but it turned out to be the last day of my [sentence](#orgc9e4e87).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -58173,7 +58173,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org25f86c6)
+See: [33.4.1](#org608f450)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -63707,6 +63707,76 @@ Lyrics with English poetic (not exactly literal) translation by [Rakiraki](https
     I wonder why did God allow this to happen to me - to be put through hell on earth? It's left me feeling damaged spiritually. Meanwhile, still have not heard the promised testimony of Jesus from Holy Spirit.
     
     I want total sanctification and deliverance and healing.
+
+-   **Journal <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-01 Tue 16:31&gt;</span></span>:** I am disappointed in myself for complaining to God, and yesterday I had a very big complain to God
+    even making stupid comments similar to this, "You're responsible for what happened." And, "If you keep me in this situation then you're not practicing righteousness."
+    
+    I feel bad about the times I feel after being born-again I have accused God of being unjust "if it's true that He's responsible for X, Y Z".
+    I wish I didn't have the blemish of the times I feel as though I have questioned God's faithfulness or His goodness.
+    
+    For some reason, discussing the Scripture and my beliefs or understanding of Scripture seems to boost my morale.
+    But I don't want my morale to be so dependent on that.
+    
+    I feel like a hyprocrite when talking about theology but remembering the times I have questioned God's faithfulness.
+    
+    My morale and joy feel seriously undermined because of:
+    
+    -   not being able to marry who I wanted to,
+    -   feeling pushed into situations, compelled to act where I am unsure about if I can do it by faith.
+    -   the feeling of "truth having fallen in the streets" (there being very little left to do which can be done in good conscience)
+    -   not much hope for the future in this world, apart from the hope of Jesus coming soon to get me out of it
+    
+    > **[Isaiah 59:14-15](https://www.biblegateway.com/passage/?search=Isaiah%2059%3A14-15&version=ESV)** - Justice is turned back, And righteousness stands far away; For truth has stumbled in the street, And uprightness cannot enter. Yes, truth is lacking; And he who turns aside from evil makes himself a prey. Now the LORD saw, And it was displeasing in His sight that there was no justice. (NASB)
+    
+    I feel like I've been robbed and left in a horrible state, not of bitterness but of sadness and of being badly damaged.
+    I genuinely feel badly damaged.
+    But, also, I do not understand why I haven't been given the testimony of Jesus Christ from Holy Spirit as I believe it is manifested.
+    
+    I don't want to be here in this world, and certainly not under the given circumstances.
+    
+    I wish God would make executive decisions for me and instructing me on what to do, and confirmed by the testimony about Jesus Christ.
+    
+    > **[Acts 10:19-20](https://www.biblegateway.com/passage/?search=Acts%2010%3A19-20&version=ESV)** - And while Peter was pondering the vision, the Spirit said to him, Behold, three men are looking for you. Rise and go down and accompany them without hesitation, for I have sent them. (ESV)
+    
+    > **[I John 4:1-3](https://www.biblegateway.com/passage/?search=1%20John%204%3A1-3&version=ESV)** - Beloved, do not believe every spirit, but test the spirits to see whether they are from God, for many false prophets have gone out into the world. By this you know the Spirit of God: every spirit that confesses that Jesus Christ has come in the flesh is from God, and every spirit that does not confess Jesus is not from God. This is the spirit of the antichrist, which you heard was coming and now is in the world already. (ESV)
+    
+    It seems very unjust that I should be forced into making a vow which I know is important to follow through with, as Jephthah followed through with his. Yet I believe I was forced into making that vow. And I often blame God for not providing the instruction which I felt I required at the time to make informed decisions about how to proceed.
+    
+    But rather, before a court of law, I was forced into making a plea about that which I did not have adequate information about.
+    I was made to choose between declaring myself to be guilty or not guilty.
+    
+    To have pleaded not guilty would be incorrect by God's measure, I believe.
+    And so I chose to plead guilty.
+    Even if I were partly to blame, that still makes me guilty.
+    
+    As someone not given adequate provision to enter information into the court proceedings pertaining to my side of the story,
+    and neither having all the information to provide, but also knowing I couldn't be perfectly without blame,
+    it was forced upon me to make the choice of either pleading "guilty" or "not guilty",
+    and the only choice which realistically minimised harm to the other side of court I believed was to "plead guilty".
+    To plead "not guilty" would be to ask my lawyer to argue for my innocence which I could not possibly in good conscience do,
+    because I was not without any blame.
+    To plead "guilty" would at least result in the other side going free with minimal harm to them, but comes at the cost of
+    allowing myself to take the wrath of others even if any of them are not walking in the truth.
+    My thinking was that at least the other side wouldn't be getting hurt, if I simply plead guilty.
+    It did seem in my opinion as though I was forced to choose between affirming one of two false stories (the stories that others may invent to explain a "guilty" or "not guilty" plea), and I ended up choosing to plead "guilty" for these reasons:
+    
+    -   Firstly, I saw the "guilty" plea not no much as an affirmation of the "statement of facts" (so-called),
+        but rather as simply accepting that I receive whatever sentence the judge ordains, i.e. the criminal conviction
+        -   In accepting a criminal conviction, I believe that I can still say that I think it's immoral to prevent a person from practicing righteousness after accusing them of practicing unrighteousness, and that having something to do which can be called "fair work" should be basically guaranteed to be available to the person who had been convicted, otherwise the sentence seems purely vindictive (meant to contrive unneccessary harm to the accused) rather than being fair consequence. Fair consequence might be like no longer having a choice pick at a job, for example, but still basically guaranteed to get one and work fair wages if they are willing to. To make it impossible for a criminal to work fair wages is practically encouraging them back into a life of crime, and to make it impossible seems very irrational and not very smart for a judge to do, in my opinion.
+    -   Secondly, as I was endeavouring to maintain a good conscience before God, then if my decisions going through court were devoid of love then I would not be making the right choices. I had literally proposed to someone out of love and I did not want to cause them any harm
+        and so I chose to plead guilty. It would not have been right for me to have claimed my perfect innocence at her expense, even if she herself had not been acting perfectly in faith and love.
+    -   Thirdly, I did not see myself as perfectly innocent. While I might have contested the accusations people had made about me, neither could I say I was without blame. To carry on the proceedings wasn't necessary as I was comfortable accepting the judge ordained consequences for my actions. But as it is there came to be some downstream consquences which were not judge-ordained such as a slandering press and falling victim to what is in my opinion a broken employment system where honest work for convicted criminals is not guaranteed to be available for those willing to work.
+    
+    I can't see all ends like God can, and by faith I believe that God is a just God and that His plan is best and that it is not correct to accuse God of working evil. But the thing that I feel like is truly egregious is not being allowed to move forward on the other side of a committment made by faith in obedience to Jesus. Similar to how I believe it would be morally wrong to prevent a former thief from working honest work after convicting them of theft. If you're going to accuse someone of being a thief then the right thing to do is support that person in "doing honest work". Otherwise it's like accusing someone of wrongdoing without supporting them to do rightdoing:
+    
+    > **[Judges 11:30-31,34-36,39-40](https://www.biblegateway.com/passage/?search=Judges%2011%3A30-31%2C34-36%2C39-40&version=ESV)** - And Jephthah made a vow to the Lord and said, If you will give the Ammonites into my hand, then whatever comes out from the doors of my house to meet me when I return in peace from the Ammonites shall be the Lord's, and I will offer it up for a burnt offering. Then Jephthah came to his home at Mizpah. And behold, his daughter came out to meet him with tambourines and with dances. She was his only child; beside her he had neither son nor daughter. And as soon as he saw her, he tore his clothes and said, Alas, my daughter! You have brought me very low, and you have become the cause of great trouble to me. For I have opened my mouth to the Lord, and I cannot take back my vow. And she said to him, My father, you have opened your mouth to the Lord; do to me according to what has gone out of your mouth, now that the Lord has avenged you on your enemies, on the Ammonites. And at the end of two months, she returned to her father, who did with her according to his vow that he had made. She had never known a man, and it became a custom in Israel that the daughters of Israel went year by year to lament the daughter of Jephthah the Gileadite four days in the year. (ESV)
+    
+    > **[Matthew 23:2-4](https://www.biblegateway.com/passage/?search=Matthew%2023%3A2-4&version=ESV)** - The scribes and the Pharisees sit on Moses' seat, so practice and observe whatever they tell you—but not what they do. For they preach, but do not practice. They tie up heavy burdens, hard to bear, and lay them on people's shoulders, but they themselves are not willing to move them with their finger. (ESV)
+
+I also have not reneged on the committment I made in the letter I hand-wrote to the judge who sentenced me.
+I forgive every involved in the court situation including the judges (both of them), the court staff, the law-enforcement and the other side of court who accused me,
+and any others directly involved in my brush with court, for any perceived wrongdoing wrong or otherwise.
+I do not hold a grudge. I'm committed to moving on. In mentioning it here I am not asking to have the conviction rescinded, but are clarifying my position and thoughts about it for posterity.
 
 > **[II Thessalonians 1:4-10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%201%3A4-10&version=ESV)** - Therefore we ourselves boast about you in the churches of God for your steadfastness and faith in all your persecutions and in the afflictions that you are enduring. This is evidence of the righteous judgment of God, that you may be considered worthy of the kingdom of God, for which you are also suffering— since indeed God considers it just to repay with affliction those who afflict you, and to grant relief to you who are afflicted as well as to us, when the Lord Jesus is revealed from heaven with his mighty angels in flaming fire, inflicting vengeance on those who do not know God and on those who do not obey the gospel of our Lord Jesus. They will suffer the punishment of eternal destruction, away from the presence of the Lord and from the glory of his might, when he comes on that day to be glorified in his saints, and to be marveled at among all who have believed, because our testimony to you was believed. (ESV)
 
@@ -81538,7 +81608,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org25f86c6)
+See: [33.4.1](#org608f450)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -84323,7 +84393,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#orgb9d3348) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#orgd6c5190) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -93724,7 +93794,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#orgb9d3348) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#orgd6c5190) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -95564,7 +95634,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org6bbaa79)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org148b701)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
