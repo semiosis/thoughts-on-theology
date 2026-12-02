@@ -340,7 +340,7 @@ grace when I was born-again:
   yourselves in the love of God, waiting for the mercy of our Lord Jesus Christ that leads to eternal life. (ESV)
 
   Ephesians 2:4-10 - But God, being rich in mercy, because of the great love with which he loved us, even when we
-  were dead in our trespasses, *made us alive together with Christ—by grace you have been saved—* and raised us up
+  were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up
   with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show
   the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved
   through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may
@@ -940,7 +940,7 @@ carries out the works which have been prepared in advance for them to carry out:
   count his sin. (ESV)
 
   Ephesians 2:4-10 - But God, being rich in mercy, because of the great love with which he loved us, even when we
-  were dead in our trespasses, *made us alive together with Christ—by grace you have been saved—* and raised us up
+  were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up
   with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show
   the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved
   through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may
@@ -957,34 +957,35 @@ Christ is condemned:
   had just come in and said to him, “Cornelius!” And fixing his gaze on him and being much alarmed, he said, “What
   is it, Lord?” And he said to him, “Your prayers and alms have ascended as a memorial before God.
 
-  Acts 10:21-45 - And Peter went down to the men and said, I am the one you are looking for. What is the reason
-  for your coming? And they said, Cornelius, a centurion, an upright and God-fearing man, who is well spoken of by
-  the whole Jewish nation, was directed by a holy angel to send for you to come to his house and to hear what you
-  have to say. So he invited them in to be his guests. The next day he rose and went away with them, and some of
-  the brothers from Joppa accompanied him. And on the following day they entered Caesarea. Cornelius was expecting
-  them and had called together his relatives and close friends. When Peter entered, Cornelius met him and fell
-  down at his feet and worshiped him. But Peter lifted him up, saying, Stand up; I too am a man. And as he talked
-  with him, he went in and found many persons gathered. And he said to them, You yourselves know how unlawful it
-  is for a Jew to associate with or to visit anyone of another nation, but God has shown me that I should not call
-  any person common or unclean. So when I was sent for, I came without objection. I ask then why you sent for me.
-  And Cornelius said, Four days ago, about this hour, I was praying in my house at the ninth hour, and behold, a
-  man stood before me in bright clothing and said, Cornelius, your prayer has been heard and your alms have been
-  remembered before God. Send therefore to Joppa and ask for Simon who is called Peter. He is lodging in the house
-  of Simon, a tanner, by the sea. So I sent for you at once, and you have been kind enough to come. Now therefore
-  we are all here in the presence of God to hear all that you have been commanded by the Lord. So Peter opened his
-  mouth and said: Truly I understand that God shows no partiality, but in every nation anyone who fears him and
-  does what is right is acceptable to him. As for the word that he sent to Israel, preaching good news of peace
-  through Jesus Christ (he is Lord of all), you yourselves know what happened throughout all Judea, beginning from
-  Galilee after the baptism that John proclaimed: how God anointed Jesus of Nazareth with the Holy Spirit and with
-  power. He went about doing good and healing all who were oppressed by the devil, for God was with him. And we
-  are witnesses of all that he did both in the country of the Jews and in Jerusalem. They put him to death by
-  hanging him on a tree, but God raised him on the third day and made him to appear, not to all the people but to
-  us who had been chosen by God as witnesses, who ate and drank with him after he rose from the dead. And he
-  commanded us to preach to the people and to testify that he is the one appointed by God to be judge of the
-  living and the dead. To him all the prophets bear witness that everyone who believes in him receives forgiveness
-  of sins through his name. While Peter was still saying these things, the Holy Spirit fell on all who heard the
-  word. And the believers from among the circumcised who had come with Peter were amazed, because the gift of the
-  Holy Spirit was poured out even on the Gentiles. (ESV)
+  Acts 10:21-45 - 21 And Peter went down to the men and said, I am the one you are looking for. What is the reason
+  for your coming? 22 And they said, Cornelius, a centurion, an upright and God-fearing man, who is well spoken of
+  by the whole Jewish nation, was directed by a holy angel to send for you to come to his house and to hear what
+  you have to say. 23 So he invited them in to be his guests. The next day he rose and went away with them, and
+  some of the brothers from Joppa accompanied him. 24 And on the following day they entered Caesarea. Cornelius
+  was expecting them and had called together his relatives and close friends. 25 When Peter entered, Cornelius met
+  him and fell down at his feet and worshiped him. 26 But Peter lifted him up, saying, Stand up; I too am a man.
+  27 And as he talked with him, he went in and found many persons gathered. 28 And he said to them, You yourselves
+  know how unlawful it is for a Jew to associate with or to visit anyone of another nation, but God has shown me
+  that I should not call any person common or unclean. 29 So when I was sent for, I came without objection. I ask
+  then why you sent for me. 30 And Cornelius said, Four days ago, about this hour, I was praying in my house at
+  the ninth hour, and behold, a man stood before me in bright clothing 31 and said, Cornelius, your prayer has
+  been heard and your alms have been remembered before God. 32 Send therefore to Joppa and ask for Simon who is
+  called Peter. He is lodging in the house of Simon, a tanner, by the sea. 33 So I sent for you at once, and you
+  have been kind enough to come. Now therefore we are all here in the presence of God to hear all that you have
+  been commanded by the Lord. 34 So Peter opened his mouth and said: Truly I understand that God shows no
+  partiality, 35 but in every nation anyone who fears him and does what is right is acceptable to him. 36 As for
+  the word that he sent to Israel, preaching good news of peace through Jesus Christ (he is Lord of all), 37 you
+  yourselves know what happened throughout all Judea, beginning from Galilee after the baptism that John
+  proclaimed: 38 how God anointed Jesus of Nazareth with the Holy Spirit and with power. He went about doing good
+  and healing all who were oppressed by the devil, for God was with him. 39 And we are witnesses of all that he
+  did both in the country of the Jews and in Jerusalem. They put him to death by hanging him on a tree, 40 but God
+  raised him on the third day and made him to appear, 41 not to all the people but to us who had been chosen by
+  God as witnesses, who ate and drank with him after he rose from the dead. 42 And he commanded us to preach to
+  the people and to testify that he is the one appointed by God to be judge of the living and the dead. 43 To him
+  all the prophets bear witness that everyone who believes in him receives forgiveness of sins through his name.
+  44 While Peter was still saying these things, the Holy Spirit fell on all who heard the word. 45 And the
+  believers from among the circumcised who had come with Peter were amazed, because the gift of the Holy Spirit
+  was poured out even on the Gentiles. (ESV)
 
   Matthew 19:16-22 - And behold, a man came up to him, saying, Teacher, what good deed must I do to have eternal
   life? And he said to him, Why do you ask me about what is good? There is only one who is good. If you would
@@ -994,6 +995,24 @@ Christ is condemned:
   lack? Jesus said to him, If you would be perfect, go, sell what you possess and give to the poor, and you will
   have treasure in heaven; and come, follow me. When the young man heard this he went away sorrowful, for he had
   great possessions. (ESV)
+
+And God has commanded all people everywhere to repent, to turn away from evil and to put their faith in Him by
+faith in His Son and to love one another as commanded:
+
+  Acts 17:30-31 - The times of ignorance God overlooked, but now he commands all people everywhere to repent,
+  because he has fixed a day on which he will judge the world in righteousness by a man whom he has appointed; and
+  of this he has given assurance to all by raising him from the dead. (ESV)
+
+  I John 3:23 - And this is his commandment, that we believe in the name of his Son Jesus Christ and love one
+  another, just as he has commanded us. (ESV)
+
+  John 12:44-50 - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me.
+  And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me
+  may not remain in darkness. If anyone hears my words and does not keep them, I do not judge him; for I did not
+  come to judge the world but to save the world. The one who rejects me and does not receive my words has a judge;
+  the word that I have spoken will judge him on the last day. For I have not spoken on my own authority, but the
+  Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his
+  commandment is eternal life. What I say, therefore, I say as the Father has told me. (ESV)
 
   John 12:46 - I have come into the world as light, so that whoever believes in me may not remain in darkness.
   (ESV)
@@ -14351,7 +14370,8 @@ And those who have faith in Jesus, have faith in Father God:
   who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last
   day. (ESV)
 
-And God has commanded all people everywhere to repent, to turn away from evil and to put their faith in Him:
+And God has commanded all people everywhere to repent, to turn away from evil and to put their faith in Him by
+faith in His Son and to love one another as commanded:
 
   Acts 17:30-31 - The times of ignorance God overlooked, but now he commands all people everywhere to repent,
   because he has fixed a day on which he will judge the world in righteousness by a man whom he has appointed; and
@@ -147850,7 +147870,7 @@ Date: 2026-12-02 Wed 00:00
 
 Author: Shane Mulligan
 
-Created: 2026-12-02 Wed 12:54
+Created: 2026-12-02 Wed 13:30
 
 Validate
 

@@ -156,7 +156,7 @@ Following Jesus, a person would be loving their family in Christ:
 
 Being "made alive" is a gift that is gifted to us to save us from being enslaved to sin. This grace saves us:
 
-> **[Ephesians 2:1-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-10&version=ESV)** - And you were dead in the trespasses and sins in which you once walked, following the course of this world, following the prince of the power of the air, the spirit that is now at work in the sons of disobedience— among whom we all once lived in the passions of our flesh, carrying out the desires of the body and the mind, and were by nature children of wrath, like the rest of mankind. But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:1-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-10&version=ESV)** - And you were dead in the trespasses and sins in which you once walked, following the course of this world, following the prince of the power of the air, the spirit that is now at work in the sons of disobedience— among whom we all once lived in the passions of our flesh, carrying out the desires of the body and the mind, and were by nature children of wrath, like the rest of mankind. But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 > **[I Corinthians 15:22-28](https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A22-28&version=ESV)** - For as in Adam all die, so also in Christ shall all be made alive. But each in his own order: Christ the firstfruits, then at his coming those who belong to Christ. Then comes the end, when he delivers the kingdom to God the Father after destroying every rule and every authority and power. For he must reign until he has put all his enemies under his feet. The last enemy to be destroyed is death. For God has put all things in subjection under his feet. But when it says, all things are put in subjection, it is plain that he is excepted who put all things in subjection under him. When all things are subjected to him, then the Son himself will also be subjected to him who put all things in subjection under him, that God may be all in all. (ESV)
 
@@ -168,7 +168,7 @@ We receive grace from God which is the mercy we receive that leads to eternal li
 
 > **[Jude 1:20-21](https://www.biblegateway.com/passage/?search=Jude%201%3A20-21&version=ESV)** - But you, beloved, build yourselves up in your most holy faith; pray in the Holy Spirit; keep yourselves in the love of God, waiting for the mercy of our Lord Jesus Christ that leads to eternal life. (ESV)
 
-> **[Ephesians 2:4-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-10&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, **even when we were dead in our trespasses, \*made us alive together** with Christ—by grace you have been saved—\* and raised us up with him and <ins>seated us with him in the heavenly places in Christ Jesus</ins>, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:4-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-10&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, <ins>even when we were dead in our trespasses, **made us alive together** with Christ—by grace you have been saved—</ins> and raised us up with him and <ins>seated us with him in the heavenly places in Christ Jesus</ins>, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 > **[Matthew 19:25-26](https://www.biblegateway.com/passage/?search=Matthew%2019%3A25-26&version=ESV)** - When the disciples heard this, they were greatly astonished, saying, Who then can be saved? But Jesus looked at them and said, With man this is impossible, but with God all things are possible. (ESV)
 
@@ -313,7 +313,7 @@ A person is saved by Jesus out from practicing wickedness (wickedness which whic
 
 > **[John 14:12](https://www.biblegateway.com/passage/?search=John%2014%3A12&version=ESV)** - Truly, truly, I say to you, whoever believes in me will also do the works that I do; and greater works than these will he do, because I am going to the Father. (ESV)
 
-> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For **by grace you have been saved through faith.** And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.
+> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For **by grace you have been saved through faith.** And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.
 
 > **[Matthew 25:31-40](https://www.biblegateway.com/passage/?search=Matthew%2025%3A31-40&version=ESV)** - When the Son of Man comes in his glory, and all the angels with him, then he will sit on his glorious throne. Before him will be gathered all the nations, and he will separate people one from another as a shepherd separates the sheep from the goats. And he will place the sheep on his right, but the goats on the left. Then the King will say to those on his right, Come, you who are blessed by my Father, inherit the kingdom prepared for you from the foundation of the world. For I was hungry and you gave me food, I was thirsty and you gave me drink, I was a stranger and you welcomed me, I was naked and you clothed me, I was sick and you visited me, I was in prison and you came to me. Then the righteous will answer him, saying, Lord, when did we see you hungry and feed you, or thirsty and give you drink? And when did we see you a stranger and welcome you, or naked and clothe you? And when did we see you sick or in prison and visit you? And the King will answer them, Truly, I say to you, as you did it to one of the least of these my brothers, you did it to me. (ESV)
 
@@ -456,16 +456,24 @@ Indeed, even after being born-again by God's grace, we are instructed to do God'
     
     > **[Romans 4:3-8](https://www.biblegateway.com/passage/?search=Romans%204%3A3-8&version=ESV)** - For what does the Scripture say? Abraham believed God, and it was counted to him as righteousness. Now to the one who works, his wages are not counted as a gift but as his due. And to the one who does not work but trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing of the one to whom God counts righteousness apart from works: Blessed are those whose lawless deeds are forgiven, and whose sins are covered; blessed is the man against whom the Lord will not count his sin. (ESV)
     
-    > **[Ephesians 2:4-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-10&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, **even when we were dead in our trespasses, \*made us alive together** with Christ—by grace you have been saved—\* and raised us up with him and <ins>seated us with him in the heavenly places in Christ Jesus</ins>, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+    > **[Ephesians 2:4-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-10&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, <ins>even when we were dead in our trespasses, **made us alive together** with Christ—by grace you have been saved—</ins> and raised us up with him and <ins>seated us with him in the heavenly places in Christ Jesus</ins>, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
     
     I think that a person in receiving Jesus recognises their need for Him,
     and so even if someone has been practicing the truth, such as Cornelius, they still need to receive Jesus, lest they "stumble on the cornerstone". Someone presently holding faith in Jesus Christ has eternal life, but someone who rejects and is disbelieving in Jesus Christ is condemned:
     
     > **[Acts 10:2](https://www.biblegateway.com/passage/?search=Acts%2010%3A2&version=ESV)** - a devout man and one who feared God with all his household, and gave many alms to the Jewish people and prayed to God continually.  About the ninth hour of the day he clearly saw in a vision an angel of God who had just come in and said to him, “Cornelius!” And fixing his gaze on him and being much alarmed, he said, “What is it, Lord?” And he said to him, “Your prayers and alms have ascended as a memorial before God.
-
-> **[Acts 10:21-45](https://www.biblegateway.com/passage/?search=Acts%2010%3A21-45&version=ESV)** - And Peter went down to the men and said, I am the one you are looking for. What is the reason for your coming? And they said, Cornelius, a centurion, an upright and God-fearing man, who is well spoken of by the whole Jewish nation, was directed by a holy angel to send for you to come to his house and to hear what you have to say. So he invited them in to be his guests. The next day he rose and went away with them, and some of the brothers from Joppa accompanied him. And on the following day they entered Caesarea. Cornelius was expecting them and had called together his relatives and close friends. When Peter entered, Cornelius met him and fell down at his feet and worshiped him. But Peter lifted him up, saying, Stand up; I too am a man. And as he talked with him, he went in and found many persons gathered. And he said to them, You yourselves know how unlawful it is for a Jew to associate with or to visit anyone of another nation, but God has shown me that I should not call any person common or unclean. So when I was sent for, I came without objection. I ask then why you sent for me. And Cornelius said, Four days ago, about this hour, I was praying in my house at the ninth hour, and behold, a man stood before me in bright clothing and said, Cornelius, your prayer has been heard and your alms have been remembered before God. Send therefore to Joppa and ask for Simon who is called Peter. He is lodging in the house of Simon, a tanner, by the sea. So I sent for you at once, and you have been kind enough to come. Now therefore we are all here in the presence of God to hear all that you have been commanded by the Lord. So Peter opened his mouth and said: Truly I understand that God shows no partiality, but in every nation anyone who fears him and does what is right is acceptable to him. As for the word that he sent to Israel, preaching good news of peace through Jesus Christ (he is Lord of all), you yourselves know what happened throughout all Judea, beginning from Galilee after the baptism that John proclaimed: how God anointed Jesus of Nazareth with the Holy Spirit and with power. He went about doing good and healing all who were oppressed by the devil, for God was with him. And we are witnesses of all that he did both in the country of the Jews and in Jerusalem. They put him to death by hanging him on a tree, but God raised him on the third day and made him to appear, not to all the people but to us who had been chosen by God as witnesses, who ate and drank with him after he rose from the dead. And he commanded us to preach to the people and to testify that he is the one appointed by God to be judge of the living and the dead. To him all the prophets bear witness that everyone who believes in him receives forgiveness of sins through his name. While Peter was still saying these things, the Holy Spirit fell on all who heard the word. And the believers from among the circumcised who had come with Peter were amazed, because the gift of the Holy Spirit was poured out even on the Gentiles. (ESV)
-
-> **[Matthew 19:16-22](https://www.biblegateway.com/passage/?search=Matthew%2019%3A16-22&version=ESV)** - And behold, a man came up to him, saying, Teacher, **what good deed must I do to have eternal life? And he said to him, Why do you ask me about what is good? There is only one who is good. If you would enter life, keep the commandments.** He said to him, Which ones? And Jesus said, You shall not murder, You shall not commit adultery, You shall not steal, You shall not bear false witness, Honor your father and mother, and, You shall love your neighbor as yourself. The young man said to him, All these I have kept. What do I still lack? Jesus said to him, If you would be perfect, go, sell what you possess and give to the poor, and you will have treasure in heaven; and come, follow me. When the young man heard this he went away sorrowful, for he had great possessions. (ESV)
+    
+    > **[Acts 10:21-45](https://www.biblegateway.com/passage/?search=Acts%2010%3A21-45&version=ESV)** - [21](Acts 10:21 (ESV)) And Peter went down to the men and said, I am the one you are looking for. What is the reason for your coming? [22](Acts 10:22 (ESV)) And they said, **Cornelius, a centurion, an upright and God-fearing man, who is well spoken of by the whole Jewish nation, was directed by a holy angel to send for you to come to his house and to hear what you have to say.** [23](Acts 10:23 (ESV)) So he invited them in to be his guests. The next day he rose and went away with them, and some of the brothers from Joppa accompanied him. [24](Acts 10:24 (ESV)) And on the following day they entered Caesarea. Cornelius was expecting them and had called together his relatives and close friends. [25](Acts 10:25 (ESV)) When Peter entered, Cornelius met him and fell down at his feet and worshiped him. [26](Acts 10:26 (ESV)) But Peter lifted him up, saying, Stand up; I too am a man. [27](Acts 10:27 (ESV)) And as he talked with him, he went in and found many persons gathered. [28](Acts 10:28 (ESV)) And he said to them, You yourselves know how unlawful it is for a Jew to associate with or to visit anyone of another nation, but God has shown me that I should not call any person common or unclean. [29](Acts 10:29 (ESV)) So when I was sent for, I came without objection. I ask then why you sent for me. [30](Acts 10:30 (ESV)) And Cornelius said, Four days ago, about this hour, I was praying in my house at the ninth hour, and behold, a man stood before me in bright clothing [31](Acts 10:31 (ESV)) and said, Cornelius, your prayer has been heard and your alms have been remembered before God. [32](Acts 10:32 (ESV)) Send therefore to Joppa and ask for Simon who is called Peter. He is lodging in the house of Simon, a tanner, by the sea. [33](Acts 10:33 (ESV)) So I sent for you at once, and you have been kind enough to come. **Now therefore we are all here in the presence of God to hear all that you have been commanded by the Lord.** [34](Acts 10:34 (ESV)) So Peter opened his mouth and said: Truly I understand that God shows no partiality, [35](Acts 10:35 (ESV)) but **in every nation anyone who fears him and does what is right is acceptable to him.** [36](Acts 10:36 (ESV)) As for the word that he sent to Israel, preaching good news of peace through Jesus Christ (he is Lord of all), [37](Acts 10:37 (ESV)) you yourselves know what happened throughout all Judea, beginning from Galilee after the baptism that John proclaimed: [38](Acts 10:38 (ESV)) how God anointed Jesus of Nazareth with the Holy Spirit and with power. He went about doing good and healing all who were oppressed by the devil, for God was with him. [39](Acts 10:39 (ESV)) And we are witnesses of all that he did both in the country of the Jews and in Jerusalem. They put him to death by hanging him on a tree, [40](Acts 10:40 (ESV)) but God raised him on the third day and made him to appear, [41](Acts 10:41 (ESV)) not to all the people but to us who had been chosen by God as witnesses, who ate and drank with him after he rose from the dead. [42](Acts 10:42 (ESV)) And he commanded us to preach to the people and to testify that he is the one appointed by God to be judge of the living and the dead. [43](Acts 10:43 (ESV)) To him all the prophets bear witness that everyone who believes in him receives forgiveness of sins through his name. [44](Acts 10:44 (ESV)) While Peter was still saying these things, the Holy Spirit fell on all who heard the word. [45](Acts 10:45 (ESV)) And the believers from among the circumcised who had come with Peter were amazed, because the gift of the Holy Spirit was poured out even on the Gentiles. (ESV)
+    
+    > **[Matthew 19:16-22](https://www.biblegateway.com/passage/?search=Matthew%2019%3A16-22&version=ESV)** - And behold, a man came up to him, saying, Teacher, **what good deed must I do to have eternal life? And he said to him, Why do you ask me about what is good? There is only one who is good. If you would enter life, keep the commandments.** He said to him, Which ones? And Jesus said, You shall not murder, You shall not commit adultery, You shall not steal, You shall not bear false witness, Honor your father and mother, and, You shall love your neighbor as yourself. The young man said to him, All these I have kept. What do I still lack? Jesus said to him, If you would be perfect, go, sell what you possess and give to the poor, and you will have treasure in heaven; and come, follow me. When the young man heard this he went away sorrowful, for he had great possessions. (ESV)
+    
+    And God has **commanded <ins>all people</ins> everywhere** to repent, to turn away from evil and to put their faith in Him by faith in His Son and to love one another as  commanded:
+    
+    > **[Acts 17:30-31](https://www.biblegateway.com/passage/?search=Acts%2017%3A30-31&version=ESV)** - The times of ignorance God overlooked, but now he **commands all people everywhere to repent**, because he has fixed a day on which he will judge the world in righteousness by a man whom he has appointed; and of this he has given assurance to all by raising him from the dead. (ESV)
+    
+    > **[I John 3:23](https://www.biblegateway.com/passage/?search=1%20John%203%3A23&version=ESV)** - And this is his commandment, that we believe in the name of his Son Jesus Christ and love one another, just as he has commanded us. (ESV)
+    
+    > **[John 12:44-50](https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV)** - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me. And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me may not remain in darkness. If anyone hears my words and does not keep them, I do not judge him; for I did not come to judge the world but to save the world. The one who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last day. For I have not spoken on my own authority, but **the Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me.** (ESV)
 
 > **[John 12:46](https://www.biblegateway.com/passage/?search=John%2012%3A46&version=ESV)** - I have come into the world as light, so that whoever believes in me may not remain in darkness. (ESV)
 
@@ -1706,7 +1714,7 @@ I think that "entering the Kingdom of Heaven" is not exactly the same as what Re
 
 It's possible to have sin/defilement while having faith and while being a "citizen of heaven" looking forward to Jesus to save them but not yet having entered the Heavenly Jerusalem [per-se](https://dictionary.cambridge.org/dictionary/english/per-se):
 
-> **[Ephesians 2:4-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-10&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, **even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved—** and raised us up with him and <ins>seated us with him in the heavenly places in Christ Jesus</ins>, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:4-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-10&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, **even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved—** and raised us up with him and <ins>seated us with him in the heavenly places in Christ Jesus</ins>, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 > **[I John 3:2-4](https://www.biblegateway.com/passage/?search=1%20John%203%3A2-4&version=ESV)** - Beloved, we are God's children now, and what we will be has not yet appeared; but we know that <ins>when he appears we shall be like him, because we shall see him as he is.</ins> And **everyone who thus hopes in him purifies himself as he is pure**. Everyone who makes a practice of sinning also practices lawlessness; sin is lawlessness. (ESV)
 
@@ -2432,7 +2440,7 @@ The one born of God who is seated with Christ in heavenly places (**[Ephesians 2
 
 > **[Ephesians 2:1-3](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-3&version=ESV)** - And you were dead in the trespasses and sins in which you once walked, following the course of this world, following the prince of the power of the air, the spirit that is now at work in the sons of disobedience— among whom we all once lived in the passions of our flesh, carrying out the desires of the body and the mind, and were by nature children of wrath, like the rest of mankind. (ESV)
 
-> **[Ephesians 2:4-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-9&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:4-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-9&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 > **[Hebrews 7:26](https://www.biblegateway.com/passage/?search=Hebrews%207%3A26&version=ESV)** - For it was indeed fitting that we should have such a high priest, holy, innocent, unstained, **separated from sinners,** and exalted above the heavens. (ESV)
 
@@ -3332,7 +3340,7 @@ We've got to love love-another and resist sin and fulfill the law of Christ:
 
 Being "made alive" is a gift that is gifted to us to save us from being enslaved to sin. This grace saves us:
 
-> **[Ephesians 2:1-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-10&version=ESV)** - And you were dead in the trespasses and sins in which you once walked, following the course of this world, following the prince of the power of the air, the spirit that is now at work in the sons of disobedience— among whom we all once lived in the passions of our flesh, carrying out the desires of the body and the mind, and were by nature children of wrath, like the rest of mankind. But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:1-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-10&version=ESV)** - And you were dead in the trespasses and sins in which you once walked, following the course of this world, following the prince of the power of the air, the spirit that is now at work in the sons of disobedience— among whom we all once lived in the passions of our flesh, carrying out the desires of the body and the mind, and were by nature children of wrath, like the rest of mankind. But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 We **were** children of wrath (those who are on the way to receiving the wrath of God) by **nature** before getting made alive. Someone who is born-again is not a sinner by nature.
 We don't want to be children of wrath by choice (rather than by nature) after getting born-again, so as we live by the spirit we should walk by the spirit:
@@ -3668,7 +3676,7 @@ God 'circumcises' our heart to fulfill the Great commandments, so it by God's gr
 
 God gives the grace to be saved while we were sinners, but the salvation which is inclusive of sanctification (**[II Thessalonians 2:10-13](https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A10-13&version=ESV)**) still involves God working in us as we obey Christ (**[I Peter 1:22](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A22&version=ESV)**). We receive the salvation which is not a result of our former works. But the salvation when performed (worked out) involves carrying out deeds in obedience to Jesus Christ:
 
-> **[Ephesians 2:4-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-10&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, **even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved—** and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:4-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-10&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, **even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved—** and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 > **[Philippians 2:12-16](https://www.biblegateway.com/passage/?search=Philippians%202%3A12-16&version=ESV)** - Therefore, my beloved, as you have always obeyed, so now, not only as in my presence but much more in my absence, work out your own salvation with fear and trembling, for it is God who works in you, both to will and to work for his good pleasure. Do all things without grumbling or questioning, that you may be blameless and innocent, children of God without blemish in the midst of a crooked and twisted generation, among whom you shine as lights in the world, holding fast to the word of life, so that in the day of Christ I may be proud that I did not run in vain or labor in vain. (ESV)
 
@@ -4579,7 +4587,7 @@ If a person doubts, then they shouldn't eat, because to eat while doubting would
 If someone loves Jesus Christ then they have forgiveness from Jesus (**[Acts 10:41-44](https://www.biblegateway.com/passage/?search=Acts%2010%3A41-44&version=ESV)**).
 If someone has forgiveness from Jesus then they must now love Jesus Christ (**[Luke 7:40-50](https://www.biblegateway.com/passage/?search=Luke%207%3A40-50&version=ESV)**) in their heart:
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 > **[Acts 26:18](https://www.biblegateway.com/passage/?search=Acts%2026%3A18&version=ESV)** - to open their eyes, so that they may turn from darkness to light and from the power of Satan to God, **that they may receive** forgiveness of sins and a place among those who are sanctified by faith in me. (ESV)
 
@@ -4970,7 +4978,7 @@ God looks at the faith, the heart posture to Him, rather than His commendation r
     
     > **[Hebrews 7:26](https://www.biblegateway.com/passage/?search=Hebrews%207%3A26&version=ESV)** - For it was indeed fitting that we should have such a high priest, holy, innocent, unstained, separated from sinners, and exalted above the heavens. (ESV)
     
-    > **[Ephesians 2:4-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-9&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+    > **[Ephesians 2:4-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-9&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
     
     > **[1Jn 3:4](https://www.biblegateway.com/passage/?search=1%20John%203%3A4&version=ESV)**,6,8,9 - Everyone who makes a practice of sinning also practices lawlessness; sin is lawlessness. No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or known him. Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of God. (ESV)
     
@@ -6987,7 +6995,7 @@ and then leave the justifying to God as God looks at the heart.
 
 Being "made alive" is a gift that is gifted to us to save us from being enslaved to sin. This grace saves us:
 
-> **[Ephesians 2:1-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-10&version=ESV)** - And you were dead in the trespasses and sins in which you once walked, following the course of this world, following the prince of the power of the air, the spirit that is now at work in the sons of disobedience— among whom we all once lived in the passions of our flesh, carrying out the desires of the body and the mind, and were by nature children of wrath, like the rest of mankind. But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:1-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-10&version=ESV)** - And you were dead in the trespasses and sins in which you once walked, following the course of this world, following the prince of the power of the air, the spirit that is now at work in the sons of disobedience— among whom we all once lived in the passions of our flesh, carrying out the desires of the body and the mind, and were by nature children of wrath, like the rest of mankind. But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 We **were** children of wrath (those who are on the way to receiving the wrath of God) by **nature** before getting made alive. Someone who is born-again is not a sinner by nature.
 We don't want to be children of wrath by choice (rather than by nature) after getting born-again, so as we live by the spirit we should walk by the spirit:
@@ -8400,7 +8408,7 @@ God considers the intentions of our hearts even for the mistakes that we make:
 
 Deeds are given to the person who has faith:
 
-> **[Ephesians 2:10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A10&version=ESV)** - For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A10&version=ESV)** - For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 > **[John 14:12](https://www.biblegateway.com/passage/?search=John%2014%3A12&version=ESV)** - Truly, truly, I say to you, whoever believes in me will also do the works that I do; and greater works than these will he do, because I am going to the Father. (ESV)
 
@@ -9114,7 +9122,7 @@ And those who have faith in Jesus, have faith in Father God:
 
 > **[John 12:44-48](https://www.biblegateway.com/passage/?search=John%2012%3A44-48&version=ESV)** - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me. And whoever sees me sees him who sent me. **I have come into the world as light, so that whoever believes in me may not remain in darkness**. If anyone hears my words and does not keep them, I do not judge (G2919 krinō: do judge) him; for I did not come to judge the world (G2919 krinō: I might judge) but to save the world. The one who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last day. (ESV)
 
-And God has **commanded <ins>all people</ins> everywhere** to repent, to turn away from evil and to put their faith in Him:
+And God has **commanded <ins>all people</ins> everywhere** to repent, to turn away from evil and to put their faith in Him by faith in His Son and to love one another as  commanded:
 
 > **[Acts 17:30-31](https://www.biblegateway.com/passage/?search=Acts%2017%3A30-31&version=ESV)** - The times of ignorance God overlooked, but now he **commands all people everywhere to repent**, because he has fixed a day on which he will judge the world in righteousness by a man whom he has appointed; and of this he has given assurance to all by raising him from the dead. (ESV)
 
@@ -15184,7 +15192,7 @@ Justification is a matter of the heart. Whoever has true faith in Jesus Christ i
 
 Ephesians 2:8-9 mentions "not a result of works", it's talking about "work that you've done" to "earn something from God" on the merits of what you've accomplished. But the salvation is received by faith in Jesus Christ, not on the basis of your own personal achievements/accomplishments but on the basis of faith in the Lord Jesus Christ who is the perfect man, who God rose from the dead and declared to be His Son. When we agree-with, trust-in, love Jesus Christ in the heart, then we can have this righteousness that is independent of our works:
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 This man thought it was some good deed he had to do. Jesus tells him to keep the commandments (stop doing evil from the heart) and follow Him (Jesus). But the man clearly coveted His posessions too much:
 
@@ -16079,7 +16087,7 @@ I am of the mind that I Peter 4:17-19 is mostly talking about genuine difficulty
 
 > **[I Peter 4:17-19](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A17-19&version=ESV)** - For it is time for judgment to begin at the household of God; and if it begins with us, what will be the outcome for those who do not obey the gospel of God? And If the righteous is scarcely saved, what will become of the ungodly and the sinner? Therefore let those who suffer according to God's will entrust their souls to a faithful Creator while doing good. (ESV)
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 > **[Mark 10:23-27](https://www.biblegateway.com/passage/?search=Mark%2010%3A23-27&version=ESV)** - And Jesus looked around and said to his disciples, How difficult it will be for those who have wealth to enter the kingdom of God! And the disciples were amazed at his words. But Jesus said to them again, Children, how difficult it is to enter the kingdom of God! It is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God. And they were exceedingly astonished, and said to him, Then who can be saved? Jesus looked at them and said, With man it is impossible, but not with God. For all things are possible with God. (ESV)
 
@@ -20795,7 +20803,7 @@ Jesus Christ is the gatekeeper:
 
 I truly believe that God is fair:
 
-> **[Acts 10:34-36](https://www.biblegateway.com/passage/?search=Acts%2010%3A34-36&version=ESV)** - So Peter opened his mouth and said: Truly I understand that God shows no partiality, but in every nation anyone who fears him and does what is right is acceptable to him. As for the word that he sent to Israel, preaching good news of peace through Jesus Christ (he is Lord of all), (ESV)
+> **[Acts 10:34-36](https://www.biblegateway.com/passage/?search=Acts%2010%3A34-36&version=ESV)** - So Peter opened his mouth and said: Truly I understand that God shows no partiality, but **in every nation anyone who fears him and does what is right is acceptable to him.** As for the word that he sent to Israel, preaching good news of peace through Jesus Christ (he is Lord of all), (ESV)
 
 > **[Luke 3:16-18](https://www.biblegateway.com/passage/?search=Luke%203%3A16-18&version=ESV)** - John answered them all, saying, I baptize you with water, but he who is mightier than I is coming, the strap of whose sandals I am not worthy to untie. He will baptize you with the Holy Spirit and with fire. His winnowing fork is in his hand, to clear his threshing floor and to gather the wheat into his barn, but the chaff he will burn with unquenchable fire. So with many other exhortations he preached good news to the people. (ESV)
 
@@ -22276,7 +22284,7 @@ Regarding being or becoming a 'good person'. Jesus clearly taught to make the tr
 
 When it comes to be being saved to serve Christ, we can't boast that in some way we earned salvation outside of God's gift/grace:
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 > **[Romans 11:32](https://www.biblegateway.com/passage/?search=Romans%2011%3A32&version=ESV)** - For God has consigned all to disobedience ([543. apeitheia](https://biblehub.com/greek/543.htm) - *willful unbelief, obstinancy, disobedience*), that he may have mercy on all. (ESV)
 
@@ -24514,7 +24522,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org60c546b) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org4d6873b) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -28782,7 +28790,7 @@ We learn Christ, and are taught by Christ (becoming obedient to His teachings an
 
 Therefore, even before I was noticeably "born-again of the water and the Spirit" in 2022, I had begun to try to practice Jesus' commandments in 2020/2021 in an effort to seek God, Jesus must have been already working in me, but I say this to explain how I believe that it might be quite hard to pinpoint the starting point, but we know that it's God's grace through faith (believing, obedient, trusting faith) that it happens, but that doesn't mean believing and obeying Jesus are not important to receive the Holy Spirit, because they are.
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 By His grace we have to actually come into obeying Jesus to find life. Think about what it means to obey Jesus: It's to walk in the Spirit, to abide in Jesus' Spirit, to be obeying Jesus' commandments, to seek to follow the pattern of life that He lived to be found in Him. You can abide in Jesus' Spirit if you have faith in Him, believing in Him, believing, trusting and obeying Him, knowing Him, and being found in Him!
 
@@ -30095,7 +30103,7 @@ We must live in the spirit the way God does, not for human passions, but for the
 
 > **[Romans 8:1-17](https://www.biblegateway.com/passage/?search=Romans%208%3A1-17&version=ESV)** - There is therefore now no condemnation for those who are in Christ Jesus. For the law of the Spirit of life has set you free in Christ Jesus from the law of sin and death. For God has done what the law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, in order that the righteous requirement of the law might be fulfilled in us, who walk not according to the flesh but according to the Spirit. For those who live according to the flesh set their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things of the Spirit. To set the mind on the flesh [(G4561 sarx)](G4561) is death, but to set the mind on the Spirit is life and peace. For the mind that is set on the flesh [(G4561 sarx)](G4561) is hostile to God, for it does not submit to God's law; indeed, it cannot. Those who are in the flesh cannot please God. You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of Christ does not belong to him. But if Christ is in you, although the body is dead because of sin, the Spirit is life because of righteousness. If the Spirit of him who raised Jesus from the dead dwells in you, he who raised Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in you. So then, brothers, we are debtors, not to the flesh, to live according to the flesh. For if you live according to the flesh you will die, but if by the Spirit you put to death the deeds of the body, you will live. For all who are led by the Spirit of God are sons of God. For you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, Abba! Father! The Spirit himself bears witness with our spirit that we are children of God, and if children, then heirs—heirs of God and fellow heirs with Christ, **provided we suffer with him in order that we may also be glorified with him**. (ESV)
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 -   **[youtube.com: Matthew 4:12-25: The Hidden Truth About God's Heavenly Kingdom | Jason Camacho {@AboveReproachMinistry}](https://www.youtube.com/watch?v=xcoCuGt48AY):** Why does Jesus's ministry begin by the
     sea, and why does he first call fishermen
@@ -31010,7 +31018,7 @@ But to separate from idolators or to show discipline to sinning people who profe
 
 Not showing partiality means that God is a God of fairness and that God shows [discretion](https://egrammarbook.com/discretion-meaning-and-examples/), sound judgement:
 
-> **[Acts 10:34-35](https://www.biblegateway.com/passage/?search=Acts%2010%3A34-35&version=ESV)** - So Peter opened his mouth and said: Truly I understand that God shows no partiality, but in every nation anyone who fears him and does what is right is acceptable to him. (ESV)
+> **[Acts 10:34-35](https://www.biblegateway.com/passage/?search=Acts%2010%3A34-35&version=ESV)** - So Peter opened his mouth and said: Truly I understand that God shows no partiality, but **in every nation anyone who fears him and does what is right is acceptable to him.** (ESV)
 
 > **[I Peter 1:14-19](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A14-19&version=ESV)** - As obedient children, do not be conformed to the passions of your former ignorance, but as he who called you is holy, you also be holy in all your conduct, since it is written, You shall be holy, for I am holy. And if you call on him as Father who judges impartially according to each one's deeds, conduct yourselves with fear throughout the time of your exile, knowing that you were ransomed from the futile ways inherited from your forefathers, not with perishable things such as silver or gold, but with the precious blood of Christ, like that of a lamb without blemish or spot. (ESV)
 
@@ -31187,7 +31195,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#orge50135f).
+I didn't know but it turned out to be the last day of my [sentence](#org0f5a136).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -34117,7 +34125,7 @@ And through our obedience to Jesus we are saved. The Bible is clear - a works-ba
 
 It's actually a faith-based gospel, and the works are a gift. So believing, obedient faith comes first and God works in us to change our heart to be transformed to love in the likeness of Jesus:
 
-> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 Jesus can work in a person to bring them to belief in Him.
 
@@ -35710,7 +35718,7 @@ Not being of works doesn't mean "not obedience". What matters is what is that we
 
 > **[Hebrews 4:1-16](https://www.biblegateway.com/passage/?search=Hebrews%204%3A1-16&version=ESV)** - Therefore, while the promise of entering his rest still stands, let us fear lest any of you should seem to have failed to reach it. For good news came to us just as to them, but the message they heard did not benefit them, because they were not united by faith with those who listened. For we who have believed enter that rest, as he has said, As I swore in my wrath, They shall not enter my rest, although his works were finished from the foundation of the world. For he has somewhere spoken of the seventh day in this way: And God rested on the seventh day from all his works. And again in this passage he said, They shall not enter my rest. Since therefore it remains for some to enter it, and those who formerly received the good news failed to enter because of disobedience, again he appoints a certain day, Today, saying through David so long afterward, in the words already quoted, Today, if you hear his voice, do not harden your hearts. For if Joshua had given them rest, God would not have spoken of another day later on. So then, there remains a Sabbath rest for the people of God, for whoever has entered God's rest has also rested from his works as God did from his. Let us therefore strive to enter that rest, so that no one may fall by the same sort of disobedience. For the word of God is living and active, sharper than any two-edged sword, piercing to the division of soul and of spirit, of joints and of marrow, and discerning the thoughts and intentions of the heart. And no creature is hidden from his sight, but all are naked and exposed to the eyes of him to whom we must give account. Since then we have a great high priest who has passed through the heavens, Jesus, the Son of God, let us hold fast our confession. For we do not have a high priest who is unable to sympathize with our weaknesses, but one who in every respect has been tempted as we are, yet without sin. Let us then with confidence draw near to the throne of grace, that we may receive mercy and find grace to help in time of need. (ESV)
 
-> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 > **[Hebrews 5:12-14](https://www.biblegateway.com/passage/?search=Hebrews%205%3A12-14&version=ESV)** - For though by this time you ought to be teachers, you need someone to teach you again the basic principles of the oracles of God. You need milk, not solid food, for everyone who lives on milk is unskilled in the word of righteousness, since he is a child. But solid food is for the mature, for those who have their powers of discernment trained by constant practice to distinguish good from evil. (ESV)
 
@@ -37749,7 +37757,7 @@ So the pressure from worldly / misinformed / 'disobedient' Christians does make 
 
 So it's still extremely important for us to try to keep His commandments, and His commandments are to love God and one another as He loved us, selflessly.
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For **by grace you have been saved through faith.** And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For **by grace you have been saved through faith.** And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 And I wont stop following Jesus Christ until I know Him as personally as possible - I want His thoughts running through my mind like Father God's thoughts ran through His. Anything less than that and I am unsatisfied.
 
@@ -37789,7 +37797,7 @@ Jesus first made Paul His own, now Paul wants to press on to perfection/completi
 
 When it comes to be being saved to serve Christ, we can't boast that in some way we earned salvation outside of God's gift/grace:
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 > **[Romans 11:32](https://www.biblegateway.com/passage/?search=Romans%2011%3A32&version=ESV)** - For God has consigned all to disobedience ([543. apeitheia](https://biblehub.com/greek/543.htm) - *willful unbelief, obstinancy, disobedience*), that he may have mercy on all. (ESV)
 
@@ -38403,7 +38411,7 @@ Not by my works done outside of Him am I saved. He bought me. He will save me fr
 
 By grace I am saved, through faith. The works that I do were prepared for me in advance that I should walk in them.
 
-> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 Through faith in Jesus Christ, Jesus dwells in our hearts. We are able to better comprehend the love of Christ **while** we are rooted and grounded in love:
 
@@ -38617,7 +38625,7 @@ The prophets, saints, and servants of Jesus will be rewarded:
 
 I just want to be clear that good works we do in obedience to Jesus are still considered a gift to us. We work out what God has worked for. It's even a gift to be in position of being able to do good works in service to Jesus after He has washed us:
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 > -   **[Eph 2:8](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8&version=NASB)** - For by grace you have been saved through faith ([G4102 pistis](https://www.blueletterbible.org/lexicon/g4102/kjv/tr/0-1/)); and that not of yourselves, it is the gift (G1435 doron) of God; (NASB)
 > -   **[Eph 2:9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A9&version=NASB)** - not as a result of works ([G2041 ergon](https://www.blueletterbible.org/lexicon/g2041/nasb95/mgnt/0-1/)), so that no one may boast. (NASB)
@@ -43650,7 +43658,7 @@ God provides the new heart, and God works through us:
 
 So to be saved a person must have an obedient heart, prepared for the good works which are prepared for us to walk in:
 
-> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For **by grace you have been saved through faith.** And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.
+> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For **by grace you have been saved through faith.** And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.
 
 > **[I Peter 2:9](https://www.biblegateway.com/passage/?search=1%20Peter%202%3A9&version=ESV)** - But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may <ins>proclaim the excellencies of him who called you out of darkness into his marvelous light.</ins> (ESV)
 
@@ -45001,7 +45009,7 @@ God's commandment is to bring about the obedience of faith (having faith is in G
 
 So to be saved a person <ins>must have an obedient heart, prepared for the good works which are prepared for us to walk in:</ins>
 
-> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For **by grace you have been saved through faith.** And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.
+> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For **by grace you have been saved through faith.** And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.
 
 > **[I Peter 2:9](https://www.biblegateway.com/passage/?search=1%20Peter%202%3A9&version=ESV)** - But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may <ins>proclaim the excellencies of him who called you out of darkness into his marvelous light.</ins> (ESV)
 
@@ -45770,7 +45778,7 @@ as bondservants.
 
 When it comes to be being saved to serve Christ, we can't boast that in some way we earned salvation outside of God's gift/grace:
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 > **[Romans 11:32](https://www.biblegateway.com/passage/?search=Romans%2011%3A32&version=ESV)** - For God has consigned all to disobedience ([543. apeitheia](https://biblehub.com/greek/543.htm) - *willful unbelief, obstinancy, disobedience*), that he may have mercy on all. (ESV)
 
@@ -46600,7 +46608,7 @@ We have **always obeyed**, participating in the Spirit, having one mind, that of
 
 We are saved through faith - it's not our own doing - it's not a **result** of works - the works are a gift:
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For **by grace you have been saved through faith.** And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For **by grace you have been saved through faith.** And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 Whoever trusts in Jesus Christ shouldn't perish, but they should have eternal life. We've just got to have faith in Jesus:
 
@@ -49312,7 +49320,7 @@ God gifts us repentance as we believe in Jesus:
 
 > **[Acts 16:31-32](https://www.biblegateway.com/passage/?search=Acts%2016%3A31-32&version=ESV)** - And they said, **Believe in the Lord Jesus, and you will be saved, you and your household.** And they spoke the word of the Lord to him and to all who were in his house. (ESV)
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 We need God to know us:
 
@@ -57565,7 +57573,7 @@ God gave Moses conditional power to split the sea if Moses was obedient. I belie
 
 I just want to be clear that good works we do in obedience to Jesus are still considered a gift to us. We work out what God has worked for. It's even a gift to be in position of being able to do good works in service to Jesus after He has washed us:
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 No-one can boast to God:
 
@@ -57761,7 +57769,7 @@ God is still very busy working:
 
 We are God's workmanship:
 
-> **[Ephesians 2:7-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A7-10&version=ESV)** - so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:7-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A7-10&version=ESV)** - so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 We absolutely must have a response of love for God - we must abide in Christ's love to abide in God.
 
@@ -58157,7 +58165,7 @@ It's God who tests the faith, and God who justifies:
 
 And I do not believe the following verse necessarily is merely talking about justification but also talking about being saved from falsehood, corruption, demons, sin in our bodies and from the wrath of God, and also my definition of faith includes obedience:
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved (sesōsmenoi) through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved (sesōsmenoi) through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 -   **sesōsmenoi (saved):** <https://biblehub.com/greek/seso_smenoi_4982.htm>
 
@@ -58165,7 +58173,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#orgae2906a)
+See: [33.4.1](#org25f86c6)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -58793,7 +58801,7 @@ For example, Noah's works of building the ark was given to Him by God. God even 
 
 Salvation is the gift, and faith implies an obedient heart. Works can be dead works when they're not done in faith. Faith is what justifies. But faith works. Faith requires obedience to God. Faithless works do not justify:
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For **by grace you have been saved through faith.** And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For **by grace you have been saved through faith.** And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 With an obedient heart, a person will receive revelation as they hear the teaching of Jesus.
 
@@ -60941,7 +60949,7 @@ Since it's faith in Him who raised from the dead Jesus our Lord that matters for
     
     Our works have been gifted to us by God's grace - works of deed and word:
     
-    > **[Ephesians 2:10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A10&version=ESV)** - For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+    > **[Ephesians 2:10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A10&version=ESV)** - For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
     
     We're supposed to do good works of faith by Jesus' power so that Jesus' name is glorified - and those works done in Jesus' power are entirely given by grace to us:
     
@@ -65528,7 +65536,7 @@ Faith receives, even the free gift of eternal life from God:
 
 > **[Romans 6:22-23](https://www.biblegateway.com/passage/?search=Romans%206%3A22-23&version=ESV)** - But now that you have been set free from sin and have become slaves of God, the fruit you get leads to sanctification and its end, eternal life. For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord. (ESV)
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 > **[Romans 11:29](https://www.biblegateway.com/passage/?search=Romans%2011%3A29&version=ESV)** - For the gifts and the calling of God are irrevocable. (ESV)
 
@@ -66055,7 +66063,7 @@ Thank You God.
 
 And I follow pursue the commandments by faith and not works.
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For **by grace you have been saved through faith.** And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For **by grace you have been saved through faith.** And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 A person must be at least willing to do His will - obedience is at the essence of faith:
 
@@ -66552,7 +66560,7 @@ Obedience is intrinsic to faith, but the obedient also recognise that love comes
 
 > **[Matthew 5:3](https://www.biblegateway.com/passage/?search=Matthew%205%3A3&version=ESV)** - Blessed are the poor [(G4434 ptōchoi; beggarly)](G4434) in spirit, for theirs is the kingdom of heaven.
 
-> **[Acts 10:34-35](https://www.biblegateway.com/passage/?search=Acts%2010%3A34-35&version=ESV)**: So Peter opened his mouth and said: Truly I understand that **God shows no partiality**, but in every nation anyone who fears him and does what is right is acceptable to him.
+> **[Acts 10:34-35](https://www.biblegateway.com/passage/?search=Acts%2010%3A34-35&version=ESV)**: So Peter opened his mouth and said: Truly I understand that **God shows no partiality**, but **in every nation anyone who fears him and does what is right is acceptable to him.**
 
 > **[Galatians 2:6](https://www.biblegateway.com/passage/?search=Galatians%202%3A6&version=ESV)** - And from those who seemed to be influential (what they were makes no difference to me; **God shows no partiality**)—those, I say, who seemed influential added nothing to me. (ESV)
 
@@ -66669,7 +66677,7 @@ God **saves** those who are justified by faith in Jesus Christ. God saves a pers
 
 By grace we are saved, being saved, will be saved, through faith in Jesus Christ. The works which those who have faith in Jesus Christ do were prepared for me in advance that they should walk in them.
 
-> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:8-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-10&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 Sometimes a person's work is all burned up but they are **still saved**:
 
@@ -66753,7 +66761,7 @@ God and built the Ark.
 We are saved by faith alone but that is not a
 reason to discourage people from obeying the gospel by the false (in my opinion) doctrine that 'faith and obedience' are mutually exclusive:
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For **by grace you have been saved through faith.** And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For **by grace you have been saved through faith.** And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 > **[II Thessalonians 1:8](https://www.biblegateway.com/passage/?search=2%20Thessalonians%201%3A8&version=ESV)** - in flaming fire, inflicting vengeance on **those who do not know God and on those who do not obey** the gospel of our Lord Jesus. (ESV)
 
@@ -71353,7 +71361,7 @@ Also the Kingdom of Heaven, I think is from Heaven to Earth.
 
 Salvation is the gift. Works can be dead works when they're not done in faith. Therefore works don't save.
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For **by grace you have been saved through faith.** And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For **by grace you have been saved through faith.** And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 A person must be at least willing to do His will - obedience is at the essence of faith:
 
@@ -81530,7 +81538,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#orgae2906a)
+See: [33.4.1](#org25f86c6)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -84315,7 +84323,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org7d74416) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#orgb9d3348) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -87515,7 +87523,7 @@ To <ins>make election sure</ins>, and **to not fail**, one must practice persona
 
 When it comes to be being saved to serve Christ, we can't boast that in some way we earned salvation outside of God's gift/grace:
 
-> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. (ESV)
+> **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
 > **[Romans 11:32](https://www.biblegateway.com/passage/?search=Romans%2011%3A32&version=ESV)** - For God has consigned all to disobedience ([543. apeitheia](https://biblehub.com/greek/543.htm) - *willful unbelief, obstinancy, disobedience*), that he may have mercy on all. (ESV)
 
@@ -90358,7 +90366,7 @@ Give as you have made up in your mind, not reluctantly or under compulsion, but 
 
 Our works have been gifted to us by God's grace - works of deed and word:
 
-> **[Ephesians 2:10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A10&version=ESV)** - For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A10&version=ESV)** - For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 God chose us and called us out of darkness into His marvelous light to proclaim His excellencies:
 
@@ -92787,7 +92795,7 @@ That means that when I turn up in heaven I'll have 'clothes' so I can enter - th
 
 But being brought into communion with God by the blood of Jesus we must not resist sanctification. We must humble ourselves in obedience to Christ Jesus.
 
-> **[Acts 10:34-35](https://www.biblegateway.com/passage/?search=Acts%2010%3A34-35&version=ESV)**: So Peter opened his mouth and said: Truly I understand that **God shows no partiality**, but in every nation anyone who fears him and does what is right is acceptable to him.
+> **[Acts 10:34-35](https://www.biblegateway.com/passage/?search=Acts%2010%3A34-35&version=ESV)**: So Peter opened his mouth and said: Truly I understand that **God shows no partiality**, but **in every nation anyone who fears him and does what is right is acceptable to him.**
 
 > **[Galatians 2:6](https://www.biblegateway.com/passage/?search=Galatians%202%3A6&version=ESV)** - And from those who seemed to be influential (what they were makes no difference to me; **God shows no partiality**)—those, I say, who seemed influential added nothing to me. (ESV)
 
@@ -93178,7 +93186,7 @@ By God's grace I've been set free from sin, and brought into a relationship with
 
 > **[Jeremiah 29:11](https://www.biblegateway.com/passage/?search=Jeremiah%2029%3A11&version=ESV)** -  For I know the plans I have for you, declares the LORD, plans for wholeness and not for evil, to give you a future and a hope.  (ESV)
 
-> **[Ephesians 2:10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A10&version=ESV)** - For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A10&version=ESV)** - For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 > **[Matthew 5:16](https://www.biblegateway.com/passage/?search=Matthew%205%3A16&version=ESV)** - In the same way, let your light shine before others, so that they may see your good works and give glory to your Father who is in heaven. (ESV)
 
@@ -93716,7 +93724,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org7d74416) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#orgb9d3348) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -95556,7 +95564,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org2d1b09b)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org6bbaa79)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
@@ -100651,7 +100659,7 @@ A saved person does good deeds.
 
 A person is saved not because of their former works, but they are saved into doing good works:
 
-> **[Ephesians 2:1-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-10&version=ESV)** - And you were dead in the trespasses and sins in which you once walked, following the course of this world, following the prince of the power of the air, the spirit that is now at work in the sons of disobedience— among whom we all once lived in the passions of our flesh, carrying out the desires of the body and the mind, and were by nature children of wrath, like the rest of mankind. But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:1-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-10&version=ESV)** - And you were dead in the trespasses and sins in which you once walked, following the course of this world, following the prince of the power of the air, the spirit that is now at work in the sons of disobedience— among whom we all once lived in the passions of our flesh, carrying out the desires of the body and the mind, and were by nature children of wrath, like the rest of mankind. But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 The salvation which has been bought by Jesus is still to be performed by the person who is being saved. I think of it like a package which Jesus Christ has bought which results in a person who is zealous for good deeds.
 
@@ -100684,7 +100692,7 @@ Why can noone boast before God?
 
 > **[Romans 4:3-8](https://www.biblegateway.com/passage/?search=Romans%204%3A3-8&version=ESV)** - For what does the Scripture say? Abraham believed God, and it was counted to him as righteousness. Now to the one who works, his wages are not counted as a gift but as his due. And to the one who does not work but trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing of the one to whom God counts righteousness apart from works: Blessed are those whose lawless deeds are forgiven, and whose sins are covered; blessed is the man against whom the Lord will not count his sin. (ESV)
 
-> **[Ephesians 2:1-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-10&version=ESV)** - And you were dead in the trespasses and sins in which you once walked, following the course of this world, following the prince of the power of the air, the spirit that is now at work in the sons of disobedience— among whom we all once lived in the passions of our flesh, carrying out the desires of the body and the mind, and were by nature children of wrath, like the rest of mankind. But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
+> **[Ephesians 2:1-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-10&version=ESV)** - And you were dead in the trespasses and sins in which you once walked, following the course of this world, following the prince of the power of the air, the spirit that is now at work in the sons of disobedience— among whom we all once lived in the passions of our flesh, carrying out the desires of the body and the mind, and were by nature children of wrath, like the rest of mankind. But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 And today upon receiving this dream, I also received an email.
 
