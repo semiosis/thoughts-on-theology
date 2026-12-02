@@ -920,9 +920,12 @@ God". That type of person, while they cannot give God the ransom for their own l
 to the light". But upon the revelation of Jesus Christ they must receive Him in order to still be practicing the
 truth.
 
-So a person can't "work their way to heaven" while having rejected Jesus Christ, but the believer in Jesus Christ
-are promised to do His deeds. And even if someone's works burn up, they are still saved, but only as through fire
-as Paul puts it. And I do not believe in purgatory, but I do believe that God will complete His work and without
+So a person can't "work their way to heaven" and certainly not on their own merit. Only through Jesus Christ can a
+person get to heaven. If someone is rejecting Jesus Christ then they are not saved.
+
+But the believer in Jesus Christ is promised to do the deeds of Jesus and is instructed to 'work out (carry out)
+their own salvation'. Even if a believer's works burn up, they will still be saved, but only as through fire as
+Paul has put it. And I do not believe in purgatory, but I do believe that God will complete His work and without
 holiness a person will not see God:
 
   John 15:22-24 - If I had not come and spoken to them, they would not have been guilty of sin, but now they have
@@ -148016,7 +148019,7 @@ Date: 2026-12-02 Wed 00:00
 
 Author: Shane Mulligan
 
-Created: 2026-12-02 Wed 17:55
+Created: 2026-12-02 Wed 18:19
 
 Validate
 
