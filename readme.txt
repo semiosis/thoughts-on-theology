@@ -920,11 +920,26 @@ God". That type of person, while they cannot give God the ransom for their own l
 to the light". But upon the revelation of Jesus Christ they must receive Him in order to still be practicing the
 truth.
 
-So a person can't "work their way to heaven" while having rejected Jesus Christ.
+So a person can't "work their way to heaven" while having rejected Jesus Christ, but the believer in Jesus Christ
+are promised to do His deeds. And even if someone's works burn up, they are still saved, but only as through fire
+as Paul puts it. And I do not believe in purgatory, but I do believe that God will complete His work and without
+holiness a person will not see God:
 
   John 15:22-24 - If I had not come and spoken to them, they would not have been guilty of sin, but now they have
   no excuse for their sin. Whoever hates me hates my Father also. If I had not done among them the works that no
   one else did, they would not be guilty of sin, but now they have seen and hated both me and my Father. (ESV)
+
+  I Corinthians 3:15 - If anyone's work is burned up, he will suffer loss, though he himself will be saved, but
+  only as through fire. (ESV)
+
+  Philippians 1:6 - And I am sure of this, that he who began a good work in you will bring it to completion at the
+  day of Jesus Christ. (ESV)
+
+  Matthew 5:8 - Blessed are the pure in heart, for they shall see God.
+
+  Psalms 18:24-26 - So the LORD has rewarded me according to my righteousness, according to the cleanness of my
+  hands in his sight. With the merciful you show yourself merciful; with the blameless man you show yourself
+  blameless; with the purified you show yourself pure; and with the crooked you make yourself seem tortuous. (ESV)
 
 The rest which Jesus gives is found in Jesus Christ, and Jesus gives the rest.
 
@@ -28386,6 +28401,16 @@ spiritually they would still have fellowship.
 
 I believe there is unity between all of Jesus' sheep wherever they are but I don't think it's under the banner of
 "Roman Catholicism" or "Protestantism" or "Eastern Orthodoxy". I think it's under the banner of Jesus Christ. "
+
+youtube.com: Priest Encounters THIS During Mass … And It ' s Caught on Camera {@ Truth[B][Told][Official] } @time:
+19 min 31 sec
+I don't want you to think that if you've never had an experience like this, there's something wrong with you. Or
+that if you've never shaken or cried or fallen onto your knees, that you haven't encountered the Holy Spirit.
+That's not what I'm saying. We're not chasing an experience. Get this right. We're pursuing Jesus. Him. All men,
+he when he's lifted up, he'll draw men to him. And the greatest demonstration of God's love wasn't what happened
+to this priest during mass. It wasn't what happened to me when I encountered the Holy Spirit. The greatest
+demonstration of God's love is what happened on the cross when Jesus Christ gave his life for our sins. When when
+he poured it out for us.
 
 youtube.com: The impossible faith of a Somali believer {@ opendoorsuk }
 
@@ -147991,7 +148016,7 @@ Date: 2026-12-02 Wed 00:00
 
 Author: Shane Mulligan
 
-Created: 2026-12-02 Wed 15:47
+Created: 2026-12-02 Wed 17:55
 
 Validate
 
