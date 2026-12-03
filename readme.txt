@@ -204,21 +204,21 @@ for His promise (Hebrews 11:8):
   you cry to me? Tell the people of Israel to go forward. Lift up your staff, and stretch out your hand over the
   sea and divide it, that the people of Israel may go through the sea on dry ground. (ESV)
 
-  Exodus 14:21-30 - ^{21} Then Moses stretched out his hand over the sea, and the Lord drove the sea back by a
-  strong east wind all night and made the sea dry land, and the waters were divided. ^{22} And the people of
-  Israel went into the midst of the sea on dry ground, the waters being a wall to them on their right hand and on
-  their left. ^{23} The Egyptians pursued and went in after them into the midst of the sea, all Pharaoh's horses,
-  his chariots, and his horsemen. ^{24} And in the morning watch the Lord in the pillar of fire and of cloud
-  looked down on the Egyptian forces and threw the Egyptian forces into a panic, ^{25} clogging their chariot
-  wheels so that they drove heavily. And the Egyptians said, Let us flee from before Israel, for the Lord fights
-  for them against the Egyptians. ^{26} Then the Lord said to Moses, Stretch out your hand over the sea, that the
-  water may come back upon the Egyptians, upon their chariots, and upon their horsemen. ^{27} So Moses stretched
-  out his hand over the sea, and the sea returned to its normal course when the morning appeared. And as the
-  Egyptians fled into it, the Lord threw the Egyptians into the midst of the sea. ^{28} The waters returned and
-  covered the chariots and the horsemen; of all the host of Pharaoh that had followed them into the sea, not one
-  of them remained. ^{29} But the people of Israel walked on dry ground through the sea, the waters being a wall
-  to them on their right hand and on their left. ^{30} Thus the Lord saved Israel that day from the hand of the
-  Egyptians, and Israel saw the Egyptians dead on the seashore. (ESV)
+  Exodus 14:21-30 - ^21 Then Moses stretched out his hand over the sea, and the Lord drove the sea back by a
+  strong east wind all night and made the sea dry land, and the waters were divided. ^22 And the people of Israel
+  went into the midst of the sea on dry ground, the waters being a wall to them on their right hand and on their
+  left. ^23 The Egyptians pursued and went in after them into the midst of the sea, all Pharaoh's horses, his
+  chariots, and his horsemen. ^24 And in the morning watch the Lord in the pillar of fire and of cloud looked down
+  on the Egyptian forces and threw the Egyptian forces into a panic, ^25 clogging their chariot wheels so that
+  they drove heavily. And the Egyptians said, Let us flee from before Israel, for the Lord fights for them against
+  the Egyptians. ^26 Then the Lord said to Moses, Stretch out your hand over the sea, that the water may come back
+  upon the Egyptians, upon their chariots, and upon their horsemen. ^27 So Moses stretched out his hand over the
+  sea, and the sea returned to its normal course when the morning appeared. And as the Egyptians fled into it, the
+  Lord threw the Egyptians into the midst of the sea. ^28 The waters returned and covered the chariots and the
+  horsemen; of all the host of Pharaoh that had followed them into the sea, not one of them remained. ^29 But the
+  people of Israel walked on dry ground through the sea, the waters being a wall to them on their right hand and
+  on their left. ^30 Thus the Lord saved Israel that day from the hand of the Egyptians, and Israel saw the
+  Egyptians dead on the seashore. (ESV)
 
 Someone having faith in Jesus Christ and His words, though they die, yet they will live (i.e. get born-again), and
 a born-again (living) person, if they have faith in Jesus Christ and His words, will never die. Being united in a
@@ -300,6 +300,13 @@ after getting born-again, I believe it's important to abide in Christ's teaching
 
   Jude 1:5 - Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the
   land of Egypt, afterward destroyed those who did not believe. (ESV)
+
+When a person is initially "saved", they are added to the number of those who are "being saved" (i.e. they enter
+into the process of salvation):
+
+  Acts 2:46-47 - And day by day, attending the temple together and breaking bread in their homes, they received
+  their food with glad and generous hearts, praising God and having favor with all the people. And the Lord added
+  to their number day by day those who were being saved (G4982 sōzomenous; were being saved). (ESV)
 
 Being "made alive" is a gift that is gifted to us to save us from being enslaved to sin. This grace saves us:
 
@@ -465,24 +472,23 @@ material needs:
   and his righteousness to children's children, to those who keep his covenant and remember to do his
   commandments. (ESV)
 
-  Matthew 7:7-24 - ^{7} Ask, and it will be given to you; seek, and you will find; knock, and it will be opened to
-  you. ^{8} For everyone who asks receives, and the one who seeks finds, and to the one who knocks it will be
-  opened. ^{9} Or which one of you, if his son asks him for bread, will give him a stone? ^{10} Or if he asks for
-  a fish, will give him a serpent? ^{11} If you then, who are evil, know how to give good gifts to your children,
-  how much more will your Father who is in heaven give good things to those who ask him! ^{12} So whatever you
-  wish that others would do to you, do also to them, for this is the Law and the Prophets. ^{13} Enter by the
-  narrow gate. For the gate is wide and the way is easy that leads to destruction, and those who enter by it are
-  many. ^{14} For the gate is narrow and the way is hard that leads to life, and those who find it are few. ^{15}
-  Beware of false prophets, who come to you in sheep's clothing but inwardly are ravenous wolves. ^{16} You will
-  recognize them by their fruits. Are grapes gathered from thornbushes, or figs from thistles? ^{17} So, every
-  healthy tree bears good fruit, but the diseased tree bears bad fruit. ^{18} A healthy tree cannot bear bad
-  fruit, nor can a diseased tree bear good fruit. ^{19} Every tree that does not bear good fruit is cut down and
-  thrown into the fire. ^{20} Thus you will recognize them by their fruits. ^{21} Not everyone who says to me,
-  Lord, Lord, will enter the kingdom of heaven, but the one who does the will of my Father who is in heaven. ^{22}
-  On that day many will say to me, Lord, Lord, did we not prophesy in your name, and cast out demons in your name,
-  and do many mighty works in your name? ^{23} And then will I declare to them, I never knew you; depart from me,
-  you workers of lawlessness. ^{24} Everyone then who hears these words of mine and does them will be like a wise
-  man who built his house on the rock. (ESV)
+  Matthew 7:7-24 - ^7 Ask, and it will be given to you; seek, and you will find; knock, and it will be opened to
+  you. ^8 For everyone who asks receives, and the one who seeks finds, and to the one who knocks it will be
+  opened. ^9 Or which one of you, if his son asks him for bread, will give him a stone? ^10 Or if he asks for a
+  fish, will give him a serpent? ^11 If you then, who are evil, know how to give good gifts to your children, how
+  much more will your Father who is in heaven give good things to those who ask him! ^12 So whatever you wish that
+  others would do to you, do also to them, for this is the Law and the Prophets. ^13 Enter by the narrow gate. For
+  the gate is wide and the way is easy that leads to destruction, and those who enter by it are many. ^14 For the
+  gate is narrow and the way is hard that leads to life, and those who find it are few. ^15 Beware of false
+  prophets, who come to you in sheep's clothing but inwardly are ravenous wolves. ^16 You will recognize them by
+  their fruits. Are grapes gathered from thornbushes, or figs from thistles? ^17 So, every healthy tree bears good
+  fruit, but the diseased tree bears bad fruit. ^18 A healthy tree cannot bear bad fruit, nor can a diseased tree
+  bear good fruit. ^19 Every tree that does not bear good fruit is cut down and thrown into the fire. ^20 Thus you
+  will recognize them by their fruits. ^21 Not everyone who says to me, Lord, Lord, will enter the kingdom of
+  heaven, but the one who does the will of my Father who is in heaven. ^22 On that day many will say to me, Lord,
+  Lord, did we not prophesy in your name, and cast out demons in your name, and do many mighty works in your name?
+  ^23 And then will I declare to them, I never knew you; depart from me, you workers of lawlessness. ^24 Everyone
+  then who hears these words of mine and does them will be like a wise man who built his house on the rock. (ESV)
 
   II John 1:9 - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have God.
   Whoever abides in the teaching has both the Father and the Son. (ESV)
@@ -849,17 +855,16 @@ The person who hopes in Jesus Christ purifies themself (I John 3:3-11) as Jesus 
   II Corinthians 7:1 - Since we have these promises, beloved, let us cleanse ourselves from every defilement of
   body and spirit, bringing holiness to completion in the fear of God. (ESV)
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
 Being born of God, by the will of God, could be in "doing good" because it may be God's will for a person to do
 good and a person is born of God by the will of God (I Peter 2:15) if it is God's will (I Peter 3:17).
@@ -1010,36 +1015,35 @@ Christ is condemned:
   had just come in and said to him, “Cornelius!” And fixing his gaze on him and being much alarmed, he said, “What
   is it, Lord?” And he said to him, “Your prayers and alms have ascended as a memorial before God.
 
-  Acts 10:21-45 - ^{21} And Peter went down to the men and said, I am the one you are looking for. What is the
-  reason for your coming? ^{22} And they said, Cornelius, a centurion, an upright and God-fearing man, who is well
+  Acts 10:21-45 - ^21 And Peter went down to the men and said, I am the one you are looking for. What is the
+  reason for your coming? ^22 And they said, Cornelius, a centurion, an upright and God-fearing man, who is well
   spoken of by the whole Jewish nation, was directed by a holy angel to send for you to come to his house and to
-  hear what you have to say. ^{23} So he invited them in to be his guests. The next day he rose and went away with
-  them, and some of the brothers from Joppa accompanied him. ^{24} And on the following day they entered Caesarea.
-  Cornelius was expecting them and had called together his relatives and close friends. ^{25} When Peter entered,
-  Cornelius met him and fell down at his feet and worshiped him. ^{26} But Peter lifted him up, saying, Stand up;
-  I too am a man. ^{27} And as he talked with him, he went in and found many persons gathered. ^{28} And he said
-  to them, You yourselves know how unlawful it is for a Jew to associate with or to visit anyone of another
-  nation, but God has shown me that I should not call any person common or unclean. ^{29} So when I was sent for,
-  I came without objection. I ask then why you sent for me. ^{30} And Cornelius said, Four days ago, about this
-  hour, I was praying in my house at the ninth hour, and behold, a man stood before me in bright clothing ^{31}
-  and said, Cornelius, your prayer has been heard and your alms have been remembered before God. ^{32} Send
-  therefore to Joppa and ask for Simon who is called Peter. He is lodging in the house of Simon, a tanner, by the
-  sea. ^{33} So I sent for you at once, and you have been kind enough to come. Now therefore we are all here in
-  the presence of God to hear all that you have been commanded by the Lord. ^{34} So Peter opened his mouth and
-  said: Truly I understand that God shows no partiality, ^{35} but in every nation anyone who fears him and does
-  what is right is acceptable to him. ^{36} As for the word that he sent to Israel, preaching good news of peace
-  through Jesus Christ (he is Lord of all), ^{37} you yourselves know what happened throughout all Judea,
-  beginning from Galilee after the baptism that John proclaimed: ^{38} how God anointed Jesus of Nazareth with the
-  Holy Spirit and with power. He went about doing good and healing all who were oppressed by the devil, for God
-  was with him. ^{39} And we are witnesses of all that he did both in the country of the Jews and in Jerusalem.
-  They put him to death by hanging him on a tree, ^{40} but God raised him on the third day and made him to
-  appear, ^{41} not to all the people but to us who had been chosen by God as witnesses, who ate and drank with
-  him after he rose from the dead. ^{42} And he commanded us to preach to the people and to testify that he is the
-  one appointed by God to be judge of the living and the dead. ^{43} To him all the prophets bear witness that
-  everyone who believes in him receives forgiveness of sins through his name. ^{44} While Peter was still saying
-  these things, the Holy Spirit fell on all who heard the word. ^{45} And the believers from among the circumcised
-  who had come with Peter were amazed, because the gift of the Holy Spirit was poured out even on the Gentiles.
-  (ESV)
+  hear what you have to say. ^23 So he invited them in to be his guests. The next day he rose and went away with
+  them, and some of the brothers from Joppa accompanied him. ^24 And on the following day they entered Caesarea.
+  Cornelius was expecting them and had called together his relatives and close friends. ^25 When Peter entered,
+  Cornelius met him and fell down at his feet and worshiped him. ^26 But Peter lifted him up, saying, Stand up; I
+  too am a man. ^27 And as he talked with him, he went in and found many persons gathered. ^28 And he said to
+  them, You yourselves know how unlawful it is for a Jew to associate with or to visit anyone of another nation,
+  but God has shown me that I should not call any person common or unclean. ^29 So when I was sent for, I came
+  without objection. I ask then why you sent for me. ^30 And Cornelius said, Four days ago, about this hour, I was
+  praying in my house at the ninth hour, and behold, a man stood before me in bright clothing ^31 and said,
+  Cornelius, your prayer has been heard and your alms have been remembered before God. ^32 Send therefore to Joppa
+  and ask for Simon who is called Peter. He is lodging in the house of Simon, a tanner, by the sea. ^33 So I sent
+  for you at once, and you have been kind enough to come. Now therefore we are all here in the presence of God to
+  hear all that you have been commanded by the Lord. ^34 So Peter opened his mouth and said: Truly I understand
+  that God shows no partiality, ^35 but in every nation anyone who fears him and does what is right is acceptable
+  to him. ^36 As for the word that he sent to Israel, preaching good news of peace through Jesus Christ (he is
+  Lord of all), ^37 you yourselves know what happened throughout all Judea, beginning from Galilee after the
+  baptism that John proclaimed: ^38 how God anointed Jesus of Nazareth with the Holy Spirit and with power. He
+  went about doing good and healing all who were oppressed by the devil, for God was with him. ^39 And we are
+  witnesses of all that he did both in the country of the Jews and in Jerusalem. They put him to death by hanging
+  him on a tree, ^40 but God raised him on the third day and made him to appear, ^41 not to all the people but to
+  us who had been chosen by God as witnesses, who ate and drank with him after he rose from the dead. ^42 And he
+  commanded us to preach to the people and to testify that he is the one appointed by God to be judge of the
+  living and the dead. ^43 To him all the prophets bear witness that everyone who believes in him receives
+  forgiveness of sins through his name. ^44 While Peter was still saying these things, the Holy Spirit fell on all
+  who heard the word. ^45 And the believers from among the circumcised who had come with Peter were amazed,
+  because the gift of the Holy Spirit was poured out even on the Gentiles. (ESV)
 
   Matthew 19:16-22 - And behold, a man came up to him, saying, Teacher, what good deed must I do to have eternal
   life? And he said to him, Why do you ask me about what is good? There is only one who is good. If you would
@@ -1204,6 +1208,15 @@ thanks in all circumstancs (I Thessalonians 5:18), to abstain from evil (I Thess
 
   Hebrews 10:36 - For you have need of endurance, so that when you have done the will of God you may receive what
   is promised. (ESV)
+
+A person believes (holds faith in Jesus Christ) to be saved. If a person is believing then they are being saved. A
+person is saved by means of believing in Jesus Christ. The way in which a person is saved is though believing.
+That's how to read this verse:
+
+Acts 15:11 (Interlinear)
+But (G235 alla) by (G1223 dia) the (G3588 tēs) grace (G5485 charitos) of (G3588 tou) [the] Lord (G2962 Kyriou)
+Jesus (G2424 Iēsou) we believe (G4100 pisteuomen) to be saved (G4982 sōthēnai) in (G2596 kath’) same (G3739 hon)
+manner (G5158 tropon) they also (G2548 kakeinoi)
 
 The obedience by which a Christian is saved is obedience to God (Acts 5:32) including to Jesus Christ (Hebrews
 5:8-9).
@@ -1474,17 +1487,17 @@ A person who has been forgiven much, loves much. So somebody who is forgiven by 
 person who loves Jesus will be "law of faith"-abiding (John 14:15, Romans 3:27, I Corinthians 9:21, Matthew
 13:41):
 
-  Luke 7:40-50 - ^{40} And Jesus answering said to him, Simon, I have something to say to you. And he answered,
-  Say it, Teacher. ^{41} A certain moneylender had two debtors. One owed five hundred denarii, and the other
-  fifty. ^{42} When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^{43}
-  Simon answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^{44} Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^{45} You
-  gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^{46} You did not anoint my
-  head with oil, but she has anointed my feet with ointment. ^{47} Therefore I tell you, her sins, which are many,
-  are forgiven—for she loved much. But he who is forgiven little, loves little. ^{48} And he said to her, Your
-  sins are forgiven. ^{49} Then those who were at table with him began to say among themselves, Who is this, who
-  even forgives sins? ^{50} And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
+  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
+  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
+  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
+  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
+  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
+  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
+  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
+  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
+  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
+  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
 
   John 14:15 - If you love me, you will keep my commandments. (ESV)
 
@@ -1505,17 +1518,17 @@ person who loves Jesus will be "law of faith"-abiding (John 14:15, Romans 3:27, 
 When a person is forgiven, they are now someone who loves the truth, even the truth that we have first been loved
 by God:
 
-  Luke 7:40-50 - ^{40} And Jesus answering said to him, Simon, I have something to say to you. And he answered,
-  Say it, Teacher. ^{41} A certain moneylender had two debtors. One owed five hundred denarii, and the other
-  fifty. ^{42} When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^{43}
-  Simon answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^{44} Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^{45} You
-  gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^{46} You did not anoint my
-  head with oil, but she has anointed my feet with ointment. ^{47} Therefore I tell you, her sins, which are many,
-  are forgiven—for she loved much. But he who is forgiven little, loves little. ^{48} And he said to her, Your
-  sins are forgiven. ^{49} Then those who were at table with him began to say among themselves, Who is this, who
-  even forgives sins? ^{50} And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
+  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
+  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
+  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
+  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
+  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
+  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
+  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
+  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
+  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
+  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
 
 The Law points out sin, and for those who by walking by the flesh are "under the law" (Galatians 5:18), the law
 should convict them of sin:
@@ -1537,17 +1550,16 @@ To be not "under the law" we need to be led by the Spirit. As we are having fait
 the fruit of the Spirit (Romans 15:13), and since there is no law against the fruit of the Spirit (Galatians
 5:22-23), that should protect us from from condemnation by the law:
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
 youtube.com: Walking in The Spirit {@ BrotherMikeMcGary } @time: 4 min 39 sec
 
@@ -1589,35 +1601,34 @@ deeds of the flesh:
   old self with its practices and have put on the new self, which is being renewed in knowledge after the image of
   its creator. (ESV)
 
-  Romans 8:5-13 - ^{5} For those who live according to the flesh set their minds on the things of the flesh, but
-  those who live according to the Spirit set their minds on the things of the Spirit. ^{6} To set the mind on the
-  flesh is death, but to set the mind on the Spirit is life and peace. ^{7} For the mind that is set on the flesh
-  is hostile to God, for it does not submit to God's law; indeed, it cannot. ^{8} Those who are in the flesh
-  cannot please God. ^{9} You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God
-  dwells in you. Anyone who does not have the Spirit of Christ does not belong to him. ^{10} But if Christ is in
-  you, although the body is dead because of sin, the Spirit is life because of righteousness. ^{11} If the Spirit
-  of him who raised Jesus from the dead dwells in you, he who raised Christ Jesus from the dead will also give
-  life to your mortal bodies through his Spirit who dwells in you. ^{12} So then, brothers, we are debtors, not to
-  the flesh, to live according to the flesh. ^{13} For if you live according to the flesh you will die, but if by
-  the Spirit you put to death the deeds of the body, you will live. (ESV)
+  Romans 8:5-13 - ^5 For those who live according to the flesh set their minds on the things of the flesh, but
+  those who live according to the Spirit set their minds on the things of the Spirit. ^6 To set the mind on the
+  flesh is death, but to set the mind on the Spirit is life and peace. ^7 For the mind that is set on the flesh is
+  hostile to God, for it does not submit to God's law; indeed, it cannot. ^8 Those who are in the flesh cannot
+  please God. ^9 You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you.
+  Anyone who does not have the Spirit of Christ does not belong to him. ^10 But if Christ is in you, although the
+  body is dead because of sin, the Spirit is life because of righteousness. ^11 If the Spirit of him who raised
+  Jesus from the dead dwells in you, he who raised Christ Jesus from the dead will also give life to your mortal
+  bodies through his Spirit who dwells in you. ^12 So then, brothers, we are debtors, not to the flesh, to live
+  according to the flesh. ^13 For if you live according to the flesh you will die, but if by the Spirit you put to
+  death the deeds of the body, you will live. (ESV)
 
   I Corinthians 10:5-6 - Nevertheless, with most of them God was not pleased, for they were overthrown in the
   wilderness. Now these things took place as examples for us, that we might not desire evil as they did. (ESV)
 
 God disciplines every son He receives:
 
-  Hebrews 12:3-11 - ^{3} Consider him who endured from sinners such hostility against himself, so that you may not
-  grow weary or fainthearted. ^{4} In your struggle against sin you have not yet resisted to the point of shedding
-  your blood. ^{5} And have you forgotten the exhortation that addresses you as sons? My son, do not regard
-  lightly the discipline of the Lord, nor be weary when reproved by him. ^{6} For the Lord disciplines the one he
-  loves, and chastises every son whom he receives. ^{7} It is for discipline that you have to endure. God is
-  treating you as sons. For what son is there whom his father does not discipline? ^{8} If you are left without
-  discipline, in which all have participated, then you are illegitimate children and not sons. ^{9} Besides this,
-  we have had earthly fathers who disciplined us and we respected them. Shall we not much more be subject to the
-  Father of spirits and live? ^{10} For they disciplined us for a short time as it seemed best to them, but he
-  disciplines us for our good, that we may share his holiness. ^{11} For the moment all discipline seems painful
-  rather than pleasant, but later it yields the peaceful fruit of righteousness to those who have been trained by
-  it. (ESV)
+  Hebrews 12:3-11 - ^3 Consider him who endured from sinners such hostility against himself, so that you may not
+  grow weary or fainthearted. ^4 In your struggle against sin you have not yet resisted to the point of shedding
+  your blood. ^5 And have you forgotten the exhortation that addresses you as sons? My son, do not regard lightly
+  the discipline of the Lord, nor be weary when reproved by him. ^6 For the Lord disciplines the one he loves, and
+  chastises every son whom he receives. ^7 It is for discipline that you have to endure. God is treating you as
+  sons. For what son is there whom his father does not discipline? ^8 If you are left without discipline, in which
+  all have participated, then you are illegitimate children and not sons. ^9 Besides this, we have had earthly
+  fathers who disciplined us and we respected them. Shall we not much more be subject to the Father of spirits and
+  live? ^10 For they disciplined us for a short time as it seemed best to them, but he disciplines us for our
+  good, that we may share his holiness. ^11 For the moment all discipline seems painful rather than pleasant, but
+  later it yields the peaceful fruit of righteousness to those who have been trained by it. (ESV)
 
 God disciplines us in advance so that we will not be condemned along with the world:
 
@@ -2351,16 +2362,16 @@ with, but also those who reject Jesus Christ's teachings on godliness we are ins
 from. To abide in Jesus Christ's teachings involves agreeing with His teachings and heeding His teachings
 producing godly behaviour:
 
-  I Timothy 6:3-5 - ^{3} If any man teach otherwise, and consent not to wholesome words (G3056 logos), even the
+  I Timothy 6:3-5 - ^3 If any man teach otherwise, and consent not to wholesome words (G3056 logos), even the
   words of our Lord Jesus (G2424 Iesous) Christ (G5547 Christos), and to the doctrine which is according to
-  godliness (G2150 eusebeia); ^{4} He is proud, knowing nothing, but doting about questions and strifes of words,
-  whereof cometh envy, strife, railings, evil (G4190 poneros) surmisings, ^{5} Perverse disputings of men of
-  corrupt minds, and destitute of the truth, supposing that gain is godliness: from such withdraw thyself. (KJV)
+  godliness (G2150 eusebeia); ^4 He is proud, knowing nothing, but doting about questions and strifes of words,
+  whereof cometh envy, strife, railings, evil (G4190 poneros) surmisings, ^5 Perverse disputings of men of corrupt
+  minds, and destitute of the truth, supposing that gain is godliness: from such withdraw thyself. (KJV)
 
-  I Timothy 6:3-5 - ^{3} If anyone teaches a different doctrine and does not agree with the sound words of our
-  Lord Jesus Christ and the teaching that accords with godliness, ^{4} he is puffed up with conceit and
-  understands nothing. He has an unhealthy craving for controversy and for quarrels about words, which produce
-  envy, dissension, slander, evil suspicions, ^{5} and constant friction among people who are depraved in mind and
+  I Timothy 6:3-5 - ^3 If anyone teaches a different doctrine and does not agree with the sound words of our Lord
+  Jesus Christ and the teaching that accords with godliness, ^4 he is puffed up with conceit and understands
+  nothing. He has an unhealthy craving for controversy and for quarrels about words, which produce envy,
+  dissension, slander, evil suspicions, ^5 and constant friction among people who are depraved in mind and
   deprived of the truth, imagining that godliness is a means of gain. (ESV)
 
 I Timothy 6:3 (Interlinear)
@@ -2599,25 +2610,24 @@ had believed in Jesus but then they went on to want to kill Jesus (so they becam
 covered by Jesus' blood? Only if they ended up returning to faith. While disbelieving they are condemned and on
 their way to hell.
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 Someone who is sinning (caught in transgression as Galatians 6:1 puts it or "a sinner wandering" as James 5:19-20
 puts it) needs restoration:
@@ -2744,34 +2754,33 @@ may appeal to God in faith to be saved from this ungodliness.
 
 Whoever is presently learning from Jesus (i.e. so being sanctified, corrected by Him), He will never cast out:
 
-  John 6:35-45,53-69 - ^{35} Jesus said to them, I am the bread of life; whoever comes to me shall not hunger, and
-  whoever believes in me shall never thirst. ^{36} But I said to you that you have seen me and yet do not believe.
-  ^{37} All that the Father gives me will come to me, and whoever comes to me I will never cast out. ^{38} For I
-  have come down from heaven, not to do my own will but the will of him who sent me. ^{39} And this is the will of
-  him who sent me, that I should lose nothing of all that he has given me, but raise it up on the last day. ^{40}
-  For this is the will of my Father, that everyone who looks on the Son and believes in him should have eternal
-  life, and I will raise him up on the last day. ^{41} So the Jews grumbled about him, because he said, I am the
-  bread that came down from heaven. ^{42} They said, Is not this Jesus, the son of Joseph, whose father and mother
-  we know? How does he now say, I have come down from heaven? ^{43} Jesus answered them, Do not grumble among
-  yourselves. ^{44} No one can come to me unless the Father who sent me draws him. And I will raise him up on the
-  last day. ^{45} It is written in the Prophets, And they will all be taught by God. Everyone who has heard and
-  learned from the Father comes to me— ^{53} So Jesus said to them, Truly, truly, I say to you, unless you eat the
-  flesh of the Son of Man and drink his blood, you have no life in you. ^{54} Whoever feeds on my flesh and drinks
-  my blood has eternal life, and I will raise him up on the last day. ^{55} For my flesh is true food, and my
-  blood is true drink. ^{56} Whoever feeds on my flesh and drinks my blood abides in me, and I in him. ^{57} As
-  the living Father sent me, and I live because of the Father, so whoever feeds on me, he also will live because
-  of me. ^{58} This is the bread that came down from heaven, not as the fathers ate and died. Whoever feeds on
-  this bread will live forever. ^{59} Jesus said these things in the synagogue, as he taught at Capernaum. ^{60}
-  When many of his disciples heard it, they said, This is a hard saying; who can listen to it? ^{61} But Jesus,
-  knowing in himself that his disciples were grumbling about this, said to them, Do you take offense at this?
-  ^{62} Then what if you were to see the Son of Man ascending to where he was before? ^{63} It is the Spirit who
-  gives life; the flesh is of no avail. The words that I have spoken to you are spirit and life. ^{64} But there
-  are some of you who do not believe. (For Jesus knew from the beginning who those were who did not believe, and
-  who it was who would betray him.) ^{65} And he said, This is why I told you that no one can come to me unless it
-  is granted him by the Father. ^{66} After this many of his disciples turned back and no longer walked with him.
-  ^{67} So Jesus said to the Twelve, Do you want to go away as well? ^{68} Simon Peter answered him, Lord, to whom
-  shall we go? You have the words of eternal life, ^{69} and we have believed, and have come to know, that you are
-  the Holy One of God. (ESV)
+  John 6:35-45,53-69 - ^35 Jesus said to them, I am the bread of life; whoever comes to me shall not hunger, and
+  whoever believes in me shall never thirst. ^36 But I said to you that you have seen me and yet do not believe.
+  ^37 All that the Father gives me will come to me, and whoever comes to me I will never cast out. ^38 For I have
+  come down from heaven, not to do my own will but the will of him who sent me. ^39 And this is the will of him
+  who sent me, that I should lose nothing of all that he has given me, but raise it up on the last day. ^40 For
+  this is the will of my Father, that everyone who looks on the Son and believes in him should have eternal life,
+  and I will raise him up on the last day. ^41 So the Jews grumbled about him, because he said, I am the bread
+  that came down from heaven. ^42 They said, Is not this Jesus, the son of Joseph, whose father and mother we
+  know? How does he now say, I have come down from heaven? ^43 Jesus answered them, Do not grumble among
+  yourselves. ^44 No one can come to me unless the Father who sent me draws him. And I will raise him up on the
+  last day. ^45 It is written in the Prophets, And they will all be taught by God. Everyone who has heard and
+  learned from the Father comes to me— ^53 So Jesus said to them, Truly, truly, I say to you, unless you eat the
+  flesh of the Son of Man and drink his blood, you have no life in you. ^54 Whoever feeds on my flesh and drinks
+  my blood has eternal life, and I will raise him up on the last day. ^55 For my flesh is true food, and my blood
+  is true drink. ^56 Whoever feeds on my flesh and drinks my blood abides in me, and I in him. ^57 As the living
+  Father sent me, and I live because of the Father, so whoever feeds on me, he also will live because of me. ^58
+  This is the bread that came down from heaven, not as the fathers ate and died. Whoever feeds on this bread will
+  live forever. ^59 Jesus said these things in the synagogue, as he taught at Capernaum. ^60 When many of his
+  disciples heard it, they said, This is a hard saying; who can listen to it? ^61 But Jesus, knowing in himself
+  that his disciples were grumbling about this, said to them, Do you take offense at this? ^62 Then what if you
+  were to see the Son of Man ascending to where he was before? ^63 It is the Spirit who gives life; the flesh is
+  of no avail. The words that I have spoken to you are spirit and life. ^64 But there are some of you who do not
+  believe. (For Jesus knew from the beginning who those were who did not believe, and who it was who would betray
+  him.) ^65 And he said, This is why I told you that no one can come to me unless it is granted him by the Father.
+  ^66 After this many of his disciples turned back and no longer walked with him. ^67 So Jesus said to the Twelve,
+  Do you want to go away as well? ^68 Simon Peter answered him, Lord, to whom shall we go? You have the words of
+  eternal life, ^69 and we have believed, and have come to know, that you are the Holy One of God. (ESV)
 
 Father God drawing a person to Jesus coincides with a person being willing to come and having faith:
 
@@ -2846,19 +2855,19 @@ things for which the wrath of God comes:
   crucified the flesh with its passions and desires. If we live by the Spirit, let us also walk by the Spirit.
   (ESV)
 
-  I Thessalonians 4:1-12 - ^{4:1} Finally, then, brothers, we ask and urge you in the Lord Jesus, that as you
+  I Thessalonians 4:1-12 - ^4:1 Finally, then, brothers, we ask and urge you in the Lord Jesus, that as you
   received from us how you ought to live and to please God, just as you are doing, that you do so more and more.
-  ^{2} For you know what instructions we gave you through the Lord Jesus. ^{3} For this is the will of God, your
-  sanctification: that you abstain from sexual immorality; ^{4} that each one of you know how to control his own
-  body in holiness and honor, ^{5} not in the passion of lust like the Gentiles who do not know God; ^{6} that no
-  one transgress and wrong his brother in this matter, because the Lord is an avenger in all these things, as we
-  told you beforehand and solemnly warned you. ^{7} For God has not called us for impurity, but in holiness. ^{8}
-  Therefore whoever disregards this, disregards not man but God, who gives his Holy Spirit to you. ^{9} Now
-  concerning brotherly love you have no need for anyone to write to you, for you yourselves have been taught by
-  God to love one another, ^{10} for that indeed is what you are doing to all the brothers throughout Macedonia.
-  But we urge you, brothers, to do this more and more, ^{11} and to aspire to live quietly, and to mind your own
-  affairs, and to work with your hands, as we instructed you, ^{12} so that you may live properly before outsiders
-  and be dependent on no one. (ESV)
+  ^2 For you know what instructions we gave you through the Lord Jesus. ^3 For this is the will of God, your
+  sanctification: that you abstain from sexual immorality; ^4 that each one of you know how to control his own
+  body in holiness and honor, ^5 not in the passion of lust like the Gentiles who do not know God; ^6 that no one
+  transgress and wrong his brother in this matter, because the Lord is an avenger in all these things, as we told
+  you beforehand and solemnly warned you. ^7 For God has not called us for impurity, but in holiness. ^8 Therefore
+  whoever disregards this, disregards not man but God, who gives his Holy Spirit to you. ^9 Now concerning
+  brotherly love you have no need for anyone to write to you, for you yourselves have been taught by God to love
+  one another, ^10 for that indeed is what you are doing to all the brothers throughout Macedonia. But we urge
+  you, brothers, to do this more and more, ^11 and to aspire to live quietly, and to mind your own affairs, and to
+  work with your hands, as we instructed you, ^12 so that you may live properly before outsiders and be dependent
+  on no one. (ESV)
 
   Galatians 2:20 - I have been crucified with Christ. It is no longer I who live, but Christ who lives in me. And
   the life I now live in the flesh I live by faith in the Son of God, who loved me and gave himself for me. (ESV)
@@ -3087,17 +3096,17 @@ way we are commanded to) for family in Christ, ending up with good desire. Where
 Good desire leads to life. Desire Jesus (good treasure in one's heart), produce good, fruit for eternal life.
 Giving into desire for evil, that leads to fruit for death.
 
-  Romans 8:5-13 - ^{5} For those who live according to the flesh set their minds on the things of the flesh, but
-  those who live according to the Spirit set their minds on the things of the Spirit. ^{6} To set the mind on the
-  flesh is death, but to set the mind on the Spirit is life and peace. ^{7} For the mind that is set on the flesh
-  is hostile to God, for it does not submit to God's law; indeed, it cannot. ^{8} Those who are in the flesh
-  cannot please God. ^{9} You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God
-  dwells in you. Anyone who does not have the Spirit of Christ does not belong to him. ^{10} But if Christ is in
-  you, although the body is dead because of sin, the Spirit is life because of righteousness. ^{11} If the Spirit
-  of him who raised Jesus from the dead dwells in you, he who raised Christ Jesus from the dead will also give
-  life to your mortal bodies through his Spirit who dwells in you. ^{12} So then, brothers, we are debtors, not to
-  the flesh, to live according to the flesh. ^{13} For if you live according to the flesh you will die, but if by
-  the Spirit you put to death the deeds of the body, you will live. (ESV)
+  Romans 8:5-13 - ^5 For those who live according to the flesh set their minds on the things of the flesh, but
+  those who live according to the Spirit set their minds on the things of the Spirit. ^6 To set the mind on the
+  flesh is death, but to set the mind on the Spirit is life and peace. ^7 For the mind that is set on the flesh is
+  hostile to God, for it does not submit to God's law; indeed, it cannot. ^8 Those who are in the flesh cannot
+  please God. ^9 You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you.
+  Anyone who does not have the Spirit of Christ does not belong to him. ^10 But if Christ is in you, although the
+  body is dead because of sin, the Spirit is life because of righteousness. ^11 If the Spirit of him who raised
+  Jesus from the dead dwells in you, he who raised Christ Jesus from the dead will also give life to your mortal
+  bodies through his Spirit who dwells in you. ^12 So then, brothers, we are debtors, not to the flesh, to live
+  according to the flesh. ^13 For if you live according to the flesh you will die, but if by the Spirit you put to
+  death the deeds of the body, you will live. (ESV)
 
   II Peter 1:3-9 - His divine power has granted to us all things that pertain to life and godliness, through the
   knowledge of him who called us to his own glory and excellence, by which he has granted to us his precious and
@@ -3479,22 +3488,21 @@ The salvation Jesus has bought is salvation from committing sin. Sanctification 
   am here. I came not of my own accord, but he sent me. Truly, truly, I say to you, if anyone keeps my word, he
   will never see death. (ESV)
 
-  I John 3:6-18 - ^{6} No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him
-  or known him. ^{7} Little children, let no one deceive you. Whoever practices righteousness is righteous, as he
-  is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
-  beginning. The reason the Son of God appeared was to destroy the works of the devil. ^{9} No one born of God
-  makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been
-  born of God. ^{10} By this it is evident who are the children of God, and who are the children of the devil:
-  whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^{11} For
-  this is the message that you have heard from the beginning, that we should love one another. ^{12} We should not
-  be like Cain, who was of the evil one and murdered his brother. And why did he murder him? Because his own deeds
-  were evil and his brother's righteous. ^{13} Do not be surprised, brothers, that the world hates you. ^{14} We
-  know that we have passed out of death into life, because we love the brothers. Whoever does not love abides in
-  death. ^{15} Everyone who hates his brother is a murderer, and you know that no murderer has eternal life
-  abiding in him. ^{16} By this we know love, that he laid down his life for us, and we ought to lay down our
-  lives for the brothers. ^{17} But if anyone has the world's goods and sees his brother in need, yet closes his
-  heart against him, how does God's love abide in him? ^{18} Little children, let us not love in word or talk but
-  in deed and in truth. (ESV)
+  I John 3:6-18 - ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or
+  known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is
+  righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
+  beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one born of God makes
+  a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of
+  God. ^10 By this it is evident who are the children of God, and who are the children of the devil: whoever does
+  not practice righteousness is not of God, nor is the one who does not love his brother. ^11 For this is the
+  message that you have heard from the beginning, that we should love one another. ^12 We should not be like Cain,
+  who was of the evil one and murdered his brother. And why did he murder him? Because his own deeds were evil and
+  his brother's righteous. ^13 Do not be surprised, brothers, that the world hates you. ^14 We know that we have
+  passed out of death into life, because we love the brothers. Whoever does not love abides in death. ^15 Everyone
+  who hates his brother is a murderer, and you know that no murderer has eternal life abiding in him. ^16 By this
+  we know love, that he laid down his life for us, and we ought to lay down our lives for the brothers. ^17 But if
+  anyone has the world's goods and sees his brother in need, yet closes his heart against him, how does God's love
+  abide in him? ^18 Little children, let us not love in word or talk but in deed and in truth. (ESV)
 
 youtube.com: Lovers of Darkness bring Corruption {@ TheOnceLostAndNowFoundSheep267 }
 
@@ -3538,16 +3546,16 @@ the old life and following Jesus means walking in the new life:
   have and give to the poor, and you will have treasure in heaven; and come, follow me. Disheartened by the
   saying, he went away sorrowful, for he had great possessions. (ESV)
 
-  Luke 18:18-27 - ^{18} And a ruler asked him, Good Teacher, what must I do to inherit eternal life? ^{19} And
-  Jesus said to him, Why do you call me good? No one is good except God alone. ^{20} You know the commandments: Do
-  not commit adultery, Do not murder, Do not steal, Do not bear false witness, Honor your father and mother. ^{21}
-  And he said, All these I have kept from my youth. ^{22} When Jesus heard this, he said to him, One thing you
-  still lack. Sell all that you have and distribute to the poor, and you will have treasure in heaven; and come,
-  follow me. ^{23} But when he heard these things, he became very sad, for he was extremely rich. ^{24} Jesus,
-  looking at him with sadness, said, How difficult it is for those who have wealth to enter the kingdom of God!
-  ^{25} For it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom
-  of God. ^{26} Those who heard it said, Then who can be saved? ^{27} But he said, What is impossible with men is
-  possible with God. (ESV)
+  Luke 18:18-27 - ^18 And a ruler asked him, Good Teacher, what must I do to inherit eternal life? ^19 And Jesus
+  said to him, Why do you call me good? No one is good except God alone. ^20 You know the commandments: Do not
+  commit adultery, Do not murder, Do not steal, Do not bear false witness, Honor your father and mother. ^21 And
+  he said, All these I have kept from my youth. ^22 When Jesus heard this, he said to him, One thing you still
+  lack. Sell all that you have and distribute to the poor, and you will have treasure in heaven; and come, follow
+  me. ^23 But when he heard these things, he became very sad, for he was extremely rich. ^24 Jesus, looking at him
+  with sadness, said, How difficult it is for those who have wealth to enter the kingdom of God! ^25 For it is
+  easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God. ^26
+  Those who heard it said, Then who can be saved? ^27 But he said, What is impossible with men is possible with
+  God. (ESV)
 
 Connecting both mentions of "showing no partiality" in James 2:1-12, holding faith and being "law abiding" (which
 Christians must be), not committing sin, go hand in hand:
@@ -3837,22 +3845,21 @@ righteousness (John 14:31). A son of God practices righteousness. A child of the
   from my youth. And Jesus, looking at him, loved him, and said to him, You lack one thing: go, sell all that you
   have and give to the poor, and you will have treasure in heaven; and come, follow me.
 
-  I John 3:6-18 - ^{6} No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him
-  or known him. ^{7} Little children, let no one deceive you. Whoever practices righteousness is righteous, as he
-  is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
-  beginning. The reason the Son of God appeared was to destroy the works of the devil. ^{9} No one born of God
-  makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been
-  born of God. ^{10} By this it is evident who are the children of God, and who are the children of the devil:
-  whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^{11} For
-  this is the message that you have heard from the beginning, that we should love one another. ^{12} We should not
-  be like Cain, who was of the evil one and murdered his brother. And why did he murder him? Because his own deeds
-  were evil and his brother's righteous. ^{13} Do not be surprised, brothers, that the world hates you. ^{14} We
-  know that we have passed out of death into life, because we love the brothers. Whoever does not love abides in
-  death. ^{15} Everyone who hates his brother is a murderer, and you know that no murderer has eternal life
-  abiding in him. ^{16} By this we know love, that he laid down his life for us, and we ought to lay down our
-  lives for the brothers. ^{17} But if anyone has the world's goods and sees his brother in need, yet closes his
-  heart against him, how does God's love abide in him? ^{18} Little children, let us not love in word or talk but
-  in deed and in truth. (ESV)
+  I John 3:6-18 - ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or
+  known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is
+  righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
+  beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one born of God makes
+  a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of
+  God. ^10 By this it is evident who are the children of God, and who are the children of the devil: whoever does
+  not practice righteousness is not of God, nor is the one who does not love his brother. ^11 For this is the
+  message that you have heard from the beginning, that we should love one another. ^12 We should not be like Cain,
+  who was of the evil one and murdered his brother. And why did he murder him? Because his own deeds were evil and
+  his brother's righteous. ^13 Do not be surprised, brothers, that the world hates you. ^14 We know that we have
+  passed out of death into life, because we love the brothers. Whoever does not love abides in death. ^15 Everyone
+  who hates his brother is a murderer, and you know that no murderer has eternal life abiding in him. ^16 By this
+  we know love, that he laid down his life for us, and we ought to lay down our lives for the brothers. ^17 But if
+  anyone has the world's goods and sees his brother in need, yet closes his heart against him, how does God's love
+  abide in him? ^18 Little children, let us not love in word or talk but in deed and in truth. (ESV)
 
   Matthew 13:37-42 - He answered, The one who sows the good seed is the Son of Man. The field is the world, and
   the good seed is the children of the kingdom. The weeds are the sons of the evil one, and the enemy who sowed
@@ -4353,25 +4360,24 @@ some Jews who had believed in Jesus Christ but who went on to then hate Jesus an
 believing anymore the devil had taken the word of God from their heart (Luke 8:12-15). They then desired to do the
 devil's will. Jesus instructed them to continue in His word to become set free from sin:
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
   Jude 1:5 - Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the
   land of Egypt, afterward destroyed those who did not believe. (ESV)
@@ -4399,8 +4405,35 @@ to bear good fruit for God in Christ:
 That person who is the good soil gets born again (John 11:25-27, I Peter 1:3) at some stage as they are believing
 (John 11:25-27) the word of God.
 
-At some stage, a person will get born-again, but as a believer. I think then a person can have Christ dwelling in
-their heart (Ephesians 3:14-19), even before getting "born-again" of the seed of the word of God that is in them.
+I've identified at least two conditions for entering the Kingdom of God. One is to be doing the will of God, and
+the other is to be born again of the spirit:
+
+  Matthew 7:21 - Not everyone who says to me, Lord, Lord, will enter the kingdom of heaven, but the one who does
+  the will of my Father who is in heaven. (ESV)
+
+  John 3:3-8 - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom
+  of God. Nicodemus said to him, How can a man be born when he is old? Can he enter a second time into his
+  mother's womb and be born? Jesus answered, Truly, truly, I say to you, unless one is born of water and the
+  Spirit, he cannot enter the kingdom of God. That which is born of the flesh is flesh, and that which is born of
+  the Spirit is spirit. Do not marvel that I said to you, You must be born again. The wind blows where it wishes,
+  and you hear its sound, but you do not know where it comes from or where it goes. So it is with everyone who is
+  born of the Spirit. (ESV)
+
+When a person is initially "saved", they are added to the number of those who are "being saved" (i.e. they enter
+into the process of salvation):
+
+  Acts 2:46-47 - And day by day, attending the temple together and breaking bread in their homes, they received
+  their food with glad and generous hearts, praising God and having favor with all the people. And the Lord added
+  to their number day by day those who were being saved (G4982 sōzomenous; were being saved). (ESV)
+
+At some stage, a person will get born-again, but as a believer. For eternal life, they must be a born-again
+believer (John 11:25-27). I think then a person can have Christ dwelling in their heart (Ephesians 3:14-19), even
+before getting "born-again" of the seed of the word of God that is in them:
+
+  John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
+  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
+  the world. (ESV)
 
 Jesus Christ's actual words are in a way a part of Him:
 
@@ -4427,26 +4460,26 @@ even before we are born-again of the spirit:
 
 We need the spirit of Jesus Christ dwelling inside of us in order to belong to Him:
 
-  Romans 8:1-17 - ^{8:1} There is therefore now no condemnation for those who are in Christ Jesus. ^{2} For the
-  law of the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^{3} For God has done
-  what the law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and
-  for sin, he condemned sin in the flesh, ^{4} in order that the righteous requirement of the law might be
-  fulfilled in us, who walk not according to the flesh but according to the Spirit. ^{5} For those who live
-  according to the flesh set their minds on the things of the flesh, but those who live according to the Spirit
-  set their minds on the things of the Spirit. ^{6} To set the mind on the flesh (G4561 sarx) is death, but to set
-  the mind on the Spirit is life and peace. ^{7} For the mind that is set on the flesh (G4561 sarx) is hostile to
-  God, for it does not submit to God's law; indeed, it cannot. ^{8} Those who are in the flesh cannot please God.
-  ^{9} You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone
-  who does not have the Spirit of Christ does not belong to him. ^{10} But if Christ is in you, although the body
-  is dead because of sin, the Spirit is life because of righteousness. ^{11} If the Spirit of him who raised Jesus
-  from the dead dwells in you, he who raised Christ Jesus from the dead will also give life to your mortal bodies
-  through his Spirit who dwells in you. ^{12} So then, brothers, we are debtors, not to the flesh, to live
-  according to the flesh. ^{13} For if you live according to the flesh you will die, but if by the Spirit you put
-  to death the deeds of the body, you will live. ^{14} For all who are led by the Spirit of God are sons of God.
-  ^{15} For you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of
-  adoption as sons, by whom we cry, Abba! Father! ^{16} The Spirit himself bears witness with our spirit that we
-  are children of God, ^{17} and if children, then heirs—heirs of God and fellow heirs with Christ, provided we
-  suffer with him in order that we may also be glorified with him. (ESV)
+  Romans 8:1-17 - ^8:1 There is therefore now no condemnation for those who are in Christ Jesus. ^2 For the law of
+  the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^3 For God has done what the
+  law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and for sin, he
+  condemned sin in the flesh, ^4 in order that the righteous requirement of the law might be fulfilled in us, who
+  walk not according to the flesh but according to the Spirit. ^5 For those who live according to the flesh set
+  their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things
+  of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. ^7 For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  God's law; indeed, it cannot. ^8 Those who are in the flesh cannot please God. ^9 You, however, are not in the
+  flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of
+  Christ does not belong to him. ^10 But if Christ is in you, although the body is dead because of sin, the Spirit
+  is life because of righteousness. ^11 If the Spirit of him who raised Jesus from the dead dwells in you, he who
+  raised Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in
+  you. ^12 So then, brothers, we are debtors, not to the flesh, to live according to the flesh. ^13 For if you
+  live according to the flesh you will die, but if by the Spirit you put to death the deeds of the body, you will
+  live. ^14 For all who are led by the Spirit of God are sons of God. ^15 For you did not receive the spirit of
+  slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, Abba!
+  Father! ^16 The Spirit himself bears witness with our spirit that we are children of God, ^17 and if children,
+  then heirs—heirs of God and fellow heirs with Christ, provided we suffer with him in order that we may also be
+  glorified with him. (ESV)
 
 Someone who is learning from Father God, coming to Jesus, still belongs to Jesus:
 
@@ -4541,25 +4574,24 @@ planted in good soil grows up bears good fruit:
 
   John 15:8 - By this my Father is glorified, that you bear much fruit and so prove to be my disciples. (ESV)
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 Jesus being separated from sinners (Hebrews 7:26) in the heavenly places certainly implies that the person who is
 born of God and seated in heavenly places in Christ Jesus is not a sinner in a very real sense (I Corinthians
@@ -4699,17 +4731,16 @@ believe":
   Romans 14:23 - But whoever has doubts is condemned if he eats, because the eating is not from faith. For
   whatever does not proceed from faith is sin. (ESV)
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
   Mark 1:14-15 - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying,
   The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel. (ESV)
@@ -4922,22 +4953,21 @@ Entering the Kingdom of God requires having faith in Jesus Christ, having stoppe
   am here. I came not of my own accord, but he sent me. Truly, truly, I say to you, if anyone keeps my word, he
   will never see death. (ESV)
 
-  I John 3:6-18 - ^{6} No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him
-  or known him. ^{7} Little children, let no one deceive you. Whoever practices righteousness is righteous, as he
-  is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
-  beginning. The reason the Son of God appeared was to destroy the works of the devil. ^{9} No one born of God
-  makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been
-  born of God. ^{10} By this it is evident who are the children of God, and who are the children of the devil:
-  whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^{11} For
-  this is the message that you have heard from the beginning, that we should love one another. ^{12} We should not
-  be like Cain, who was of the evil one and murdered his brother. And why did he murder him? Because his own deeds
-  were evil and his brother's righteous. ^{13} Do not be surprised, brothers, that the world hates you. ^{14} We
-  know that we have passed out of death into life, because we love the brothers. Whoever does not love abides in
-  death. ^{15} Everyone who hates his brother is a murderer, and you know that no murderer has eternal life
-  abiding in him. ^{16} By this we know love, that he laid down his life for us, and we ought to lay down our
-  lives for the brothers. ^{17} But if anyone has the world's goods and sees his brother in need, yet closes his
-  heart against him, how does God's love abide in him? ^{18} Little children, let us not love in word or talk but
-  in deed and in truth. (ESV)
+  I John 3:6-18 - ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or
+  known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is
+  righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
+  beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one born of God makes
+  a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of
+  God. ^10 By this it is evident who are the children of God, and who are the children of the devil: whoever does
+  not practice righteousness is not of God, nor is the one who does not love his brother. ^11 For this is the
+  message that you have heard from the beginning, that we should love one another. ^12 We should not be like Cain,
+  who was of the evil one and murdered his brother. And why did he murder him? Because his own deeds were evil and
+  his brother's righteous. ^13 Do not be surprised, brothers, that the world hates you. ^14 We know that we have
+  passed out of death into life, because we love the brothers. Whoever does not love abides in death. ^15 Everyone
+  who hates his brother is a murderer, and you know that no murderer has eternal life abiding in him. ^16 By this
+  we know love, that he laid down his life for us, and we ought to lay down our lives for the brothers. ^17 But if
+  anyone has the world's goods and sees his brother in need, yet closes his heart against him, how does God's love
+  abide in him? ^18 Little children, let us not love in word or talk but in deed and in truth. (ESV)
 
   Deuteronomy 15:7-8 - If among you, one of your brothers should become poor, in any of your towns within your
   land that the LORD your God is giving you, you shall not harden your heart or shut your hand against your poor
@@ -5013,22 +5043,21 @@ Entering the Kingdom of God requires having faith in Jesus Christ, having stoppe
   am here. I came not of my own accord, but he sent me. Truly, truly, I say to you, if anyone keeps my word, he
   will never see death. (ESV)
 
-  I John 3:6-18 - ^{6} No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him
-  or known him. ^{7} Little children, let no one deceive you. Whoever practices righteousness is righteous, as he
-  is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
-  beginning. The reason the Son of God appeared was to destroy the works of the devil. ^{9} No one born of God
-  makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been
-  born of God. ^{10} By this it is evident who are the children of God, and who are the children of the devil:
-  whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^{11} For
-  this is the message that you have heard from the beginning, that we should love one another. ^{12} We should not
-  be like Cain, who was of the evil one and murdered his brother. And why did he murder him? Because his own deeds
-  were evil and his brother's righteous. ^{13} Do not be surprised, brothers, that the world hates you. ^{14} We
-  know that we have passed out of death into life, because we love the brothers. Whoever does not love abides in
-  death. ^{15} Everyone who hates his brother is a murderer, and you know that no murderer has eternal life
-  abiding in him. ^{16} By this we know love, that he laid down his life for us, and we ought to lay down our
-  lives for the brothers. ^{17} But if anyone has the world's goods and sees his brother in need, yet closes his
-  heart against him, how does God's love abide in him? ^{18} Little children, let us not love in word or talk but
-  in deed and in truth. (ESV)
+  I John 3:6-18 - ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or
+  known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is
+  righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
+  beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one born of God makes
+  a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of
+  God. ^10 By this it is evident who are the children of God, and who are the children of the devil: whoever does
+  not practice righteousness is not of God, nor is the one who does not love his brother. ^11 For this is the
+  message that you have heard from the beginning, that we should love one another. ^12 We should not be like Cain,
+  who was of the evil one and murdered his brother. And why did he murder him? Because his own deeds were evil and
+  his brother's righteous. ^13 Do not be surprised, brothers, that the world hates you. ^14 We know that we have
+  passed out of death into life, because we love the brothers. Whoever does not love abides in death. ^15 Everyone
+  who hates his brother is a murderer, and you know that no murderer has eternal life abiding in him. ^16 By this
+  we know love, that he laid down his life for us, and we ought to lay down our lives for the brothers. ^17 But if
+  anyone has the world's goods and sees his brother in need, yet closes his heart against him, how does God's love
+  abide in him? ^18 Little children, let us not love in word or talk but in deed and in truth. (ESV)
 
   II Peter 2:19-22 - They promise them freedom, but they themselves are slaves of corruption. For whatever
   overcomes a person, to that he is enslaved. For if, after they have escaped the defilements of the world through
@@ -5458,20 +5487,20 @@ Bible does teach to do good to all:
   and clothe you? And when did we see you sick or in prison and visit you? And the King will answer them, Truly, I
   say to you, as you did it to one of the least of these my brothers, you did it to me.
 
-  Luke 10:25-37 - ^{25} And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
-  inherit eternal life? ^{26} He said to him, What is written in the Law? How do you read it? ^{27} And he
-  answered, You shall love the Lord your God with all your heart and with all your soul and with all your strength
-  and with all your mind, and your neighbor as yourself. ^{28} And he said to him, You have answered correctly; do
-  this, and you will live. ^{29} But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^{30}
-  Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and
-  beat him and departed, leaving him half dead. ^{31} Now by chance a priest was going down that road, and when he
-  saw him he passed by on the other side. ^{32} So likewise a Levite, when he came to the place and saw him,
-  passed by on the other side. ^{33} But a Samaritan, as he journeyed, came to where he was, and when he saw him,
-  he had compassion. ^{34} He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his
-  own animal and brought him to an inn and took care of him. ^{35} And the next day he took out two denarii and
-  gave them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come
-  back. ^{36} Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers?
-  ^{37} He said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
+  Luke 10:25-37 - ^25 And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
+  inherit eternal life? ^26 He said to him, What is written in the Law? How do you read it? ^27 And he answered,
+  You shall love the Lord your God with all your heart and with all your soul and with all your strength and with
+  all your mind, and your neighbor as yourself. ^28 And he said to him, You have answered correctly; do this, and
+  you will live. ^29 But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^30 Jesus
+  replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat
+  him and departed, leaving him half dead. ^31 Now by chance a priest was going down that road, and when he saw
+  him he passed by on the other side. ^32 So likewise a Levite, when he came to the place and saw him, passed by
+  on the other side. ^33 But a Samaritan, as he journeyed, came to where he was, and when he saw him, he had
+  compassion. ^34 He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own
+  animal and brought him to an inn and took care of him. ^35 And the next day he took out two denarii and gave
+  them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come back.
+  ^36 Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers? ^37 He
+  said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
 
 youtube.com: She Was Left to Die in the Woods … But Love Changed Everything {@ PawsFindHome } @time: 2 min 12 sec
 Kindness doesn't aways come with conditions.
@@ -5508,17 +5537,17 @@ Also see:
 
 We must have changed to walk in the love of the truth rather than in the love of evil (sinful desire):
 
-  Romans 8:5-13 - ^{5} For those who live according to the flesh set their minds on the things of the flesh, but
-  those who live according to the Spirit set their minds on the things of the Spirit. ^{6} To set the mind on the
-  flesh is death, but to set the mind on the Spirit is life and peace. ^{7} For the mind that is set on the flesh
-  is hostile to God, for it does not submit to God's law; indeed, it cannot. ^{8} Those who are in the flesh
-  cannot please God. ^{9} You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God
-  dwells in you. Anyone who does not have the Spirit of Christ does not belong to him. ^{10} But if Christ is in
-  you, although the body is dead because of sin, the Spirit is life because of righteousness. ^{11} If the Spirit
-  of him who raised Jesus from the dead dwells in you, he who raised Christ Jesus from the dead will also give
-  life to your mortal bodies through his Spirit who dwells in you. ^{12} So then, brothers, we are debtors, not to
-  the flesh, to live according to the flesh. ^{13} For if you live according to the flesh you will die, but if by
-  the Spirit you put to death the deeds of the body, you will live. (ESV)
+  Romans 8:5-13 - ^5 For those who live according to the flesh set their minds on the things of the flesh, but
+  those who live according to the Spirit set their minds on the things of the Spirit. ^6 To set the mind on the
+  flesh is death, but to set the mind on the Spirit is life and peace. ^7 For the mind that is set on the flesh is
+  hostile to God, for it does not submit to God's law; indeed, it cannot. ^8 Those who are in the flesh cannot
+  please God. ^9 You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you.
+  Anyone who does not have the Spirit of Christ does not belong to him. ^10 But if Christ is in you, although the
+  body is dead because of sin, the Spirit is life because of righteousness. ^11 If the Spirit of him who raised
+  Jesus from the dead dwells in you, he who raised Christ Jesus from the dead will also give life to your mortal
+  bodies through his Spirit who dwells in you. ^12 So then, brothers, we are debtors, not to the flesh, to live
+  according to the flesh. ^13 For if you live according to the flesh you will die, but if by the Spirit you put to
+  death the deeds of the body, you will live. (ESV)
 
   Romans 1:18-25 - For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of
   men, who by their unrighteousness suppress the truth. For what can be known about God is plain to them, because
@@ -5541,20 +5570,20 @@ We must have changed to walk in the love of the truth rather than in the love of
   faithless, heartless, ruthless. Though they know God's decree that those who practice such things deserve to
   die, they not only do them but give approval to those who practice them. (ESV)
 
-  Romans 2:1-13 - ^{2:1} Therefore you have no excuse, O man, every one of you who judges. For in passing judgment
-  on another you condemn yourself, because you, the judge, practice the very same things. ^{2} We know that the
-  judgment of God rightly falls on those who do such things. ^{3} Do you suppose, O man—you who judge those who do
-  such things and yet do them yourself—that you will escape the judgment of God? ^{4} Or do you presume on the
+  Romans 2:1-13 - ^2:1 Therefore you have no excuse, O man, every one of you who judges. For in passing judgment
+  on another you condemn yourself, because you, the judge, practice the very same things. ^2 We know that the
+  judgment of God rightly falls on those who do such things. ^3 Do you suppose, O man—you who judge those who do
+  such things and yet do them yourself—that you will escape the judgment of God? ^4 Or do you presume on the
   riches of his kindness and forbearance and patience, not knowing that God's kindness is meant to lead you to
-  repentance? ^{5} But because of your hard and impenitent heart you are storing up wrath for yourself on the day
-  of wrath when God's righteous judgment will be revealed. ^{6} He will render to each one according to his works:
-  ^{7} to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life;
-  ^{8} but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath
-  and fury. ^{9} There will be tribulation and distress for every human being who does evil, the Jew first and
-  also the Greek, ^{10} but glory and honor and peace for everyone who does good, the Jew first and also the
-  Greek. ^{11} For God shows no partiality. ^{12} For all who have sinned without the law will also perish without
-  the law, and all who have sinned under the law will be judged by the law. ^{13} For it is not the hearers of the
-  law who are righteous before God, but the doers of the law who will be justified. (ESV)
+  repentance? ^5 But because of your hard and impenitent heart you are storing up wrath for yourself on the day of
+  wrath when God's righteous judgment will be revealed. ^6 He will render to each one according to his works: ^7
+  to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life; ^8
+  but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and
+  fury. ^9 There will be tribulation and distress for every human being who does evil, the Jew first and also the
+  Greek, ^10 but glory and honor and peace for everyone who does good, the Jew first and also the Greek. ^11 For
+  God shows no partiality. ^12 For all who have sinned without the law will also perish without the law, and all
+  who have sinned under the law will be judged by the law. ^13 For it is not the hearers of the law who are
+  righteous before God, but the doers of the law who will be justified. (ESV)
 
   Proverbs 11:19 - Whoever is steadfast in righteousness will live, but he who pursues evil will die. (ESV)
 
@@ -5694,17 +5723,16 @@ doesn't make a practice of sinning. Hoping in Jesus Christ surely then involves 
 people who think they have some kind of right to enter the Kingdom of God (rather than to simply abide in Jesus
 Christ's commandments with the hope of entering) are deluded:
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
 We've got to love love-another and resist sin and fulfill the law of Christ:
 
@@ -5874,24 +5902,24 @@ While in the sinful flesh, there will be a battle with sin, I'd imagine. But a p
 the spirit is not by nature a sinner anymore, by the grace of God. The believer who has not been born-again is
 still a sinner by nature.
 
-John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved to
-anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son remains
-forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring of
-Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen with my
-Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father. Jesus
-said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek to kill
-me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are doing what
-your father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^{42} Jesus
-said to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
-accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot bear to hear my word.
-^{44} You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
-beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out of
-his own character, for he is a liar and the father of lies. ^{45} But because I tell the truth, you do not believe
-me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^{47} Whoever is of
-God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
+John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and the
+truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father, and
+you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to them, If
+you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a man who has
+told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your father did.
+They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said to them, If
+God were your Father, you would love me, for I came from God and I am here. I came not of my own accord, but he
+sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word. ^44 You are of
+your father the devil, and your will is to do your father's desires. He was a murderer from the beginning, and has
+nothing to do with the truth, because there is no truth in him. When he lies, he speaks out of his own character,
+for he is a liar and the father of lies. ^45 But because I tell the truth, you do not believe me. ^46 Which one of
+you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever is of God hears the words of
+God. The reason why you do not hear them is that you are not of God. (ESV)
 
 I pointed John 8:31-47 to say that a person who has believed at some point still may not have been "born-again"
 yet. Because getting born-again, a person is baptised into Christ's death and their old self is crucified and they
@@ -5939,17 +5967,16 @@ People perish for lack of knowledge, knowledge that necessitates love for the tr
   truth and so be saved. Therefore God sends them a strong delusion, so that they may believe what is false, in
   order that all may be condemned who did not believe the truth but had pleasure in unrighteousness. (ESV)
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
   I John 4:8,19-21 - Anyone who does not love does not know God, because God is love. We love because he first
   loved us. If anyone says, I love God, and hates his brother, he is a liar; for he who does not love his brother
@@ -5984,22 +6011,21 @@ the truth rather than from the love of evil:
   exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
-  I John 3:6-18 - ^{6} No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him
-  or known him. ^{7} Little children, let no one deceive you. Whoever practices righteousness is righteous, as he
-  is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
-  beginning. The reason the Son of God appeared was to destroy the works of the devil. ^{9} No one born of God
-  makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been
-  born of God. ^{10} By this it is evident who are the children of God, and who are the children of the devil:
-  whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^{11} For
-  this is the message that you have heard from the beginning, that we should love one another. ^{12} We should not
-  be like Cain, who was of the evil one and murdered his brother. And why did he murder him? Because his own deeds
-  were evil and his brother's righteous. ^{13} Do not be surprised, brothers, that the world hates you. ^{14} We
-  know that we have passed out of death into life, because we love the brothers. Whoever does not love abides in
-  death. ^{15} Everyone who hates his brother is a murderer, and you know that no murderer has eternal life
-  abiding in him. ^{16} By this we know love, that he laid down his life for us, and we ought to lay down our
-  lives for the brothers. ^{17} But if anyone has the world's goods and sees his brother in need, yet closes his
-  heart against him, how does God's love abide in him? ^{18} Little children, let us not love in word or talk but
-  in deed and in truth. (ESV)
+  I John 3:6-18 - ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or
+  known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is
+  righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
+  beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one born of God makes
+  a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of
+  God. ^10 By this it is evident who are the children of God, and who are the children of the devil: whoever does
+  not practice righteousness is not of God, nor is the one who does not love his brother. ^11 For this is the
+  message that you have heard from the beginning, that we should love one another. ^12 We should not be like Cain,
+  who was of the evil one and murdered his brother. And why did he murder him? Because his own deeds were evil and
+  his brother's righteous. ^13 Do not be surprised, brothers, that the world hates you. ^14 We know that we have
+  passed out of death into life, because we love the brothers. Whoever does not love abides in death. ^15 Everyone
+  who hates his brother is a murderer, and you know that no murderer has eternal life abiding in him. ^16 By this
+  we know love, that he laid down his life for us, and we ought to lay down our lives for the brothers. ^17 But if
+  anyone has the world's goods and sees his brother in need, yet closes his heart against him, how does God's love
+  abide in him? ^18 Little children, let us not love in word or talk but in deed and in truth. (ESV)
 
   III John 1:11 - Beloved, do not imitate evil but imitate good. Whoever does good is from God; whoever does evil
   has not seen God. (ESV)
@@ -6121,16 +6147,16 @@ We should love those who are not loving us, and we should do so the way we are c
 Jesus' word, His instruction" love those who are not loving us, we are exercising faith in Jesus. In by faith
 obeying Jesus Christ from a love of the truth, we are doing God's will for us in this matter:
 
-  Luke 6:27-36 - ^{27} But I say to you who hear, Love your enemies, do good to those who hate you, ^{28} bless
-  those who curse you, pray for those who abuse you. ^{29} To one who strikes you on the cheek, offer the other
-  also, and from one who takes away your cloak do not withhold your tunic either. ^{30} Give to everyone who begs
-  from you, and from one who takes away your goods do not demand them back. ^{31} And as you wish that others
-  would do to you, do so to them. ^{32} If you love those who love you, what benefit is that to you? For even
-  sinners love those who love them. ^{33} And if you do good to those who do good to you, what benefit is that to
-  you? For even sinners do the same. ^{34} And if you lend to those from whom you expect to receive, what credit
-  is that to you? Even sinners lend to sinners, to get back the same amount. ^{35} But love your enemies, and do
-  good, and lend, expecting nothing in return, and your reward will be great, and you will be sons of the Most
-  High, for he is kind to the ungrateful and the evil. ^{36} Be merciful, even as your Father is merciful. (ESV)
+  Luke 6:27-36 - ^27 But I say to you who hear, Love your enemies, do good to those who hate you, ^28 bless those
+  who curse you, pray for those who abuse you. ^29 To one who strikes you on the cheek, offer the other also, and
+  from one who takes away your cloak do not withhold your tunic either. ^30 Give to everyone who begs from you,
+  and from one who takes away your goods do not demand them back. ^31 And as you wish that others would do to you,
+  do so to them. ^32 If you love those who love you, what benefit is that to you? For even sinners love those who
+  love them. ^33 And if you do good to those who do good to you, what benefit is that to you? For even sinners do
+  the same. ^34 And if you lend to those from whom you expect to receive, what credit is that to you? Even sinners
+  lend to sinners, to get back the same amount. ^35 But love your enemies, and do good, and lend, expecting
+  nothing in return, and your reward will be great, and you will be sons of the Most High, for he is kind to the
+  ungrateful and the evil. ^36 Be merciful, even as your Father is merciful. (ESV)
 
   Exodus 22:25 - If you lend money to any of my people with you who is poor, you shall not be like a moneylender
   to him, and you shall not exact interest from him. (ESV)
@@ -6152,19 +6178,19 @@ conscience (I Timothy 1:18-19). We must love God and His word rather than evil a
   previously made about you, that by them you may wage the good warfare, holding faith and a good conscience. By
   rejecting this, some have made shipwreck of their faith, (ESV)
 
-  II Peter 1:3-12 - ^{3} His divine power has granted to us all things that pertain to life and godliness, through
-  the knowledge of him who called us to his own glory and excellence, ^{4} by which he has granted to us his
+  II Peter 1:3-12 - ^3 His divine power has granted to us all things that pertain to life and godliness, through
+  the knowledge of him who called us to his own glory and excellence, ^4 by which he has granted to us his
   precious and very great promises, so that through them you may become partakers of the divine nature, having
-  escaped from the corruption that is in the world because of sinful desire. ^{5} For this very reason, make every
-  effort to supplement your faith with virtue, and virtue with knowledge, ^{6} and knowledge with self-control,
-  and self-control with steadfastness, and steadfastness with godliness, ^{7} and godliness with brotherly
-  affection, and brotherly affection with love. ^{8} For if these qualities are yours and are increasing, they
-  keep you from being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^{9} For whoever lacks
-  these qualities is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins.
-  ^{10} Therefore, brothers, be all the more diligent to make your calling and election sure, for if you practice
-  these qualities you will never fall. ^{11} For in this way there will be richly provided for you an entrance
-  into the eternal kingdom of our Lord and Savior Jesus Christ. ^{12} Therefore I intend always to remind you of
-  these qualities, though you know them and are established in the truth that you have. (ESV)
+  escaped from the corruption that is in the world because of sinful desire. ^5 For this very reason, make every
+  effort to supplement your faith with virtue, and virtue with knowledge, ^6 and knowledge with self-control, and
+  self-control with steadfastness, and steadfastness with godliness, ^7 and godliness with brotherly affection,
+  and brotherly affection with love. ^8 For if these qualities are yours and are increasing, they keep you from
+  being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^9 For whoever lacks these qualities
+  is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins. ^10 Therefore,
+  brothers, be all the more diligent to make your calling and election sure, for if you practice these qualities
+  you will never fall. ^11 For in this way there will be richly provided for you an entrance into the eternal
+  kingdom of our Lord and Savior Jesus Christ. ^12 Therefore I intend always to remind you of these qualities,
+  though you know them and are established in the truth that you have. (ESV)
 
   I Timothy 1:5-7 - The aim of our charge is love that issues from a pure heart and a good conscience and a
   sincere faith. Certain persons, by swerving from these, have wandered away into vain discussion, desiring to be
@@ -6180,17 +6206,16 @@ hold our faith we are sanctified (cleaned up):
   that you heard, which has been proclaimed in all creation under heaven, and of which I, Paul, became a minister.
   (ESV)
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
 It's important to go on in faith in the truth and love for the truth, holding faith with a good conscience:
 
@@ -6468,21 +6493,21 @@ deeds in obedience to Jesus Christ:
 The love of Jesus and the love of God and practicing righteousness and not practicing wickedness all go hand-in
 hand. We must love God and His family:
 
-  John 3:1-15 - ^{3:1} Now there was a man of the Pharisees named Nicodemus, a ruler of the Jews. ^{2} This man
-  came to Jesus by night and said to him, Rabbi, we know that you are a teacher come from God, for no one can do
-  these signs that you do unless God is with him. ^{3} Jesus answered him, Truly, truly, I say to you, unless one
-  is born again he cannot see the kingdom of God. ^{4} Nicodemus said to him, How can a man be born when he is
-  old? Can he enter a second time into his mother's womb and be born? ^{5} Jesus answered, Truly, truly, I say to
-  you, unless one is born of water and the Spirit, he cannot enter the kingdom of God. ^{6} That which is born of
-  the flesh is flesh, and that which is born of the Spirit is spirit. ^{7} Do not marvel that I said to you, You
-  must be born again. ^{8} The wind blows where it wishes, and you hear its sound, but you do not know where it
-  comes from or where it goes. So it is with everyone who is born of the Spirit. ^{9} Nicodemus said to him, How
-  can these things be? ^{10} Jesus answered him, Are you the teacher of Israel and yet you do not understand these
-  things? ^{11} Truly, truly, I say to you, we speak of what we know, and bear witness to what we have seen, but
-  you do not receive our testimony. ^{12} If I have told you earthly things and you do not believe, how can you
-  believe if I tell you heavenly things? ^{13} No one has ascended into heaven except he who descended from
-  heaven, the Son of Man. ^{14} And as Moses lifted up the serpent in the wilderness, so must the Son of Man be
-  lifted up, ^{15} that whoever believes in him may have eternal life. (ESV)
+  John 3:1-15 - ^3:1 Now there was a man of the Pharisees named Nicodemus, a ruler of the Jews. ^2 This man came
+  to Jesus by night and said to him, Rabbi, we know that you are a teacher come from God, for no one can do these
+  signs that you do unless God is with him. ^3 Jesus answered him, Truly, truly, I say to you, unless one is born
+  again he cannot see the kingdom of God. ^4 Nicodemus said to him, How can a man be born when he is old? Can he
+  enter a second time into his mother's womb and be born? ^5 Jesus answered, Truly, truly, I say to you, unless
+  one is born of water and the Spirit, he cannot enter the kingdom of God. ^6 That which is born of the flesh is
+  flesh, and that which is born of the Spirit is spirit. ^7 Do not marvel that I said to you, You must be born
+  again. ^8 The wind blows where it wishes, and you hear its sound, but you do not know where it comes from or
+  where it goes. So it is with everyone who is born of the Spirit. ^9 Nicodemus said to him, How can these things
+  be? ^10 Jesus answered him, Are you the teacher of Israel and yet you do not understand these things? ^11 Truly,
+  truly, I say to you, we speak of what we know, and bear witness to what we have seen, but you do not receive our
+  testimony. ^12 If I have told you earthly things and you do not believe, how can you believe if I tell you
+  heavenly things? ^13 No one has ascended into heaven except he who descended from heaven, the Son of Man. ^14
+  And as Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up, ^15 that whoever
+  believes in him may have eternal life. (ESV)
 
   John 3:16-21 - For God so loved the world, that he gave his only Son, that whoever believes in him should not
   perish but have eternal life. For God did not send his Son into the world to condemn the world, but in order
@@ -6900,17 +6925,16 @@ Christ:
   I John 2:3-4 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
   know him but does not keep his commandments is a liar, and the truth is not in him, (ESV)
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
   I John 3:13-16 - Do not be surprised, brothers, that the world hates you. We know that we have passed out of
   death into life, because we love the brothers. Whoever does not love abides in death. Everyone who hates his
@@ -7399,16 +7423,16 @@ So in this order a person is born-again:
 Also involve when becoming a son of God is coming around to walking in the love of God which involves even loving
 one's enemies, doing good to those who persectute them.
 
-  Luke 6:27-36 - ^{27} But I say to you who hear, Love your enemies, do good to those who hate you, ^{28} bless
-  those who curse you, pray for those who abuse you. ^{29} To one who strikes you on the cheek, offer the other
-  also, and from one who takes away your cloak do not withhold your tunic either. ^{30} Give to everyone who begs
-  from you, and from one who takes away your goods do not demand them back. ^{31} And as you wish that others
-  would do to you, do so to them. ^{32} If you love those who love you, what benefit is that to you? For even
-  sinners love those who love them. ^{33} And if you do good to those who do good to you, what benefit is that to
-  you? For even sinners do the same. ^{34} And if you lend to those from whom you expect to receive, what credit
-  is that to you? Even sinners lend to sinners, to get back the same amount. ^{35} But love your enemies, and do
-  good, and lend, expecting nothing in return, and your reward will be great, and you will be sons of the Most
-  High, for he is kind to the ungrateful and the evil. ^{36} Be merciful, even as your Father is merciful. (ESV)
+  Luke 6:27-36 - ^27 But I say to you who hear, Love your enemies, do good to those who hate you, ^28 bless those
+  who curse you, pray for those who abuse you. ^29 To one who strikes you on the cheek, offer the other also, and
+  from one who takes away your cloak do not withhold your tunic either. ^30 Give to everyone who begs from you,
+  and from one who takes away your goods do not demand them back. ^31 And as you wish that others would do to you,
+  do so to them. ^32 If you love those who love you, what benefit is that to you? For even sinners love those who
+  love them. ^33 And if you do good to those who do good to you, what benefit is that to you? For even sinners do
+  the same. ^34 And if you lend to those from whom you expect to receive, what credit is that to you? Even sinners
+  lend to sinners, to get back the same amount. ^35 But love your enemies, and do good, and lend, expecting
+  nothing in return, and your reward will be great, and you will be sons of the Most High, for he is kind to the
+  ungrateful and the evil. ^36 Be merciful, even as your Father is merciful. (ESV)
 
 The word of God given through Jesus is what we are born-again by. So Father God fathers us through the word of
 Christ.
@@ -7586,17 +7610,16 @@ they have real faith:
   Romans 14:23 - But whoever has doubts is condemned if he eats, because the eating is not from faith. For
   whatever does not proceed from faith is sin. (ESV)
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
 When someone begins and continues on by faith in Jesus Christ calling on God as their Father, there is a change of
 allegience resulting in a divorce from the world they once knew. God then disciplines and cleans us up and the
@@ -7685,17 +7708,16 @@ sanctified, and that's a promise:
   another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this
   we know that he abides in us, by the Spirit whom he has given us. (ESV)
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
   John 8:34-35,36,42,51 - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to
   sin. The slave does not remain in the house forever; the son remains forever. So if the Son sets you free, you
@@ -7911,17 +7933,17 @@ was called "Jesus". For he will save his people from their sins.
   II Peter 3:7 - But by the same word the heavens and earth that now exist are stored up for fire, being kept
   until the day of judgment and destruction of the ungodly. (ESV)
 
-  Romans 6:16-18,7:25,8:1-4 - ^{16} Do you not know that if you present yourselves to anyone as obedient slaves,
-  you are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to
-  righteousness? ^{17} But thanks be to God, that you who were once slaves of sin have become obedient from the
-  heart to the standard of teaching to which you were committed, ^{18} and, having been set free from sin, have
-  become slaves of righteousness. ^{25} Thanks be to God through Jesus Christ our Lord! So then, I myself serve
-  the law of God with my mind, but with my flesh I serve the law of sin. ^{8:1} There is therefore now no
-  condemnation for those who are in Christ Jesus. ^{2} For the law of the Spirit of life has set you free in
-  Christ Jesus from the law of sin and death. ^{3} For God has done what the law, weakened by the flesh, could not
-  do. By sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, ^{4} in
-  order that the righteous requirement of the law might be fulfilled in us, who walk not according to the flesh
-  but according to the Spirit. (ESV)
+  Romans 6:16-18,7:25,8:1-4 - ^16 Do you not know that if you present yourselves to anyone as obedient slaves, you
+  are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to
+  righteousness? ^17 But thanks be to God, that you who were once slaves of sin have become obedient from the
+  heart to the standard of teaching to which you were committed, ^18 and, having been set free from sin, have
+  become slaves of righteousness. ^25 Thanks be to God through Jesus Christ our Lord! So then, I myself serve the
+  law of God with my mind, but with my flesh I serve the law of sin. ^8:1 There is therefore now no condemnation
+  for those who are in Christ Jesus. ^2 For the law of the Spirit of life has set you free in Christ Jesus from
+  the law of sin and death. ^3 For God has done what the law, weakened by the flesh, could not do. By sending his
+  own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, ^4 in order that the
+  righteous requirement of the law might be fulfilled in us, who walk not according to the flesh but according to
+  the Spirit. (ESV)
 
 We need to be those who love God's righteous precepts:
 
@@ -9013,37 +9035,37 @@ have believed. Now Jesus did many other signs in the presence of the disciples, 
 written in this book; (ESV)
 • Luke 24:25 - And he said to them, O foolish ones, and slow of heart to believe all that the prophets
 have spoken! (ESV)
-• John 6:35-45,53-69 - ^{35} Jesus said to them, I am the bread of life; whoever comes to me shall not
-hunger, and whoever believes in me shall never thirst. ^{36} But I said to you that you have seen me
-and yet do not believe. ^{37} All that the Father gives me will come to me, and whoever comes to me
-I will never cast out. ^{38} For I have come down from heaven, not to do my own will but the will of
-him who sent me. ^{39} And this is the will of him who sent me, that I should lose nothing of all
-that he has given me, but raise it up on the last day. ^{40} For this is the will of my Father, that
-everyone who looks on the Son and believes in him should have eternal life, and I will raise him up
-on the last day. ^{41} So the Jews grumbled about him, because he said, I am the bread that came
-down from heaven. ^{42} They said, Is not this Jesus, the son of Joseph, whose father and mother we
-know? How does he now say, I have come down from heaven? ^{43} Jesus answered them, Do not grumble
-among yourselves. ^{44} No one can come to me unless the Father who sent me draws him. And I will
-raise him up on the last day. ^{45} It is written in the Prophets, And they will all be taught by
-God. Everyone who has heard and learned from the Father comes to me— ^{53} So Jesus said to them,
-Truly, truly, I say to you, unless you eat the flesh of the Son of Man and drink his blood, you have
-no life in you. ^{54} Whoever feeds on my flesh and drinks my blood has eternal life, and I will
-raise him up on the last day. ^{55} For my flesh is true food, and my blood is true drink. ^{56}
-Whoever feeds on my flesh and drinks my blood abides in me, and I in him. ^{57} As the living Father
-sent me, and I live because of the Father, so whoever feeds on me, he also will live because of me.
-^{58} This is the bread that came down from heaven, not as the fathers ate and died. Whoever feeds
-on this bread will live forever. ^{59} Jesus said these things in the synagogue, as he taught at
-Capernaum. ^{60} When many of his disciples heard it, they said, This is a hard saying; who can
-listen to it? ^{61} But Jesus, knowing in himself that his disciples were grumbling about this, said
-to them, Do you take offense at this? ^{62} Then what if you were to see the Son of Man ascending to
-where he was before? ^{63} It is the Spirit who gives life; the flesh is of no avail. The words that
-I have spoken to you are spirit and life. ^{64} But there are some of you who do not believe. (For
-Jesus knew from the beginning who those were who did not believe, and who it was who would betray
-him.) ^{65} And he said, This is why I told you that no one can come to me unless it is granted him
-by the Father. ^{66} After this many of his disciples turned back and no longer walked with him.
-^{67} So Jesus said to the Twelve, Do you want to go away as well? ^{68} Simon Peter answered him,
-Lord, to whom shall we go? You have the words of eternal life, ^{69} and we have believed, and have
-come to know, that you are the Holy One of God. (ESV)
+• John 6:35-45,53-69 - ^35 Jesus said to them, I am the bread of life; whoever comes to me shall not
+hunger, and whoever believes in me shall never thirst. ^36 But I said to you that you have seen me
+and yet do not believe. ^37 All that the Father gives me will come to me, and whoever comes to me I
+will never cast out. ^38 For I have come down from heaven, not to do my own will but the will of him
+who sent me. ^39 And this is the will of him who sent me, that I should lose nothing of all that he
+has given me, but raise it up on the last day. ^40 For this is the will of my Father, that everyone
+who looks on the Son and believes in him should have eternal life, and I will raise him up on the
+last day. ^41 So the Jews grumbled about him, because he said, I am the bread that came down from
+heaven. ^42 They said, Is not this Jesus, the son of Joseph, whose father and mother we know? How
+does he now say, I have come down from heaven? ^43 Jesus answered them, Do not grumble among
+yourselves. ^44 No one can come to me unless the Father who sent me draws him. And I will raise him
+up on the last day. ^45 It is written in the Prophets, And they will all be taught by God. Everyone
+who has heard and learned from the Father comes to me— ^53 So Jesus said to them, Truly, truly, I
+say to you, unless you eat the flesh of the Son of Man and drink his blood, you have no life in you.
+^54 Whoever feeds on my flesh and drinks my blood has eternal life, and I will raise him up on the
+last day. ^55 For my flesh is true food, and my blood is true drink. ^56 Whoever feeds on my flesh
+and drinks my blood abides in me, and I in him. ^57 As the living Father sent me, and I live because
+of the Father, so whoever feeds on me, he also will live because of me. ^58 This is the bread that
+came down from heaven, not as the fathers ate and died. Whoever feeds on this bread will live
+forever. ^59 Jesus said these things in the synagogue, as he taught at Capernaum. ^60 When many of
+his disciples heard it, they said, This is a hard saying; who can listen to it? ^61 But Jesus,
+knowing in himself that his disciples were grumbling about this, said to them, Do you take offense
+at this? ^62 Then what if you were to see the Son of Man ascending to where he was before? ^63 It is
+the Spirit who gives life; the flesh is of no avail. The words that I have spoken to you are spirit
+and life. ^64 But there are some of you who do not believe. (For Jesus knew from the beginning who
+those were who did not believe, and who it was who would betray him.) ^65 And he said, This is why I
+told you that no one can come to me unless it is granted him by the Father. ^66 After this many of
+his disciples turned back and no longer walked with him. ^67 So Jesus said to the Twelve, Do you
+want to go away as well? ^68 Simon Peter answered him, Lord, to whom shall we go? You have the words
+of eternal life, ^69 and we have believed, and have come to know, that you are the Holy One of God.
+(ESV)
 • Be transformed by the renewal of your mind
 • Romans 12:2 - Do not be conformed to this world, but be transformed by the renewal of your mind, that by
 testing you may discern what is the will of God, what is good and acceptable and perfect. (ESV)
@@ -9109,17 +9131,17 @@ righteousness. By his wounds you have been healed. (ESV)
 in the likeness of sinful flesh and for sin, he condemned sin in the flesh, in order that the righteous
 requirement of the law might be fulfilled in us, who walk not according to the flesh but according to the
 Spirit. (ESV)
-• I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who
-makes a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he
-appeared to take away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning;
-no one who keeps on sinning has either seen him or known him. ^{7} Little children, let no one deceive
-you. Whoever practices righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of
-sinning is of the devil, for the devil has been sinning from the beginning. The reason the Son of God
-appeared was to destroy the works of the devil. ^{9} No one born of God makes a practice of sinning, for
-God's seed abides in him, and he cannot keep on sinning because he has been born of God. ^{10} By this it
-is evident who are the children of God, and who are the children of the devil: whoever does not practice
-righteousness is not of God, nor is the one who does not love his brother. ^{11} For this is the message
-that you have heard from the beginning, that we should love one another. (ESV)
+• I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who
+makes a practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared
+to take away sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who
+keeps on sinning has either seen him or known him. ^7 Little children, let no one deceive you. Whoever
+practices righteousness is righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of
+the devil, for the devil has been sinning from the beginning. The reason the Son of God appeared was to
+destroy the works of the devil. ^9 No one born of God makes a practice of sinning, for God's seed abides
+in him, and he cannot keep on sinning because he has been born of God. ^10 By this it is evident who are
+the children of God, and who are the children of the devil: whoever does not practice righteousness is
+not of God, nor is the one who does not love his brother. ^11 For this is the message that you have heard
+from the beginning, that we should love one another. (ESV)
 • Luke 6:45 - The good person out of the good treasure of his heart produces good, and the evil person out
 of his evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
 • I Corinthians 16:13-14 - Be watchful, stand firm in the faith, act like men, be strong. Let all that you
@@ -9535,17 +9557,17 @@ Corinthians 3:6-9) while Christ's law (commandments) is life.:
 
 With Jesus Christ as our Master we can through faith in Him fulfill the requirement of the law:
 
-  Romans 6:16-18,7:25,8:1-4 - ^{16} Do you not know that if you present yourselves to anyone as obedient slaves,
-  you are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to
-  righteousness? ^{17} But thanks be to God, that you who were once slaves of sin have become obedient from the
-  heart to the standard of teaching to which you were committed, ^{18} and, having been set free from sin, have
-  become slaves of righteousness. ^{25} Thanks be to God through Jesus Christ our Lord! So then, I myself serve
-  the law of God with my mind, but with my flesh I serve the law of sin. ^{8:1} There is therefore now no
-  condemnation for those who are in Christ Jesus. ^{2} For the law of the Spirit of life has set you free in
-  Christ Jesus from the law of sin and death. ^{3} For God has done what the law, weakened by the flesh, could not
-  do. By sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, ^{4} in
-  order that the righteous requirement of the law might be fulfilled in us, who walk not according to the flesh
-  but according to the Spirit. (ESV)
+  Romans 6:16-18,7:25,8:1-4 - ^16 Do you not know that if you present yourselves to anyone as obedient slaves, you
+  are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to
+  righteousness? ^17 But thanks be to God, that you who were once slaves of sin have become obedient from the
+  heart to the standard of teaching to which you were committed, ^18 and, having been set free from sin, have
+  become slaves of righteousness. ^25 Thanks be to God through Jesus Christ our Lord! So then, I myself serve the
+  law of God with my mind, but with my flesh I serve the law of sin. ^8:1 There is therefore now no condemnation
+  for those who are in Christ Jesus. ^2 For the law of the Spirit of life has set you free in Christ Jesus from
+  the law of sin and death. ^3 For God has done what the law, weakened by the flesh, could not do. By sending his
+  own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, ^4 in order that the
+  righteous requirement of the law might be fulfilled in us, who walk not according to the flesh but according to
+  the Spirit. (ESV)
 
 It's not possible for someone to love God if they hate their brother:
 
@@ -12018,20 +12040,20 @@ can "put to death the deeds of the sinful body":
   to nothing, so that we would no longer be enslaved to sin. For one who has died has been set free from sin. Now
   if we have died with Christ, we believe that we will also live with him. (ESV)
 
-  Romans 2:1-13 - ^{2:1} Therefore you have no excuse, O man, every one of you who judges. For in passing judgment
-  on another you condemn yourself, because you, the judge, practice the very same things. ^{2} We know that the
-  judgment of God rightly falls on those who do such things. ^{3} Do you suppose, O man—you who judge those who do
-  such things and yet do them yourself—that you will escape the judgment of God? ^{4} Or do you presume on the
+  Romans 2:1-13 - ^2:1 Therefore you have no excuse, O man, every one of you who judges. For in passing judgment
+  on another you condemn yourself, because you, the judge, practice the very same things. ^2 We know that the
+  judgment of God rightly falls on those who do such things. ^3 Do you suppose, O man—you who judge those who do
+  such things and yet do them yourself—that you will escape the judgment of God? ^4 Or do you presume on the
   riches of his kindness and forbearance and patience, not knowing that God's kindness is meant to lead you to
-  repentance? ^{5} But because of your hard and impenitent heart you are storing up wrath for yourself on the day
-  of wrath when God's righteous judgment will be revealed. ^{6} He will render to each one according to his works:
-  ^{7} to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life;
-  ^{8} but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath
-  and fury. ^{9} There will be tribulation and distress for every human being who does evil, the Jew first and
-  also the Greek, ^{10} but glory and honor and peace for everyone who does good, the Jew first and also the
-  Greek. ^{11} For God shows no partiality. ^{12} For all who have sinned without the law will also perish without
-  the law, and all who have sinned under the law will be judged by the law. ^{13} For it is not the hearers of the
-  law who are righteous before God, but the doers of the law who will be justified. (ESV)
+  repentance? ^5 But because of your hard and impenitent heart you are storing up wrath for yourself on the day of
+  wrath when God's righteous judgment will be revealed. ^6 He will render to each one according to his works: ^7
+  to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life; ^8
+  but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and
+  fury. ^9 There will be tribulation and distress for every human being who does evil, the Jew first and also the
+  Greek, ^10 but glory and honor and peace for everyone who does good, the Jew first and also the Greek. ^11 For
+  God shows no partiality. ^12 For all who have sinned without the law will also perish without the law, and all
+  who have sinned under the law will be judged by the law. ^13 For it is not the hearers of the law who are
+  righteous before God, but the doers of the law who will be justified. (ESV)
 
 If someone does a good deed from faith then by definition they ceased doing evil deeds. So we must have died to
 sin, and be walking by faith in Jesus Christ. So it makes sense to consider how to stir up one-another to lve and
@@ -12107,40 +12129,39 @@ Inheriting the Kingdom of God also requires to not be practicing any such sexual
   sins against his own body. Or do you not know that your body is a temple of the Holy Spirit within you, whom you
   have from God? You are not your own, for you were bought with a price. So glorify God in your body. (ESV)
 
-  Leviticus 18:1-30 - ^{18:1} And the Lord spoke to Moses, saying, ^{2} Speak to the people of Israel and say to
-  them, I am the Lord your God. ^{3} You shall not do as they do in the land of Egypt, where you lived, and you
-  shall not do as they do in the land of Canaan, to which I am bringing you. You shall not walk in their statutes.
-  ^{4} You shall follow my rules and keep my statutes and walk in them. I am the Lord your God. ^{5} You shall
-  therefore keep my statutes and my rules; if a person does them, he shall live by them: I am the Lord. ^{6} None
-  of you shall approach any one of his close relatives to uncover nakedness. I am the Lord. ^{7} You shall not
-  uncover the nakedness of your father, which is the nakedness of your mother; she is your mother, you shall not
-  uncover her nakedness. ^{8} You shall not uncover the nakedness of your father's wife; it is your father's
-  nakedness. ^{9} You shall not uncover the nakedness of your sister, your father's daughter or your mother's
-  daughter, whether brought up in the family or in another home. ^{10} You shall not uncover the nakedness of your
-  son's daughter or of your daughter's daughter, for their nakedness is your own nakedness. ^{11} You shall not
-  uncover the nakedness of your father's wife's daughter, brought up in your father's family, since she is your
-  sister. ^{12} You shall not uncover the nakedness of your father's sister; she is your father's relative. ^{13}
-  You shall not uncover the nakedness of your mother's sister, for she is your mother's relative. ^{14} You shall
-  not uncover the nakedness of your father's brother, that is, you shall not approach his wife; she is your aunt.
-  ^{15} You shall not uncover the nakedness of your daughter-in-law; she is your son's wife, you shall not uncover
-  her nakedness. ^{16} You shall not uncover the nakedness of your brother's wife; it is your brother's nakedness.
-  ^{17} You shall not uncover the nakedness of a woman and of her daughter, and you shall not take her son's
-  daughter or her daughter's daughter to uncover her nakedness; they are relatives; it is depravity. ^{18} And you
-  shall not take a woman as a rival wife to her sister, uncovering her nakedness while her sister is still alive.
-  ^{19} You shall not approach a woman to uncover her nakedness while she is in her menstrual uncleanness. ^{20}
-  And you shall not lie sexually with your neighbor's wife and so make yourself unclean with her. ^{21} You shall
-  not give any of your children to offer them to Molech, and so profane the name of your God: I am the Lord. ^{22}
-  You shall not lie with a male as with a woman; it is an abomination. ^{23} And you shall not lie with any animal
-  and so make yourself unclean with it, neither shall any woman give herself to an animal to lie with it: it is
-  perversion. ^{24} Do not make yourselves unclean by any of these things, for by all these the nations I am
-  driving out before you have become unclean, ^{25} and the land became unclean, so that I punished its iniquity,
-  and the land vomited out its inhabitants. ^{26} But you shall keep my statutes and my rules and do none of these
-  abominations, either the native or the stranger who sojourns among you ^{27} (for the people of the land, who
-  were before you, did all of these abominations, so that the land became unclean), ^{28} lest the land vomit you
-  out when you make it unclean, as it vomited out the nation that was before you. ^{29} For everyone who does any
-  of these abominations, the persons who do them shall be cut off from among their people. ^{30} So keep my charge
-  never to practice any of these abominable customs that were practiced before you, and never to make yourselves
-  unclean by them: I am the Lord your God. (ESV)
+  Leviticus 18:1-30 - ^18:1 And the Lord spoke to Moses, saying, ^2 Speak to the people of Israel and say to them,
+  I am the Lord your God. ^3 You shall not do as they do in the land of Egypt, where you lived, and you shall not
+  do as they do in the land of Canaan, to which I am bringing you. You shall not walk in their statutes. ^4 You
+  shall follow my rules and keep my statutes and walk in them. I am the Lord your God. ^5 You shall therefore keep
+  my statutes and my rules; if a person does them, he shall live by them: I am the Lord. ^6 None of you shall
+  approach any one of his close relatives to uncover nakedness. I am the Lord. ^7 You shall not uncover the
+  nakedness of your father, which is the nakedness of your mother; she is your mother, you shall not uncover her
+  nakedness. ^8 You shall not uncover the nakedness of your father's wife; it is your father's nakedness. ^9 You
+  shall not uncover the nakedness of your sister, your father's daughter or your mother's daughter, whether
+  brought up in the family or in another home. ^10 You shall not uncover the nakedness of your son's daughter or
+  of your daughter's daughter, for their nakedness is your own nakedness. ^11 You shall not uncover the nakedness
+  of your father's wife's daughter, brought up in your father's family, since she is your sister. ^12 You shall
+  not uncover the nakedness of your father's sister; she is your father's relative. ^13 You shall not uncover the
+  nakedness of your mother's sister, for she is your mother's relative. ^14 You shall not uncover the nakedness of
+  your father's brother, that is, you shall not approach his wife; she is your aunt. ^15 You shall not uncover the
+  nakedness of your daughter-in-law; she is your son's wife, you shall not uncover her nakedness. ^16 You shall
+  not uncover the nakedness of your brother's wife; it is your brother's nakedness. ^17 You shall not uncover the
+  nakedness of a woman and of her daughter, and you shall not take her son's daughter or her daughter's daughter
+  to uncover her nakedness; they are relatives; it is depravity. ^18 And you shall not take a woman as a rival
+  wife to her sister, uncovering her nakedness while her sister is still alive. ^19 You shall not approach a woman
+  to uncover her nakedness while she is in her menstrual uncleanness. ^20 And you shall not lie sexually with your
+  neighbor's wife and so make yourself unclean with her. ^21 You shall not give any of your children to offer them
+  to Molech, and so profane the name of your God: I am the Lord. ^22 You shall not lie with a male as with a
+  woman; it is an abomination. ^23 And you shall not lie with any animal and so make yourself unclean with it,
+  neither shall any woman give herself to an animal to lie with it: it is perversion. ^24 Do not make yourselves
+  unclean by any of these things, for by all these the nations I am driving out before you have become unclean,
+  ^25 and the land became unclean, so that I punished its iniquity, and the land vomited out its inhabitants. ^26
+  But you shall keep my statutes and my rules and do none of these abominations, either the native or the stranger
+  who sojourns among you ^27 (for the people of the land, who were before you, did all of these abominations, so
+  that the land became unclean), ^28 lest the land vomit you out when you make it unclean, as it vomited out the
+  nation that was before you. ^29 For everyone who does any of these abominations, the persons who do them shall
+  be cut off from among their people. ^30 So keep my charge never to practice any of these abominable customs that
+  were practiced before you, and never to make yourselves unclean by them: I am the Lord your God. (ESV)
 
 So what do you think? Is there a difference between entering and inheriting the Kingdom of God? I think there is
 at least a varied inheritance that depends on sanctification.
@@ -12319,17 +12340,16 @@ salvation.
   John 10:1 - Truly, truly, I say to you, he who does not enter the sheepfold by the door but climbs in by another
   way, that man is a thief and a robber. (ESV)
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
   I Peter 4:18-19;5:8-12 - And If the righteous is scarcely saved, what will become of the ungodly and the sinner?
   Therefore let those who suffer according to God's will entrust their souls to a faithful Creator while doing
@@ -12377,17 +12397,16 @@ attacks. Where there has been failure in resisting the will of the flesh, I thin
 to be dirtied. But I believe the soul can yet be cleaned through continued obedience to Jesus Christ for a love of
 my family in Christ:
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
 Well, the way to have one's soul purified to to obey Christ. I'll surely endeavour to continue doing that:
 
@@ -12469,19 +12488,19 @@ Christ's finished work:
   to be rich in good works, to be generous and ready to share, thus storing up treasure for themselves as a good
   foundation for the future, so that they may take hold of that which is truly life. (ESV)
 
-  II Peter 1:3-12 - ^{3} His divine power has granted to us all things that pertain to life and godliness, through
-  the knowledge of him who called us to his own glory and excellence, ^{4} by which he has granted to us his
+  II Peter 1:3-12 - ^3 His divine power has granted to us all things that pertain to life and godliness, through
+  the knowledge of him who called us to his own glory and excellence, ^4 by which he has granted to us his
   precious and very great promises, so that through them you may become partakers of the divine nature, having
-  escaped from the corruption that is in the world because of sinful desire. ^{5} For this very reason, make every
-  effort to supplement your faith with virtue, and virtue with knowledge, ^{6} and knowledge with self-control,
-  and self-control with steadfastness, and steadfastness with godliness, ^{7} and godliness with brotherly
-  affection, and brotherly affection with love. ^{8} For if these qualities are yours and are increasing, they
-  keep you from being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^{9} For whoever lacks
-  these qualities is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins.
-  ^{10} Therefore, brothers, be all the more diligent to make your calling and election sure, for if you practice
-  these qualities you will never fall. ^{11} For in this way there will be richly provided for you an entrance
-  into the eternal kingdom of our Lord and Savior Jesus Christ. ^{12} Therefore I intend always to remind you of
-  these qualities, though you know them and are established in the truth that you have. (ESV)
+  escaped from the corruption that is in the world because of sinful desire. ^5 For this very reason, make every
+  effort to supplement your faith with virtue, and virtue with knowledge, ^6 and knowledge with self-control, and
+  self-control with steadfastness, and steadfastness with godliness, ^7 and godliness with brotherly affection,
+  and brotherly affection with love. ^8 For if these qualities are yours and are increasing, they keep you from
+  being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^9 For whoever lacks these qualities
+  is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins. ^10 Therefore,
+  brothers, be all the more diligent to make your calling and election sure, for if you practice these qualities
+  you will never fall. ^11 For in this way there will be richly provided for you an entrance into the eternal
+  kingdom of our Lord and Savior Jesus Christ. ^12 Therefore I intend always to remind you of these qualities,
+  though you know them and are established in the truth that you have. (ESV)
 
   I Corinthians 3:7-15 - So neither he who plants nor he who waters is anything, but only God who gives the
   growth. He who plants and he who waters are one, and each will receive his wages according to his labor. For we
@@ -12578,25 +12597,24 @@ somebody is saved from committing sin, their household is saved. (If a man is sa
 salvation comes their wife and to their children, to those calling them 'father' and to those who they are calling
 'brother' and 'sister'). Salvation is not simply about oneself but for their household:
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
   Jeremiah 7:8-11 - Behold, ye trust in lying words, that cannot profit. Will ye steal, murder, and commit
   adultery, and swear falsely, and burn incense unto Baal, and walk after other gods whom ye know not; And come
@@ -13097,17 +13115,17 @@ A person who has been forgiven much, loves much. So somebody who is forgiven by 
 person who loves Jesus will be "law of faith"-abiding (John 14:15, Romans 3:27, I Corinthians 9:21, Matthew
 13:41):
 
-  Luke 7:40-50 - ^{40} And Jesus answering said to him, Simon, I have something to say to you. And he answered,
-  Say it, Teacher. ^{41} A certain moneylender had two debtors. One owed five hundred denarii, and the other
-  fifty. ^{42} When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^{43}
-  Simon answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^{44} Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^{45} You
-  gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^{46} You did not anoint my
-  head with oil, but she has anointed my feet with ointment. ^{47} Therefore I tell you, her sins, which are many,
-  are forgiven—for she loved much. But he who is forgiven little, loves little. ^{48} And he said to her, Your
-  sins are forgiven. ^{49} Then those who were at table with him began to say among themselves, Who is this, who
-  even forgives sins? ^{50} And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
+  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
+  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
+  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
+  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
+  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
+  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
+  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
+  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
+  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
+  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
 
   John 14:15 - If you love me, you will keep my commandments. (ESV)
 
@@ -13323,19 +13341,19 @@ Knowing then that God is not mocked, we ought to walk worthily of His commandmen
 God does it like this, but we must unite faith in Jesus Christ with patience (continuing in faith in Jesus Christ,
 abiding in His teachings) to inherit the promise of an inheritance to those who are sanctified by faith in Him.
 
-  II Peter 1:3-12 - ^{3} His divine power has granted to us all things that pertain to life and godliness, through
-  the knowledge of him who called us to his own glory and excellence, ^{4} by which he has granted to us his
+  II Peter 1:3-12 - ^3 His divine power has granted to us all things that pertain to life and godliness, through
+  the knowledge of him who called us to his own glory and excellence, ^4 by which he has granted to us his
   precious and very great promises, so that through them you may become partakers of the divine nature, having
-  escaped from the corruption that is in the world because of sinful desire. ^{5} For this very reason, make every
-  effort to supplement your faith with virtue, and virtue with knowledge, ^{6} and knowledge with self-control,
-  and self-control with steadfastness, and steadfastness with godliness, ^{7} and godliness with brotherly
-  affection, and brotherly affection with love. ^{8} For if these qualities are yours and are increasing, they
-  keep you from being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^{9} For whoever lacks
-  these qualities is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins.
-  ^{10} Therefore, brothers, be all the more diligent to make your calling and election sure, for if you practice
-  these qualities you will never fall. ^{11} For in this way there will be richly provided for you an entrance
-  into the eternal kingdom of our Lord and Savior Jesus Christ. ^{12} Therefore I intend always to remind you of
-  these qualities, though you know them and are established in the truth that you have. (ESV)
+  escaped from the corruption that is in the world because of sinful desire. ^5 For this very reason, make every
+  effort to supplement your faith with virtue, and virtue with knowledge, ^6 and knowledge with self-control, and
+  self-control with steadfastness, and steadfastness with godliness, ^7 and godliness with brotherly affection,
+  and brotherly affection with love. ^8 For if these qualities are yours and are increasing, they keep you from
+  being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^9 For whoever lacks these qualities
+  is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins. ^10 Therefore,
+  brothers, be all the more diligent to make your calling and election sure, for if you practice these qualities
+  you will never fall. ^11 For in this way there will be richly provided for you an entrance into the eternal
+  kingdom of our Lord and Savior Jesus Christ. ^12 Therefore I intend always to remind you of these qualities,
+  though you know them and are established in the truth that you have. (ESV)
 
 Apostle Paul talks about a wreath. We don't give ourselves the wreath. And Paul mentions that disqualification is
 a possibility:
@@ -13788,16 +13806,16 @@ the old life and following Jesus means walking in the new life:
   have and give to the poor, and you will have treasure in heaven; and come, follow me. Disheartened by the
   saying, he went away sorrowful, for he had great possessions. (ESV)
 
-  Luke 18:18-27 - ^{18} And a ruler asked him, Good Teacher, what must I do to inherit eternal life? ^{19} And
-  Jesus said to him, Why do you call me good? No one is good except God alone. ^{20} You know the commandments: Do
-  not commit adultery, Do not murder, Do not steal, Do not bear false witness, Honor your father and mother. ^{21}
-  And he said, All these I have kept from my youth. ^{22} When Jesus heard this, he said to him, One thing you
-  still lack. Sell all that you have and distribute to the poor, and you will have treasure in heaven; and come,
-  follow me. ^{23} But when he heard these things, he became very sad, for he was extremely rich. ^{24} Jesus,
-  looking at him with sadness, said, How difficult it is for those who have wealth to enter the kingdom of God!
-  ^{25} For it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom
-  of God. ^{26} Those who heard it said, Then who can be saved? ^{27} But he said, What is impossible with men is
-  possible with God. (ESV)
+  Luke 18:18-27 - ^18 And a ruler asked him, Good Teacher, what must I do to inherit eternal life? ^19 And Jesus
+  said to him, Why do you call me good? No one is good except God alone. ^20 You know the commandments: Do not
+  commit adultery, Do not murder, Do not steal, Do not bear false witness, Honor your father and mother. ^21 And
+  he said, All these I have kept from my youth. ^22 When Jesus heard this, he said to him, One thing you still
+  lack. Sell all that you have and distribute to the poor, and you will have treasure in heaven; and come, follow
+  me. ^23 But when he heard these things, he became very sad, for he was extremely rich. ^24 Jesus, looking at him
+  with sadness, said, How difficult it is for those who have wealth to enter the kingdom of God! ^25 For it is
+  easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God. ^26
+  Those who heard it said, Then who can be saved? ^27 But he said, What is impossible with men is possible with
+  God. (ESV)
 
 A saved person who is walking by faith in Jesus Christ in love for Jesus Christ loving righteousness is under
 grace and does deeds out of a love of righteousness. Their heart becomes oriented in a particular way to be doing
@@ -13861,19 +13879,19 @@ says we are laying up a good foundation for the future:
   to be rich in good works, to be generous and ready to share, thus storing up treasure for themselves as a good
   foundation for the future, so that they may take hold of that which is truly life. (ESV)
 
-  II Peter 1:3-12 - ^{3} His divine power has granted to us all things that pertain to life and godliness, through
-  the knowledge of him who called us to his own glory and excellence, ^{4} by which he has granted to us his
+  II Peter 1:3-12 - ^3 His divine power has granted to us all things that pertain to life and godliness, through
+  the knowledge of him who called us to his own glory and excellence, ^4 by which he has granted to us his
   precious and very great promises, so that through them you may become partakers of the divine nature, having
-  escaped from the corruption that is in the world because of sinful desire. ^{5} For this very reason, make every
-  effort to supplement your faith with virtue, and virtue with knowledge, ^{6} and knowledge with self-control,
-  and self-control with steadfastness, and steadfastness with godliness, ^{7} and godliness with brotherly
-  affection, and brotherly affection with love. ^{8} For if these qualities are yours and are increasing, they
-  keep you from being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^{9} For whoever lacks
-  these qualities is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins.
-  ^{10} Therefore, brothers, be all the more diligent to make your calling and election sure, for if you practice
-  these qualities you will never fall. ^{11} For in this way there will be richly provided for you an entrance
-  into the eternal kingdom of our Lord and Savior Jesus Christ. ^{12} Therefore I intend always to remind you of
-  these qualities, though you know them and are established in the truth that you have. (ESV)
+  escaped from the corruption that is in the world because of sinful desire. ^5 For this very reason, make every
+  effort to supplement your faith with virtue, and virtue with knowledge, ^6 and knowledge with self-control, and
+  self-control with steadfastness, and steadfastness with godliness, ^7 and godliness with brotherly affection,
+  and brotherly affection with love. ^8 For if these qualities are yours and are increasing, they keep you from
+  being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^9 For whoever lacks these qualities
+  is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins. ^10 Therefore,
+  brothers, be all the more diligent to make your calling and election sure, for if you practice these qualities
+  you will never fall. ^11 For in this way there will be richly provided for you an entrance into the eternal
+  kingdom of our Lord and Savior Jesus Christ. ^12 Therefore I intend always to remind you of these qualities,
+  though you know them and are established in the truth that you have. (ESV)
 
   Ecclesiastes 5:9-13 - But this is gain for a land in every way: a king committed to cultivated fields. He who
   loves money will not be satisfied with money, nor he who loves wealth with his income; this also is vanity. When
@@ -14350,28 +14368,28 @@ Jesus glorified God by accomplishing the work that God gave Him - Jesus obeyed G
 Likewise, we must obey God, and obey God by obeying Jesus, and being sanctified in the Truth. By having faith in
 Jesus and trusting in the Truth, and obeying, we are cleaned, transformed and made to glorify God:
 
-  John 17:8-26 - ^{8} For I have given them the words that you gave me, and they have received them and have come
-  to know in truth that I came from you; and they have believed that you sent me. ^{9} I am praying for them. I am
-  not praying for the world but for those whom you have given me, for they are yours. ^{10} All mine are yours,
-  and yours are mine, and I am glorified in them. ^{11} And I am no longer in the world, but they are in the
-  world, and I am coming to you. Holy Father, keep them in your name, which you have given me, that they may be
-  one, even as we are one. ^{12} While I was with them, I kept them in your name, which you have given me. I have
-  guarded them, and not one of them has been lost except the son of destruction, that the Scripture might be
-  fulfilled. ^{13} But now I am coming to you, and these things I speak in the world, that they may have my joy
-  fulfilled in themselves. ^{14} I have given them your word, and the world has hated them because they are not of
-  the world, just as I am not of the world. ^{15} I do not ask that you take them out of the world, but that you
-  keep them from the evil one. ^{16} They are not of the world, just as I am not of the world. ^{17} Sanctify them
-  in the truth; your word is truth. ^{18} As you sent me into the world, so I have sent them into the world. ^{19}
-  And for their sake I consecrate myself, that they also may be sanctified in truth. ^{20} I do not ask for these
-  only, but also for those who will believe in me through their word, ^{21} that they may all be one, just as you,
-  Father, are in me, and I in you, that they also may be in us, so that the world may believe that you have sent
-  me. ^{22} The glory that you have given me I have given to them, that they may be one even as we are one, ^{23}
-  I in them and you in me, that they may become perfectly one, so that the world may know that you sent me and
-  loved them even as you loved me. ^{24} Father, I desire that they also, whom you have given me, may be with me
-  where I am, to see my glory that you have given me because you loved me before the foundation of the world.
-  ^{25} O righteous Father, even though the world does not know you, I know you, and these know that you have sent
-  me. ^{26} I made known to them your name, and I will continue to make it known, that the love with which you
-  have loved me may be in them, and I in them. (ESV)
+  John 17:8-26 - ^8 For I have given them the words that you gave me, and they have received them and have come to
+  know in truth that I came from you; and they have believed that you sent me. ^9 I am praying for them. I am not
+  praying for the world but for those whom you have given me, for they are yours. ^10 All mine are yours, and
+  yours are mine, and I am glorified in them. ^11 And I am no longer in the world, but they are in the world, and
+  I am coming to you. Holy Father, keep them in your name, which you have given me, that they may be one, even as
+  we are one. ^12 While I was with them, I kept them in your name, which you have given me. I have guarded them,
+  and not one of them has been lost except the son of destruction, that the Scripture might be fulfilled. ^13 But
+  now I am coming to you, and these things I speak in the world, that they may have my joy fulfilled in
+  themselves. ^14 I have given them your word, and the world has hated them because they are not of the world,
+  just as I am not of the world. ^15 I do not ask that you take them out of the world, but that you keep them from
+  the evil one. ^16 They are not of the world, just as I am not of the world. ^17 Sanctify them in the truth; your
+  word is truth. ^18 As you sent me into the world, so I have sent them into the world. ^19 And for their sake I
+  consecrate myself, that they also may be sanctified in truth. ^20 I do not ask for these only, but also for
+  those who will believe in me through their word, ^21 that they may all be one, just as you, Father, are in me,
+  and I in you, that they also may be in us, so that the world may believe that you have sent me. ^22 The glory
+  that you have given me I have given to them, that they may be one even as we are one, ^23 I in them and you in
+  me, that they may become perfectly one, so that the world may know that you sent me and loved them even as you
+  loved me. ^24 Father, I desire that they also, whom you have given me, may be with me where I am, to see my
+  glory that you have given me because you loved me before the foundation of the world. ^25 O righteous Father,
+  even though the world does not know you, I know you, and these know that you have sent me. ^26 I made known to
+  them your name, and I will continue to make it known, that the love with which you have loved me may be in them,
+  and I in them. (ESV)
 
   II Thessalonians 1:10 - when he comes on that day to be glorified in his saints, and to be marveled at among all
   who have believed, because our testimony to you was believed.
@@ -14715,20 +14733,20 @@ called to do good to all:
   not give up. So then, as we have opportunity, let us do good to everyone, and especially to those who are of the
   household of faith. (ESV)
 
-  Luke 10:25-37 - ^{25} And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
-  inherit eternal life? ^{26} He said to him, What is written in the Law? How do you read it? ^{27} And he
-  answered, You shall love the Lord your God with all your heart and with all your soul and with all your strength
-  and with all your mind, and your neighbor as yourself. ^{28} And he said to him, You have answered correctly; do
-  this, and you will live. ^{29} But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^{30}
-  Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and
-  beat him and departed, leaving him half dead. ^{31} Now by chance a priest was going down that road, and when he
-  saw him he passed by on the other side. ^{32} So likewise a Levite, when he came to the place and saw him,
-  passed by on the other side. ^{33} But a Samaritan, as he journeyed, came to where he was, and when he saw him,
-  he had compassion. ^{34} He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his
-  own animal and brought him to an inn and took care of him. ^{35} And the next day he took out two denarii and
-  gave them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come
-  back. ^{36} Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers?
-  ^{37} He said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
+  Luke 10:25-37 - ^25 And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
+  inherit eternal life? ^26 He said to him, What is written in the Law? How do you read it? ^27 And he answered,
+  You shall love the Lord your God with all your heart and with all your soul and with all your strength and with
+  all your mind, and your neighbor as yourself. ^28 And he said to him, You have answered correctly; do this, and
+  you will live. ^29 But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^30 Jesus
+  replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat
+  him and departed, leaving him half dead. ^31 Now by chance a priest was going down that road, and when he saw
+  him he passed by on the other side. ^32 So likewise a Levite, when he came to the place and saw him, passed by
+  on the other side. ^33 But a Samaritan, as he journeyed, came to where he was, and when he saw him, he had
+  compassion. ^34 He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own
+  animal and brought him to an inn and took care of him. ^35 And the next day he took out two denarii and gave
+  them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come back.
+  ^36 Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers? ^37 He
+  said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
 
 To have the love of God completed in us we need to be those who love others as we have been loved by God. To love
 God in a complete way involves not simply loving His word but loving His children:
@@ -15155,17 +15173,17 @@ was called "Jesus". For he will save his people from their sins.
   II Peter 3:7 - But by the same word the heavens and earth that now exist are stored up for fire, being kept
   until the day of judgment and destruction of the ungodly. (ESV)
 
-  Romans 6:16-18,7:25,8:1-4 - ^{16} Do you not know that if you present yourselves to anyone as obedient slaves,
-  you are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to
-  righteousness? ^{17} But thanks be to God, that you who were once slaves of sin have become obedient from the
-  heart to the standard of teaching to which you were committed, ^{18} and, having been set free from sin, have
-  become slaves of righteousness. ^{25} Thanks be to God through Jesus Christ our Lord! So then, I myself serve
-  the law of God with my mind, but with my flesh I serve the law of sin. ^{8:1} There is therefore now no
-  condemnation for those who are in Christ Jesus. ^{2} For the law of the Spirit of life has set you free in
-  Christ Jesus from the law of sin and death. ^{3} For God has done what the law, weakened by the flesh, could not
-  do. By sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, ^{4} in
-  order that the righteous requirement of the law might be fulfilled in us, who walk not according to the flesh
-  but according to the Spirit. (ESV)
+  Romans 6:16-18,7:25,8:1-4 - ^16 Do you not know that if you present yourselves to anyone as obedient slaves, you
+  are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to
+  righteousness? ^17 But thanks be to God, that you who were once slaves of sin have become obedient from the
+  heart to the standard of teaching to which you were committed, ^18 and, having been set free from sin, have
+  become slaves of righteousness. ^25 Thanks be to God through Jesus Christ our Lord! So then, I myself serve the
+  law of God with my mind, but with my flesh I serve the law of sin. ^8:1 There is therefore now no condemnation
+  for those who are in Christ Jesus. ^2 For the law of the Spirit of life has set you free in Christ Jesus from
+  the law of sin and death. ^3 For God has done what the law, weakened by the flesh, could not do. By sending his
+  own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, ^4 in order that the
+  righteous requirement of the law might be fulfilled in us, who walk not according to the flesh but according to
+  the Spirit. (ESV)
 
 In the imitation of God's love for those who hate Him (i.e. sending rain on the good and the evil alike), to love
 one's enemies doesn't mean that they are one's friends. To love one's enemies is to do good to them and to not
@@ -15807,25 +15825,24 @@ know that if they were "of God" then they would "love" him. We have to hear, rec
 8:13) Jesus Christ and His words. The word of God must be rooted securely in our heart, so we must treasure and
 guard God's word in our heart (Luke 8:13):
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
   Mark 4:18-19 - And others are the ones sown among thorns. They are those who hear the word, but the cares of the
   world and the deceitfulness of riches and the desires for other things enter in and choke the word, and it
@@ -15890,17 +15907,17 @@ truly has been forgiven by God must love in the truth and someone who does't lov
 forgiven because if they were forgiven they would love. And notice how the woman's faith is linked with the love
 she has:
 
-  Luke 7:40-50 - ^{40} And Jesus answering said to him, Simon, I have something to say to you. And he answered,
-  Say it, Teacher. ^{41} A certain moneylender had two debtors. One owed five hundred denarii, and the other
-  fifty. ^{42} When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^{43}
-  Simon answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^{44} Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^{45} You
-  gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^{46} You did not anoint my
-  head with oil, but she has anointed my feet with ointment. ^{47} Therefore I tell you, her sins, which are many,
-  are forgiven—for she loved much. But he who is forgiven little, loves little. ^{48} And he said to her, Your
-  sins are forgiven. ^{49} Then those who were at table with him began to say among themselves, Who is this, who
-  even forgives sins? ^{50} And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
+  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
+  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
+  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
+  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
+  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
+  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
+  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
+  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
+  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
+  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
 
   Romans 3:23-26 - for all have sinned and fall short of the glory of God, and are justified by his grace as a
   gift, through the redemption that is in Christ Jesus, whom God put forward as a propitiation by his blood, to be
@@ -15958,16 +15975,16 @@ by loving God and hating evil:
 
 Jesus helps us to do this. By faith in Jesus Christ we can be those who walk in the way that Jesus taught to walk:
 
-  Luke 6:27-36 - ^{27} But I say to you who hear, Love your enemies, do good to those who hate you, ^{28} bless
-  those who curse you, pray for those who abuse you. ^{29} To one who strikes you on the cheek, offer the other
-  also, and from one who takes away your cloak do not withhold your tunic either. ^{30} Give to everyone who begs
-  from you, and from one who takes away your goods do not demand them back. ^{31} And as you wish that others
-  would do to you, do so to them. ^{32} If you love those who love you, what benefit is that to you? For even
-  sinners love those who love them. ^{33} And if you do good to those who do good to you, what benefit is that to
-  you? For even sinners do the same. ^{34} And if you lend to those from whom you expect to receive, what credit
-  is that to you? Even sinners lend to sinners, to get back the same amount. ^{35} But love your enemies, and do
-  good, and lend, expecting nothing in return, and your reward will be great, and you will be sons of the Most
-  High, for he is kind to the ungrateful and the evil. ^{36} Be merciful, even as your Father is merciful. (ESV)
+  Luke 6:27-36 - ^27 But I say to you who hear, Love your enemies, do good to those who hate you, ^28 bless those
+  who curse you, pray for those who abuse you. ^29 To one who strikes you on the cheek, offer the other also, and
+  from one who takes away your cloak do not withhold your tunic either. ^30 Give to everyone who begs from you,
+  and from one who takes away your goods do not demand them back. ^31 And as you wish that others would do to you,
+  do so to them. ^32 If you love those who love you, what benefit is that to you? For even sinners love those who
+  love them. ^33 And if you do good to those who do good to you, what benefit is that to you? For even sinners do
+  the same. ^34 And if you lend to those from whom you expect to receive, what credit is that to you? Even sinners
+  lend to sinners, to get back the same amount. ^35 But love your enemies, and do good, and lend, expecting
+  nothing in return, and your reward will be great, and you will be sons of the Most High, for he is kind to the
+  ungrateful and the evil. ^36 Be merciful, even as your Father is merciful. (ESV)
 
 It's within our power to not bear grudges agaist our family in Christ and to not bear grudges with our neighbour.
 It's within our power to love our neighbour in deed because primarily it's a matter of what is in a person's
@@ -17328,17 +17345,17 @@ truly has been forgiven by God must love in the truth and someone who does't lov
 forgiven because if they were forgiven they would love. And notice how the woman's faith is linked with the love
 she has:
 
-  Luke 7:40-50 - ^{40} And Jesus answering said to him, Simon, I have something to say to you. And he answered,
-  Say it, Teacher. ^{41} A certain moneylender had two debtors. One owed five hundred denarii, and the other
-  fifty. ^{42} When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^{43}
-  Simon answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^{44} Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^{45} You
-  gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^{46} You did not anoint my
-  head with oil, but she has anointed my feet with ointment. ^{47} Therefore I tell you, her sins, which are many,
-  are forgiven—for she loved much. But he who is forgiven little, loves little. ^{48} And he said to her, Your
-  sins are forgiven. ^{49} Then those who were at table with him began to say among themselves, Who is this, who
-  even forgives sins? ^{50} And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
+  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
+  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
+  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
+  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
+  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
+  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
+  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
+  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
+  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
+  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
 
 We have to be "doers" (G4160 poiōn; doing) of Jesus' words, "doers" of the truth:
 
@@ -17386,17 +17403,17 @@ False obedience is where there is no love for God in the heart:
 
 A person who is truly forgiven by Jesus will love Jesus:
 
-  Luke 7:40-50 - ^{40} And Jesus answering said to him, Simon, I have something to say to you. And he answered,
-  Say it, Teacher. ^{41} A certain moneylender had two debtors. One owed five hundred denarii, and the other
-  fifty. ^{42} When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^{43}
-  Simon answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^{44} Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^{45} You
-  gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^{46} You did not anoint my
-  head with oil, but she has anointed my feet with ointment. ^{47} Therefore I tell you, her sins, which are many,
-  are forgiven—for she loved much. But he who is forgiven little, loves little. ^{48} And he said to her, Your
-  sins are forgiven. ^{49} Then those who were at table with him began to say among themselves, Who is this, who
-  even forgives sins? ^{50} And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
+  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
+  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
+  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
+  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
+  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
+  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
+  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
+  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
+  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
+  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
 
 If anyone hates their brother they cannot love God:
 
@@ -19192,22 +19209,22 @@ according to His commandments. Jesus Christ, help me Son of God. Set me free. Am
 
 The spirit and the flesh are described again in this passage:
 
-  I Corinthians 5:1-13 - ^{5:1} It is actually reported that there is sexual immorality among you, and of a kind
-  that is not tolerated even among pagans, for a man has his father's wife. ^{2} And you are arrogant! Ought you
-  not rather to mourn? Let him who has done this be removed from among you. ^{3} For though absent in body, I am
-  present in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^{4}
-  When you are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus,
-  ^{5} you are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in
-  the day of the Lord. ^{6} Your boasting is not good. Do you not know that a little leaven leavens the whole
-  lump? ^{7} Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our
-  Passover lamb, has been sacrificed. ^{8} Let us therefore celebrate the festival, not with the old leaven, the
-  leaven of malice and evil, but with the unleavened bread of sincerity and truth. ^{9} I wrote to you in my
-  letter not to associate with sexually immoral people— ^{10} not at all meaning the sexually immoral of this
-  world, or the greedy and swindlers, or idolaters, since then you would need to go out of the world. ^{11} But
-  now I am writing to you not to associate with anyone who bears the name of brother if he is guilty of sexual
-  immorality or greed, or is an idolater, reviler, drunkard, or swindler—not even to eat with such a one. ^{12}
-  For what have I to do with judging outsiders? Is it not those inside the church whom you are to judge? ^{13} God
-  judges those outside. Purge the evil person from among you. (ESV)
+  I Corinthians 5:1-13 - ^5:1 It is actually reported that there is sexual immorality among you, and of a kind
+  that is not tolerated even among pagans, for a man has his father's wife. ^2 And you are arrogant! Ought you not
+  rather to mourn? Let him who has done this be removed from among you. ^3 For though absent in body, I am present
+  in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^4 When you
+  are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, ^5 you
+  are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of
+  the Lord. ^6 Your boasting is not good. Do you not know that a little leaven leavens the whole lump? ^7 Cleanse
+  out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our Passover lamb, has
+  been sacrificed. ^8 Let us therefore celebrate the festival, not with the old leaven, the leaven of malice and
+  evil, but with the unleavened bread of sincerity and truth. ^9 I wrote to you in my letter not to associate with
+  sexually immoral people— ^10 not at all meaning the sexually immoral of this world, or the greedy and swindlers,
+  or idolaters, since then you would need to go out of the world. ^11 But now I am writing to you not to associate
+  with anyone who bears the name of brother if he is guilty of sexual immorality or greed, or is an idolater,
+  reviler, drunkard, or swindler—not even to eat with such a one. ^12 For what have I to do with judging
+  outsiders? Is it not those inside the church whom you are to judge? ^13 God judges those outside. Purge the evil
+  person from among you. (ESV)
 
 What about those who reject Jesus, hating Jesus, and do not repent? Well, they become an enemy of God:
 
@@ -20046,27 +20063,27 @@ And Jesus must come to live inside a person:
   through his Spirit who dwells in you. So then, brothers, we are debtors, not to the flesh, to live according to
   the flesh. (ESV)
 
-  Romans 7:1-17 - ^{7:1} Or do you not know, brothers—for I am speaking to those who know the law—that the law is
-  binding on a person only as long as he lives? ^{2} Thus a married woman is bound by law to her husband while he
-  lives, but if her husband dies she is released from the law of marriage. ^{3} Accordingly, she will be called an
+  Romans 7:1-17 - ^7:1 Or do you not know, brothers—for I am speaking to those who know the law—that the law is
+  binding on a person only as long as he lives? ^2 Thus a married woman is bound by law to her husband while he
+  lives, but if her husband dies she is released from the law of marriage. ^3 Accordingly, she will be called an
   adulteress if she lives with another man while her husband is alive. But if her husband dies, she is free from
-  that law, and if she marries another man she is not an adulteress. ^{4} Likewise, my brothers, you also have
-  died to the law through the body of Christ, so that you may belong to another, to him who has been raised from
-  the dead, in order that we may bear fruit for God. ^{5} For while we were living in the flesh, our sinful
-  passions, aroused by the law, were at work in our members to bear fruit for death. ^{6} But now we are released
-  from the law, having died to that which held us captive, so that we serve not under the old written code but in
-  the new life of the Spirit. ^{7} What then shall we say? That the law is sin? By no means! Yet if it had not
-  been for the law, I would not have known sin. I would not have known what it is to covet if the law had not
-  said, You shall not covet. ^{8} But sin, seizing an opportunity through the commandment, produced in me all
-  kinds of covetousness. Apart from the law, sin lies dead. ^{9} I was once alive apart from the law, but when the
-  commandment came, sin came alive and I died. ^{10} The very commandment that promised life proved to be death to
-  me. ^{11} For sin, seizing an opportunity through the commandment, deceived me and through it killed me. ^{12}
-  So the law is holy, and the commandment is holy and righteous and good. ^{13} Did that which is good, then,
-  bring death to me? By no means! It was sin, producing death in me through what is good, in order that sin might
-  be shown to be sin, and through the commandment might become sinful beyond measure. ^{14} For we know that the
-  law is spiritual, but I am of the flesh, sold under sin. ^{15} I do not understand my own actions. For I do not
-  do what I want, but I do the very thing I hate. ^{16} Now if I do what I do not want, I agree with the law, that
-  it is good. ^{17} So now it is no longer I who do it, but sin that dwells within me. (ESV)
+  that law, and if she marries another man she is not an adulteress. ^4 Likewise, my brothers, you also have died
+  to the law through the body of Christ, so that you may belong to another, to him who has been raised from the
+  dead, in order that we may bear fruit for God. ^5 For while we were living in the flesh, our sinful passions,
+  aroused by the law, were at work in our members to bear fruit for death. ^6 But now we are released from the
+  law, having died to that which held us captive, so that we serve not under the old written code but in the new
+  life of the Spirit. ^7 What then shall we say? That the law is sin? By no means! Yet if it had not been for the
+  law, I would not have known sin. I would not have known what it is to covet if the law had not said, You shall
+  not covet. ^8 But sin, seizing an opportunity through the commandment, produced in me all kinds of covetousness.
+  Apart from the law, sin lies dead. ^9 I was once alive apart from the law, but when the commandment came, sin
+  came alive and I died. ^10 The very commandment that promised life proved to be death to me. ^11 For sin,
+  seizing an opportunity through the commandment, deceived me and through it killed me. ^12 So the law is holy,
+  and the commandment is holy and righteous and good. ^13 Did that which is good, then, bring death to me? By no
+  means! It was sin, producing death in me through what is good, in order that sin might be shown to be sin, and
+  through the commandment might become sinful beyond measure. ^14 For we know that the law is spiritual, but I am
+  of the flesh, sold under sin. ^15 I do not understand my own actions. For I do not do what I want, but I do the
+  very thing I hate. ^16 Now if I do what I do not want, I agree with the law, that it is good. ^17 So now it is
+  no longer I who do it, but sin that dwells within me. (ESV)
 
   Ephesians 2:14-16 - For He Himself is our peace, who has made the two one and has torn down the dividing wall of
   hostility by abolishing in His flesh the law of commandments and decrees. He did this to create in Himself one
@@ -20235,17 +20252,16 @@ as commanded):
   another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this
   we know that he abides in us, by the Spirit whom he has given us. (ESV)
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
   John 8:34-35,36,42,51 - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to
   sin. The slave does not remain in the house forever; the son remains forever. So if the Son sets you free, you
@@ -20549,25 +20565,24 @@ rock instead of speaking to it. But we must return to the love of the truth if w
   gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you
   wish, and it will be done for you. (engbsb2020eb)
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
   Jude 1:5 - Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the
   land of Egypt, afterward destroyed those who did not believe. (ESV)
@@ -21146,25 +21161,24 @@ it.
 However, what following in Abraham's footsteps of faith should look like is by faith obeying Jesus Christ from the
 heart, receiving Jesus Christ and His words, with love for Him:
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 Having the faith of Abraham in Jesus Christ should certainly result in deeds done in faith that are Jesus' works.
 So we should be trusting and obeying Jesus Christ and His words with love for Him and in doing so be trusting and
@@ -21347,17 +21361,17 @@ truly has been forgiven by God must love in the truth and someone who does't lov
 forgiven because if they were forgiven they would love. And notice how the woman's faith is linked with the love
 she has:
 
-  Luke 7:40-50 - ^{40} And Jesus answering said to him, Simon, I have something to say to you. And he answered,
-  Say it, Teacher. ^{41} A certain moneylender had two debtors. One owed five hundred denarii, and the other
-  fifty. ^{42} When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^{43}
-  Simon answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^{44} Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^{45} You
-  gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^{46} You did not anoint my
-  head with oil, but she has anointed my feet with ointment. ^{47} Therefore I tell you, her sins, which are many,
-  are forgiven—for she loved much. But he who is forgiven little, loves little. ^{48} And he said to her, Your
-  sins are forgiven. ^{49} Then those who were at table with him began to say among themselves, Who is this, who
-  even forgives sins? ^{50} And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
+  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
+  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
+  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
+  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
+  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
+  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
+  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
+  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
+  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
+  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
 
 The faith that receives peace and forgiveness with God is not a "working for payment for ones deeds" faith, even
 though a person still will "do" / produce good deeds when they have good treasure (the love of God) in their
@@ -22613,46 +22627,45 @@ evil to God:
   I John 5:1 - Everyone who believes that Jesus is the Christ has been born of God, and everyone who loves the
   Father loves whoever has been born of him. (ESV)
 
-  John 9:1-41 - ^{9:1} As he passed by, he saw a man blind from birth. ^{2} And his disciples asked him, Rabbi,
-  who sinned, this man or his parents, that he was born blind? ^{3} Jesus answered, It was not that this man
-  sinned, or his parents, but that the works of God might be displayed in him. ^{4} We must work the works of him
-  who sent me while it is day; night is coming, when no one can work. ^{5} As long as I am in the world, I am the
-  light of the world. ^{6} Having said these things, he spat on the ground and made mud with the saliva. Then he
-  anointed the man's eyes with the mud ^{7} and said to him, Go, wash in the pool of Siloam (which means Sent). So
-  he went and washed and came back seeing. ^{8} The neighbors and those who had seen him before as a beggar were
-  saying, Is this not the man who used to sit and beg? ^{9} Some said, It is he. Others said, No, but he is like
-  him. He kept saying, I am the man. ^{10} So they said to him, Then how were your eyes opened? ^{11} He answered,
-  The man called Jesus made mud and anointed my eyes and said to me, Go to Siloam and wash. So I went and washed
-  and received my sight. ^{12} They said to him, Where is he? He said, I do not know. ^{13} They brought to the
-  Pharisees the man who had formerly been blind. ^{14} Now it was a Sabbath day when Jesus made the mud and opened
-  his eyes. ^{15} So the Pharisees again asked him how he had received his sight. And he said to them, He put mud
-  on my eyes, and I washed, and I see. ^{16} Some of the Pharisees said, This man is not from God, for he does not
-  keep the Sabbath. But others said, How can a man who is a sinner do such signs? And there was a division among
-  them. ^{17} So they said again to the blind man, What do you say about him, since he has opened your eyes? He
-  said, He is a prophet. ^{18} The Jews did not believe that he had been blind and had received his sight, until
-  they called the parents of the man who had received his sight ^{19} and asked them, Is this your son, who you
-  say was born blind? How then does he now see? ^{20} His parents answered, We know that this is our son and that
-  he was born blind. ^{21} But how he now sees we do not know, nor do we know who opened his eyes. Ask him; he is
-  of age. He will speak for himself. ^{22} (His parents said these things because they feared the Jews, for the
-  Jews had already agreed that if anyone should confess Jesus to be Christ, he was to be put out of the
-  synagogue.) ^{23} Therefore his parents said, He is of age; ask him. ^{24} So for the second time they called
-  the man who had been blind and said to him, Give glory to God. We know that this man is a sinner. ^{25} He
-  answered, Whether he is a sinner I do not know. One thing I do know, that though I was blind, now I see. ^{26}
-  They said to him, What did he do to you? How did he open your eyes? ^{27} He answered them, I have told you
-  already, and you would not listen. Why do you want to hear it again? Do you also want to become his disciples?
-  ^{28} And they reviled him, saying, You are his disciple, but we are disciples of Moses. ^{29} We know that God
-  has spoken to Moses, but as for this man, we do not know where he comes from. ^{30} The man answered, Why, this
-  is an amazing thing! You do not know where he comes from, and yet he opened my eyes. ^{31} We know that God does
-  not listen to sinners, but if anyone is a worshiper of God and does his will, God listens to him. ^{32} Never
-  since the world began has it been heard that anyone opened the eyes of a man born blind. ^{33} If this man were
-  not from God, he could do nothing. ^{34} They answered him, You were born in utter sin, and would you teach us?
-  And they cast him out. ^{35} Jesus heard that they had cast him out, and having found him he said, Do you
-  believe in the Son of Man? ^{36} He answered, And who is he, sir, that I may believe in him? ^{37} Jesus said to
-  him, You have seen him, and it is he who is speaking to you. ^{38} He said, Lord, I believe, and he worshiped
-  him. ^{39} Jesus said, For judgment I came into this world, that those who do not see may see, and those who see
-  may become blind. ^{40} Some of the Pharisees near him heard these things, and said to him, Are we also blind?
-  ^{41} Jesus said to them, If you were blind, you would have no guilt; but now that you say, We see, your guilt
-  remains. (ESV)
+  John 9:1-41 - ^9:1 As he passed by, he saw a man blind from birth. ^2 And his disciples asked him, Rabbi, who
+  sinned, this man or his parents, that he was born blind? ^3 Jesus answered, It was not that this man sinned, or
+  his parents, but that the works of God might be displayed in him. ^4 We must work the works of him who sent me
+  while it is day; night is coming, when no one can work. ^5 As long as I am in the world, I am the light of the
+  world. ^6 Having said these things, he spat on the ground and made mud with the saliva. Then he anointed the
+  man's eyes with the mud ^7 and said to him, Go, wash in the pool of Siloam (which means Sent). So he went and
+  washed and came back seeing. ^8 The neighbors and those who had seen him before as a beggar were saying, Is this
+  not the man who used to sit and beg? ^9 Some said, It is he. Others said, No, but he is like him. He kept
+  saying, I am the man. ^10 So they said to him, Then how were your eyes opened? ^11 He answered, The man called
+  Jesus made mud and anointed my eyes and said to me, Go to Siloam and wash. So I went and washed and received my
+  sight. ^12 They said to him, Where is he? He said, I do not know. ^13 They brought to the Pharisees the man who
+  had formerly been blind. ^14 Now it was a Sabbath day when Jesus made the mud and opened his eyes. ^15 So the
+  Pharisees again asked him how he had received his sight. And he said to them, He put mud on my eyes, and I
+  washed, and I see. ^16 Some of the Pharisees said, This man is not from God, for he does not keep the Sabbath.
+  But others said, How can a man who is a sinner do such signs? And there was a division among them. ^17 So they
+  said again to the blind man, What do you say about him, since he has opened your eyes? He said, He is a prophet.
+  ^18 The Jews did not believe that he had been blind and had received his sight, until they called the parents of
+  the man who had received his sight ^19 and asked them, Is this your son, who you say was born blind? How then
+  does he now see? ^20 His parents answered, We know that this is our son and that he was born blind. ^21 But how
+  he now sees we do not know, nor do we know who opened his eyes. Ask him; he is of age. He will speak for
+  himself. ^22 (His parents said these things because they feared the Jews, for the Jews had already agreed that
+  if anyone should confess Jesus to be Christ, he was to be put out of the synagogue.) ^23 Therefore his parents
+  said, He is of age; ask him. ^24 So for the second time they called the man who had been blind and said to him,
+  Give glory to God. We know that this man is a sinner. ^25 He answered, Whether he is a sinner I do not know. One
+  thing I do know, that though I was blind, now I see. ^26 They said to him, What did he do to you? How did he
+  open your eyes? ^27 He answered them, I have told you already, and you would not listen. Why do you want to hear
+  it again? Do you also want to become his disciples? ^28 And they reviled him, saying, You are his disciple, but
+  we are disciples of Moses. ^29 We know that God has spoken to Moses, but as for this man, we do not know where
+  he comes from. ^30 The man answered, Why, this is an amazing thing! You do not know where he comes from, and yet
+  he opened my eyes. ^31 We know that God does not listen to sinners, but if anyone is a worshiper of God and does
+  his will, God listens to him. ^32 Never since the world began has it been heard that anyone opened the eyes of a
+  man born blind. ^33 If this man were not from God, he could do nothing. ^34 They answered him, You were born in
+  utter sin, and would you teach us? And they cast him out. ^35 Jesus heard that they had cast him out, and having
+  found him he said, Do you believe in the Son of Man? ^36 He answered, And who is he, sir, that I may believe in
+  him? ^37 Jesus said to him, You have seen him, and it is he who is speaking to you. ^38 He said, Lord, I
+  believe, and he worshiped him. ^39 Jesus said, For judgment I came into this world, that those who do not see
+  may see, and those who see may become blind. ^40 Some of the Pharisees near him heard these things, and said to
+  him, Are we also blind? ^41 Jesus said to them, If you were blind, you would have no guilt; but now that you
+  say, We see, your guilt remains. (ESV)
 
 Gal 6:2-6 is saying that in bearing one-another's burdens a person fulfills the law/commandments of Christ. So the
 type of law-fulfilling love of God that those who are in Christ have involves abiding in Jesus' commandments and
@@ -22720,25 +22733,24 @@ a faith sincere
   succeed in reaching that law. Why? Because they did not pursue it by faith, but as if it were based on works.
   They have stumbled over the stumbling stone, (ESV)
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
   Luke 16:29-31 - But Abraham said, They have Moses and the Prophets; let them hear them. And he said, No, father
   Abraham, but if someone goes to them from the dead, they will repent. He said to him, If they do not hear Moses
@@ -23469,44 +23481,43 @@ truth), the blood of Jesus cleanses us from all sin.
 So we need to hope in Jesus in our hearts, trust in Jesus, love Jesus and love one-another, rather than hope in
 sin, as Jesus puts the devil under our feet:
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
-  Romans 6:1-23 - ^{6:1} What shall we say then? Are we to continue in sin that grace may abound? ^{2} By no
-  means! How can we who died to sin still live in it? ^{3} Do you not know that all of us who have been baptized
-  into Christ Jesus were baptized into his death? ^{4} We were buried therefore with him by baptism into death, in
-  order that, just as Christ was raised from the dead by the glory of the Father, we too might walk in newness of
-  life. ^{5} For if we have been united with him in a death like his, we shall certainly be united with him in a
-  resurrection like his. ^{6} We know that our old self was crucified with him in order that the body of sin might
-  be brought to nothing, so that we would no longer be enslaved to sin. ^{7} For one who has died has been set
-  free from sin. ^{8} Now if we have died with Christ, we believe that we will also live with him. ^{9} We know
-  that Christ being raised from the dead will never die again; death no longer has dominion over him. ^{10} For
-  the death he died he died to sin, once for all, but the life he lives he lives to God. ^{11} So you also must
-  consider yourselves dead to sin and alive to God in Christ Jesus. ^{12} Let not sin therefore reign in your
-  mortal bodies, to make you obey their passions. ^{13} Do not present your members to sin as instruments for
-  unrighteousness, but present yourselves to God as those who have been brought from death to life, and your
-  members to God as instruments for righteousness. ^{14} For sin will have no dominion over you, since you are not
-  under law but under grace. ^{15} What then? Are we to sin because we are not under law but under grace? By no
-  means! ^{16} Do you not know that if you present yourselves to anyone as obedient slaves, you are slaves of the
-  one whom you obey, either of sin, which leads to death, or of obedience, which leads to righteousness? ^{17} But
-  thanks be to God, that you who were once slaves of sin have become obedient from the heart to the standard of
-  teaching to which you were committed, ^{18} and, having been set free from sin, have become slaves of
-  righteousness. ^{19} I am speaking in human terms, because of your natural limitations. For just as you once
-  presented your members as slaves to impurity and to lawlessness leading to more lawlessness, so now present your
-  members as slaves to righteousness leading to sanctification. ^{20} When you were slaves of sin, you were free
-  in regard to righteousness. ^{21} But what fruit were you getting at that time from the things of which you are
-  now ashamed? The end of those things is death. ^{22} But now that you have been set free from sin and have
-  become slaves of God, the fruit you get leads to sanctification and its end, eternal life. ^{23} For the wages
-  of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord. (ESV)
+  Romans 6:1-23 - ^6:1 What shall we say then? Are we to continue in sin that grace may abound? ^2 By no means!
+  How can we who died to sin still live in it? ^3 Do you not know that all of us who have been baptized into
+  Christ Jesus were baptized into his death? ^4 We were buried therefore with him by baptism into death, in order
+  that, just as Christ was raised from the dead by the glory of the Father, we too might walk in newness of life.
+  ^5 For if we have been united with him in a death like his, we shall certainly be united with him in a
+  resurrection like his. ^6 We know that our old self was crucified with him in order that the body of sin might
+  be brought to nothing, so that we would no longer be enslaved to sin. ^7 For one who has died has been set free
+  from sin. ^8 Now if we have died with Christ, we believe that we will also live with him. ^9 We know that Christ
+  being raised from the dead will never die again; death no longer has dominion over him. ^10 For the death he
+  died he died to sin, once for all, but the life he lives he lives to God. ^11 So you also must consider
+  yourselves dead to sin and alive to God in Christ Jesus. ^12 Let not sin therefore reign in your mortal bodies,
+  to make you obey their passions. ^13 Do not present your members to sin as instruments for unrighteousness, but
+  present yourselves to God as those who have been brought from death to life, and your members to God as
+  instruments for righteousness. ^14 For sin will have no dominion over you, since you are not under law but under
+  grace. ^15 What then? Are we to sin because we are not under law but under grace? By no means! ^16 Do you not
+  know that if you present yourselves to anyone as obedient slaves, you are slaves of the one whom you obey,
+  either of sin, which leads to death, or of obedience, which leads to righteousness? ^17 But thanks be to God,
+  that you who were once slaves of sin have become obedient from the heart to the standard of teaching to which
+  you were committed, ^18 and, having been set free from sin, have become slaves of righteousness. ^19 I am
+  speaking in human terms, because of your natural limitations. For just as you once presented your members as
+  slaves to impurity and to lawlessness leading to more lawlessness, so now present your members as slaves to
+  righteousness leading to sanctification. ^20 When you were slaves of sin, you were free in regard to
+  righteousness. ^21 But what fruit were you getting at that time from the things of which you are now ashamed?
+  The end of those things is death. ^22 But now that you have been set free from sin and have become slaves of
+  God, the fruit you get leads to sanctification and its end, eternal life. ^23 For the wages of sin is death, but
+  the free gift of God is eternal life in Christ Jesus our Lord. (ESV)
 
 Christians should be do good to all but be uncompromising with their faith. We should bring peace (peace not as
 the world gives, but peace in Jesus). People may receive or they may reject the follower of Jesus and the peace
@@ -23847,19 +23858,19 @@ says we are laying up a good foundation for the future:
   to be rich in good works, to be generous and ready to share, thus storing up treasure for themselves as a good
   foundation for the future, so that they may take hold of that which is truly life. (ESV)
 
-  II Peter 1:3-12 - ^{3} His divine power has granted to us all things that pertain to life and godliness, through
-  the knowledge of him who called us to his own glory and excellence, ^{4} by which he has granted to us his
+  II Peter 1:3-12 - ^3 His divine power has granted to us all things that pertain to life and godliness, through
+  the knowledge of him who called us to his own glory and excellence, ^4 by which he has granted to us his
   precious and very great promises, so that through them you may become partakers of the divine nature, having
-  escaped from the corruption that is in the world because of sinful desire. ^{5} For this very reason, make every
-  effort to supplement your faith with virtue, and virtue with knowledge, ^{6} and knowledge with self-control,
-  and self-control with steadfastness, and steadfastness with godliness, ^{7} and godliness with brotherly
-  affection, and brotherly affection with love. ^{8} For if these qualities are yours and are increasing, they
-  keep you from being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^{9} For whoever lacks
-  these qualities is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins.
-  ^{10} Therefore, brothers, be all the more diligent to make your calling and election sure, for if you practice
-  these qualities you will never fall. ^{11} For in this way there will be richly provided for you an entrance
-  into the eternal kingdom of our Lord and Savior Jesus Christ. ^{12} Therefore I intend always to remind you of
-  these qualities, though you know them and are established in the truth that you have. (ESV)
+  escaped from the corruption that is in the world because of sinful desire. ^5 For this very reason, make every
+  effort to supplement your faith with virtue, and virtue with knowledge, ^6 and knowledge with self-control, and
+  self-control with steadfastness, and steadfastness with godliness, ^7 and godliness with brotherly affection,
+  and brotherly affection with love. ^8 For if these qualities are yours and are increasing, they keep you from
+  being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^9 For whoever lacks these qualities
+  is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins. ^10 Therefore,
+  brothers, be all the more diligent to make your calling and election sure, for if you practice these qualities
+  you will never fall. ^11 For in this way there will be richly provided for you an entrance into the eternal
+  kingdom of our Lord and Savior Jesus Christ. ^12 Therefore I intend always to remind you of these qualities,
+  though you know them and are established in the truth that you have. (ESV)
 
 So the rest is resting with a faith that is still maintaining a genuine agape-love for God and for one's
 neighbour, especially their family in Christ. But so long as we are keeping Christ's law lawfully trusting in Him
@@ -23934,23 +23945,23 @@ Journal <2026-05-28 Thu 08:09>
 
 We entering into God's rest through "faith and obedience" to Jesus Christ and to His gospel:
 
-  Hebrews 4:1-14 - ^{4:1} Therefore, while the promise of entering his rest still stands, let us fear lest any of
-  you should seem to have failed to reach it. ^{2} For good news came to us just as to them, but the message they
-  heard did not benefit them, because they were not united by faith with those who listened. ^{3} For we who have
+  Hebrews 4:1-14 - ^4:1 Therefore, while the promise of entering his rest still stands, let us fear lest any of
+  you should seem to have failed to reach it. ^2 For good news came to us just as to them, but the message they
+  heard did not benefit them, because they were not united by faith with those who listened. ^3 For we who have
   believed enter that rest, as he has said, As I swore in my wrath,They shall not enter my rest, although his
-  works were finished from the foundation of the world. ^{4} For he has somewhere spoken of the seventh day in
-  this way: And God rested on the seventh day from all his works. ^{5} And again in this passage he said, They
-  shall not enter my rest. ^{6} Since therefore it remains for some to enter it, and those who formerly received
-  the good news failed to enter because of disobedience, ^{7} again he appoints a certain day, Today, saying
-  through David so long afterward, in the words already quoted, Today, if you hear his voice,do not harden your
-  hearts. ^{8} For if Joshua had given them rest, God would not have spoken of another day later on. ^{9} So then,
-  there remains a Sabbath rest for the people of God, ^{10} for whoever has entered God's rest has also rested
-  from his works as God did from his. ^{11} Let us therefore strive to enter that rest, so that no one may fall by
-  the same sort of disobedience. ^{12} For the word of God is living and active, sharper than any two-edged sword,
-  piercing to the division of soul and of spirit, of joints and of marrow, and discerning the thoughts and
-  intentions of the heart. ^{13} And no creature is hidden from his sight, but all are naked and exposed to the
-  eyes of him to whom we must give account. ^{14} Since then we have a great high priest who has passed through
-  the heavens, Jesus, the Son of God, let us hold fast our confession. (ESV)
+  works were finished from the foundation of the world. ^4 For he has somewhere spoken of the seventh day in this
+  way: And God rested on the seventh day from all his works. ^5 And again in this passage he said, They shall not
+  enter my rest. ^6 Since therefore it remains for some to enter it, and those who formerly received the good news
+  failed to enter because of disobedience, ^7 again he appoints a certain day, Today, saying through David so long
+  afterward, in the words already quoted, Today, if you hear his voice,do not harden your hearts. ^8 For if Joshua
+  had given them rest, God would not have spoken of another day later on. ^9 So then, there remains a Sabbath rest
+  for the people of God, ^10 for whoever has entered God's rest has also rested from his works as God did from
+  his. ^11 Let us therefore strive to enter that rest, so that no one may fall by the same sort of disobedience.
+  ^12 For the word of God is living and active, sharper than any two-edged sword, piercing to the division of soul
+  and of spirit, of joints and of marrow, and discerning the thoughts and intentions of the heart. ^13 And no
+  creature is hidden from his sight, but all are naked and exposed to the eyes of him to whom we must give
+  account. ^14 Since then we have a great high priest who has passed through the heavens, Jesus, the Son of God,
+  let us hold fast our confession. (ESV)
 
 This "striving" for obedience to Christ and His gospel is a resisting of sin while holding our faith in Jesus
 Christ:
@@ -24324,28 +24335,27 @@ of evil:
   Lord: I will put my laws on their hearts, and write them on their minds, then he adds, I will remember their
   sins and their lawless deeds no more. (ESV)
 
-  Romans 7:8-25,8:2-4 - ^{8} But sin, seizing an opportunity through the commandment, produced in me all kinds of
-  covetousness. Apart from the law, sin lies dead. ^{9} I was once alive apart from the law, but when the
-  commandment came, sin came alive and I died. ^{10} The very commandment that promised life proved to be death to
-  me. ^{11} For sin, seizing an opportunity through the commandment, deceived me and through it killed me. ^{12}
-  So the law is holy, and the commandment is holy and righteous and good. ^{13} Did that which is good, then,
-  bring death to me? By no means! It was sin, producing death in me through what is good, in order that sin might
-  be shown to be sin, and through the commandment might become sinful beyond measure. ^{14} For we know that the
-  law is spiritual, but I am of the flesh, sold under sin. ^{15} I do not understand my own actions. For I do not
-  do what I want, but I do the very thing I hate. ^{16} Now if I do what I do not want, I agree with the law, that
-  it is good. ^{17} So now it is no longer I who do it, but sin that dwells within me. ^{18} For I know that
-  nothing good dwells in me, that is, in my flesh. For I have the desire to do what is right, but not the ability
-  to carry it out. ^{19} For I do not do the good I want, but the evil I do not want is what I keep on doing.
-  ^{20} Now if I do what I do not want, it is no longer I who do it, but sin that dwells within me. ^{21} So I
-  find it to be a law that when I want to do right, evil lies close at hand. ^{22} For I delight in the law of
-  God, in my inner being, ^{23} but I see in my members another law waging war against the law of my mind and
-  making me captive to the law of sin that dwells in my members. ^{24} Wretched man that I am! Who will deliver me
-  from this body of death? ^{25} Thanks be to God through Jesus Christ our Lord! So then, I myself serve the law
-  of God with my mind, but with my flesh I serve the law of sin. ^{2} For the law of the Spirit of life has set
-  you free in Christ Jesus from the law of sin and death. ^{3} For God has done what the law, weakened by the
-  flesh, could not do. By sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the
-  flesh, ^{4} in order that the righteous requirement of the law might be fulfilled in us, who walk not according
-  to the flesh but according to the Spirit. (ESV)
+  Romans 7:8-25,8:2-4 - ^8 But sin, seizing an opportunity through the commandment, produced in me all kinds of
+  covetousness. Apart from the law, sin lies dead. ^9 I was once alive apart from the law, but when the
+  commandment came, sin came alive and I died. ^10 The very commandment that promised life proved to be death to
+  me. ^11 For sin, seizing an opportunity through the commandment, deceived me and through it killed me. ^12 So
+  the law is holy, and the commandment is holy and righteous and good. ^13 Did that which is good, then, bring
+  death to me? By no means! It was sin, producing death in me through what is good, in order that sin might be
+  shown to be sin, and through the commandment might become sinful beyond measure. ^14 For we know that the law is
+  spiritual, but I am of the flesh, sold under sin. ^15 I do not understand my own actions. For I do not do what I
+  want, but I do the very thing I hate. ^16 Now if I do what I do not want, I agree with the law, that it is good.
+  ^17 So now it is no longer I who do it, but sin that dwells within me. ^18 For I know that nothing good dwells
+  in me, that is, in my flesh. For I have the desire to do what is right, but not the ability to carry it out. ^19
+  For I do not do the good I want, but the evil I do not want is what I keep on doing. ^20 Now if I do what I do
+  not want, it is no longer I who do it, but sin that dwells within me. ^21 So I find it to be a law that when I
+  want to do right, evil lies close at hand. ^22 For I delight in the law of God, in my inner being, ^23 but I see
+  in my members another law waging war against the law of my mind and making me captive to the law of sin that
+  dwells in my members. ^24 Wretched man that I am! Who will deliver me from this body of death? ^25 Thanks be to
+  God through Jesus Christ our Lord! So then, I myself serve the law of God with my mind, but with my flesh I
+  serve the law of sin. ^2 For the law of the Spirit of life has set you free in Christ Jesus from the law of sin
+  and death. ^3 For God has done what the law, weakened by the flesh, could not do. By sending his own Son in the
+  likeness of sinful flesh and for sin, he condemned sin in the flesh, ^4 in order that the righteous requirement
+  of the law might be fulfilled in us, who walk not according to the flesh but according to the Spirit. (ESV)
 
   Psalms 103:17-18 - But the steadfast love of the LORD is from everlasting to everlasting on those who fear him,
   and his righteousness to children's children, to those who keep his covenant and remember to do his
@@ -26434,17 +26444,17 @@ truly has been forgiven by God must love in the truth and someone who does't lov
 forgiven because if they were forgiven they would love. And notice how the woman's faith is linked with the love
 she has:
 
-  Luke 7:40-50 - ^{40} And Jesus answering said to him, Simon, I have something to say to you. And he answered,
-  Say it, Teacher. ^{41} A certain moneylender had two debtors. One owed five hundred denarii, and the other
-  fifty. ^{42} When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^{43}
-  Simon answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^{44} Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^{45} You
-  gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^{46} You did not anoint my
-  head with oil, but she has anointed my feet with ointment. ^{47} Therefore I tell you, her sins, which are many,
-  are forgiven—for she loved much. But he who is forgiven little, loves little. ^{48} And he said to her, Your
-  sins are forgiven. ^{49} Then those who were at table with him began to say among themselves, Who is this, who
-  even forgives sins? ^{50} And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
+  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
+  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
+  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
+  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
+  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
+  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
+  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
+  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
+  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
+  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
 
 The person "doing the will of Father God" is the same who "believes" and is the person who is the "doer in
 reality" (John 3:21), not merely by lipservice (Mark 7:6-8, 1 Samuel 16:7) and is the person who regardless of
@@ -26659,25 +26669,24 @@ Thus so (Houtōs) (in this way) did God love (G25 agapaó - value,treasure) the 
 Only-Begotten (G3439. monogenēs - unique,only begotten) Son that (G2443 hina - in order that) everyone who is
 trusting/believing (G4100 pisteuo) in Him may not perish, but may have life everlasting
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 Clearly we must continue in the faith:
 
@@ -27098,16 +27107,16 @@ imagine that with a belief in a false gospel a person may contradict Scripture t
 shows they are unrepentant. For example, they may say that people who are "born of God" are still sinners by
 nature. In truth "born of God" is basically synonymous with "not a sinner" (like Father, like Son).
 
-  Luke 6:27-36 - ^{27} But I say to you who hear, Love your enemies, do good to those who hate you, ^{28} bless
-  those who curse you, pray for those who abuse you. ^{29} To one who strikes you on the cheek, offer the other
-  also, and from one who takes away your cloak do not withhold your tunic either. ^{30} Give to everyone who begs
-  from you, and from one who takes away your goods do not demand them back. ^{31} And as you wish that others
-  would do to you, do so to them. ^{32} If you love those who love you, what benefit is that to you? For even
-  sinners love those who love them. ^{33} And if you do good to those who do good to you, what benefit is that to
-  you? For even sinners do the same. ^{34} And if you lend to those from whom you expect to receive, what credit
-  is that to you? Even sinners lend to sinners, to get back the same amount. ^{35} But love your enemies, and do
-  good, and lend, expecting nothing in return, and your reward will be great, and you will be sons of the Most
-  High, for he is kind to the ungrateful and the evil. ^{36} Be merciful, even as your Father is merciful. (ESV)
+  Luke 6:27-36 - ^27 But I say to you who hear, Love your enemies, do good to those who hate you, ^28 bless those
+  who curse you, pray for those who abuse you. ^29 To one who strikes you on the cheek, offer the other also, and
+  from one who takes away your cloak do not withhold your tunic either. ^30 Give to everyone who begs from you,
+  and from one who takes away your goods do not demand them back. ^31 And as you wish that others would do to you,
+  do so to them. ^32 If you love those who love you, what benefit is that to you? For even sinners love those who
+  love them. ^33 And if you do good to those who do good to you, what benefit is that to you? For even sinners do
+  the same. ^34 And if you lend to those from whom you expect to receive, what credit is that to you? Even sinners
+  lend to sinners, to get back the same amount. ^35 But love your enemies, and do good, and lend, expecting
+  nothing in return, and your reward will be great, and you will be sons of the Most High, for he is kind to the
+  ungrateful and the evil. ^36 Be merciful, even as your Father is merciful. (ESV)
 
 So in claiming to another that they are "born of God", one is essentially saying that they are not a sinner
 anymore. Of course we know that it is by the grace of God and through faith in Jesus Christ that a person may
@@ -28595,17 +28604,17 @@ to overcome evil with good and put to death the deeds of the sinful flesh.
   delight in the law of God, in my inner being, but I see in my members another law waging war against the law of
   my mind and making me captive to the law of sin that dwells in my members. (ESV)
 
-  Romans 6:16-18,7:25,8:1-4 - ^{16} Do you not know that if you present yourselves to anyone as obedient slaves,
-  you are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to
-  righteousness? ^{17} But thanks be to God, that you who were once slaves of sin have become obedient from the
-  heart to the standard of teaching to which you were committed, ^{18} and, having been set free from sin, have
-  become slaves of righteousness. ^{25} Thanks be to God through Jesus Christ our Lord! So then, I myself serve
-  the law of God with my mind, but with my flesh I serve the law of sin. ^{8:1} There is therefore now no
-  condemnation for those who are in Christ Jesus. ^{2} For the law of the Spirit of life has set you free in
-  Christ Jesus from the law of sin and death. ^{3} For God has done what the law, weakened by the flesh, could not
-  do. By sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, ^{4} in
-  order that the righteous requirement of the law might be fulfilled in us, who walk not according to the flesh
-  but according to the Spirit. (ESV)
+  Romans 6:16-18,7:25,8:1-4 - ^16 Do you not know that if you present yourselves to anyone as obedient slaves, you
+  are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to
+  righteousness? ^17 But thanks be to God, that you who were once slaves of sin have become obedient from the
+  heart to the standard of teaching to which you were committed, ^18 and, having been set free from sin, have
+  become slaves of righteousness. ^25 Thanks be to God through Jesus Christ our Lord! So then, I myself serve the
+  law of God with my mind, but with my flesh I serve the law of sin. ^8:1 There is therefore now no condemnation
+  for those who are in Christ Jesus. ^2 For the law of the Spirit of life has set you free in Christ Jesus from
+  the law of sin and death. ^3 For God has done what the law, weakened by the flesh, could not do. By sending his
+  own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, ^4 in order that the
+  righteous requirement of the law might be fulfilled in us, who walk not according to the flesh but according to
+  the Spirit. (ESV)
 
   Jude 1:5 - Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the
   land of Egypt, afterward destroyed those who did not believe. (ESV)
@@ -28784,18 +28793,18 @@ confess Him and profess Him and imitate Him out of love for God:
   it, so that they would not be put out of the synagogue; for* they loved the glory that comes from man more than
   the glory that comes from God.* (ESV)
 
-  John 5:28-29,37-47 - ^{28} Do not marvel at this, for an hour is coming when all who are in the tombs will hear
-  his voice ^{29} and come out, those who have done good to the resurrection of life, and those who have done evil
-  to the resurrection of judgment. ^{37} And the Father who sent me has himself borne witness about me. His voice
-  you have never heard, his form you have never seen, ^{38} and you do not have his word abiding in you, for you
-  do not believe the one whom he has sent. ^{39} You search the Scriptures because you think that in them you have
-  eternal life; and it is they that bear witness about me, ^{40} yet you refuse to come to me that you may have
-  life. ^{41} I do not receive glory from people. ^{42} But I know that you do not have the love of God within
-  you. ^{43} I have come in my Father's name, and you do not receive me. If another comes in his own name, you
-  will receive him. ^{44} How can you believe, when you receive glory from one another and do not seek the glory
-  that comes from the only God? ^{45} Do not think that I will accuse you to the Father. There is one who accuses
-  you: Moses, on whom you have set your hope. ^{46} If you believed Moses, you would believe me; for he wrote of
-  me. ^{47} But if you do not believe his writings, how will you believe my words? (ESV)
+  John 5:28-29,37-47 - ^28 Do not marvel at this, for an hour is coming when all who are in the tombs will hear
+  his voice ^29 and come out, those who have done good to the resurrection of life, and those who have done evil
+  to the resurrection of judgment. ^37 And the Father who sent me has himself borne witness about me. His voice
+  you have never heard, his form you have never seen, ^38 and you do not have his word abiding in you, for you do
+  not believe the one whom he has sent. ^39 You search the Scriptures because you think that in them you have
+  eternal life; and it is they that bear witness about me, ^40 yet you refuse to come to me that you may have
+  life. ^41 I do not receive glory from people. ^42 But I know that you do not have the love of God within you.
+  ^43 I have come in my Father's name, and you do not receive me. If another comes in his own name, you will
+  receive him. ^44 How can you believe, when you receive glory from one another and do not seek the glory that
+  comes from the only God? ^45 Do not think that I will accuse you to the Father. There is one who accuses you:
+  Moses, on whom you have set your hope. ^46 If you believed Moses, you would believe me; for he wrote of me. ^47
+  But if you do not believe his writings, how will you believe my words? (ESV)
 
   John 15:23 - Whoever hates me hates my Father also.
 
@@ -29968,24 +29977,24 @@ your old heart of stone and give you a heart of flesh. Christianity is not prima
 
 But God still wants us to walk in love, imitating Jesus Christ:
 
-  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^{22} But I say to you that everyone who is angry with his
+  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^22 But I say to you that everyone who is angry with his
   brother will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says,
-  You fool! will be liable to the hell of fire. ^{28} But I say to you that everyone who looks at a woman with
-  lustful intent has already committed adultery with her in his heart. ^{32} But I say to you that everyone who
+  You fool! will be liable to the hell of fire. ^28 But I say to you that everyone who looks at a woman with
+  lustful intent has already committed adultery with her in his heart. ^32 But I say to you that everyone who
   divorces his wife, except on the ground of sexual immorality, makes her commit adultery. And whoever marries a
-  divorced woman commits adultery. ^{34} But I say to you, Do not take an oath at all, either by heaven, for it is
-  the throne of God, ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
-  great King. ^{36} And do not take an oath by your head, for you cannot make one hair white or black. ^{37} Let
-  what you say be simply Yes or No; anything more than this comes from evil. ^{39} But I say to you, Do not resist
-  the one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^{44} But I say to
-  you, Love your enemies and pray for those who persecute you, ^{45} so that you may be sons of your Father who is
-  in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust.
-  ^{27} You have heard that it was said, You shall not commit adultery. ^{28} But I say to you that everyone who
-  looks at a woman with lustful intent has already committed adultery with her in his heart. ^{30} And if your
-  right hand causes you to sin, cut it off and throw it away. For it is better that you lose one of your members
-  than that your whole body go into hell. ^{31} It was also said, Whoever divorces his wife, let him give her a
-  certificate of divorce. ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of
-  the great King. ^{40} And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
+  divorced woman commits adultery. ^34 But I say to you, Do not take an oath at all, either by heaven, for it is
+  the throne of God, ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
+  great King. ^36 And do not take an oath by your head, for you cannot make one hair white or black. ^37 Let what
+  you say be simply Yes or No; anything more than this comes from evil. ^39 But I say to you, Do not resist the
+  one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^44 But I say to you,
+  Love your enemies and pray for those who persecute you, ^45 so that you may be sons of your Father who is in
+  heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. ^27
+  You have heard that it was said, You shall not commit adultery. ^28 But I say to you that everyone who looks at
+  a woman with lustful intent has already committed adultery with her in his heart. ^30 And if your right hand
+  causes you to sin, cut it off and throw it away. For it is better that you lose one of your members than that
+  your whole body go into hell. ^31 It was also said, Whoever divorces his wife, let him give her a certificate of
+  divorce. ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the great King.
+  ^40 And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
 
   Luke 6:34-36,40 - And if you lend to those from whom you expect to receive, what credit is that to you? Even
   sinners lend to sinners, to get back the same amount. But love your enemies, and do good, and lend, expecting
@@ -30793,6 +30802,21 @@ Just keep in mind that we still continue in hope for future salvation, right unt
 
   Romans 8:9 - You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you.
   Anyone who does not have the Spirit of Christ does not belong to him. (ESV)
+
+A person believes (holds faith in Jesus Christ) to be saved. If a person is believing then they are being saved. A
+person is saved by means of believing in Jesus Christ. The way in which a person is saved is though believing.
+That's how to read this verse:
+
+Acts 15:11 (Interlinear)
+But (G235 alla) by (G1223 dia) the (G3588 tēs) grace (G5485 charitos) of (G3588 tou) [the] Lord (G2962 Kyriou)
+Jesus (G2424 Iēsou) we believe (G4100 pisteuomen) to be saved (G4982 sōthēnai) in (G2596 kath’) same (G3739 hon)
+manner (G5158 tropon) they also (G2548 kakeinoi)
+
+  Acts 26:16-18 - But rise and stand upon your feet, for I have appeared to you for this purpose, to appoint you
+  as a servant and witness to the things in which you have seen me and to those in which I will appear to you,
+  delivering you from your people and from the Gentiles—to whom I am sending you to open their eyes, so that they
+  may turn from darkness to light and from the power of Satan to God, that they may receive forgiveness of sins
+  and a place among those who are sanctified by faith in me. (ESV)
 
 God has given some assurance to us (by raising Jesus Christ from the dead) that there is a day coming when He will
 judge the world in righteousness. We should believe this in our heart that God has raised Jesus Christ from the
@@ -32424,17 +32448,17 @@ truly has been forgiven by God must love in the truth and someone who does't lov
 forgiven because if they were forgiven they would love. And notice how the woman's faith is linked with the love
 she has:
 
-  Luke 7:40-50 - ^{40} And Jesus answering said to him, Simon, I have something to say to you. And he answered,
-  Say it, Teacher. ^{41} A certain moneylender had two debtors. One owed five hundred denarii, and the other
-  fifty. ^{42} When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^{43}
-  Simon answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^{44} Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^{45} You
-  gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^{46} You did not anoint my
-  head with oil, but she has anointed my feet with ointment. ^{47} Therefore I tell you, her sins, which are many,
-  are forgiven—for she loved much. But he who is forgiven little, loves little. ^{48} And he said to her, Your
-  sins are forgiven. ^{49} Then those who were at table with him began to say among themselves, Who is this, who
-  even forgives sins? ^{50} And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
+  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
+  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
+  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
+  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
+  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
+  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
+  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
+  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
+  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
+  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
 
 Justification is a state of righteousness which we don't commend ourselves for (God commends people for their
 faith), but which is dependent on us having faith in the truth and dependent on us having love for the truth. True
@@ -32978,20 +33002,20 @@ neighbour to people who we may help. But if they're not our neighbour, then its 
 be a neighbour and if we prove to be a neighbour then it's our duty to agape-love/value/treasure our neighbours.
 Christians are duty-bound to love fellow Christians and whoever else is their neighbour:
 
-  Luke 10:25-37 - ^{25} And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
-  inherit eternal life? ^{26} He said to him, What is written in the Law? How do you read it? ^{27} And he
-  answered, You shall love the Lord your God with all your heart and with all your soul and with all your strength
-  and with all your mind, and your neighbor as yourself. ^{28} And he said to him, You have answered correctly; do
-  this, and you will live. ^{29} But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^{30}
-  Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and
-  beat him and departed, leaving him half dead. ^{31} Now by chance a priest was going down that road, and when he
-  saw him he passed by on the other side. ^{32} So likewise a Levite, when he came to the place and saw him,
-  passed by on the other side. ^{33} But a Samaritan, as he journeyed, came to where he was, and when he saw him,
-  he had compassion. ^{34} He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his
-  own animal and brought him to an inn and took care of him. ^{35} And the next day he took out two denarii and
-  gave them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come
-  back. ^{36} Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers?
-  ^{37} He said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
+  Luke 10:25-37 - ^25 And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
+  inherit eternal life? ^26 He said to him, What is written in the Law? How do you read it? ^27 And he answered,
+  You shall love the Lord your God with all your heart and with all your soul and with all your strength and with
+  all your mind, and your neighbor as yourself. ^28 And he said to him, You have answered correctly; do this, and
+  you will live. ^29 But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^30 Jesus
+  replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat
+  him and departed, leaving him half dead. ^31 Now by chance a priest was going down that road, and when he saw
+  him he passed by on the other side. ^32 So likewise a Levite, when he came to the place and saw him, passed by
+  on the other side. ^33 But a Samaritan, as he journeyed, came to where he was, and when he saw him, he had
+  compassion. ^34 He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own
+  animal and brought him to an inn and took care of him. ^35 And the next day he took out two denarii and gave
+  them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come back.
+  ^36 Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers? ^37 He
+  said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
 
 youtube.com: She Was Left to Die in the Woods … But Love Changed Everything {@ PawsFindHome } @time: 2 min 12 sec
 Kindness doesn't aways come with conditions.
@@ -33024,20 +33048,20 @@ I think Jesus wants us to "prove to be a neighbour to others", to show mercy to 
 that they're a fellow human being, without necessarily knowing anything else about them, particularly people who
 have been afflicted by evil (in this case, robbed, beaten and left for dead):
 
-  Luke 10:25-37 - ^{25} And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
-  inherit eternal life? ^{26} He said to him, What is written in the Law? How do you read it? ^{27} And he
-  answered, You shall love the Lord your God with all your heart and with all your soul and with all your strength
-  and with all your mind, and your neighbor as yourself. ^{28} And he said to him, You have answered correctly; do
-  this, and you will live. ^{29} But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^{30}
-  Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and
-  beat him and departed, leaving him half dead. ^{31} Now by chance a priest was going down that road, and when he
-  saw him he passed by on the other side. ^{32} So likewise a Levite, when he came to the place and saw him,
-  passed by on the other side. ^{33} But a Samaritan, as he journeyed, came to where he was, and when he saw him,
-  he had compassion. ^{34} He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his
-  own animal and brought him to an inn and took care of him. ^{35} And the next day he took out two denarii and
-  gave them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come
-  back. ^{36} Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers?
-  ^{37} He said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
+  Luke 10:25-37 - ^25 And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
+  inherit eternal life? ^26 He said to him, What is written in the Law? How do you read it? ^27 And he answered,
+  You shall love the Lord your God with all your heart and with all your soul and with all your strength and with
+  all your mind, and your neighbor as yourself. ^28 And he said to him, You have answered correctly; do this, and
+  you will live. ^29 But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^30 Jesus
+  replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat
+  him and departed, leaving him half dead. ^31 Now by chance a priest was going down that road, and when he saw
+  him he passed by on the other side. ^32 So likewise a Levite, when he came to the place and saw him, passed by
+  on the other side. ^33 But a Samaritan, as he journeyed, came to where he was, and when he saw him, he had
+  compassion. ^34 He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own
+  animal and brought him to an inn and took care of him. ^35 And the next day he took out two denarii and gave
+  them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come back.
+  ^36 Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers? ^37 He
+  said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
 
 We are able to have faith and love for Jesus Christ even before having seen him. Our souls are saved while holding
 faith and agape love for Jesus Christ. But it's very important to put a stop to willful sin that we may come to
@@ -33085,25 +33109,24 @@ commits sin then that means means that sin in their master. Rather, our will sho
 to do what pleases God. We should trust and obey God, and trust and obey God from our heart, desiring to please
 God:
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 According to Jude this willful sinning is like denying our only Master and Lord, Jesus Christ:
 
@@ -33352,8 +33375,8 @@ However, if someone was rejecting Jesus by denying that He is the Christ, for ex
 the Son of God, or by thinking that Jesus' works are evil, then they would not truly be desiring to be gentle. But
 if we receive Jesus, with love for Him believing that He has come from God, then Father God loves us.
 
-  John 8:42,16:27 - ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and
-  I am here. I came not of my own accord, but he sent me. ^{27} for the Father himself loves you, because you have
+  John 8:42,16:27 - ^42 Jesus said to them, If God were your Father, you would love me, for I came from God and I
+  am here. I came not of my own accord, but he sent me. ^27 for the Father himself loves you, because you have
   loved me and have believed that I came from God. (ESV)
 
   I John 4:7 - Beloved, let us love one another, for love is from God, and whoever loves has been born of God and
@@ -33391,37 +33414,37 @@ to being conformed to the image of Jesus Christ (John 14:15):
 
 God is a very fair judge:
 
-  Romans 2:1-13 - ^{2:1} Therefore you have no excuse, O man, every one of you who judges. For in passing judgment
-  on another you condemn yourself, because you, the judge, practice the very same things. ^{2} We know that the
-  judgment of God rightly falls on those who do such things. ^{3} Do you suppose, O man—you who judge those who do
-  such things and yet do them yourself—that you will escape the judgment of God? ^{4} Or do you presume on the
+  Romans 2:1-13 - ^2:1 Therefore you have no excuse, O man, every one of you who judges. For in passing judgment
+  on another you condemn yourself, because you, the judge, practice the very same things. ^2 We know that the
+  judgment of God rightly falls on those who do such things. ^3 Do you suppose, O man—you who judge those who do
+  such things and yet do them yourself—that you will escape the judgment of God? ^4 Or do you presume on the
   riches of his kindness and forbearance and patience, not knowing that God's kindness is meant to lead you to
-  repentance? ^{5} But because of your hard and impenitent heart you are storing up wrath for yourself on the day
-  of wrath when God's righteous judgment will be revealed. ^{6} He will render to each one according to his works:
-  ^{7} to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life;
-  ^{8} but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath
-  and fury. ^{9} There will be tribulation and distress for every human being who does evil, the Jew first and
-  also the Greek, ^{10} but glory and honor and peace for everyone who does good, the Jew first and also the
-  Greek. ^{11} For God shows no partiality. ^{12} For all who have sinned without the law will also perish without
-  the law, and all who have sinned under the law will be judged by the law. ^{13} For it is not the hearers of the
-  law who are righteous before God, but the doers of the law who will be justified. (ESV)
+  repentance? ^5 But because of your hard and impenitent heart you are storing up wrath for yourself on the day of
+  wrath when God's righteous judgment will be revealed. ^6 He will render to each one according to his works: ^7
+  to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life; ^8
+  but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and
+  fury. ^9 There will be tribulation and distress for every human being who does evil, the Jew first and also the
+  Greek, ^10 but glory and honor and peace for everyone who does good, the Jew first and also the Greek. ^11 For
+  God shows no partiality. ^12 For all who have sinned without the law will also perish without the law, and all
+  who have sinned under the law will be judged by the law. ^13 For it is not the hearers of the law who are
+  righteous before God, but the doers of the law who will be justified. (ESV)
 
-  I Corinthians 5:1-13 - ^{5:1} It is actually reported that there is sexual immorality among you, and of a kind
-  that is not tolerated even among pagans, for a man has his father's wife. ^{2} And you are arrogant! Ought you
-  not rather to mourn? Let him who has done this be removed from among you. ^{3} For though absent in body, I am
-  present in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^{4}
-  When you are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus,
-  ^{5} you are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in
-  the day of the Lord. ^{6} Your boasting is not good. Do you not know that a little leaven leavens the whole
-  lump? ^{7} Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our
-  Passover lamb, has been sacrificed. ^{8} Let us therefore celebrate the festival, not with the old leaven, the
-  leaven of malice and evil, but with the unleavened bread of sincerity and truth. ^{9} I wrote to you in my
-  letter not to associate with sexually immoral people— ^{10} not at all meaning the sexually immoral of this
-  world, or the greedy and swindlers, or idolaters, since then you would need to go out of the world. ^{11} But
-  now I am writing to you not to associate with anyone who bears the name of brother if he is guilty of sexual
-  immorality or greed, or is an idolater, reviler, drunkard, or swindler—not even to eat with such a one. ^{12}
-  For what have I to do with judging outsiders? Is it not those inside the church whom you are to judge? ^{13} God
-  judges those outside. Purge the evil person from among you. (ESV)
+  I Corinthians 5:1-13 - ^5:1 It is actually reported that there is sexual immorality among you, and of a kind
+  that is not tolerated even among pagans, for a man has his father's wife. ^2 And you are arrogant! Ought you not
+  rather to mourn? Let him who has done this be removed from among you. ^3 For though absent in body, I am present
+  in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^4 When you
+  are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, ^5 you
+  are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of
+  the Lord. ^6 Your boasting is not good. Do you not know that a little leaven leavens the whole lump? ^7 Cleanse
+  out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our Passover lamb, has
+  been sacrificed. ^8 Let us therefore celebrate the festival, not with the old leaven, the leaven of malice and
+  evil, but with the unleavened bread of sincerity and truth. ^9 I wrote to you in my letter not to associate with
+  sexually immoral people— ^10 not at all meaning the sexually immoral of this world, or the greedy and swindlers,
+  or idolaters, since then you would need to go out of the world. ^11 But now I am writing to you not to associate
+  with anyone who bears the name of brother if he is guilty of sexual immorality or greed, or is an idolater,
+  reviler, drunkard, or swindler—not even to eat with such a one. ^12 For what have I to do with judging
+  outsiders? Is it not those inside the church whom you are to judge? ^13 God judges those outside. Purge the evil
+  person from among you. (ESV)
 
   II Timothy 2:19 - But God's firm foundation stands, bearing this seal: The Lord knows those who are his, and,
   Let everyone who names the name of the Lord depart from iniquity. (ESV)
@@ -33503,25 +33526,24 @@ set free from sin. Jesus lets these "believers" in him know that if they were "o
 We have to hear, receive, believe and treasure (Luke 8:13) Jesus Christ and His words. Our faith must be one which
 loves the truth:
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 It's so important to continue holding our faith in Jesus Christ, to continue trusting in Jesus Christ, to continue
 abiding in Jesus' word:
@@ -33916,24 +33938,24 @@ We must love one another the way God has commanded us:
   John 13:34 - A new commandment I give to you, that you love one another: just as I have loved you, you also are
   to love one another. (ESV)
 
-  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^{22} But I say to you that everyone who is angry with his
+  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^22 But I say to you that everyone who is angry with his
   brother will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says,
-  You fool! will be liable to the hell of fire. ^{28} But I say to you that everyone who looks at a woman with
-  lustful intent has already committed adultery with her in his heart. ^{32} But I say to you that everyone who
+  You fool! will be liable to the hell of fire. ^28 But I say to you that everyone who looks at a woman with
+  lustful intent has already committed adultery with her in his heart. ^32 But I say to you that everyone who
   divorces his wife, except on the ground of sexual immorality, makes her commit adultery. And whoever marries a
-  divorced woman commits adultery. ^{34} But I say to you, Do not take an oath at all, either by heaven, for it is
-  the throne of God, ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
-  great King. ^{36} And do not take an oath by your head, for you cannot make one hair white or black. ^{37} Let
-  what you say be simply Yes or No; anything more than this comes from evil. ^{39} But I say to you, Do not resist
-  the one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^{44} But I say to
-  you, Love your enemies and pray for those who persecute you, ^{45} so that you may be sons of your Father who is
-  in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust.
-  ^{27} You have heard that it was said, You shall not commit adultery. ^{28} But I say to you that everyone who
-  looks at a woman with lustful intent has already committed adultery with her in his heart. ^{30} And if your
-  right hand causes you to sin, cut it off and throw it away. For it is better that you lose one of your members
-  than that your whole body go into hell. ^{31} It was also said, Whoever divorces his wife, let him give her a
-  certificate of divorce. ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of
-  the great King. ^{40} And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
+  divorced woman commits adultery. ^34 But I say to you, Do not take an oath at all, either by heaven, for it is
+  the throne of God, ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
+  great King. ^36 And do not take an oath by your head, for you cannot make one hair white or black. ^37 Let what
+  you say be simply Yes or No; anything more than this comes from evil. ^39 But I say to you, Do not resist the
+  one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^44 But I say to you,
+  Love your enemies and pray for those who persecute you, ^45 so that you may be sons of your Father who is in
+  heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. ^27
+  You have heard that it was said, You shall not commit adultery. ^28 But I say to you that everyone who looks at
+  a woman with lustful intent has already committed adultery with her in his heart. ^30 And if your right hand
+  causes you to sin, cut it off and throw it away. For it is better that you lose one of your members than that
+  your whole body go into hell. ^31 It was also said, Whoever divorces his wife, let him give her a certificate of
+  divorce. ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the great King.
+  ^40 And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
 
   Luke 6:34-36,40 - And if you lend to those from whom you expect to receive, what credit is that to you? Even
   sinners lend to sinners, to get back the same amount. But love your enemies, and do good, and lend, expecting
@@ -33941,25 +33963,24 @@ We must love one another the way God has commanded us:
   ungrateful and the evil. Be merciful, even as your Father is merciful. A disciple is not above his teacher, but
   everyone when he is fully trained will be like his teacher. (ESV)
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
   I John 5:1-2 - Everyone who believes that Jesus is the Christ has been born of God, and everyone who loves the
   Father loves whoever has been born of him. By this we know that we love the children of God, when we love God
@@ -34437,21 +34458,20 @@ God commends so we seek His commendation:
 Confidence, I believe, comes from keeping Christ's commandments, believing the Truth, believing in Jesus Christ,
 believing the gospel and loving one another:
 
-  I John 4:6-19 - ^{6} We are from God. Whoever knows God listens to us; whoever is not from God does not listen
-  to us. By this we know the Spirit of truth and the spirit of error. ^{7} Beloved, let us love one another, for
-  love is from God, and whoever loves has been born of God and knows God. ^{8} Anyone who does not love does not
-  know God, because God is love. ^{9} In this the love of God was made manifest among us, that God sent his only
-  Son into the world, so that we might live through him. ^{10} In this is love, not that we have loved God but
-  that he loved us and sent his Son to be the propitiation for our sins. ^{11} Beloved, if God so loved us, we
-  also ought to love one another. ^{12} No one has ever seen God; if we love one another, God abides in us and his
-  love is perfected in us. ^{13} By this we know that we abide in him and he in us, because he has given us of his
-  Spirit. ^{14} And we have seen and testify that the Father has sent his Son to be the Savior of the world. ^{15}
-  Whoever confesses that Jesus is the Son of God, God abides in him, and he in God. ^{16} So we have come to know
-  and to believe the love that God has for us. God is love, and whoever abides in love abides in God, and God
-  abides in him. ^{17} By this is love perfected with us, so that we may have confidence for the day of judgment,
-  because as he is so also are we in this world. ^{18} There is no fear in love, but perfect love casts out fear.
-  For fear has to do with punishment, and whoever fears has not been perfected in love. ^{19} We love because he
-  first loved us. (ESV)
+  I John 4:6-19 - ^6 We are from God. Whoever knows God listens to us; whoever is not from God does not listen to
+  us. By this we know the Spirit of truth and the spirit of error. ^7 Beloved, let us love one another, for love
+  is from God, and whoever loves has been born of God and knows God. ^8 Anyone who does not love does not know
+  God, because God is love. ^9 In this the love of God was made manifest among us, that God sent his only Son into
+  the world, so that we might live through him. ^10 In this is love, not that we have loved God but that he loved
+  us and sent his Son to be the propitiation for our sins. ^11 Beloved, if God so loved us, we also ought to love
+  one another. ^12 No one has ever seen God; if we love one another, God abides in us and his love is perfected in
+  us. ^13 By this we know that we abide in him and he in us, because he has given us of his Spirit. ^14 And we
+  have seen and testify that the Father has sent his Son to be the Savior of the world. ^15 Whoever confesses that
+  Jesus is the Son of God, God abides in him, and he in God. ^16 So we have come to know and to believe the love
+  that God has for us. God is love, and whoever abides in love abides in God, and God abides in him. ^17 By this
+  is love perfected with us, so that we may have confidence for the day of judgment, because as he is so also are
+  we in this world. ^18 There is no fear in love, but perfect love casts out fear. For fear has to do with
+  punishment, and whoever fears has not been perfected in love. ^19 We love because he first loved us. (ESV)
 
 Continue walking in the truth. Continue believing the truth and walking in love, walking in the truth with sincere
 agape love for our family in Christ:
@@ -35060,22 +35080,22 @@ This purification of the heart leaves us with a "desire" to do good works:
 We must also be repentant from sin to be allowed to continue coming to church. That's discipline. And we are
 disciplined by God:
 
-  I Corinthians 5:1-13 - ^{5:1} It is actually reported that there is sexual immorality among you, and of a kind
-  that is not tolerated even among pagans, for a man has his father's wife. ^{2} And you are arrogant! Ought you
-  not rather to mourn? Let him who has done this be removed from among you. ^{3} For though absent in body, I am
-  present in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^{4}
-  When you are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus,
-  ^{5} you are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in
-  the day of the Lord. ^{6} Your boasting is not good. Do you not know that a little leaven leavens the whole
-  lump? ^{7} Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our
-  Passover lamb, has been sacrificed. ^{8} Let us therefore celebrate the festival, not with the old leaven, the
-  leaven of malice and evil, but with the unleavened bread of sincerity and truth. ^{9} I wrote to you in my
-  letter not to associate with sexually immoral people— ^{10} not at all meaning the sexually immoral of this
-  world, or the greedy and swindlers, or idolaters, since then you would need to go out of the world. ^{11} But
-  now I am writing to you not to associate with anyone who bears the name of brother if he is guilty of sexual
-  immorality or greed, or is an idolater, reviler, drunkard, or swindler—not even to eat with such a one. ^{12}
-  For what have I to do with judging outsiders? Is it not those inside the church whom you are to judge? ^{13} God
-  judges those outside. Purge the evil person from among you. (ESV)
+  I Corinthians 5:1-13 - ^5:1 It is actually reported that there is sexual immorality among you, and of a kind
+  that is not tolerated even among pagans, for a man has his father's wife. ^2 And you are arrogant! Ought you not
+  rather to mourn? Let him who has done this be removed from among you. ^3 For though absent in body, I am present
+  in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^4 When you
+  are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, ^5 you
+  are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of
+  the Lord. ^6 Your boasting is not good. Do you not know that a little leaven leavens the whole lump? ^7 Cleanse
+  out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our Passover lamb, has
+  been sacrificed. ^8 Let us therefore celebrate the festival, not with the old leaven, the leaven of malice and
+  evil, but with the unleavened bread of sincerity and truth. ^9 I wrote to you in my letter not to associate with
+  sexually immoral people— ^10 not at all meaning the sexually immoral of this world, or the greedy and swindlers,
+  or idolaters, since then you would need to go out of the world. ^11 But now I am writing to you not to associate
+  with anyone who bears the name of brother if he is guilty of sexual immorality or greed, or is an idolater,
+  reviler, drunkard, or swindler—not even to eat with such a one. ^12 For what have I to do with judging
+  outsiders? Is it not those inside the church whom you are to judge? ^13 God judges those outside. Purge the evil
+  person from among you. (ESV)
 
 It's in the truth also that we must repent of wickedness:
 
@@ -35488,25 +35508,24 @@ the Truth in them:
   succeed in reaching that law. Why? Because they did not pursue it by faith, but as if it were based on works.
   They have stumbled over the stumbling stone, (ESV)
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 So the meaning of "telos" is more like "ultimate" or "fulfillment" or in context I think it means "final say" or
 even "foundation" or "cornerstone". So for those who have an agape-loving faith in Jesus Christ, a treasuring for
@@ -37042,24 +37061,24 @@ Christ Jesus has set us free to serve God, living for Him. Obeying Christ Jesus,
   John 13:34 - A new commandment I give to you, that you love one another: just as I have loved you, you also are
   to love one another. (ESV)
 
-  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^{22} But I say to you that everyone who is angry with his
+  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^22 But I say to you that everyone who is angry with his
   brother will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says,
-  You fool! will be liable to the hell of fire. ^{28} But I say to you that everyone who looks at a woman with
-  lustful intent has already committed adultery with her in his heart. ^{32} But I say to you that everyone who
+  You fool! will be liable to the hell of fire. ^28 But I say to you that everyone who looks at a woman with
+  lustful intent has already committed adultery with her in his heart. ^32 But I say to you that everyone who
   divorces his wife, except on the ground of sexual immorality, makes her commit adultery. And whoever marries a
-  divorced woman commits adultery. ^{34} But I say to you, Do not take an oath at all, either by heaven, for it is
-  the throne of God, ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
-  great King. ^{36} And do not take an oath by your head, for you cannot make one hair white or black. ^{37} Let
-  what you say be simply Yes or No; anything more than this comes from evil. ^{39} But I say to you, Do not resist
-  the one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^{44} But I say to
-  you, Love your enemies and pray for those who persecute you, ^{45} so that you may be sons of your Father who is
-  in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust.
-  ^{27} You have heard that it was said, You shall not commit adultery. ^{28} But I say to you that everyone who
-  looks at a woman with lustful intent has already committed adultery with her in his heart. ^{30} And if your
-  right hand causes you to sin, cut it off and throw it away. For it is better that you lose one of your members
-  than that your whole body go into hell. ^{31} It was also said, Whoever divorces his wife, let him give her a
-  certificate of divorce. ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of
-  the great King. ^{40} And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
+  divorced woman commits adultery. ^34 But I say to you, Do not take an oath at all, either by heaven, for it is
+  the throne of God, ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
+  great King. ^36 And do not take an oath by your head, for you cannot make one hair white or black. ^37 Let what
+  you say be simply Yes or No; anything more than this comes from evil. ^39 But I say to you, Do not resist the
+  one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^44 But I say to you,
+  Love your enemies and pray for those who persecute you, ^45 so that you may be sons of your Father who is in
+  heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. ^27
+  You have heard that it was said, You shall not commit adultery. ^28 But I say to you that everyone who looks at
+  a woman with lustful intent has already committed adultery with her in his heart. ^30 And if your right hand
+  causes you to sin, cut it off and throw it away. For it is better that you lose one of your members than that
+  your whole body go into hell. ^31 It was also said, Whoever divorces his wife, let him give her a certificate of
+  divorce. ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the great King.
+  ^40 And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
 
   Luke 6:34-36,40 - And if you lend to those from whom you expect to receive, what credit is that to you? Even
   sinners lend to sinners, to get back the same amount. But love your enemies, and do good, and lend, expecting
@@ -41030,17 +41049,17 @@ out (John 14:10-15, Ephesians 2:10). So walking by the spirit is involves having
 1:22-25), and that obedience involves having a love for God (Psalms 81:15). And so the desires of the Spirit
 (loving God) are against the flesh (loving evil).
 
-  Romans 6:16-18,7:25,8:1-4 - ^{16} Do you not know that if you present yourselves to anyone as obedient slaves,
-  you are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to
-  righteousness? ^{17} But thanks be to God, that you who were once slaves of sin have become obedient from the
-  heart to the standard of teaching to which you were committed, ^{18} and, having been set free from sin, have
-  become slaves of righteousness. ^{25} Thanks be to God through Jesus Christ our Lord! So then, I myself serve
-  the law of God with my mind, but with my flesh I serve the law of sin. ^{8:1} There is therefore now no
-  condemnation for those who are in Christ Jesus. ^{2} For the law of the Spirit of life has set you free in
-  Christ Jesus from the law of sin and death. ^{3} For God has done what the law, weakened by the flesh, could not
-  do. By sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, ^{4} in
-  order that the righteous requirement of the law might be fulfilled in us, who walk not according to the flesh
-  but according to the Spirit. (ESV)
+  Romans 6:16-18,7:25,8:1-4 - ^16 Do you not know that if you present yourselves to anyone as obedient slaves, you
+  are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to
+  righteousness? ^17 But thanks be to God, that you who were once slaves of sin have become obedient from the
+  heart to the standard of teaching to which you were committed, ^18 and, having been set free from sin, have
+  become slaves of righteousness. ^25 Thanks be to God through Jesus Christ our Lord! So then, I myself serve the
+  law of God with my mind, but with my flesh I serve the law of sin. ^8:1 There is therefore now no condemnation
+  for those who are in Christ Jesus. ^2 For the law of the Spirit of life has set you free in Christ Jesus from
+  the law of sin and death. ^3 For God has done what the law, weakened by the flesh, could not do. By sending his
+  own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, ^4 in order that the
+  righteous requirement of the law might be fulfilled in us, who walk not according to the flesh but according to
+  the Spirit. (ESV)
 
   Galatians 5:13-17 - For you were called to freedom, brothers. Only do not use your freedom as an opportunity for
   the flesh, but through love serve one another. For the whole law is fulfilled in one word (G3056 logō): You
@@ -41125,17 +41144,17 @@ Christ Jesus:
 
   John 14:15 - If you love me, you will keep my commandments. (ESV)
 
-  Romans 6:16-18,7:25,8:1-4 - ^{16} Do you not know that if you present yourselves to anyone as obedient slaves,
-  you are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to
-  righteousness? ^{17} But thanks be to God, that you who were once slaves of sin have become obedient from the
-  heart to the standard of teaching to which you were committed, ^{18} and, having been set free from sin, have
-  become slaves of righteousness. ^{25} Thanks be to God through Jesus Christ our Lord! So then, I myself serve
-  the law of God with my mind, but with my flesh I serve the law of sin. ^{8:1} There is therefore now no
-  condemnation for those who are in Christ Jesus. ^{2} For the law of the Spirit of life has set you free in
-  Christ Jesus from the law of sin and death. ^{3} For God has done what the law, weakened by the flesh, could not
-  do. By sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, ^{4} in
-  order that the righteous requirement of the law might be fulfilled in us, who walk not according to the flesh
-  but according to the Spirit. (ESV)
+  Romans 6:16-18,7:25,8:1-4 - ^16 Do you not know that if you present yourselves to anyone as obedient slaves, you
+  are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to
+  righteousness? ^17 But thanks be to God, that you who were once slaves of sin have become obedient from the
+  heart to the standard of teaching to which you were committed, ^18 and, having been set free from sin, have
+  become slaves of righteousness. ^25 Thanks be to God through Jesus Christ our Lord! So then, I myself serve the
+  law of God with my mind, but with my flesh I serve the law of sin. ^8:1 There is therefore now no condemnation
+  for those who are in Christ Jesus. ^2 For the law of the Spirit of life has set you free in Christ Jesus from
+  the law of sin and death. ^3 For God has done what the law, weakened by the flesh, could not do. By sending his
+  own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, ^4 in order that the
+  righteous requirement of the law might be fulfilled in us, who walk not according to the flesh but according to
+  the Spirit. (ESV)
 
   I John 3:23-24 - And this is his commandment, that we believe in the name of his Son Jesus Christ and love one
   another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this
@@ -41959,20 +41978,20 @@ God doesn't condemn a person if they are learning from Him, coming to Jesus:
 
 God judges those outside the church and God is a fair judge of their deeds:
 
-  Romans 2:1-13 - ^{2:1} Therefore you have no excuse, O man, every one of you who judges. For in passing judgment
-  on another you condemn yourself, because you, the judge, practice the very same things. ^{2} We know that the
-  judgment of God rightly falls on those who do such things. ^{3} Do you suppose, O man—you who judge those who do
-  such things and yet do them yourself—that you will escape the judgment of God? ^{4} Or do you presume on the
+  Romans 2:1-13 - ^2:1 Therefore you have no excuse, O man, every one of you who judges. For in passing judgment
+  on another you condemn yourself, because you, the judge, practice the very same things. ^2 We know that the
+  judgment of God rightly falls on those who do such things. ^3 Do you suppose, O man—you who judge those who do
+  such things and yet do them yourself—that you will escape the judgment of God? ^4 Or do you presume on the
   riches of his kindness and forbearance and patience, not knowing that God's kindness is meant to lead you to
-  repentance? ^{5} But because of your hard and impenitent heart you are storing up wrath for yourself on the day
-  of wrath when God's righteous judgment will be revealed. ^{6} He will render to each one according to his works:
-  ^{7} to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life;
-  ^{8} but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath
-  and fury. ^{9} There will be tribulation and distress for every human being who does evil, the Jew first and
-  also the Greek, ^{10} but glory and honor and peace for everyone who does good, the Jew first and also the
-  Greek. ^{11} For God shows no partiality. ^{12} For all who have sinned without the law will also perish without
-  the law, and all who have sinned under the law will be judged by the law. ^{13} For it is not the hearers of the
-  law who are righteous before God, but the doers of the law who will be justified. (ESV)
+  repentance? ^5 But because of your hard and impenitent heart you are storing up wrath for yourself on the day of
+  wrath when God's righteous judgment will be revealed. ^6 He will render to each one according to his works: ^7
+  to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life; ^8
+  but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and
+  fury. ^9 There will be tribulation and distress for every human being who does evil, the Jew first and also the
+  Greek, ^10 but glory and honor and peace for everyone who does good, the Jew first and also the Greek. ^11 For
+  God shows no partiality. ^12 For all who have sinned without the law will also perish without the law, and all
+  who have sinned under the law will be judged by the law. ^13 For it is not the hearers of the law who are
+  righteous before God, but the doers of the law who will be justified. (ESV)
 
   I Corinthians 5:12-13 - For what have I to do with judging outsiders? Is it not those inside the church whom you
   are to judge? God judges those outside. Purge the evil person from among you. (ESV)
@@ -42338,20 +42357,20 @@ We should just do good to everyone, even to those who hate us:
 
 Like the Samaritan in this story, we should just do good to people:
 
-  Luke 10:25-37 - ^{25} And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
-  inherit eternal life? ^{26} He said to him, What is written in the Law? How do you read it? ^{27} And he
-  answered, You shall love the Lord your God with all your heart and with all your soul and with all your strength
-  and with all your mind, and your neighbor as yourself. ^{28} And he said to him, You have answered correctly; do
-  this, and you will live. ^{29} But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^{30}
-  Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and
-  beat him and departed, leaving him half dead. ^{31} Now by chance a priest was going down that road, and when he
-  saw him he passed by on the other side. ^{32} So likewise a Levite, when he came to the place and saw him,
-  passed by on the other side. ^{33} But a Samaritan, as he journeyed, came to where he was, and when he saw him,
-  he had compassion. ^{34} He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his
-  own animal and brought him to an inn and took care of him. ^{35} And the next day he took out two denarii and
-  gave them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come
-  back. ^{36} Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers?
-  ^{37} He said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
+  Luke 10:25-37 - ^25 And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
+  inherit eternal life? ^26 He said to him, What is written in the Law? How do you read it? ^27 And he answered,
+  You shall love the Lord your God with all your heart and with all your soul and with all your strength and with
+  all your mind, and your neighbor as yourself. ^28 And he said to him, You have answered correctly; do this, and
+  you will live. ^29 But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^30 Jesus
+  replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat
+  him and departed, leaving him half dead. ^31 Now by chance a priest was going down that road, and when he saw
+  him he passed by on the other side. ^32 So likewise a Levite, when he came to the place and saw him, passed by
+  on the other side. ^33 But a Samaritan, as he journeyed, came to where he was, and when he saw him, he had
+  compassion. ^34 He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own
+  animal and brought him to an inn and took care of him. ^35 And the next day he took out two denarii and gave
+  them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come back.
+  ^36 Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers? ^37 He
+  said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
 
   Hebrews 13:2 - Do not neglect to show hospitality to strangers, for thereby some have entertained angels
   unawares. (ESV)
@@ -42575,23 +42594,23 @@ Journal <2026-05-28 Thu 08:09>
 
 We entering into God's rest through "faith and obedience" to Jesus Christ and to His gospel:
 
-  Hebrews 4:1-14 - ^{4:1} Therefore, while the promise of entering his rest still stands, let us fear lest any of
-  you should seem to have failed to reach it. ^{2} For good news came to us just as to them, but the message they
-  heard did not benefit them, because they were not united by faith with those who listened. ^{3} For we who have
+  Hebrews 4:1-14 - ^4:1 Therefore, while the promise of entering his rest still stands, let us fear lest any of
+  you should seem to have failed to reach it. ^2 For good news came to us just as to them, but the message they
+  heard did not benefit them, because they were not united by faith with those who listened. ^3 For we who have
   believed enter that rest, as he has said, As I swore in my wrath,They shall not enter my rest, although his
-  works were finished from the foundation of the world. ^{4} For he has somewhere spoken of the seventh day in
-  this way: And God rested on the seventh day from all his works. ^{5} And again in this passage he said, They
-  shall not enter my rest. ^{6} Since therefore it remains for some to enter it, and those who formerly received
-  the good news failed to enter because of disobedience, ^{7} again he appoints a certain day, Today, saying
-  through David so long afterward, in the words already quoted, Today, if you hear his voice,do not harden your
-  hearts. ^{8} For if Joshua had given them rest, God would not have spoken of another day later on. ^{9} So then,
-  there remains a Sabbath rest for the people of God, ^{10} for whoever has entered God's rest has also rested
-  from his works as God did from his. ^{11} Let us therefore strive to enter that rest, so that no one may fall by
-  the same sort of disobedience. ^{12} For the word of God is living and active, sharper than any two-edged sword,
-  piercing to the division of soul and of spirit, of joints and of marrow, and discerning the thoughts and
-  intentions of the heart. ^{13} And no creature is hidden from his sight, but all are naked and exposed to the
-  eyes of him to whom we must give account. ^{14} Since then we have a great high priest who has passed through
-  the heavens, Jesus, the Son of God, let us hold fast our confession. (ESV)
+  works were finished from the foundation of the world. ^4 For he has somewhere spoken of the seventh day in this
+  way: And God rested on the seventh day from all his works. ^5 And again in this passage he said, They shall not
+  enter my rest. ^6 Since therefore it remains for some to enter it, and those who formerly received the good news
+  failed to enter because of disobedience, ^7 again he appoints a certain day, Today, saying through David so long
+  afterward, in the words already quoted, Today, if you hear his voice,do not harden your hearts. ^8 For if Joshua
+  had given them rest, God would not have spoken of another day later on. ^9 So then, there remains a Sabbath rest
+  for the people of God, ^10 for whoever has entered God's rest has also rested from his works as God did from
+  his. ^11 Let us therefore strive to enter that rest, so that no one may fall by the same sort of disobedience.
+  ^12 For the word of God is living and active, sharper than any two-edged sword, piercing to the division of soul
+  and of spirit, of joints and of marrow, and discerning the thoughts and intentions of the heart. ^13 And no
+  creature is hidden from his sight, but all are naked and exposed to the eyes of him to whom we must give
+  account. ^14 Since then we have a great high priest who has passed through the heavens, Jesus, the Son of God,
+  let us hold fast our confession. (ESV)
 
 This "striving" for obedience to Christ and His gospel is a resisting of sin while holding our faith in Jesus
 Christ:
@@ -42694,17 +42713,16 @@ salvation.
   John 10:1 - Truly, truly, I say to you, he who does not enter the sheepfold by the door but climbs in by another
   way, that man is a thief and a robber. (ESV)
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
 So long as I'm being harassed by demons opposing sanctification and holiness, I wont rest from striving obediently
 to the LORD Jesus Christ. When the God of Peace has crushed satan under my feet then I will rest.
@@ -45983,20 +46001,20 @@ Our obedience is not without trust. We obey because we trust God - we obey out o
 
 Our obedience is in the heart. We want to obey because we love Jesus (we will to):
 
-  Luke 10:25-37 - ^{25} And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
-  inherit eternal life? ^{26} He said to him, What is written in the Law? How do you read it? ^{27} And he
-  answered, You shall love the Lord your God with all your heart and with all your soul and with all your strength
-  and with all your mind, and your neighbor as yourself. ^{28} And he said to him, You have answered correctly; do
-  this, and you will live. ^{29} But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^{30}
-  Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and
-  beat him and departed, leaving him half dead. ^{31} Now by chance a priest was going down that road, and when he
-  saw him he passed by on the other side. ^{32} So likewise a Levite, when he came to the place and saw him,
-  passed by on the other side. ^{33} But a Samaritan, as he journeyed, came to where he was, and when he saw him,
-  he had compassion. ^{34} He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his
-  own animal and brought him to an inn and took care of him. ^{35} And the next day he took out two denarii and
-  gave them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come
-  back. ^{36} Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers?
-  ^{37} He said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
+  Luke 10:25-37 - ^25 And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
+  inherit eternal life? ^26 He said to him, What is written in the Law? How do you read it? ^27 And he answered,
+  You shall love the Lord your God with all your heart and with all your soul and with all your strength and with
+  all your mind, and your neighbor as yourself. ^28 And he said to him, You have answered correctly; do this, and
+  you will live. ^29 But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^30 Jesus
+  replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat
+  him and departed, leaving him half dead. ^31 Now by chance a priest was going down that road, and when he saw
+  him he passed by on the other side. ^32 So likewise a Levite, when he came to the place and saw him, passed by
+  on the other side. ^33 But a Samaritan, as he journeyed, came to where he was, and when he saw him, he had
+  compassion. ^34 He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own
+  animal and brought him to an inn and took care of him. ^35 And the next day he took out two denarii and gave
+  them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come back.
+  ^36 Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers? ^37 He
+  said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
 
  | 2036     25             2962       3588     2316
  | eipen    Agapēseis      Kyrion     ton      Theon
@@ -48120,26 +48138,26 @@ We must live in the spirit the way God does, not for human passions, but for the
   was preached even to those who are dead, that though judged in the flesh the way people are, they might live in
   the spirit the way God does. (ESV)
 
-  Romans 8:1-17 - ^{8:1} There is therefore now no condemnation for those who are in Christ Jesus. ^{2} For the
-  law of the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^{3} For God has done
-  what the law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and
-  for sin, he condemned sin in the flesh, ^{4} in order that the righteous requirement of the law might be
-  fulfilled in us, who walk not according to the flesh but according to the Spirit. ^{5} For those who live
-  according to the flesh set their minds on the things of the flesh, but those who live according to the Spirit
-  set their minds on the things of the Spirit. ^{6} To set the mind on the flesh (G4561 sarx) is death, but to set
-  the mind on the Spirit is life and peace. ^{7} For the mind that is set on the flesh (G4561 sarx) is hostile to
-  God, for it does not submit to God's law; indeed, it cannot. ^{8} Those who are in the flesh cannot please God.
-  ^{9} You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone
-  who does not have the Spirit of Christ does not belong to him. ^{10} But if Christ is in you, although the body
-  is dead because of sin, the Spirit is life because of righteousness. ^{11} If the Spirit of him who raised Jesus
-  from the dead dwells in you, he who raised Christ Jesus from the dead will also give life to your mortal bodies
-  through his Spirit who dwells in you. ^{12} So then, brothers, we are debtors, not to the flesh, to live
-  according to the flesh. ^{13} For if you live according to the flesh you will die, but if by the Spirit you put
-  to death the deeds of the body, you will live. ^{14} For all who are led by the Spirit of God are sons of God.
-  ^{15} For you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of
-  adoption as sons, by whom we cry, Abba! Father! ^{16} The Spirit himself bears witness with our spirit that we
-  are children of God, ^{17} and if children, then heirs—heirs of God and fellow heirs with Christ, provided we
-  suffer with him in order that we may also be glorified with him. (ESV)
+  Romans 8:1-17 - ^8:1 There is therefore now no condemnation for those who are in Christ Jesus. ^2 For the law of
+  the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^3 For God has done what the
+  law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and for sin, he
+  condemned sin in the flesh, ^4 in order that the righteous requirement of the law might be fulfilled in us, who
+  walk not according to the flesh but according to the Spirit. ^5 For those who live according to the flesh set
+  their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things
+  of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. ^7 For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  God's law; indeed, it cannot. ^8 Those who are in the flesh cannot please God. ^9 You, however, are not in the
+  flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of
+  Christ does not belong to him. ^10 But if Christ is in you, although the body is dead because of sin, the Spirit
+  is life because of righteousness. ^11 If the Spirit of him who raised Jesus from the dead dwells in you, he who
+  raised Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in
+  you. ^12 So then, brothers, we are debtors, not to the flesh, to live according to the flesh. ^13 For if you
+  live according to the flesh you will die, but if by the Spirit you put to death the deeds of the body, you will
+  live. ^14 For all who are led by the Spirit of God are sons of God. ^15 For you did not receive the spirit of
+  slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, Abba!
+  Father! ^16 The Spirit himself bears witness with our spirit that we are children of God, ^17 and if children,
+  then heirs—heirs of God and fellow heirs with Christ, provided we suffer with him in order that we may also be
+  glorified with him. (ESV)
 
   Ephesians 2:8-9 - For by grace you have been saved through faith. And this is not your own doing; it is the gift
   of God, not a result of works, so that no one may boast. (ESV)
@@ -49087,24 +49105,24 @@ God who certainly does love both unconditionally and conditionally:
   John 13:34 - A new commandment I give to you, that you love one another: just as I have loved you, you also are
   to love one another. (ESV)
 
-  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^{22} But I say to you that everyone who is angry with his
+  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^22 But I say to you that everyone who is angry with his
   brother will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says,
-  You fool! will be liable to the hell of fire. ^{28} But I say to you that everyone who looks at a woman with
-  lustful intent has already committed adultery with her in his heart. ^{32} But I say to you that everyone who
+  You fool! will be liable to the hell of fire. ^28 But I say to you that everyone who looks at a woman with
+  lustful intent has already committed adultery with her in his heart. ^32 But I say to you that everyone who
   divorces his wife, except on the ground of sexual immorality, makes her commit adultery. And whoever marries a
-  divorced woman commits adultery. ^{34} But I say to you, Do not take an oath at all, either by heaven, for it is
-  the throne of God, ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
-  great King. ^{36} And do not take an oath by your head, for you cannot make one hair white or black. ^{37} Let
-  what you say be simply Yes or No; anything more than this comes from evil. ^{39} But I say to you, Do not resist
-  the one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^{44} But I say to
-  you, Love your enemies and pray for those who persecute you, ^{45} so that you may be sons of your Father who is
-  in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust.
-  ^{27} You have heard that it was said, You shall not commit adultery. ^{28} But I say to you that everyone who
-  looks at a woman with lustful intent has already committed adultery with her in his heart. ^{30} And if your
-  right hand causes you to sin, cut it off and throw it away. For it is better that you lose one of your members
-  than that your whole body go into hell. ^{31} It was also said, Whoever divorces his wife, let him give her a
-  certificate of divorce. ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of
-  the great King. ^{40} And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
+  divorced woman commits adultery. ^34 But I say to you, Do not take an oath at all, either by heaven, for it is
+  the throne of God, ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
+  great King. ^36 And do not take an oath by your head, for you cannot make one hair white or black. ^37 Let what
+  you say be simply Yes or No; anything more than this comes from evil. ^39 But I say to you, Do not resist the
+  one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^44 But I say to you,
+  Love your enemies and pray for those who persecute you, ^45 so that you may be sons of your Father who is in
+  heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. ^27
+  You have heard that it was said, You shall not commit adultery. ^28 But I say to you that everyone who looks at
+  a woman with lustful intent has already committed adultery with her in his heart. ^30 And if your right hand
+  causes you to sin, cut it off and throw it away. For it is better that you lose one of your members than that
+  your whole body go into hell. ^31 It was also said, Whoever divorces his wife, let him give her a certificate of
+  divorce. ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the great King.
+  ^40 And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
 
   Luke 6:34-36,40 - And if you lend to those from whom you expect to receive, what credit is that to you? Even
   sinners lend to sinners, to get back the same amount. But love your enemies, and do good, and lend, expecting
@@ -52361,44 +52379,43 @@ truth), the blood of Jesus cleanses us from all sin.
 So we need to hope in Jesus in our hearts, trust in Jesus, love Jesus and love one-another, rather than hope in
 sin, as Jesus puts the devil under our feet:
 
-  I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who makes
-  a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he appeared to take
-  away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning; no one who keeps on
-  sinning has either seen him or known him. ^{7} Little children, let no one deceive you. Whoever practices
-  righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for
-  the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of
-  the devil. ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep
-  on sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who are
-  the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not
-  love his brother. ^{11} For this is the message that you have heard from the beginning, that we should love one
-  another. (ESV)
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
-  Romans 6:1-23 - ^{6:1} What shall we say then? Are we to continue in sin that grace may abound? ^{2} By no
-  means! How can we who died to sin still live in it? ^{3} Do you not know that all of us who have been baptized
-  into Christ Jesus were baptized into his death? ^{4} We were buried therefore with him by baptism into death, in
-  order that, just as Christ was raised from the dead by the glory of the Father, we too might walk in newness of
-  life. ^{5} For if we have been united with him in a death like his, we shall certainly be united with him in a
-  resurrection like his. ^{6} We know that our old self was crucified with him in order that the body of sin might
-  be brought to nothing, so that we would no longer be enslaved to sin. ^{7} For one who has died has been set
-  free from sin. ^{8} Now if we have died with Christ, we believe that we will also live with him. ^{9} We know
-  that Christ being raised from the dead will never die again; death no longer has dominion over him. ^{10} For
-  the death he died he died to sin, once for all, but the life he lives he lives to God. ^{11} So you also must
-  consider yourselves dead to sin and alive to God in Christ Jesus. ^{12} Let not sin therefore reign in your
-  mortal bodies, to make you obey their passions. ^{13} Do not present your members to sin as instruments for
-  unrighteousness, but present yourselves to God as those who have been brought from death to life, and your
-  members to God as instruments for righteousness. ^{14} For sin will have no dominion over you, since you are not
-  under law but under grace. ^{15} What then? Are we to sin because we are not under law but under grace? By no
-  means! ^{16} Do you not know that if you present yourselves to anyone as obedient slaves, you are slaves of the
-  one whom you obey, either of sin, which leads to death, or of obedience, which leads to righteousness? ^{17} But
-  thanks be to God, that you who were once slaves of sin have become obedient from the heart to the standard of
-  teaching to which you were committed, ^{18} and, having been set free from sin, have become slaves of
-  righteousness. ^{19} I am speaking in human terms, because of your natural limitations. For just as you once
-  presented your members as slaves to impurity and to lawlessness leading to more lawlessness, so now present your
-  members as slaves to righteousness leading to sanctification. ^{20} When you were slaves of sin, you were free
-  in regard to righteousness. ^{21} But what fruit were you getting at that time from the things of which you are
-  now ashamed? The end of those things is death. ^{22} But now that you have been set free from sin and have
-  become slaves of God, the fruit you get leads to sanctification and its end, eternal life. ^{23} For the wages
-  of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord. (ESV)
+  Romans 6:1-23 - ^6:1 What shall we say then? Are we to continue in sin that grace may abound? ^2 By no means!
+  How can we who died to sin still live in it? ^3 Do you not know that all of us who have been baptized into
+  Christ Jesus were baptized into his death? ^4 We were buried therefore with him by baptism into death, in order
+  that, just as Christ was raised from the dead by the glory of the Father, we too might walk in newness of life.
+  ^5 For if we have been united with him in a death like his, we shall certainly be united with him in a
+  resurrection like his. ^6 We know that our old self was crucified with him in order that the body of sin might
+  be brought to nothing, so that we would no longer be enslaved to sin. ^7 For one who has died has been set free
+  from sin. ^8 Now if we have died with Christ, we believe that we will also live with him. ^9 We know that Christ
+  being raised from the dead will never die again; death no longer has dominion over him. ^10 For the death he
+  died he died to sin, once for all, but the life he lives he lives to God. ^11 So you also must consider
+  yourselves dead to sin and alive to God in Christ Jesus. ^12 Let not sin therefore reign in your mortal bodies,
+  to make you obey their passions. ^13 Do not present your members to sin as instruments for unrighteousness, but
+  present yourselves to God as those who have been brought from death to life, and your members to God as
+  instruments for righteousness. ^14 For sin will have no dominion over you, since you are not under law but under
+  grace. ^15 What then? Are we to sin because we are not under law but under grace? By no means! ^16 Do you not
+  know that if you present yourselves to anyone as obedient slaves, you are slaves of the one whom you obey,
+  either of sin, which leads to death, or of obedience, which leads to righteousness? ^17 But thanks be to God,
+  that you who were once slaves of sin have become obedient from the heart to the standard of teaching to which
+  you were committed, ^18 and, having been set free from sin, have become slaves of righteousness. ^19 I am
+  speaking in human terms, because of your natural limitations. For just as you once presented your members as
+  slaves to impurity and to lawlessness leading to more lawlessness, so now present your members as slaves to
+  righteousness leading to sanctification. ^20 When you were slaves of sin, you were free in regard to
+  righteousness. ^21 But what fruit were you getting at that time from the things of which you are now ashamed?
+  The end of those things is death. ^22 But now that you have been set free from sin and have become slaves of
+  God, the fruit you get leads to sanctification and its end, eternal life. ^23 For the wages of sin is death, but
+  the free gift of God is eternal life in Christ Jesus our Lord. (ESV)
 
 God's spirit really helps us to stop sinning. Actively believing in Jesus should produce the fruit of putting a
 stop to sin. We should set our mind on the Spirit, and continue loving the truth, and taking captive our thoughts
@@ -59998,37 +60015,37 @@ have believed. Now Jesus did many other signs in the presence of the disciples, 
 written in this book; (ESV)
 • Luke 24:25 - And he said to them, O foolish ones, and slow of heart to believe all that the prophets
 have spoken! (ESV)
-• John 6:35-45,53-69 - ^{35} Jesus said to them, I am the bread of life; whoever comes to me shall not
-hunger, and whoever believes in me shall never thirst. ^{36} But I said to you that you have seen me
-and yet do not believe. ^{37} All that the Father gives me will come to me, and whoever comes to me
-I will never cast out. ^{38} For I have come down from heaven, not to do my own will but the will of
-him who sent me. ^{39} And this is the will of him who sent me, that I should lose nothing of all
-that he has given me, but raise it up on the last day. ^{40} For this is the will of my Father, that
-everyone who looks on the Son and believes in him should have eternal life, and I will raise him up
-on the last day. ^{41} So the Jews grumbled about him, because he said, I am the bread that came
-down from heaven. ^{42} They said, Is not this Jesus, the son of Joseph, whose father and mother we
-know? How does he now say, I have come down from heaven? ^{43} Jesus answered them, Do not grumble
-among yourselves. ^{44} No one can come to me unless the Father who sent me draws him. And I will
-raise him up on the last day. ^{45} It is written in the Prophets, And they will all be taught by
-God. Everyone who has heard and learned from the Father comes to me— ^{53} So Jesus said to them,
-Truly, truly, I say to you, unless you eat the flesh of the Son of Man and drink his blood, you have
-no life in you. ^{54} Whoever feeds on my flesh and drinks my blood has eternal life, and I will
-raise him up on the last day. ^{55} For my flesh is true food, and my blood is true drink. ^{56}
-Whoever feeds on my flesh and drinks my blood abides in me, and I in him. ^{57} As the living Father
-sent me, and I live because of the Father, so whoever feeds on me, he also will live because of me.
-^{58} This is the bread that came down from heaven, not as the fathers ate and died. Whoever feeds
-on this bread will live forever. ^{59} Jesus said these things in the synagogue, as he taught at
-Capernaum. ^{60} When many of his disciples heard it, they said, This is a hard saying; who can
-listen to it? ^{61} But Jesus, knowing in himself that his disciples were grumbling about this, said
-to them, Do you take offense at this? ^{62} Then what if you were to see the Son of Man ascending to
-where he was before? ^{63} It is the Spirit who gives life; the flesh is of no avail. The words that
-I have spoken to you are spirit and life. ^{64} But there are some of you who do not believe. (For
-Jesus knew from the beginning who those were who did not believe, and who it was who would betray
-him.) ^{65} And he said, This is why I told you that no one can come to me unless it is granted him
-by the Father. ^{66} After this many of his disciples turned back and no longer walked with him.
-^{67} So Jesus said to the Twelve, Do you want to go away as well? ^{68} Simon Peter answered him,
-Lord, to whom shall we go? You have the words of eternal life, ^{69} and we have believed, and have
-come to know, that you are the Holy One of God. (ESV)
+• John 6:35-45,53-69 - ^35 Jesus said to them, I am the bread of life; whoever comes to me shall not
+hunger, and whoever believes in me shall never thirst. ^36 But I said to you that you have seen me
+and yet do not believe. ^37 All that the Father gives me will come to me, and whoever comes to me I
+will never cast out. ^38 For I have come down from heaven, not to do my own will but the will of him
+who sent me. ^39 And this is the will of him who sent me, that I should lose nothing of all that he
+has given me, but raise it up on the last day. ^40 For this is the will of my Father, that everyone
+who looks on the Son and believes in him should have eternal life, and I will raise him up on the
+last day. ^41 So the Jews grumbled about him, because he said, I am the bread that came down from
+heaven. ^42 They said, Is not this Jesus, the son of Joseph, whose father and mother we know? How
+does he now say, I have come down from heaven? ^43 Jesus answered them, Do not grumble among
+yourselves. ^44 No one can come to me unless the Father who sent me draws him. And I will raise him
+up on the last day. ^45 It is written in the Prophets, And they will all be taught by God. Everyone
+who has heard and learned from the Father comes to me— ^53 So Jesus said to them, Truly, truly, I
+say to you, unless you eat the flesh of the Son of Man and drink his blood, you have no life in you.
+^54 Whoever feeds on my flesh and drinks my blood has eternal life, and I will raise him up on the
+last day. ^55 For my flesh is true food, and my blood is true drink. ^56 Whoever feeds on my flesh
+and drinks my blood abides in me, and I in him. ^57 As the living Father sent me, and I live because
+of the Father, so whoever feeds on me, he also will live because of me. ^58 This is the bread that
+came down from heaven, not as the fathers ate and died. Whoever feeds on this bread will live
+forever. ^59 Jesus said these things in the synagogue, as he taught at Capernaum. ^60 When many of
+his disciples heard it, they said, This is a hard saying; who can listen to it? ^61 But Jesus,
+knowing in himself that his disciples were grumbling about this, said to them, Do you take offense
+at this? ^62 Then what if you were to see the Son of Man ascending to where he was before? ^63 It is
+the Spirit who gives life; the flesh is of no avail. The words that I have spoken to you are spirit
+and life. ^64 But there are some of you who do not believe. (For Jesus knew from the beginning who
+those were who did not believe, and who it was who would betray him.) ^65 And he said, This is why I
+told you that no one can come to me unless it is granted him by the Father. ^66 After this many of
+his disciples turned back and no longer walked with him. ^67 So Jesus said to the Twelve, Do you
+want to go away as well? ^68 Simon Peter answered him, Lord, to whom shall we go? You have the words
+of eternal life, ^69 and we have believed, and have come to know, that you are the Holy One of God.
+(ESV)
 • Be transformed by the renewal of your mind
 • Romans 12:2 - Do not be conformed to this world, but be transformed by the renewal of your mind, that by
 testing you may discern what is the will of God, what is good and acceptable and perfect. (ESV)
@@ -60094,17 +60111,17 @@ righteousness. By his wounds you have been healed. (ESV)
 in the likeness of sinful flesh and for sin, he condemned sin in the flesh, in order that the righteous
 requirement of the law might be fulfilled in us, who walk not according to the flesh but according to the
 Spirit. (ESV)
-• I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who
-makes a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he
-appeared to take away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning;
-no one who keeps on sinning has either seen him or known him. ^{7} Little children, let no one deceive
-you. Whoever practices righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of
-sinning is of the devil, for the devil has been sinning from the beginning. The reason the Son of God
-appeared was to destroy the works of the devil. ^{9} No one born of God makes a practice of sinning, for
-God's seed abides in him, and he cannot keep on sinning because he has been born of God. ^{10} By this it
-is evident who are the children of God, and who are the children of the devil: whoever does not practice
-righteousness is not of God, nor is the one who does not love his brother. ^{11} For this is the message
-that you have heard from the beginning, that we should love one another. (ESV)
+• I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who
+makes a practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared
+to take away sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who
+keeps on sinning has either seen him or known him. ^7 Little children, let no one deceive you. Whoever
+practices righteousness is righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of
+the devil, for the devil has been sinning from the beginning. The reason the Son of God appeared was to
+destroy the works of the devil. ^9 No one born of God makes a practice of sinning, for God's seed abides
+in him, and he cannot keep on sinning because he has been born of God. ^10 By this it is evident who are
+the children of God, and who are the children of the devil: whoever does not practice righteousness is
+not of God, nor is the one who does not love his brother. ^11 For this is the message that you have heard
+from the beginning, that we should love one another. (ESV)
 • Luke 6:45 - The good person out of the good treasure of his heart produces good, and the evil person out
 of his evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
 • I Corinthians 16:13-14 - Be watchful, stand firm in the faith, act like men, be strong. Let all that you
@@ -61770,26 +61787,26 @@ We must live in the spirit the way God does, not for human passions, but for the
   was preached even to those who are dead, that though judged in the flesh the way people are, they might live in
   the spirit the way God does. (ESV)
 
-  Romans 8:1-17 - ^{8:1} There is therefore now no condemnation for those who are in Christ Jesus. ^{2} For the
-  law of the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^{3} For God has done
-  what the law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and
-  for sin, he condemned sin in the flesh, ^{4} in order that the righteous requirement of the law might be
-  fulfilled in us, who walk not according to the flesh but according to the Spirit. ^{5} For those who live
-  according to the flesh set their minds on the things of the flesh, but those who live according to the Spirit
-  set their minds on the things of the Spirit. ^{6} To set the mind on the flesh (G4561 sarx) is death, but to set
-  the mind on the Spirit is life and peace. ^{7} For the mind that is set on the flesh (G4561 sarx) is hostile to
-  God, for it does not submit to God's law; indeed, it cannot. ^{8} Those who are in the flesh cannot please God.
-  ^{9} You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone
-  who does not have the Spirit of Christ does not belong to him. ^{10} But if Christ is in you, although the body
-  is dead because of sin, the Spirit is life because of righteousness. ^{11} If the Spirit of him who raised Jesus
-  from the dead dwells in you, he who raised Christ Jesus from the dead will also give life to your mortal bodies
-  through his Spirit who dwells in you. ^{12} So then, brothers, we are debtors, not to the flesh, to live
-  according to the flesh. ^{13} For if you live according to the flesh you will die, but if by the Spirit you put
-  to death the deeds of the body, you will live. ^{14} For all who are led by the Spirit of God are sons of God.
-  ^{15} For you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of
-  adoption as sons, by whom we cry, Abba! Father! ^{16} The Spirit himself bears witness with our spirit that we
-  are children of God, ^{17} and if children, then heirs—heirs of God and fellow heirs with Christ, provided we
-  suffer with him in order that we may also be glorified with him. (ESV)
+  Romans 8:1-17 - ^8:1 There is therefore now no condemnation for those who are in Christ Jesus. ^2 For the law of
+  the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^3 For God has done what the
+  law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and for sin, he
+  condemned sin in the flesh, ^4 in order that the righteous requirement of the law might be fulfilled in us, who
+  walk not according to the flesh but according to the Spirit. ^5 For those who live according to the flesh set
+  their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things
+  of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. ^7 For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  God's law; indeed, it cannot. ^8 Those who are in the flesh cannot please God. ^9 You, however, are not in the
+  flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of
+  Christ does not belong to him. ^10 But if Christ is in you, although the body is dead because of sin, the Spirit
+  is life because of righteousness. ^11 If the Spirit of him who raised Jesus from the dead dwells in you, he who
+  raised Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in
+  you. ^12 So then, brothers, we are debtors, not to the flesh, to live according to the flesh. ^13 For if you
+  live according to the flesh you will die, but if by the Spirit you put to death the deeds of the body, you will
+  live. ^14 For all who are led by the Spirit of God are sons of God. ^15 For you did not receive the spirit of
+  slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, Abba!
+  Father! ^16 The Spirit himself bears witness with our spirit that we are children of God, ^17 and if children,
+  then heirs—heirs of God and fellow heirs with Christ, provided we suffer with him in order that we may also be
+  glorified with him. (ESV)
 
 Living by the Golden Rule (or better, the Royal Law) still comes after having been forgiven by Jesus:
 
@@ -63586,25 +63603,24 @@ the Truth in them:
   succeed in reaching that law. Why? Because they did not pursue it by faith, but as if it were based on works.
   They have stumbled over the stumbling stone, (ESV)
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 The faith we must have is still law, but it's not a law of works:
 
@@ -66420,17 +66436,17 @@ keep Jesus' commandments, turning away from what God hates:
 The demons without a love for the truth, also do not have forgiveness. But those who love Jesus are forgiven by
 Him:
 
-  Luke 7:40-50 - ^{40} And Jesus answering said to him, Simon, I have something to say to you. And he answered,
-  Say it, Teacher. ^{41} A certain moneylender had two debtors. One owed five hundred denarii, and the other
-  fifty. ^{42} When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^{43}
-  Simon answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^{44} Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^{45} You
-  gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^{46} You did not anoint my
-  head with oil, but she has anointed my feet with ointment. ^{47} Therefore I tell you, her sins, which are many,
-  are forgiven—for she loved much. But he who is forgiven little, loves little. ^{48} And he said to her, Your
-  sins are forgiven. ^{49} Then those who were at table with him began to say among themselves, Who is this, who
-  even forgives sins? ^{50} And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
+  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
+  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
+  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
+  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
+  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
+  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
+  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
+  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
+  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
+  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
 
 The demons are still subject to Jesus:
 
@@ -69434,25 +69450,24 @@ righteousness, walking as He walked:
 
   I John 2:6 - whoever says he abides in him ought to walk in the same way in which he walked. (ESV)
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 So someone must be a both a believer and a follower of Jesus. We must have Jesus as our number one agape love,
 treasuring Him, obeying His commandments, particularly to believe in Him and love one another as He loved us.
@@ -70324,16 +70339,16 @@ and obey their parents - they also act like their parents. We must receive the k
   I have come down from heaven, not to do my own will but the will of him who sent me. And this is the will of him
   who sent me, that I should lose nothing of all that he has given me, but raise it up on the last day. (ESV)
 
-  Luke 6:27-36 - ^{27} But I say to you who hear, Love your enemies, do good to those who hate you, ^{28} bless
-  those who curse you, pray for those who abuse you. ^{29} To one who strikes you on the cheek, offer the other
-  also, and from one who takes away your cloak do not withhold your tunic either. ^{30} Give to everyone who begs
-  from you, and from one who takes away your goods do not demand them back. ^{31} And as you wish that others
-  would do to you, do so to them. ^{32} If you love those who love you, what benefit is that to you? For even
-  sinners love those who love them. ^{33} And if you do good to those who do good to you, what benefit is that to
-  you? For even sinners do the same. ^{34} And if you lend to those from whom you expect to receive, what credit
-  is that to you? Even sinners lend to sinners, to get back the same amount. ^{35} But love your enemies, and do
-  good, and lend, expecting nothing in return, and your reward will be great, and you will be sons of the Most
-  High, for he is kind to the ungrateful and the evil. ^{36} Be merciful, even as your Father is merciful. (ESV)
+  Luke 6:27-36 - ^27 But I say to you who hear, Love your enemies, do good to those who hate you, ^28 bless those
+  who curse you, pray for those who abuse you. ^29 To one who strikes you on the cheek, offer the other also, and
+  from one who takes away your cloak do not withhold your tunic either. ^30 Give to everyone who begs from you,
+  and from one who takes away your goods do not demand them back. ^31 And as you wish that others would do to you,
+  do so to them. ^32 If you love those who love you, what benefit is that to you? For even sinners love those who
+  love them. ^33 And if you do good to those who do good to you, what benefit is that to you? For even sinners do
+  the same. ^34 And if you lend to those from whom you expect to receive, what credit is that to you? Even sinners
+  lend to sinners, to get back the same amount. ^35 But love your enemies, and do good, and lend, expecting
+  nothing in return, and your reward will be great, and you will be sons of the Most High, for he is kind to the
+  ungrateful and the evil. ^36 Be merciful, even as your Father is merciful. (ESV)
 
 Following Jesus may simply mean going to Him for mercy; asking Him for mercy or forgiveness:
 
@@ -71037,17 +71052,17 @@ righteousness. By his wounds you have been healed. (ESV)
 in the likeness of sinful flesh and for sin, he condemned sin in the flesh, in order that the righteous
 requirement of the law might be fulfilled in us, who walk not according to the flesh but according to the
 Spirit. (ESV)
-• I John 3:3-11 - ^{3} And everyone who thus hopes in him purifies himself as he is pure. ^{4} Everyone who
-makes a practice of sinning also practices lawlessness; sin is lawlessness. ^{5} You know that he
-appeared to take away sins, and in him there is no sin. ^{6} No one who abides in him keeps on sinning;
-no one who keeps on sinning has either seen him or known him. ^{7} Little children, let no one deceive
-you. Whoever practices righteousness is righteous, as he is righteous. ^{8} Whoever makes a practice of
-sinning is of the devil, for the devil has been sinning from the beginning. The reason the Son of God
-appeared was to destroy the works of the devil. ^{9} No one born of God makes a practice of sinning, for
-God's seed abides in him, and he cannot keep on sinning because he has been born of God. ^{10} By this it
-is evident who are the children of God, and who are the children of the devil: whoever does not practice
-righteousness is not of God, nor is the one who does not love his brother. ^{11} For this is the message
-that you have heard from the beginning, that we should love one another. (ESV)
+• I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who
+makes a practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared
+to take away sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who
+keeps on sinning has either seen him or known him. ^7 Little children, let no one deceive you. Whoever
+practices righteousness is righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of
+the devil, for the devil has been sinning from the beginning. The reason the Son of God appeared was to
+destroy the works of the devil. ^9 No one born of God makes a practice of sinning, for God's seed abides
+in him, and he cannot keep on sinning because he has been born of God. ^10 By this it is evident who are
+the children of God, and who are the children of the devil: whoever does not practice righteousness is
+not of God, nor is the one who does not love his brother. ^11 For this is the message that you have heard
+from the beginning, that we should love one another. (ESV)
 • Luke 6:45 - The good person out of the good treasure of his heart produces good, and the evil person out
 of his evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
 • I Corinthians 16:13-14 - Be watchful, stand firm in the faith, act like men, be strong. Let all that you
@@ -72477,17 +72492,16 @@ that dwells within me. So I find it to be a law that when I want to do right, ev
 delight in the law of God, in my inner being, but I see in my members another law waging war against the law of my
 mind and making me captive to the law of sin that dwells in my members. (ESV)
 
-Romans 6:16-18,7:25,8:1-4 - ^{16} Do you not know that if you present yourselves to anyone as obedient slaves, you
+Romans 6:16-18,7:25,8:1-4 - ^16 Do you not know that if you present yourselves to anyone as obedient slaves, you
 are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to
-righteousness? ^{17} But thanks be to God, that you who were once slaves of sin have become obedient from the
-heart to the standard of teaching to which you were committed, ^{18} and, having been set free from sin, have
-become slaves of righteousness. ^{25} Thanks be to God through Jesus Christ our Lord! So then, I myself serve the
-law of God with my mind, but with my flesh I serve the law of sin. ^{8:1} There is therefore now no condemnation
-for those who are in Christ Jesus. ^{2} For the law of the Spirit of life has set you free in Christ Jesus from
-the law of sin and death. ^{3} For God has done what the law, weakened by the flesh, could not do. By sending his
-own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, ^{4} in order that the
-righteous requirement of the law might be fulfilled in us, who walk not according to the flesh but according to
-the Spirit. (ESV)
+righteousness? ^17 But thanks be to God, that you who were once slaves of sin have become obedient from the heart
+to the standard of teaching to which you were committed, ^18 and, having been set free from sin, have become
+slaves of righteousness. ^25 Thanks be to God through Jesus Christ our Lord! So then, I myself serve the law of
+God with my mind, but with my flesh I serve the law of sin. ^8:1 There is therefore now no condemnation for those
+who are in Christ Jesus. ^2 For the law of the Spirit of life has set you free in Christ Jesus from the law of sin
+and death. ^3 For God has done what the law, weakened by the flesh, could not do. By sending his own Son in the
+likeness of sinful flesh and for sin, he condemned sin in the flesh, ^4 in order that the righteous requirement of
+the law might be fulfilled in us, who walk not according to the flesh but according to the Spirit. (ESV)
 
 OK, so as a people that Jesus purchased for His own posession, we are brought to no longer be lawless, and the
 deeds we committed when we were lawless is what God will no longer remember. But we are corrected:
@@ -73546,28 +73560,28 @@ obedience to the discipline of Christ, that should yield the peaceful fruit of r
 
 We should be sanctified by the Truth, as we trust in God, trust in Jesus, trust in God's Word:
 
-  John 17:8-26 - ^{8} For I have given them the words that you gave me, and they have received them and have come
-  to know in truth that I came from you; and they have believed that you sent me. ^{9} I am praying for them. I am
-  not praying for the world but for those whom you have given me, for they are yours. ^{10} All mine are yours,
-  and yours are mine, and I am glorified in them. ^{11} And I am no longer in the world, but they are in the
-  world, and I am coming to you. Holy Father, keep them in your name, which you have given me, that they may be
-  one, even as we are one. ^{12} While I was with them, I kept them in your name, which you have given me. I have
-  guarded them, and not one of them has been lost except the son of destruction, that the Scripture might be
-  fulfilled. ^{13} But now I am coming to you, and these things I speak in the world, that they may have my joy
-  fulfilled in themselves. ^{14} I have given them your word, and the world has hated them because they are not of
-  the world, just as I am not of the world. ^{15} I do not ask that you take them out of the world, but that you
-  keep them from the evil one. ^{16} They are not of the world, just as I am not of the world. ^{17} Sanctify them
-  in the truth; your word is truth. ^{18} As you sent me into the world, so I have sent them into the world. ^{19}
-  And for their sake I consecrate myself, that they also may be sanctified in truth. ^{20} I do not ask for these
-  only, but also for those who will believe in me through their word, ^{21} that they may all be one, just as you,
-  Father, are in me, and I in you, that they also may be in us, so that the world may believe that you have sent
-  me. ^{22} The glory that you have given me I have given to them, that they may be one even as we are one, ^{23}
-  I in them and you in me, that they may become perfectly one, so that the world may know that you sent me and
-  loved them even as you loved me. ^{24} Father, I desire that they also, whom you have given me, may be with me
-  where I am, to see my glory that you have given me because you loved me before the foundation of the world.
-  ^{25} O righteous Father, even though the world does not know you, I know you, and these know that you have sent
-  me. ^{26} I made known to them your name, and I will continue to make it known, that the love with which you
-  have loved me may be in them, and I in them. (ESV)
+  John 17:8-26 - ^8 For I have given them the words that you gave me, and they have received them and have come to
+  know in truth that I came from you; and they have believed that you sent me. ^9 I am praying for them. I am not
+  praying for the world but for those whom you have given me, for they are yours. ^10 All mine are yours, and
+  yours are mine, and I am glorified in them. ^11 And I am no longer in the world, but they are in the world, and
+  I am coming to you. Holy Father, keep them in your name, which you have given me, that they may be one, even as
+  we are one. ^12 While I was with them, I kept them in your name, which you have given me. I have guarded them,
+  and not one of them has been lost except the son of destruction, that the Scripture might be fulfilled. ^13 But
+  now I am coming to you, and these things I speak in the world, that they may have my joy fulfilled in
+  themselves. ^14 I have given them your word, and the world has hated them because they are not of the world,
+  just as I am not of the world. ^15 I do not ask that you take them out of the world, but that you keep them from
+  the evil one. ^16 They are not of the world, just as I am not of the world. ^17 Sanctify them in the truth; your
+  word is truth. ^18 As you sent me into the world, so I have sent them into the world. ^19 And for their sake I
+  consecrate myself, that they also may be sanctified in truth. ^20 I do not ask for these only, but also for
+  those who will believe in me through their word, ^21 that they may all be one, just as you, Father, are in me,
+  and I in you, that they also may be in us, so that the world may believe that you have sent me. ^22 The glory
+  that you have given me I have given to them, that they may be one even as we are one, ^23 I in them and you in
+  me, that they may become perfectly one, so that the world may know that you sent me and loved them even as you
+  loved me. ^24 Father, I desire that they also, whom you have given me, may be with me where I am, to see my
+  glory that you have given me because you loved me before the foundation of the world. ^25 O righteous Father,
+  even though the world does not know you, I know you, and these know that you have sent me. ^26 I made known to
+  them your name, and I will continue to make it known, that the love with which you have loved me may be in them,
+  and I in them. (ESV)
 
 We're not being justified by our works - we've already been redeemed, and we are justified by faith in Jesus, but
 we are also sanctified by faith in Jesus Christ. God is the one who justifies:
@@ -75360,24 +75374,24 @@ His teachings and commandments:
   John 13:34 - A new commandment I give to you, that you love one another: just as I have loved you, you also are
   to love one another. (ESV)
 
-  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^{22} But I say to you that everyone who is angry with his
+  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^22 But I say to you that everyone who is angry with his
   brother will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says,
-  You fool! will be liable to the hell of fire. ^{28} But I say to you that everyone who looks at a woman with
-  lustful intent has already committed adultery with her in his heart. ^{32} But I say to you that everyone who
+  You fool! will be liable to the hell of fire. ^28 But I say to you that everyone who looks at a woman with
+  lustful intent has already committed adultery with her in his heart. ^32 But I say to you that everyone who
   divorces his wife, except on the ground of sexual immorality, makes her commit adultery. And whoever marries a
-  divorced woman commits adultery. ^{34} But I say to you, Do not take an oath at all, either by heaven, for it is
-  the throne of God, ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
-  great King. ^{36} And do not take an oath by your head, for you cannot make one hair white or black. ^{37} Let
-  what you say be simply Yes or No; anything more than this comes from evil. ^{39} But I say to you, Do not resist
-  the one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^{44} But I say to
-  you, Love your enemies and pray for those who persecute you, ^{45} so that you may be sons of your Father who is
-  in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust.
-  ^{27} You have heard that it was said, You shall not commit adultery. ^{28} But I say to you that everyone who
-  looks at a woman with lustful intent has already committed adultery with her in his heart. ^{30} And if your
-  right hand causes you to sin, cut it off and throw it away. For it is better that you lose one of your members
-  than that your whole body go into hell. ^{31} It was also said, Whoever divorces his wife, let him give her a
-  certificate of divorce. ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of
-  the great King. ^{40} And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
+  divorced woman commits adultery. ^34 But I say to you, Do not take an oath at all, either by heaven, for it is
+  the throne of God, ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
+  great King. ^36 And do not take an oath by your head, for you cannot make one hair white or black. ^37 Let what
+  you say be simply Yes or No; anything more than this comes from evil. ^39 But I say to you, Do not resist the
+  one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^44 But I say to you,
+  Love your enemies and pray for those who persecute you, ^45 so that you may be sons of your Father who is in
+  heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. ^27
+  You have heard that it was said, You shall not commit adultery. ^28 But I say to you that everyone who looks at
+  a woman with lustful intent has already committed adultery with her in his heart. ^30 And if your right hand
+  causes you to sin, cut it off and throw it away. For it is better that you lose one of your members than that
+  your whole body go into hell. ^31 It was also said, Whoever divorces his wife, let him give her a certificate of
+  divorce. ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the great King.
+  ^40 And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
 
   Luke 6:34-36,40 - And if you lend to those from whom you expect to receive, what credit is that to you? Even
   sinners lend to sinners, to get back the same amount. But love your enemies, and do good, and lend, expecting
@@ -82402,24 +82416,24 @@ Christ Jesus has set us free to serve God, living for Him. Obeying Christ Jesus,
   John 13:34 - A new commandment I give to you, that you love one another: just as I have loved you, you also are
   to love one another. (ESV)
 
-  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^{22} But I say to you that everyone who is angry with his
+  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^22 But I say to you that everyone who is angry with his
   brother will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says,
-  You fool! will be liable to the hell of fire. ^{28} But I say to you that everyone who looks at a woman with
-  lustful intent has already committed adultery with her in his heart. ^{32} But I say to you that everyone who
+  You fool! will be liable to the hell of fire. ^28 But I say to you that everyone who looks at a woman with
+  lustful intent has already committed adultery with her in his heart. ^32 But I say to you that everyone who
   divorces his wife, except on the ground of sexual immorality, makes her commit adultery. And whoever marries a
-  divorced woman commits adultery. ^{34} But I say to you, Do not take an oath at all, either by heaven, for it is
-  the throne of God, ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
-  great King. ^{36} And do not take an oath by your head, for you cannot make one hair white or black. ^{37} Let
-  what you say be simply Yes or No; anything more than this comes from evil. ^{39} But I say to you, Do not resist
-  the one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^{44} But I say to
-  you, Love your enemies and pray for those who persecute you, ^{45} so that you may be sons of your Father who is
-  in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust.
-  ^{27} You have heard that it was said, You shall not commit adultery. ^{28} But I say to you that everyone who
-  looks at a woman with lustful intent has already committed adultery with her in his heart. ^{30} And if your
-  right hand causes you to sin, cut it off and throw it away. For it is better that you lose one of your members
-  than that your whole body go into hell. ^{31} It was also said, Whoever divorces his wife, let him give her a
-  certificate of divorce. ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of
-  the great King. ^{40} And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
+  divorced woman commits adultery. ^34 But I say to you, Do not take an oath at all, either by heaven, for it is
+  the throne of God, ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
+  great King. ^36 And do not take an oath by your head, for you cannot make one hair white or black. ^37 Let what
+  you say be simply Yes or No; anything more than this comes from evil. ^39 But I say to you, Do not resist the
+  one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^44 But I say to you,
+  Love your enemies and pray for those who persecute you, ^45 so that you may be sons of your Father who is in
+  heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. ^27
+  You have heard that it was said, You shall not commit adultery. ^28 But I say to you that everyone who looks at
+  a woman with lustful intent has already committed adultery with her in his heart. ^30 And if your right hand
+  causes you to sin, cut it off and throw it away. For it is better that you lose one of your members than that
+  your whole body go into hell. ^31 It was also said, Whoever divorces his wife, let him give her a certificate of
+  divorce. ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the great King.
+  ^40 And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
 
   Luke 6:34-36,40 - And if you lend to those from whom you expect to receive, what credit is that to you? Even
   sinners lend to sinners, to get back the same amount. But love your enemies, and do good, and lend, expecting
@@ -83091,27 +83105,27 @@ We must live in the spirit the way God does, not for human passions, but for the
   this is why the gospel was preached even to those who are dead, that though judged in the flesh the way
   people are, they might live in the spirit the way God does. (ESV)
 
-  Romans 8:1-17 - ^{8:1} There is therefore now no condemnation for those who are in Christ Jesus. ^{2} For
-  the law of the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^{3} For God
-  has done what the law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful
-  flesh and for sin, he condemned sin in the flesh, ^{4} in order that the righteous requirement of the law
-  might be fulfilled in us, who walk not according to the flesh but according to the Spirit. ^{5} For those
-  who live according to the flesh set their minds on the things of the flesh, but those who live according to
-  the Spirit set their minds on the things of the Spirit. ^{6} To set the mind on the flesh (G4561 sarx) is
-  death, but to set the mind on the Spirit is life and peace. ^{7} For the mind that is set on the flesh
-  (G4561 sarx) is hostile to God, for it does not submit to God's law; indeed, it cannot. ^{8} Those who are
-  in the flesh cannot please God. ^{9} You, however, are not in the flesh but in the Spirit, if in fact the
-  Spirit of God dwells in you. Anyone who does not have the Spirit of Christ does not belong to him. ^{10} But
-  if Christ is in you, although the body is dead because of sin, the Spirit is life because of righteousness.
-  ^{11} If the Spirit of him who raised Jesus from the dead dwells in you, he who raised Christ Jesus from the
-  dead will also give life to your mortal bodies through his Spirit who dwells in you. ^{12} So then,
-  brothers, we are debtors, not to the flesh, to live according to the flesh. ^{13} For if you live according
-  to the flesh you will die, but if by the Spirit you put to death the deeds of the body, you will live. ^{14}
-  For all who are led by the Spirit of God are sons of God. ^{15} For you did not receive the spirit of
-  slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, Abba!
-  Father! ^{16} The Spirit himself bears witness with our spirit that we are children of God, ^{17} and if
-  children, then heirs—heirs of God and fellow heirs with Christ, provided we suffer with him in order that we
-  may also be glorified with him. (ESV)
+  Romans 8:1-17 - ^8:1 There is therefore now no condemnation for those who are in Christ Jesus. ^2 For the
+  law of the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^3 For God has
+  done what the law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful
+  flesh and for sin, he condemned sin in the flesh, ^4 in order that the righteous requirement of the law
+  might be fulfilled in us, who walk not according to the flesh but according to the Spirit. ^5 For those who
+  live according to the flesh set their minds on the things of the flesh, but those who live according to the
+  Spirit set their minds on the things of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death,
+  but to set the mind on the Spirit is life and peace. ^7 For the mind that is set on the flesh (G4561 sarx)
+  is hostile to God, for it does not submit to God's law; indeed, it cannot. ^8 Those who are in the flesh
+  cannot please God. ^9 You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God
+  dwells in you. Anyone who does not have the Spirit of Christ does not belong to him. ^10 But if Christ is in
+  you, although the body is dead because of sin, the Spirit is life because of righteousness. ^11 If the
+  Spirit of him who raised Jesus from the dead dwells in you, he who raised Christ Jesus from the dead will
+  also give life to your mortal bodies through his Spirit who dwells in you. ^12 So then, brothers, we are
+  debtors, not to the flesh, to live according to the flesh. ^13 For if you live according to the flesh you
+  will die, but if by the Spirit you put to death the deeds of the body, you will live. ^14 For all who are
+  led by the Spirit of God are sons of God. ^15 For you did not receive the spirit of slavery to fall back
+  into fear, but you have received the Spirit of adoption as sons, by whom we cry, Abba! Father! ^16 The
+  Spirit himself bears witness with our spirit that we are children of God, ^17 and if children, then
+  heirs—heirs of God and fellow heirs with Christ, provided we suffer with him in order that we may also be
+  glorified with him. (ESV)
 
 11.9.13. We must have attention to Jesus Christ our Lord
 
@@ -85818,22 +85832,21 @@ That striving, I do believe involves a cessation from committing sin:
   am here. I came not of my own accord, but he sent me. Truly, truly, I say to you, if anyone keeps my word, he
   will never see death. (ESV)
 
-  I John 3:6-18 - ^{6} No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him
-  or known him. ^{7} Little children, let no one deceive you. Whoever practices righteousness is righteous, as he
-  is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
-  beginning. The reason the Son of God appeared was to destroy the works of the devil. ^{9} No one born of God
-  makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been
-  born of God. ^{10} By this it is evident who are the children of God, and who are the children of the devil:
-  whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^{11} For
-  this is the message that you have heard from the beginning, that we should love one another. ^{12} We should not
-  be like Cain, who was of the evil one and murdered his brother. And why did he murder him? Because his own deeds
-  were evil and his brother's righteous. ^{13} Do not be surprised, brothers, that the world hates you. ^{14} We
-  know that we have passed out of death into life, because we love the brothers. Whoever does not love abides in
-  death. ^{15} Everyone who hates his brother is a murderer, and you know that no murderer has eternal life
-  abiding in him. ^{16} By this we know love, that he laid down his life for us, and we ought to lay down our
-  lives for the brothers. ^{17} But if anyone has the world's goods and sees his brother in need, yet closes his
-  heart against him, how does God's love abide in him? ^{18} Little children, let us not love in word or talk but
-  in deed and in truth. (ESV)
+  I John 3:6-18 - ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or
+  known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is
+  righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
+  beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one born of God makes
+  a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of
+  God. ^10 By this it is evident who are the children of God, and who are the children of the devil: whoever does
+  not practice righteousness is not of God, nor is the one who does not love his brother. ^11 For this is the
+  message that you have heard from the beginning, that we should love one another. ^12 We should not be like Cain,
+  who was of the evil one and murdered his brother. And why did he murder him? Because his own deeds were evil and
+  his brother's righteous. ^13 Do not be surprised, brothers, that the world hates you. ^14 We know that we have
+  passed out of death into life, because we love the brothers. Whoever does not love abides in death. ^15 Everyone
+  who hates his brother is a murderer, and you know that no murderer has eternal life abiding in him. ^16 By this
+  we know love, that he laid down his life for us, and we ought to lay down our lives for the brothers. ^17 But if
+  anyone has the world's goods and sees his brother in need, yet closes his heart against him, how does God's love
+  abide in him? ^18 Little children, let us not love in word or talk but in deed and in truth. (ESV)
 
 A person entering the rest of God does coincide with God causing that person to rest from their works as God
 Himself rested from His works of creation, but this rest is received while having faith in and obeying God rather
@@ -86259,24 +86272,23 @@ and to leave the rest to Him which includes providing us with our material needs
   and his righteousness to children's children, to those who keep his covenant and remember to do his
   commandments. (ESV)
 
-  Matthew 7:7-24 - ^{7} Ask, and it will be given to you; seek, and you will find; knock, and it will be opened to
-  you. ^{8} For everyone who asks receives, and the one who seeks finds, and to the one who knocks it will be
-  opened. ^{9} Or which one of you, if his son asks him for bread, will give him a stone? ^{10} Or if he asks for
-  a fish, will give him a serpent? ^{11} If you then, who are evil, know how to give good gifts to your children,
-  how much more will your Father who is in heaven give good things to those who ask him! ^{12} So whatever you
-  wish that others would do to you, do also to them, for this is the Law and the Prophets. ^{13} Enter by the
-  narrow gate. For the gate is wide and the way is easy that leads to destruction, and those who enter by it are
-  many. ^{14} For the gate is narrow and the way is hard that leads to life, and those who find it are few. ^{15}
-  Beware of false prophets, who come to you in sheep's clothing but inwardly are ravenous wolves. ^{16} You will
-  recognize them by their fruits. Are grapes gathered from thornbushes, or figs from thistles? ^{17} So, every
-  healthy tree bears good fruit, but the diseased tree bears bad fruit. ^{18} A healthy tree cannot bear bad
-  fruit, nor can a diseased tree bear good fruit. ^{19} Every tree that does not bear good fruit is cut down and
-  thrown into the fire. ^{20} Thus you will recognize them by their fruits. ^{21} Not everyone who says to me,
-  Lord, Lord, will enter the kingdom of heaven, but the one who does the will of my Father who is in heaven. ^{22}
-  On that day many will say to me, Lord, Lord, did we not prophesy in your name, and cast out demons in your name,
-  and do many mighty works in your name? ^{23} And then will I declare to them, I never knew you; depart from me,
-  you workers of lawlessness. ^{24} Everyone then who hears these words of mine and does them will be like a wise
-  man who built his house on the rock. (ESV)
+  Matthew 7:7-24 - ^7 Ask, and it will be given to you; seek, and you will find; knock, and it will be opened to
+  you. ^8 For everyone who asks receives, and the one who seeks finds, and to the one who knocks it will be
+  opened. ^9 Or which one of you, if his son asks him for bread, will give him a stone? ^10 Or if he asks for a
+  fish, will give him a serpent? ^11 If you then, who are evil, know how to give good gifts to your children, how
+  much more will your Father who is in heaven give good things to those who ask him! ^12 So whatever you wish that
+  others would do to you, do also to them, for this is the Law and the Prophets. ^13 Enter by the narrow gate. For
+  the gate is wide and the way is easy that leads to destruction, and those who enter by it are many. ^14 For the
+  gate is narrow and the way is hard that leads to life, and those who find it are few. ^15 Beware of false
+  prophets, who come to you in sheep's clothing but inwardly are ravenous wolves. ^16 You will recognize them by
+  their fruits. Are grapes gathered from thornbushes, or figs from thistles? ^17 So, every healthy tree bears good
+  fruit, but the diseased tree bears bad fruit. ^18 A healthy tree cannot bear bad fruit, nor can a diseased tree
+  bear good fruit. ^19 Every tree that does not bear good fruit is cut down and thrown into the fire. ^20 Thus you
+  will recognize them by their fruits. ^21 Not everyone who says to me, Lord, Lord, will enter the kingdom of
+  heaven, but the one who does the will of my Father who is in heaven. ^22 On that day many will say to me, Lord,
+  Lord, did we not prophesy in your name, and cast out demons in your name, and do many mighty works in your name?
+  ^23 And then will I declare to them, I never knew you; depart from me, you workers of lawlessness. ^24 Everyone
+  then who hears these words of mine and does them will be like a wise man who built his house on the rock. (ESV)
 
   II John 1:9 - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have God.
   Whoever abides in the teaching has both the Father and the Son. (ESV)
@@ -91188,21 +91200,21 @@ faith.
   you cry to me? Tell the people of Israel to go forward. Lift up your staff, and stretch out your hand over the
   sea and divide it, that the people of Israel may go through the sea on dry ground.
 
-  Exodus 14:21-30 - ^{21} Then Moses stretched out his hand over the sea, and the Lord drove the sea back by a
-  strong east wind all night and made the sea dry land, and the waters were divided. ^{22} And the people of
-  Israel went into the midst of the sea on dry ground, the waters being a wall to them on their right hand and on
-  their left. ^{23} The Egyptians pursued and went in after them into the midst of the sea, all Pharaoh's horses,
-  his chariots, and his horsemen. ^{24} And in the morning watch the Lord in the pillar of fire and of cloud
-  looked down on the Egyptian forces and threw the Egyptian forces into a panic, ^{25} clogging their chariot
-  wheels so that they drove heavily. And the Egyptians said, Let us flee from before Israel, for the Lord fights
-  for them against the Egyptians. ^{26} Then the Lord said to Moses, Stretch out your hand over the sea, that the
-  water may come back upon the Egyptians, upon their chariots, and upon their horsemen. ^{27} So Moses stretched
-  out his hand over the sea, and the sea returned to its normal course when the morning appeared. And as the
-  Egyptians fled into it, the Lord threw the Egyptians into the midst of the sea. ^{28} The waters returned and
-  covered the chariots and the horsemen; of all the host of Pharaoh that had followed them into the sea, not one
-  of them remained. ^{29} But the people of Israel walked on dry ground through the sea, the waters being a wall
-  to them on their right hand and on their left. ^{30} Thus the Lord saved Israel that day from the hand of the
-  Egyptians, and Israel saw the Egyptians dead on the seashore. (ESV)
+  Exodus 14:21-30 - ^21 Then Moses stretched out his hand over the sea, and the Lord drove the sea back by a
+  strong east wind all night and made the sea dry land, and the waters were divided. ^22 And the people of Israel
+  went into the midst of the sea on dry ground, the waters being a wall to them on their right hand and on their
+  left. ^23 The Egyptians pursued and went in after them into the midst of the sea, all Pharaoh's horses, his
+  chariots, and his horsemen. ^24 And in the morning watch the Lord in the pillar of fire and of cloud looked down
+  on the Egyptian forces and threw the Egyptian forces into a panic, ^25 clogging their chariot wheels so that
+  they drove heavily. And the Egyptians said, Let us flee from before Israel, for the Lord fights for them against
+  the Egyptians. ^26 Then the Lord said to Moses, Stretch out your hand over the sea, that the water may come back
+  upon the Egyptians, upon their chariots, and upon their horsemen. ^27 So Moses stretched out his hand over the
+  sea, and the sea returned to its normal course when the morning appeared. And as the Egyptians fled into it, the
+  Lord threw the Egyptians into the midst of the sea. ^28 The waters returned and covered the chariots and the
+  horsemen; of all the host of Pharaoh that had followed them into the sea, not one of them remained. ^29 But the
+  people of Israel walked on dry ground through the sea, the waters being a wall to them on their right hand and
+  on their left. ^30 Thus the Lord saved Israel that day from the hand of the Egyptians, and Israel saw the
+  Egyptians dead on the seashore. (ESV)
 
   Exodus 14:31 - When Israel saw the great power which the Lord had used against the Egyptians, the people feared
   the Lord, and they believed (H539 'aman) in the Lord and in His servant Moses.
@@ -91413,22 +91425,22 @@ righteousness (John 14:31). A son of God practices righteousness. A child of the
   I have kept from my youth. And Jesus, looking at him, loved him, and said to him, You lack one thing: go,
   sell all that you have and give to the poor, and you will have treasure in heaven; and come, follow me.
 
-  I John 3:6-18 - ^{6} No one who abides in him keeps on sinning; no one who keeps on sinning has either seen
-  him or known him. ^{7} Little children, let no one deceive you. Whoever practices righteousness is
-  righteous, as he is righteous. ^{8} Whoever makes a practice of sinning is of the devil, for the devil has
-  been sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil.
-  ^{9} No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on
-  sinning because he has been born of God. ^{10} By this it is evident who are the children of God, and who
-  are the children of the devil: whoever does not practice righteousness is not of God, nor is the one who
-  does not love his brother. ^{11} For this is the message that you have heard from the beginning, that we
-  should love one another. ^{12} We should not be like Cain, who was of the evil one and murdered his brother.
-  And why did he murder him? Because his own deeds were evil and his brother's righteous. ^{13} Do not be
-  surprised, brothers, that the world hates you. ^{14} We know that we have passed out of death into life,
-  because we love the brothers. Whoever does not love abides in death. ^{15} Everyone who hates his brother is
-  a murderer, and you know that no murderer has eternal life abiding in him. ^{16} By this we know love, that
-  he laid down his life for us, and we ought to lay down our lives for the brothers. ^{17} But if anyone has
-  the world's goods and sees his brother in need, yet closes his heart against him, how does God's love abide
-  in him? ^{18} Little children, let us not love in word or talk but in deed and in truth. (ESV)
+  I John 3:6-18 - ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has either seen
+  him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is righteous,
+  as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been sinning
+  from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one born
+  of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother.
+  ^11 For this is the message that you have heard from the beginning, that we should love one another. ^12 We
+  should not be like Cain, who was of the evil one and murdered his brother. And why did he murder him?
+  Because his own deeds were evil and his brother's righteous. ^13 Do not be surprised, brothers, that the
+  world hates you. ^14 We know that we have passed out of death into life, because we love the brothers.
+  Whoever does not love abides in death. ^15 Everyone who hates his brother is a murderer, and you know that
+  no murderer has eternal life abiding in him. ^16 By this we know love, that he laid down his life for us,
+  and we ought to lay down our lives for the brothers. ^17 But if anyone has the world's goods and sees his
+  brother in need, yet closes his heart against him, how does God's love abide in him? ^18 Little children,
+  let us not love in word or talk but in deed and in truth. (ESV)
 
   Matthew 13:37-42 - He answered, The one who sows the good seed is the Son of Man. The field is the world,
   and the good seed is the children of the kingdom. The weeds are the sons of the evil one, and the enemy who
@@ -92778,24 +92790,24 @@ Jesus' commandments are consistent with the rest of God's commandments:
   John 13:34 - A new commandment I give to you, that you love one another: just as I have loved you, you also are
   to love one another. (ESV)
 
-  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^{22} But I say to you that everyone who is angry with his
+  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^22 But I say to you that everyone who is angry with his
   brother will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says,
-  You fool! will be liable to the hell of fire. ^{28} But I say to you that everyone who looks at a woman with
-  lustful intent has already committed adultery with her in his heart. ^{32} But I say to you that everyone who
+  You fool! will be liable to the hell of fire. ^28 But I say to you that everyone who looks at a woman with
+  lustful intent has already committed adultery with her in his heart. ^32 But I say to you that everyone who
   divorces his wife, except on the ground of sexual immorality, makes her commit adultery. And whoever marries a
-  divorced woman commits adultery. ^{34} But I say to you, Do not take an oath at all, either by heaven, for it is
-  the throne of God, ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
-  great King. ^{36} And do not take an oath by your head, for you cannot make one hair white or black. ^{37} Let
-  what you say be simply Yes or No; anything more than this comes from evil. ^{39} But I say to you, Do not resist
-  the one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^{44} But I say to
-  you, Love your enemies and pray for those who persecute you, ^{45} so that you may be sons of your Father who is
-  in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust.
-  ^{27} You have heard that it was said, You shall not commit adultery. ^{28} But I say to you that everyone who
-  looks at a woman with lustful intent has already committed adultery with her in his heart. ^{30} And if your
-  right hand causes you to sin, cut it off and throw it away. For it is better that you lose one of your members
-  than that your whole body go into hell. ^{31} It was also said, Whoever divorces his wife, let him give her a
-  certificate of divorce. ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of
-  the great King. ^{40} And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
+  divorced woman commits adultery. ^34 But I say to you, Do not take an oath at all, either by heaven, for it is
+  the throne of God, ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
+  great King. ^36 And do not take an oath by your head, for you cannot make one hair white or black. ^37 Let what
+  you say be simply Yes or No; anything more than this comes from evil. ^39 But I say to you, Do not resist the
+  one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^44 But I say to you,
+  Love your enemies and pray for those who persecute you, ^45 so that you may be sons of your Father who is in
+  heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. ^27
+  You have heard that it was said, You shall not commit adultery. ^28 But I say to you that everyone who looks at
+  a woman with lustful intent has already committed adultery with her in his heart. ^30 And if your right hand
+  causes you to sin, cut it off and throw it away. For it is better that you lose one of your members than that
+  your whole body go into hell. ^31 It was also said, Whoever divorces his wife, let him give her a certificate of
+  divorce. ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the great King.
+  ^40 And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
 
   Luke 6:34-36,40 - And if you lend to those from whom you expect to receive, what credit is that to you? Even
   sinners lend to sinners, to get back the same amount. But love your enemies, and do good, and lend, expecting
@@ -94007,19 +94019,19 @@ says we are laying up a good foundation for the future:
   to be rich in good works, to be generous and ready to share, thus storing up treasure for themselves as a good
   foundation for the future, so that they may take hold of that which is truly life. (ESV)
 
-  II Peter 1:3-12 - ^{3} His divine power has granted to us all things that pertain to life and godliness, through
-  the knowledge of him who called us to his own glory and excellence, ^{4} by which he has granted to us his
+  II Peter 1:3-12 - ^3 His divine power has granted to us all things that pertain to life and godliness, through
+  the knowledge of him who called us to his own glory and excellence, ^4 by which he has granted to us his
   precious and very great promises, so that through them you may become partakers of the divine nature, having
-  escaped from the corruption that is in the world because of sinful desire. ^{5} For this very reason, make every
-  effort to supplement your faith with virtue, and virtue with knowledge, ^{6} and knowledge with self-control,
-  and self-control with steadfastness, and steadfastness with godliness, ^{7} and godliness with brotherly
-  affection, and brotherly affection with love. ^{8} For if these qualities are yours and are increasing, they
-  keep you from being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^{9} For whoever lacks
-  these qualities is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins.
-  ^{10} Therefore, brothers, be all the more diligent to make your calling and election sure, for if you practice
-  these qualities you will never fall. ^{11} For in this way there will be richly provided for you an entrance
-  into the eternal kingdom of our Lord and Savior Jesus Christ. ^{12} Therefore I intend always to remind you of
-  these qualities, though you know them and are established in the truth that you have. (ESV)
+  escaped from the corruption that is in the world because of sinful desire. ^5 For this very reason, make every
+  effort to supplement your faith with virtue, and virtue with knowledge, ^6 and knowledge with self-control, and
+  self-control with steadfastness, and steadfastness with godliness, ^7 and godliness with brotherly affection,
+  and brotherly affection with love. ^8 For if these qualities are yours and are increasing, they keep you from
+  being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^9 For whoever lacks these qualities
+  is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins. ^10 Therefore,
+  brothers, be all the more diligent to make your calling and election sure, for if you practice these qualities
+  you will never fall. ^11 For in this way there will be richly provided for you an entrance into the eternal
+  kingdom of our Lord and Savior Jesus Christ. ^12 Therefore I intend always to remind you of these qualities,
+  though you know them and are established in the truth that you have. (ESV)
 
   Proverbs 11:18 - The wicked earns deceptive wages, but one who sows righteousness gets a sure reward. (ESV)
 
@@ -95377,26 +95389,26 @@ to think and act like children of God, and God will chastise us.
   now that you have come to know God, or rather to be known by God, how can you turn back again to the weak and
   worthless elementary principles of the world, whose slaves you want to be once more? (ESV)
 
-  Romans 8:1-17 - ^{8:1} There is therefore now no condemnation for those who are in Christ Jesus. ^{2} For the
-  law of the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^{3} For God has done
-  what the law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and
-  for sin, he condemned sin in the flesh, ^{4} in order that the righteous requirement of the law might be
-  fulfilled in us, who walk not according to the flesh but according to the Spirit. ^{5} For those who live
-  according to the flesh set their minds on the things of the flesh, but those who live according to the Spirit
-  set their minds on the things of the Spirit. ^{6} To set the mind on the flesh (G4561 sarx) is death, but to set
-  the mind on the Spirit is life and peace. ^{7} For the mind that is set on the flesh (G4561 sarx) is hostile to
-  God, for it does not submit to God's law; indeed, it cannot. ^{8} Those who are in the flesh cannot please God.
-  ^{9} You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone
-  who does not have the Spirit of Christ does not belong to him. ^{10} But if Christ is in you, although the body
-  is dead because of sin, the Spirit is life because of righteousness. ^{11} If the Spirit of him who raised Jesus
-  from the dead dwells in you, he who raised Christ Jesus from the dead will also give life to your mortal bodies
-  through his Spirit who dwells in you. ^{12} So then, brothers, we are debtors, not to the flesh, to live
-  according to the flesh. ^{13} For if you live according to the flesh you will die, but if by the Spirit you put
-  to death the deeds of the body, you will live. ^{14} For all who are led by the Spirit of God are sons of God.
-  ^{15} For you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of
-  adoption as sons, by whom we cry, Abba! Father! ^{16} The Spirit himself bears witness with our spirit that we
-  are children of God, ^{17} and if children, then heirs—heirs of God and fellow heirs with Christ, provided we
-  suffer with him in order that we may also be glorified with him. (ESV)
+  Romans 8:1-17 - ^8:1 There is therefore now no condemnation for those who are in Christ Jesus. ^2 For the law of
+  the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^3 For God has done what the
+  law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and for sin, he
+  condemned sin in the flesh, ^4 in order that the righteous requirement of the law might be fulfilled in us, who
+  walk not according to the flesh but according to the Spirit. ^5 For those who live according to the flesh set
+  their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things
+  of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. ^7 For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  God's law; indeed, it cannot. ^8 Those who are in the flesh cannot please God. ^9 You, however, are not in the
+  flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of
+  Christ does not belong to him. ^10 But if Christ is in you, although the body is dead because of sin, the Spirit
+  is life because of righteousness. ^11 If the Spirit of him who raised Jesus from the dead dwells in you, he who
+  raised Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in
+  you. ^12 So then, brothers, we are debtors, not to the flesh, to live according to the flesh. ^13 For if you
+  live according to the flesh you will die, but if by the Spirit you put to death the deeds of the body, you will
+  live. ^14 For all who are led by the Spirit of God are sons of God. ^15 For you did not receive the spirit of
+  slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, Abba!
+  Father! ^16 The Spirit himself bears witness with our spirit that we are children of God, ^17 and if children,
+  then heirs—heirs of God and fellow heirs with Christ, provided we suffer with him in order that we may also be
+  glorified with him. (ESV)
 
 We must be people who love with agape love in order to say we know God, and essentially, this love comes from God.
 We know the love God has for us and we love one another:
@@ -100825,12 +100837,12 @@ be rebuked with sharpness. Also, sexual immorality should not be tolerated, but 
   Galatians 6:1 - Brothers, if anyone is caught in any transgression, you who are spiritual should restore him in
   a spirit of gentleness. Keep watch on yourself, lest you too be tempted. (ESV)
 
-  I Corinthians 4:21,5:1-5 - ^{21} What do you wish? Shall I come to you with a rod, or with love in a spirit of
-  gentleness? ^{5:1} It is actually reported that there is sexual immorality among you, and of a kind that is not
-  tolerated even among pagans, for a man has his father's wife. ^{2} And you are arrogant! Ought you not rather to
-  mourn? Let him who has done this be removed from among you. ^{3} For though absent in body, I am present in
-  spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^{4} When you are
-  assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, ^{5} you are
+  I Corinthians 4:21,5:1-5 - ^21 What do you wish? Shall I come to you with a rod, or with love in a spirit of
+  gentleness? ^5:1 It is actually reported that there is sexual immorality among you, and of a kind that is not
+  tolerated even among pagans, for a man has his father's wife. ^2 And you are arrogant! Ought you not rather to
+  mourn? Let him who has done this be removed from among you. ^3 For though absent in body, I am present in
+  spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^4 When you are
+  assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, ^5 you are
   to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of the
   Lord. (ESV)
 
@@ -103534,25 +103546,24 @@ and help carry others' crosses. Not all 'believers' do this, sorry.
 So saints would be believers who have received the love of the truth. They love Jesus, they love the light, more
 than (rather than) darkness and they endeavour to keep God's commandments for them.
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 Quote by Charles Spurgeon
 All are "saints" whom God has called by His grace and sanctified by His Spirit;
@@ -104143,23 +104154,22 @@ perplexes people because it's an unusual occurance. So to unbelievers tongues is
 not unusual. And prophecy also perplexes believers and we should seek to weigh in on what is said, and prophesy
 convicts unbelievers.
 
-  I Corinthians 14:18-32 - ^{18} I thank God that I speak in tongues more than all of you. ^{19} Nevertheless, in
+  I Corinthians 14:18-32 - ^18 I thank God that I speak in tongues more than all of you. ^19 Nevertheless, in
   church I would rather speak five words with my mind in order to instruct others, than ten thousand words in a
-  tongue. ^{20} Brothers, do not be children in your thinking. Be infants in evil, but in your thinking be mature.
-  ^{21} In the Law it is written, “By people of strange tongues and by the lips of foreigners will I speak to this
-  people, and even then they will not listen to me, says the Lord.” ^{22} Thus tongues are a sign not for
-  believers but for unbelievers, while prophecy is a sign not for unbelievers but for believers. ^{23} If,
-  therefore, the whole church comes together and all speak in tongues, and outsiders or unbelievers enter, will
-  they not say that you are out of your minds? ^{24} But if all prophesy, and an unbeliever or outsider enters, he
-  is convicted by all, he is called to account by all, ^{25} the secrets of his heart are disclosed, and so,
-  falling on his face, he will worship God and declare that God is really among you. ^{26} What then, brothers?
-  When you come together, each one has a hymn, a lesson, a revelation, a tongue, or an interpretation. Let all
-  things be done for building up. ^{27} If any speak in a tongue, let there be only two or at most three, and each
-  in turn, and let someone interpret. ^{28} But if there is no one to interpret, let each of them keep silent in
-  church and speak to himself and to God. ^{29} Let two or three prophets speak, and let the others weigh what is
-  said. ^{30} If a revelation is made to another sitting there, let the first be silent. ^{31} For you can all
-  prophesy one by one, so that all may learn and all be encouraged, ^{32} and the spirits of prophets are subject
-  to prophets. (ESV)
+  tongue. ^20 Brothers, do not be children in your thinking. Be infants in evil, but in your thinking be mature.
+  ^21 In the Law it is written, “By people of strange tongues and by the lips of foreigners will I speak to this
+  people, and even then they will not listen to me, says the Lord.” ^22 Thus tongues are a sign not for believers
+  but for unbelievers, while prophecy is a sign not for unbelievers but for believers. ^23 If, therefore, the
+  whole church comes together and all speak in tongues, and outsiders or unbelievers enter, will they not say that
+  you are out of your minds? ^24 But if all prophesy, and an unbeliever or outsider enters, he is convicted by
+  all, he is called to account by all, ^25 the secrets of his heart are disclosed, and so, falling on his face, he
+  will worship God and declare that God is really among you. ^26 What then, brothers? When you come together, each
+  one has a hymn, a lesson, a revelation, a tongue, or an interpretation. Let all things be done for building up.
+  ^27 If any speak in a tongue, let there be only two or at most three, and each in turn, and let someone
+  interpret. ^28 But if there is no one to interpret, let each of them keep silent in church and speak to himself
+  and to God. ^29 Let two or three prophets speak, and let the others weigh what is said. ^30 If a revelation is
+  made to another sitting there, let the first be silent. ^31 For you can all prophesy one by one, so that all may
+  learn and all be encouraged, ^32 and the spirits of prophets are subject to prophets. (ESV)
 
 I Corinthians 14:22 (Interlinear)
 
@@ -106751,22 +106761,22 @@ from iniquity (II Timothy 2:19, I Peter 1:14-19):
   he is guilty of sexual immorality or greed, or is an idolater, reviler, drunkard, or swindler—not even to eat
   with such a one. (ESV)
 
-  I Corinthians 5:1-13 - ^{5:1} It is actually reported that there is sexual immorality among you, and of a kind
-  that is not tolerated even among pagans, for a man has his father's wife. ^{2} And you are arrogant! Ought you
-  not rather to mourn? Let him who has done this be removed from among you. ^{3} For though absent in body, I am
-  present in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^{4}
-  When you are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus,
-  ^{5} you are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in
-  the day of the Lord. ^{6} Your boasting is not good. Do you not know that a little leaven leavens the whole
-  lump? ^{7} Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our
-  Passover lamb, has been sacrificed. ^{8} Let us therefore celebrate the festival, not with the old leaven, the
-  leaven of malice and evil, but with the unleavened bread of sincerity and truth. ^{9} I wrote to you in my
-  letter not to associate with sexually immoral people— ^{10} not at all meaning the sexually immoral of this
-  world, or the greedy and swindlers, or idolaters, since then you would need to go out of the world. ^{11} But
-  now I am writing to you not to associate with anyone who bears the name of brother if he is guilty of sexual
-  immorality or greed, or is an idolater, reviler, drunkard, or swindler—not even to eat with such a one. ^{12}
-  For what have I to do with judging outsiders? Is it not those inside the church whom you are to judge? ^{13} God
-  judges those outside. Purge the evil person from among you. (ESV)
+  I Corinthians 5:1-13 - ^5:1 It is actually reported that there is sexual immorality among you, and of a kind
+  that is not tolerated even among pagans, for a man has his father's wife. ^2 And you are arrogant! Ought you not
+  rather to mourn? Let him who has done this be removed from among you. ^3 For though absent in body, I am present
+  in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^4 When you
+  are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, ^5 you
+  are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of
+  the Lord. ^6 Your boasting is not good. Do you not know that a little leaven leavens the whole lump? ^7 Cleanse
+  out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our Passover lamb, has
+  been sacrificed. ^8 Let us therefore celebrate the festival, not with the old leaven, the leaven of malice and
+  evil, but with the unleavened bread of sincerity and truth. ^9 I wrote to you in my letter not to associate with
+  sexually immoral people— ^10 not at all meaning the sexually immoral of this world, or the greedy and swindlers,
+  or idolaters, since then you would need to go out of the world. ^11 But now I am writing to you not to associate
+  with anyone who bears the name of brother if he is guilty of sexual immorality or greed, or is an idolater,
+  reviler, drunkard, or swindler—not even to eat with such a one. ^12 For what have I to do with judging
+  outsiders? Is it not those inside the church whom you are to judge? ^13 God judges those outside. Purge the evil
+  person from among you. (ESV)
 
 Coming from a love of Jesus Christ (Luke 6:45) we should love other people, even sinners, even unbelievers, in the
 way that God wants us to love them (I John 5:2), which is not necessarily in the way that they would want us to
@@ -107860,22 +107870,22 @@ up, I Thessalonians 4:3-8) into holiness and inherit the kingdom, inherit eterna
 Also, we're supposed to "judge" other believers inside the church. They are inside the church but people who are
 unrepentant sinners do receive discipline.
 
-  I Corinthians 5:1-13 - ^{5:1} It is actually reported that there is sexual immorality among you, and of a kind
-  that is not tolerated even among pagans, for a man has his father's wife. ^{2} And you are arrogant! Ought you
-  not rather to mourn? Let him who has done this be removed from among you. ^{3} For though absent in body, I am
-  present in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^{4}
-  When you are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus,
-  ^{5} you are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in
-  the day of the Lord. ^{6} Your boasting is not good. Do you not know that a little leaven leavens the whole
-  lump? ^{7} Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our
-  Passover lamb, has been sacrificed. ^{8} Let us therefore celebrate the festival, not with the old leaven, the
-  leaven of malice and evil, but with the unleavened bread of sincerity and truth. ^{9} I wrote to you in my
-  letter not to associate with sexually immoral people— ^{10} not at all meaning the sexually immoral of this
-  world, or the greedy and swindlers, or idolaters, since then you would need to go out of the world. ^{11} But
-  now I am writing to you not to associate with anyone who bears the name of brother if he is guilty of sexual
-  immorality or greed, or is an idolater, reviler, drunkard, or swindler—not even to eat with such a one. ^{12}
-  For what have I to do with judging outsiders? Is it not those inside the church whom you are to judge? ^{13} God
-  judges those outside. Purge the evil person from among you. (ESV)
+  I Corinthians 5:1-13 - ^5:1 It is actually reported that there is sexual immorality among you, and of a kind
+  that is not tolerated even among pagans, for a man has his father's wife. ^2 And you are arrogant! Ought you not
+  rather to mourn? Let him who has done this be removed from among you. ^3 For though absent in body, I am present
+  in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^4 When you
+  are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, ^5 you
+  are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of
+  the Lord. ^6 Your boasting is not good. Do you not know that a little leaven leavens the whole lump? ^7 Cleanse
+  out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our Passover lamb, has
+  been sacrificed. ^8 Let us therefore celebrate the festival, not with the old leaven, the leaven of malice and
+  evil, but with the unleavened bread of sincerity and truth. ^9 I wrote to you in my letter not to associate with
+  sexually immoral people— ^10 not at all meaning the sexually immoral of this world, or the greedy and swindlers,
+  or idolaters, since then you would need to go out of the world. ^11 But now I am writing to you not to associate
+  with anyone who bears the name of brother if he is guilty of sexual immorality or greed, or is an idolater,
+  reviler, drunkard, or swindler—not even to eat with such a one. ^12 For what have I to do with judging
+  outsiders? Is it not those inside the church whom you are to judge? ^13 God judges those outside. Purge the evil
+  person from among you. (ESV)
 
 Eternal life requires sanctification:
 
@@ -114403,22 +114413,22 @@ up, I Thessalonians 4:3-8) into holiness and inherit the kingdom, inherit eterna
 Also, we're supposed to "judge" other believers inside the church. They are inside the church but people who are
 unrepentant sinners do receive discipline.
 
-  I Corinthians 5:1-13 - ^{5:1} It is actually reported that there is sexual immorality among you, and of a kind
-  that is not tolerated even among pagans, for a man has his father's wife. ^{2} And you are arrogant! Ought you
-  not rather to mourn? Let him who has done this be removed from among you. ^{3} For though absent in body, I am
-  present in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^{4}
-  When you are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus,
-  ^{5} you are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in
-  the day of the Lord. ^{6} Your boasting is not good. Do you not know that a little leaven leavens the whole
-  lump? ^{7} Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our
-  Passover lamb, has been sacrificed. ^{8} Let us therefore celebrate the festival, not with the old leaven, the
-  leaven of malice and evil, but with the unleavened bread of sincerity and truth. ^{9} I wrote to you in my
-  letter not to associate with sexually immoral people— ^{10} not at all meaning the sexually immoral of this
-  world, or the greedy and swindlers, or idolaters, since then you would need to go out of the world. ^{11} But
-  now I am writing to you not to associate with anyone who bears the name of brother if he is guilty of sexual
-  immorality or greed, or is an idolater, reviler, drunkard, or swindler—not even to eat with such a one. ^{12}
-  For what have I to do with judging outsiders? Is it not those inside the church whom you are to judge? ^{13} God
-  judges those outside. Purge the evil person from among you. (ESV)
+  I Corinthians 5:1-13 - ^5:1 It is actually reported that there is sexual immorality among you, and of a kind
+  that is not tolerated even among pagans, for a man has his father's wife. ^2 And you are arrogant! Ought you not
+  rather to mourn? Let him who has done this be removed from among you. ^3 For though absent in body, I am present
+  in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^4 When you
+  are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, ^5 you
+  are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of
+  the Lord. ^6 Your boasting is not good. Do you not know that a little leaven leavens the whole lump? ^7 Cleanse
+  out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our Passover lamb, has
+  been sacrificed. ^8 Let us therefore celebrate the festival, not with the old leaven, the leaven of malice and
+  evil, but with the unleavened bread of sincerity and truth. ^9 I wrote to you in my letter not to associate with
+  sexually immoral people— ^10 not at all meaning the sexually immoral of this world, or the greedy and swindlers,
+  or idolaters, since then you would need to go out of the world. ^11 But now I am writing to you not to associate
+  with anyone who bears the name of brother if he is guilty of sexual immorality or greed, or is an idolater,
+  reviler, drunkard, or swindler—not even to eat with such a one. ^12 For what have I to do with judging
+  outsiders? Is it not those inside the church whom you are to judge? ^13 God judges those outside. Purge the evil
+  person from among you. (ESV)
 
 Eternal life requires sanctification:
 
@@ -115683,25 +115693,24 @@ John 14:6 might be offensive to some people because Jesus says that He is the on
 Jesus said to some Jews that they could not bear to hear His word. This indicates they were offended by Jesus'
 words:
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 Jesus used "descriptive" language to describe people which some people might think is offensive:
 
@@ -116830,24 +116839,24 @@ one another as He loved us John 13:34-35:
   John 13:34 - A new commandment I give to you, that you love one another: just as I have loved you, you also are
   to love one another. (ESV)
 
-  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^{22} But I say to you that everyone who is angry with his
+  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^22 But I say to you that everyone who is angry with his
   brother will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says,
-  You fool! will be liable to the hell of fire. ^{28} But I say to you that everyone who looks at a woman with
-  lustful intent has already committed adultery with her in his heart. ^{32} But I say to you that everyone who
+  You fool! will be liable to the hell of fire. ^28 But I say to you that everyone who looks at a woman with
+  lustful intent has already committed adultery with her in his heart. ^32 But I say to you that everyone who
   divorces his wife, except on the ground of sexual immorality, makes her commit adultery. And whoever marries a
-  divorced woman commits adultery. ^{34} But I say to you, Do not take an oath at all, either by heaven, for it is
-  the throne of God, ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
-  great King. ^{36} And do not take an oath by your head, for you cannot make one hair white or black. ^{37} Let
-  what you say be simply Yes or No; anything more than this comes from evil. ^{39} But I say to you, Do not resist
-  the one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^{44} But I say to
-  you, Love your enemies and pray for those who persecute you, ^{45} so that you may be sons of your Father who is
-  in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust.
-  ^{27} You have heard that it was said, You shall not commit adultery. ^{28} But I say to you that everyone who
-  looks at a woman with lustful intent has already committed adultery with her in his heart. ^{30} And if your
-  right hand causes you to sin, cut it off and throw it away. For it is better that you lose one of your members
-  than that your whole body go into hell. ^{31} It was also said, Whoever divorces his wife, let him give her a
-  certificate of divorce. ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of
-  the great King. ^{40} And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
+  divorced woman commits adultery. ^34 But I say to you, Do not take an oath at all, either by heaven, for it is
+  the throne of God, ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
+  great King. ^36 And do not take an oath by your head, for you cannot make one hair white or black. ^37 Let what
+  you say be simply Yes or No; anything more than this comes from evil. ^39 But I say to you, Do not resist the
+  one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^44 But I say to you,
+  Love your enemies and pray for those who persecute you, ^45 so that you may be sons of your Father who is in
+  heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. ^27
+  You have heard that it was said, You shall not commit adultery. ^28 But I say to you that everyone who looks at
+  a woman with lustful intent has already committed adultery with her in his heart. ^30 And if your right hand
+  causes you to sin, cut it off and throw it away. For it is better that you lose one of your members than that
+  your whole body go into hell. ^31 It was also said, Whoever divorces his wife, let him give her a certificate of
+  divorce. ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the great King.
+  ^40 And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
 
   Luke 6:34-36,40 - And if you lend to those from whom you expect to receive, what credit is that to you? Even
   sinners lend to sinners, to get back the same amount. But love your enemies, and do good, and lend, expecting
@@ -118308,24 +118317,24 @@ Jesus commanded us to love one another in the way He loved us:
   John 13:34 - A new commandment I give to you, that you love one another: just as I have loved you, you also are
   to love one another. (ESV)
 
-  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^{22} But I say to you that everyone who is angry with his
+  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^22 But I say to you that everyone who is angry with his
   brother will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says,
-  You fool! will be liable to the hell of fire. ^{28} But I say to you that everyone who looks at a woman with
-  lustful intent has already committed adultery with her in his heart. ^{32} But I say to you that everyone who
+  You fool! will be liable to the hell of fire. ^28 But I say to you that everyone who looks at a woman with
+  lustful intent has already committed adultery with her in his heart. ^32 But I say to you that everyone who
   divorces his wife, except on the ground of sexual immorality, makes her commit adultery. And whoever marries a
-  divorced woman commits adultery. ^{34} But I say to you, Do not take an oath at all, either by heaven, for it is
-  the throne of God, ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
-  great King. ^{36} And do not take an oath by your head, for you cannot make one hair white or black. ^{37} Let
-  what you say be simply Yes or No; anything more than this comes from evil. ^{39} But I say to you, Do not resist
-  the one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^{44} But I say to
-  you, Love your enemies and pray for those who persecute you, ^{45} so that you may be sons of your Father who is
-  in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust.
-  ^{27} You have heard that it was said, You shall not commit adultery. ^{28} But I say to you that everyone who
-  looks at a woman with lustful intent has already committed adultery with her in his heart. ^{30} And if your
-  right hand causes you to sin, cut it off and throw it away. For it is better that you lose one of your members
-  than that your whole body go into hell. ^{31} It was also said, Whoever divorces his wife, let him give her a
-  certificate of divorce. ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of
-  the great King. ^{40} And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
+  divorced woman commits adultery. ^34 But I say to you, Do not take an oath at all, either by heaven, for it is
+  the throne of God, ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
+  great King. ^36 And do not take an oath by your head, for you cannot make one hair white or black. ^37 Let what
+  you say be simply Yes or No; anything more than this comes from evil. ^39 But I say to you, Do not resist the
+  one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^44 But I say to you,
+  Love your enemies and pray for those who persecute you, ^45 so that you may be sons of your Father who is in
+  heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. ^27
+  You have heard that it was said, You shall not commit adultery. ^28 But I say to you that everyone who looks at
+  a woman with lustful intent has already committed adultery with her in his heart. ^30 And if your right hand
+  causes you to sin, cut it off and throw it away. For it is better that you lose one of your members than that
+  your whole body go into hell. ^31 It was also said, Whoever divorces his wife, let him give her a certificate of
+  divorce. ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the great King.
+  ^40 And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
 
   Luke 6:34-36,40 - And if you lend to those from whom you expect to receive, what credit is that to you? Even
   sinners lend to sinners, to get back the same amount. But love your enemies, and do good, and lend, expecting
@@ -121142,25 +121151,24 @@ the Truth in them:
   succeed in reaching that law. Why? Because they did not pursue it by faith, but as if it were based on works.
   They have stumbled over the stumbling stone, (ESV)
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 The faith we must have is still law, but it's not a law of works:
 
@@ -121366,22 +121374,22 @@ It's possible to keep commandments by faith:
   depends on faith, in order that the promise may rest on grace and be guaranteed to all his offspring-not only to
   the adherent of the law but also to the one who shares the faith of Abraham, who is the father of us all, (ESV)
 
-  Matthew 5:15-25 - ^{15} Nor do people light a lamp and put it under a basket, but on a stand, and it gives light
-  to all in the house. ^{16} In the same way, let your light shine before others, so that they may see your good
-  works and give glory to your Father who is in heaven. ^{17} Do not think that I have come to abolish the Law or
-  the Prophets; I have not come to abolish them but to fulfill them. ^{18} For truly, I say to you, until heaven
-  and earth pass away, not an iota, not a dot, will pass from the Law until all is accomplished. ^{19} Therefore
-  whoever relaxes one of the least of these commandments and teaches others to do the same will be called least in
-  the kingdom of heaven, but whoever does them and teaches them will be called great in the kingdom of heaven.
-  ^{20} For I tell you, unless your righteousness exceeds that of the scribes and Pharisees, you will never enter
-  the kingdom of heaven. ^{21} You have heard that it was said to those of old, You shall not murder; and whoever
-  murders will be liable to judgment. ^{22} But I say to you that everyone who is angry with his brother will be
+  Matthew 5:15-25 - ^15 Nor do people light a lamp and put it under a basket, but on a stand, and it gives light
+  to all in the house. ^16 In the same way, let your light shine before others, so that they may see your good
+  works and give glory to your Father who is in heaven. ^17 Do not think that I have come to abolish the Law or
+  the Prophets; I have not come to abolish them but to fulfill them. ^18 For truly, I say to you, until heaven and
+  earth pass away, not an iota, not a dot, will pass from the Law until all is accomplished. ^19 Therefore whoever
+  relaxes one of the least of these commandments and teaches others to do the same will be called least in the
+  kingdom of heaven, but whoever does them and teaches them will be called great in the kingdom of heaven. ^20 For
+  I tell you, unless your righteousness exceeds that of the scribes and Pharisees, you will never enter the
+  kingdom of heaven. ^21 You have heard that it was said to those of old, You shall not murder; and whoever
+  murders will be liable to judgment. ^22 But I say to you that everyone who is angry with his brother will be
   liable to judgment; whoever insults his brother will be liable to the council; and whoever says, You fool! will
-  be liable to the hell of fire. ^{23} So if you are offering your gift at the altar and there remember that your
-  brother has something against you, ^{24} leave your gift there before the altar and go. First be reconciled to
-  your brother, and then come and offer your gift. ^{25} Come to terms quickly with your accuser while you are
-  going with him to court, lest your accuser hand you over to the judge, and the judge to the guard, and you be
-  put in prison. (ESV)
+  be liable to the hell of fire. ^23 So if you are offering your gift at the altar and there remember that your
+  brother has something against you, ^24 leave your gift there before the altar and go. First be reconciled to
+  your brother, and then come and offer your gift. ^25 Come to terms quickly with your accuser while you are going
+  with him to court, lest your accuser hand you over to the judge, and the judge to the guard, and you be put in
+  prison. (ESV)
 
 54.46. Theoretically belief usually comes before or at the time receiving the Holy Spirit
 
@@ -127713,19 +127721,19 @@ says we are laying up a good foundation for the future:
   to be rich in good works, to be generous and ready to share, thus storing up treasure for themselves as a good
   foundation for the future, so that they may take hold of that which is truly life. (ESV)
 
-  II Peter 1:3-12 - ^{3} His divine power has granted to us all things that pertain to life and godliness, through
-  the knowledge of him who called us to his own glory and excellence, ^{4} by which he has granted to us his
+  II Peter 1:3-12 - ^3 His divine power has granted to us all things that pertain to life and godliness, through
+  the knowledge of him who called us to his own glory and excellence, ^4 by which he has granted to us his
   precious and very great promises, so that through them you may become partakers of the divine nature, having
-  escaped from the corruption that is in the world because of sinful desire. ^{5} For this very reason, make every
-  effort to supplement your faith with virtue, and virtue with knowledge, ^{6} and knowledge with self-control,
-  and self-control with steadfastness, and steadfastness with godliness, ^{7} and godliness with brotherly
-  affection, and brotherly affection with love. ^{8} For if these qualities are yours and are increasing, they
-  keep you from being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^{9} For whoever lacks
-  these qualities is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins.
-  ^{10} Therefore, brothers, be all the more diligent to make your calling and election sure, for if you practice
-  these qualities you will never fall. ^{11} For in this way there will be richly provided for you an entrance
-  into the eternal kingdom of our Lord and Savior Jesus Christ. ^{12} Therefore I intend always to remind you of
-  these qualities, though you know them and are established in the truth that you have. (ESV)
+  escaped from the corruption that is in the world because of sinful desire. ^5 For this very reason, make every
+  effort to supplement your faith with virtue, and virtue with knowledge, ^6 and knowledge with self-control, and
+  self-control with steadfastness, and steadfastness with godliness, ^7 and godliness with brotherly affection,
+  and brotherly affection with love. ^8 For if these qualities are yours and are increasing, they keep you from
+  being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^9 For whoever lacks these qualities
+  is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins. ^10 Therefore,
+  brothers, be all the more diligent to make your calling and election sure, for if you practice these qualities
+  you will never fall. ^11 For in this way there will be richly provided for you an entrance into the eternal
+  kingdom of our Lord and Savior Jesus Christ. ^12 Therefore I intend always to remind you of these qualities,
+  though you know them and are established in the truth that you have. (ESV)
 
 62.3.45.
 
@@ -128024,24 +128032,24 @@ forward this love and forgiveness and bears other people's burdens
   John 13:34 - A new commandment I give to you, that you love one another: just as I have loved you, you also are
   to love one another. (ESV)
 
-  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^{22} But I say to you that everyone who is angry with his
+  Matthew 5:22,28,32,34-37,39,44-45,27-28,30-31,35,40 - ^22 But I say to you that everyone who is angry with his
   brother will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says,
-  You fool! will be liable to the hell of fire. ^{28} But I say to you that everyone who looks at a woman with
-  lustful intent has already committed adultery with her in his heart. ^{32} But I say to you that everyone who
+  You fool! will be liable to the hell of fire. ^28 But I say to you that everyone who looks at a woman with
+  lustful intent has already committed adultery with her in his heart. ^32 But I say to you that everyone who
   divorces his wife, except on the ground of sexual immorality, makes her commit adultery. And whoever marries a
-  divorced woman commits adultery. ^{34} But I say to you, Do not take an oath at all, either by heaven, for it is
-  the throne of God, ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
-  great King. ^{36} And do not take an oath by your head, for you cannot make one hair white or black. ^{37} Let
-  what you say be simply Yes or No; anything more than this comes from evil. ^{39} But I say to you, Do not resist
-  the one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^{44} But I say to
-  you, Love your enemies and pray for those who persecute you, ^{45} so that you may be sons of your Father who is
-  in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust.
-  ^{27} You have heard that it was said, You shall not commit adultery. ^{28} But I say to you that everyone who
-  looks at a woman with lustful intent has already committed adultery with her in his heart. ^{30} And if your
-  right hand causes you to sin, cut it off and throw it away. For it is better that you lose one of your members
-  than that your whole body go into hell. ^{31} It was also said, Whoever divorces his wife, let him give her a
-  certificate of divorce. ^{35} or by the earth, for it is his footstool, or by Jerusalem, for it is the city of
-  the great King. ^{40} And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
+  divorced woman commits adultery. ^34 But I say to you, Do not take an oath at all, either by heaven, for it is
+  the throne of God, ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the
+  great King. ^36 And do not take an oath by your head, for you cannot make one hair white or black. ^37 Let what
+  you say be simply Yes or No; anything more than this comes from evil. ^39 But I say to you, Do not resist the
+  one who is evil. But if anyone slaps you on the right cheek, turn to him the other also. ^44 But I say to you,
+  Love your enemies and pray for those who persecute you, ^45 so that you may be sons of your Father who is in
+  heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. ^27
+  You have heard that it was said, You shall not commit adultery. ^28 But I say to you that everyone who looks at
+  a woman with lustful intent has already committed adultery with her in his heart. ^30 And if your right hand
+  causes you to sin, cut it off and throw it away. For it is better that you lose one of your members than that
+  your whole body go into hell. ^31 It was also said, Whoever divorces his wife, let him give her a certificate of
+  divorce. ^35 or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the great King.
+  ^40 And if anyone would sue you and take your tunic, let him have your cloak as well. (ESV)
 
   Luke 6:34-36,40 - And if you lend to those from whom you expect to receive, what credit is that to you? Even
   sinners lend to sinners, to get back the same amount. But love your enemies, and do good, and lend, expecting
@@ -128459,19 +128467,19 @@ corruption. (Ecclesiastes 12:14, Galatians 6:8,
 Romans 6:17-18)
 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-  II Peter 1:3-12 - ^{3} His divine power has granted to us all things that pertain to life and godliness, through
-  the knowledge of him who called us to his own glory and excellence, ^{4} by which he has granted to us his
+  II Peter 1:3-12 - ^3 His divine power has granted to us all things that pertain to life and godliness, through
+  the knowledge of him who called us to his own glory and excellence, ^4 by which he has granted to us his
   precious and very great promises, so that through them you may become partakers of the divine nature, having
-  escaped from the corruption that is in the world because of sinful desire. ^{5} For this very reason, make every
-  effort to supplement your faith with virtue, and virtue with knowledge, ^{6} and knowledge with self-control,
-  and self-control with steadfastness, and steadfastness with godliness, ^{7} and godliness with brotherly
-  affection, and brotherly affection with love. ^{8} For if these qualities are yours and are increasing, they
-  keep you from being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^{9} For whoever lacks
-  these qualities is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins.
-  ^{10} Therefore, brothers, be all the more diligent to make your calling and election sure, for if you practice
-  these qualities you will never fall. ^{11} For in this way there will be richly provided for you an entrance
-  into the eternal kingdom of our Lord and Savior Jesus Christ. ^{12} Therefore I intend always to remind you of
-  these qualities, though you know them and are established in the truth that you have. (ESV)
+  escaped from the corruption that is in the world because of sinful desire. ^5 For this very reason, make every
+  effort to supplement your faith with virtue, and virtue with knowledge, ^6 and knowledge with self-control, and
+  self-control with steadfastness, and steadfastness with godliness, ^7 and godliness with brotherly affection,
+  and brotherly affection with love. ^8 For if these qualities are yours and are increasing, they keep you from
+  being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^9 For whoever lacks these qualities
+  is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins. ^10 Therefore,
+  brothers, be all the more diligent to make your calling and election sure, for if you practice these qualities
+  you will never fall. ^11 For in this way there will be richly provided for you an entrance into the eternal
+  kingdom of our Lord and Savior Jesus Christ. ^12 Therefore I intend always to remind you of these qualities,
+  though you know them and are established in the truth that you have. (ESV)
 
 Apostle Paul talks about a wreath. We don't give ourselves the wreath. And Paul mentions that disqualification is
 a possibility:
@@ -128851,20 +128859,20 @@ I think Jesus wants us to "prove to be a neighbour to others", to show mercy to 
 that they're a fellow human being, without necessarily knowing anything else about them, particularly people who
 have been afflicted by evil (in this case, robbed, beaten and left for dead):
 
-  Luke 10:25-37 - ^{25} And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
-  inherit eternal life? ^{26} He said to him, What is written in the Law? How do you read it? ^{27} And he
-  answered, You shall love the Lord your God with all your heart and with all your soul and with all your strength
-  and with all your mind, and your neighbor as yourself. ^{28} And he said to him, You have answered correctly; do
-  this, and you will live. ^{29} But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^{30}
-  Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and
-  beat him and departed, leaving him half dead. ^{31} Now by chance a priest was going down that road, and when he
-  saw him he passed by on the other side. ^{32} So likewise a Levite, when he came to the place and saw him,
-  passed by on the other side. ^{33} But a Samaritan, as he journeyed, came to where he was, and when he saw him,
-  he had compassion. ^{34} He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his
-  own animal and brought him to an inn and took care of him. ^{35} And the next day he took out two denarii and
-  gave them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come
-  back. ^{36} Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers?
-  ^{37} He said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
+  Luke 10:25-37 - ^25 And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
+  inherit eternal life? ^26 He said to him, What is written in the Law? How do you read it? ^27 And he answered,
+  You shall love the Lord your God with all your heart and with all your soul and with all your strength and with
+  all your mind, and your neighbor as yourself. ^28 And he said to him, You have answered correctly; do this, and
+  you will live. ^29 But he, desiring to justify himself, said to Jesus, And who is my neighbor? ^30 Jesus
+  replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat
+  him and departed, leaving him half dead. ^31 Now by chance a priest was going down that road, and when he saw
+  him he passed by on the other side. ^32 So likewise a Levite, when he came to the place and saw him, passed by
+  on the other side. ^33 But a Samaritan, as he journeyed, came to where he was, and when he saw him, he had
+  compassion. ^34 He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own
+  animal and brought him to an inn and took care of him. ^35 And the next day he took out two denarii and gave
+  them to the innkeeper, saying, Take care of him, and whatever more you spend, I will repay you when I come back.
+  ^36 Which of these three, do you think, proved to be a neighbor to the man who fell among the robbers? ^37 He
+  said, The one who showed him mercy. And Jesus said to him, You go, and do likewise. (ESV)
 
 • The elect fear God
 • They had soft hearts
@@ -131536,26 +131544,26 @@ Live in the spirit the way God does:
   was preached even to those who are dead, that though judged in the flesh the way people are, they might live in
   the spirit the way God does. (ESV)
 
-  Romans 8:1-17 - ^{8:1} There is therefore now no condemnation for those who are in Christ Jesus. ^{2} For the
-  law of the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^{3} For God has done
-  what the law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and
-  for sin, he condemned sin in the flesh, ^{4} in order that the righteous requirement of the law might be
-  fulfilled in us, who walk not according to the flesh but according to the Spirit. ^{5} For those who live
-  according to the flesh set their minds on the things of the flesh, but those who live according to the Spirit
-  set their minds on the things of the Spirit. ^{6} To set the mind on the flesh (G4561 sarx) is death, but to set
-  the mind on the Spirit is life and peace. ^{7} For the mind that is set on the flesh (G4561 sarx) is hostile to
-  God, for it does not submit to God's law; indeed, it cannot. ^{8} Those who are in the flesh cannot please God.
-  ^{9} You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone
-  who does not have the Spirit of Christ does not belong to him. ^{10} But if Christ is in you, although the body
-  is dead because of sin, the Spirit is life because of righteousness. ^{11} If the Spirit of him who raised Jesus
-  from the dead dwells in you, he who raised Christ Jesus from the dead will also give life to your mortal bodies
-  through his Spirit who dwells in you. ^{12} So then, brothers, we are debtors, not to the flesh, to live
-  according to the flesh. ^{13} For if you live according to the flesh you will die, but if by the Spirit you put
-  to death the deeds of the body, you will live. ^{14} For all who are led by the Spirit of God are sons of God.
-  ^{15} For you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of
-  adoption as sons, by whom we cry, Abba! Father! ^{16} The Spirit himself bears witness with our spirit that we
-  are children of God, ^{17} and if children, then heirs—heirs of God and fellow heirs with Christ, provided we
-  suffer with him in order that we may also be glorified with him. (ESV)
+  Romans 8:1-17 - ^8:1 There is therefore now no condemnation for those who are in Christ Jesus. ^2 For the law of
+  the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^3 For God has done what the
+  law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and for sin, he
+  condemned sin in the flesh, ^4 in order that the righteous requirement of the law might be fulfilled in us, who
+  walk not according to the flesh but according to the Spirit. ^5 For those who live according to the flesh set
+  their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things
+  of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. ^7 For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  God's law; indeed, it cannot. ^8 Those who are in the flesh cannot please God. ^9 You, however, are not in the
+  flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of
+  Christ does not belong to him. ^10 But if Christ is in you, although the body is dead because of sin, the Spirit
+  is life because of righteousness. ^11 If the Spirit of him who raised Jesus from the dead dwells in you, he who
+  raised Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in
+  you. ^12 So then, brothers, we are debtors, not to the flesh, to live according to the flesh. ^13 For if you
+  live according to the flesh you will die, but if by the Spirit you put to death the deeds of the body, you will
+  live. ^14 For all who are led by the Spirit of God are sons of God. ^15 For you did not receive the spirit of
+  slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, Abba!
+  Father! ^16 The Spirit himself bears witness with our spirit that we are children of God, ^17 and if children,
+  then heirs—heirs of God and fellow heirs with Christ, provided we suffer with him in order that we may also be
+  glorified with him. (ESV)
 
   Colossians 3:1-10 - If then you have been raised with Christ, seek the things that are above, where Christ is,
   seated at the right hand of God. Set your minds on things that are above, not on things that are on earth. For
@@ -132045,28 +132053,28 @@ Jesus glorified God by accomplishing the work that God gave Him - Jesus obeyed G
 Likewise, we must obey God, and obey God by obeying Jesus, and being sanctified in the Truth. By having faith in
 Jesus and trusting in the Truth, and obeying, we are cleaned, transformed and made to glorify God:
 
-  John 17:8-26 - ^{8} For I have given them the words that you gave me, and they have received them and have come
-  to know in truth that I came from you; and they have believed that you sent me. ^{9} I am praying for them. I am
-  not praying for the world but for those whom you have given me, for they are yours. ^{10} All mine are yours,
-  and yours are mine, and I am glorified in them. ^{11} And I am no longer in the world, but they are in the
-  world, and I am coming to you. Holy Father, keep them in your name, which you have given me, that they may be
-  one, even as we are one. ^{12} While I was with them, I kept them in your name, which you have given me. I have
-  guarded them, and not one of them has been lost except the son of destruction, that the Scripture might be
-  fulfilled. ^{13} But now I am coming to you, and these things I speak in the world, that they may have my joy
-  fulfilled in themselves. ^{14} I have given them your word, and the world has hated them because they are not of
-  the world, just as I am not of the world. ^{15} I do not ask that you take them out of the world, but that you
-  keep them from the evil one. ^{16} They are not of the world, just as I am not of the world. ^{17} Sanctify them
-  in the truth; your word is truth. ^{18} As you sent me into the world, so I have sent them into the world. ^{19}
-  And for their sake I consecrate myself, that they also may be sanctified in truth. ^{20} I do not ask for these
-  only, but also for those who will believe in me through their word, ^{21} that they may all be one, just as you,
-  Father, are in me, and I in you, that they also may be in us, so that the world may believe that you have sent
-  me. ^{22} The glory that you have given me I have given to them, that they may be one even as we are one, ^{23}
-  I in them and you in me, that they may become perfectly one, so that the world may know that you sent me and
-  loved them even as you loved me. ^{24} Father, I desire that they also, whom you have given me, may be with me
-  where I am, to see my glory that you have given me because you loved me before the foundation of the world.
-  ^{25} O righteous Father, even though the world does not know you, I know you, and these know that you have sent
-  me. ^{26} I made known to them your name, and I will continue to make it known, that the love with which you
-  have loved me may be in them, and I in them. (ESV)
+  John 17:8-26 - ^8 For I have given them the words that you gave me, and they have received them and have come to
+  know in truth that I came from you; and they have believed that you sent me. ^9 I am praying for them. I am not
+  praying for the world but for those whom you have given me, for they are yours. ^10 All mine are yours, and
+  yours are mine, and I am glorified in them. ^11 And I am no longer in the world, but they are in the world, and
+  I am coming to you. Holy Father, keep them in your name, which you have given me, that they may be one, even as
+  we are one. ^12 While I was with them, I kept them in your name, which you have given me. I have guarded them,
+  and not one of them has been lost except the son of destruction, that the Scripture might be fulfilled. ^13 But
+  now I am coming to you, and these things I speak in the world, that they may have my joy fulfilled in
+  themselves. ^14 I have given them your word, and the world has hated them because they are not of the world,
+  just as I am not of the world. ^15 I do not ask that you take them out of the world, but that you keep them from
+  the evil one. ^16 They are not of the world, just as I am not of the world. ^17 Sanctify them in the truth; your
+  word is truth. ^18 As you sent me into the world, so I have sent them into the world. ^19 And for their sake I
+  consecrate myself, that they also may be sanctified in truth. ^20 I do not ask for these only, but also for
+  those who will believe in me through their word, ^21 that they may all be one, just as you, Father, are in me,
+  and I in you, that they also may be in us, so that the world may believe that you have sent me. ^22 The glory
+  that you have given me I have given to them, that they may be one even as we are one, ^23 I in them and you in
+  me, that they may become perfectly one, so that the world may know that you sent me and loved them even as you
+  loved me. ^24 Father, I desire that they also, whom you have given me, may be with me where I am, to see my
+  glory that you have given me because you loved me before the foundation of the world. ^25 O righteous Father,
+  even though the world does not know you, I know you, and these know that you have sent me. ^26 I made known to
+  them your name, and I will continue to make it known, that the love with which you have loved me may be in them,
+  and I in them. (ESV)
 
   II Thessalonians 1:10 - when he comes on that day to be glorified in his saints, and to be marveled at among all
   who have believed, because our testimony to you was believed.
@@ -135417,26 +135425,26 @@ We must live in the spirit the way God does, not for human passions, but for the
   was preached even to those who are dead, that though judged in the flesh the way people are, they might live in
   the spirit the way God does. (ESV)
 
-  Romans 8:1-17 - ^{8:1} There is therefore now no condemnation for those who are in Christ Jesus. ^{2} For the
-  law of the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^{3} For God has done
-  what the law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and
-  for sin, he condemned sin in the flesh, ^{4} in order that the righteous requirement of the law might be
-  fulfilled in us, who walk not according to the flesh but according to the Spirit. ^{5} For those who live
-  according to the flesh set their minds on the things of the flesh, but those who live according to the Spirit
-  set their minds on the things of the Spirit. ^{6} To set the mind on the flesh (G4561 sarx) is death, but to set
-  the mind on the Spirit is life and peace. ^{7} For the mind that is set on the flesh (G4561 sarx) is hostile to
-  God, for it does not submit to God's law; indeed, it cannot. ^{8} Those who are in the flesh cannot please God.
-  ^{9} You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone
-  who does not have the Spirit of Christ does not belong to him. ^{10} But if Christ is in you, although the body
-  is dead because of sin, the Spirit is life because of righteousness. ^{11} If the Spirit of him who raised Jesus
-  from the dead dwells in you, he who raised Christ Jesus from the dead will also give life to your mortal bodies
-  through his Spirit who dwells in you. ^{12} So then, brothers, we are debtors, not to the flesh, to live
-  according to the flesh. ^{13} For if you live according to the flesh you will die, but if by the Spirit you put
-  to death the deeds of the body, you will live. ^{14} For all who are led by the Spirit of God are sons of God.
-  ^{15} For you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of
-  adoption as sons, by whom we cry, Abba! Father! ^{16} The Spirit himself bears witness with our spirit that we
-  are children of God, ^{17} and if children, then heirs—heirs of God and fellow heirs with Christ, provided we
-  suffer with him in order that we may also be glorified with him. (ESV)
+  Romans 8:1-17 - ^8:1 There is therefore now no condemnation for those who are in Christ Jesus. ^2 For the law of
+  the Spirit of life has set you free in Christ Jesus from the law of sin and death. ^3 For God has done what the
+  law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and for sin, he
+  condemned sin in the flesh, ^4 in order that the righteous requirement of the law might be fulfilled in us, who
+  walk not according to the flesh but according to the Spirit. ^5 For those who live according to the flesh set
+  their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things
+  of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. ^7 For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  God's law; indeed, it cannot. ^8 Those who are in the flesh cannot please God. ^9 You, however, are not in the
+  flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of
+  Christ does not belong to him. ^10 But if Christ is in you, although the body is dead because of sin, the Spirit
+  is life because of righteousness. ^11 If the Spirit of him who raised Jesus from the dead dwells in you, he who
+  raised Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in
+  you. ^12 So then, brothers, we are debtors, not to the flesh, to live according to the flesh. ^13 For if you
+  live according to the flesh you will die, but if by the Spirit you put to death the deeds of the body, you will
+  live. ^14 For all who are led by the Spirit of God are sons of God. ^15 For you did not receive the spirit of
+  slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, Abba!
+  Father! ^16 The Spirit himself bears witness with our spirit that we are children of God, ^17 and if children,
+  then heirs—heirs of God and fellow heirs with Christ, provided we suffer with him in order that we may also be
+  glorified with him. (ESV)
 
 youtube.com: John Piper and Tim Keller Wrestle with Sanctification {@desiringGod} @time: 2 min 9 sec
 I think Walder Marshall's The Gospel Mystery of Sanctification says it this way, that "you need the comforts of
@@ -140185,22 +140193,22 @@ And I pray for them that they'll repent and come to love God and hate sin.
 This person had said that they "believe in God." May God help them to change their ways and live pleasing to Him,
 pleasing to the Lord Jesus Christ.
 
-  I Corinthians 5:1-13 - ^{5:1} It is actually reported that there is sexual immorality among you, and of a kind
-  that is not tolerated even among pagans, for a man has his father's wife. ^{2} And you are arrogant! Ought you
-  not rather to mourn? Let him who has done this be removed from among you. ^{3} For though absent in body, I am
-  present in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^{4}
-  When you are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus,
-  ^{5} you are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in
-  the day of the Lord. ^{6} Your boasting is not good. Do you not know that a little leaven leavens the whole
-  lump? ^{7} Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our
-  Passover lamb, has been sacrificed. ^{8} Let us therefore celebrate the festival, not with the old leaven, the
-  leaven of malice and evil, but with the unleavened bread of sincerity and truth. ^{9} I wrote to you in my
-  letter not to associate with sexually immoral people— ^{10} not at all meaning the sexually immoral of this
-  world, or the greedy and swindlers, or idolaters, since then you would need to go out of the world. ^{11} But
-  now I am writing to you not to associate with anyone who bears the name of brother if he is guilty of sexual
-  immorality or greed, or is an idolater, reviler, drunkard, or swindler—not even to eat with such a one. ^{12}
-  For what have I to do with judging outsiders? Is it not those inside the church whom you are to judge? ^{13} God
-  judges those outside. Purge the evil person from among you. (ESV)
+  I Corinthians 5:1-13 - ^5:1 It is actually reported that there is sexual immorality among you, and of a kind
+  that is not tolerated even among pagans, for a man has his father's wife. ^2 And you are arrogant! Ought you not
+  rather to mourn? Let him who has done this be removed from among you. ^3 For though absent in body, I am present
+  in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^4 When you
+  are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, ^5 you
+  are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of
+  the Lord. ^6 Your boasting is not good. Do you not know that a little leaven leavens the whole lump? ^7 Cleanse
+  out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our Passover lamb, has
+  been sacrificed. ^8 Let us therefore celebrate the festival, not with the old leaven, the leaven of malice and
+  evil, but with the unleavened bread of sincerity and truth. ^9 I wrote to you in my letter not to associate with
+  sexually immoral people— ^10 not at all meaning the sexually immoral of this world, or the greedy and swindlers,
+  or idolaters, since then you would need to go out of the world. ^11 But now I am writing to you not to associate
+  with anyone who bears the name of brother if he is guilty of sexual immorality or greed, or is an idolater,
+  reviler, drunkard, or swindler—not even to eat with such a one. ^12 For what have I to do with judging
+  outsiders? Is it not those inside the church whom you are to judge? ^13 God judges those outside. Purge the evil
+  person from among you. (ESV)
 
   Ezekiel 18:20-24 - The soul who sins shall die. The son shall not suffer for the iniquity of the father, nor the
   father suffer for the iniquity of the son. The righteousness of the righteous shall be upon himself, and the
@@ -140251,22 +140259,22 @@ In sending them to jail or putting them outside the church, they might go throug
 would repent, but Paul them doesn't want them to perish eternally by continuing to commit that sinful stuff they
 were doing.
 
-  I Corinthians 5:1-13 - ^{5:1} It is actually reported that there is sexual immorality among you, and of a kind
-  that is not tolerated even among pagans, for a man has his father's wife. ^{2} And you are arrogant! Ought you
-  not rather to mourn? Let him who has done this be removed from among you. ^{3} For though absent in body, I am
-  present in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^{4}
-  When you are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus,
-  ^{5} you are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in
-  the day of the Lord. ^{6} Your boasting is not good. Do you not know that a little leaven leavens the whole
-  lump? ^{7} Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our
-  Passover lamb, has been sacrificed. ^{8} Let us therefore celebrate the festival, not with the old leaven, the
-  leaven of malice and evil, but with the unleavened bread of sincerity and truth. ^{9} I wrote to you in my
-  letter not to associate with sexually immoral people— ^{10} not at all meaning the sexually immoral of this
-  world, or the greedy and swindlers, or idolaters, since then you would need to go out of the world. ^{11} But
-  now I am writing to you not to associate with anyone who bears the name of brother if he is guilty of sexual
-  immorality or greed, or is an idolater, reviler, drunkard, or swindler—not even to eat with such a one. ^{12}
-  For what have I to do with judging outsiders? Is it not those inside the church whom you are to judge? ^{13} God
-  judges those outside. Purge the evil person from among you. (ESV)
+  I Corinthians 5:1-13 - ^5:1 It is actually reported that there is sexual immorality among you, and of a kind
+  that is not tolerated even among pagans, for a man has his father's wife. ^2 And you are arrogant! Ought you not
+  rather to mourn? Let him who has done this be removed from among you. ^3 For though absent in body, I am present
+  in spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^4 When you
+  are assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, ^5 you
+  are to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of
+  the Lord. ^6 Your boasting is not good. Do you not know that a little leaven leavens the whole lump? ^7 Cleanse
+  out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our Passover lamb, has
+  been sacrificed. ^8 Let us therefore celebrate the festival, not with the old leaven, the leaven of malice and
+  evil, but with the unleavened bread of sincerity and truth. ^9 I wrote to you in my letter not to associate with
+  sexually immoral people— ^10 not at all meaning the sexually immoral of this world, or the greedy and swindlers,
+  or idolaters, since then you would need to go out of the world. ^11 But now I am writing to you not to associate
+  with anyone who bears the name of brother if he is guilty of sexual immorality or greed, or is an idolater,
+  reviler, drunkard, or swindler—not even to eat with such a one. ^12 For what have I to do with judging
+  outsiders? Is it not those inside the church whom you are to judge? ^13 God judges those outside. Purge the evil
+  person from among you. (ESV)
 
 So yes, hate the sin.
 
@@ -140592,25 +140600,24 @@ Like Father, like Son. And I like the person of Jesus Christ. I think He is good
 is more righteous than me, that's for sure. Jesus Christ is perfectly obedient and always does and always ever did
 the will of Father God. Jesus Christ is insurpassable righteousness.
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
   II Corinthians 13:5-8 - Examine yourselves, to see whether you are in the faith. Test yourselves. Or do you not
   realize this about yourselves, that Jesus Christ is in you? —unless indeed you fail to meet the test! I hope you
@@ -141443,25 +141450,24 @@ A person can fall away from the faith after first coming to believe.
 
 A person must come to not only have faith in the truth but also love the truth:
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 As Ezekiel 18:20-32 clearly shows and as Jesus also says, a person is able to repent. A person is able to come
 into agreement with God and love the truth and forsake sin.
@@ -141949,12 +141955,12 @@ be rebuked with sharpness. Also, sexual immorality should not be tolerated, but 
   Galatians 6:1 - Brothers, if anyone is caught in any transgression, you who are spiritual should restore him in
   a spirit of gentleness. Keep watch on yourself, lest you too be tempted. (ESV)
 
-  I Corinthians 4:21,5:1-5 - ^{21} What do you wish? Shall I come to you with a rod, or with love in a spirit of
-  gentleness? ^{5:1} It is actually reported that there is sexual immorality among you, and of a kind that is not
-  tolerated even among pagans, for a man has his father's wife. ^{2} And you are arrogant! Ought you not rather to
-  mourn? Let him who has done this be removed from among you. ^{3} For though absent in body, I am present in
-  spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^{4} When you are
-  assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, ^{5} you are
+  I Corinthians 4:21,5:1-5 - ^21 What do you wish? Shall I come to you with a rod, or with love in a spirit of
+  gentleness? ^5:1 It is actually reported that there is sexual immorality among you, and of a kind that is not
+  tolerated even among pagans, for a man has his father's wife. ^2 And you are arrogant! Ought you not rather to
+  mourn? Let him who has done this be removed from among you. ^3 For though absent in body, I am present in
+  spirit; and as if present, I have already pronounced judgment on the one who did such a thing. ^4 When you are
+  assembled in the name of the Lord Jesus and my spirit is present, with the power of our Lord Jesus, ^5 you are
   to deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of the
   Lord. (ESV)
 
@@ -142773,49 +142779,48 @@ tight right now:
   Proverbs 12:10 - Whoever is righteous has regard for the life of his beast, but the mercy of the wicked is
   cruel. (ESV)
 
-  Luke 12:22-59 - ^{22} And he said to his disciples, Therefore I tell you, do not be anxious about your life,
-  what you will eat, nor about your body, what you will put on. ^{23} For life is more than food, and the body
-  more than clothing. ^{24} Consider the ravens: they neither sow nor reap, they have neither storehouse nor barn,
-  and yet God feeds them. Of how much more value are you than the birds! ^{25} And which of you by being anxious
-  can add a single hour to his span of life? ^{26} If then you are not able to do as small a thing as that, why
-  are you anxious about the rest? ^{27} Consider the lilies, how they grow: they neither toil nor spin, yet I tell
-  you, even Solomon in all his glory was not arrayed like one of these. ^{28} But if God so clothes the grass,
-  which is alive in the field today, and tomorrow is thrown into the oven, how much more will he clothe you, O you
-  of little faith! ^{29} And do not seek what you are to eat and what you are to drink, nor be worried. ^{30} For
-  all the nations of the world seek after these things, and your Father knows that you need them. ^{31} Instead,
-  seek his kingdom, and these things will be added to you. ^{32} Fear not, little flock, for it is your Father's
-  good pleasure to give you the kingdom. ^{33} Sell your possessions, and give to the needy. Provide yourselves
-  with moneybags that do not grow old, with a treasure in the heavens that does not fail, where no thief
-  approaches and no moth destroys. ^{34} For where your treasure is, there will your heart be also. ^{35} Stay
-  dressed for action and keep your lamps burning, ^{36} and be like men who are waiting for their master to come
-  home from the wedding feast, so that they may open the door to him at once when he comes and knocks. ^{37}
-  Blessed are those servants whom the master finds awake when he comes. Truly, I say to you, he will dress himself
-  for service and have them recline at table, and he will come and serve them. ^{38} If he comes in the second
-  watch, or in the third, and finds them awake, blessed are those servants! ^{39} But know this, that if the
-  master of the house had known at what hour the thief was coming, he would not have left his house to be broken
-  into. ^{40} You also must be ready, for the Son of Man is coming at an hour you do not expect. ^{41} Peter said,
-  Lord, are you telling this parable for us or for all? ^{42} And the Lord said, Who then is the faithful and wise
-  manager, whom his master will set over his household, to give them their portion of food at the proper time?
-  ^{43} Blessed is that servant whom his master will find so doing when he comes. ^{44} Truly, I say to you, he
-  will set him over all his possessions. ^{45} But if that servant says to himself, My master is delayed in
-  coming, and begins to beat the male and female servants, and to eat and drink and get drunk, ^{46} the master of
-  that servant will come on a day when he does not expect him and at an hour he does not know, and will cut him in
-  pieces and put him with the unfaithful. ^{47} And that servant who knew his master's will but did not get ready
-  or act according to his will, will receive a severe beating. ^{48} But the one who did not know, and did what
-  deserved a beating, will receive a light beating. Everyone to whom much was given, of him much will be required,
-  and from him to whom they entrusted much, they will demand the more. ^{49} I came to cast fire on the earth, and
-  would that it were already kindled! ^{50} I have a baptism to be baptized with, and how great is my distress
-  until it is accomplished! ^{51} Do you think that I have come to give peace on earth? No, I tell you, but rather
-  division. ^{52} For from now on in one house there will be five divided, three against two and two against
-  three. ^{53} They will be divided, father against son and son against father, mother against daughter and
-  daughter against mother, mother-in-law against her daughter-in-law and daughter-in-law against mother-in-law.
-  ^{54} He also said to the crowds, When you see a cloud rising in the west, you say at once, A shower is coming.
-  And so it happens. ^{55} And when you see the south wind blowing, you say, There will be scorching heat, and it
-  happens. ^{56} You hypocrites! You know how to interpret the appearance of earth and sky, but why do you not
-  know how to interpret the present time? ^{57} And why do you not judge for yourselves what is right? ^{58} As
-  you go with your accuser before the magistrate, make an effort to settle with him on the way, lest he drag you
-  to the judge, and the judge hand you over to the officer, and the officer put you in prison. ^{59} I tell you,
-  you will never get out until you have paid the very last penny. (ESV)
+  Luke 12:22-59 - ^22 And he said to his disciples, Therefore I tell you, do not be anxious about your life, what
+  you will eat, nor about your body, what you will put on. ^23 For life is more than food, and the body more than
+  clothing. ^24 Consider the ravens: they neither sow nor reap, they have neither storehouse nor barn, and yet God
+  feeds them. Of how much more value are you than the birds! ^25 And which of you by being anxious can add a
+  single hour to his span of life? ^26 If then you are not able to do as small a thing as that, why are you
+  anxious about the rest? ^27 Consider the lilies, how they grow: they neither toil nor spin, yet I tell you, even
+  Solomon in all his glory was not arrayed like one of these. ^28 But if God so clothes the grass, which is alive
+  in the field today, and tomorrow is thrown into the oven, how much more will he clothe you, O you of little
+  faith! ^29 And do not seek what you are to eat and what you are to drink, nor be worried. ^30 For all the
+  nations of the world seek after these things, and your Father knows that you need them. ^31 Instead, seek his
+  kingdom, and these things will be added to you. ^32 Fear not, little flock, for it is your Father's good
+  pleasure to give you the kingdom. ^33 Sell your possessions, and give to the needy. Provide yourselves with
+  moneybags that do not grow old, with a treasure in the heavens that does not fail, where no thief approaches and
+  no moth destroys. ^34 For where your treasure is, there will your heart be also. ^35 Stay dressed for action and
+  keep your lamps burning, ^36 and be like men who are waiting for their master to come home from the wedding
+  feast, so that they may open the door to him at once when he comes and knocks. ^37 Blessed are those servants
+  whom the master finds awake when he comes. Truly, I say to you, he will dress himself for service and have them
+  recline at table, and he will come and serve them. ^38 If he comes in the second watch, or in the third, and
+  finds them awake, blessed are those servants! ^39 But know this, that if the master of the house had known at
+  what hour the thief was coming, he would not have left his house to be broken into. ^40 You also must be ready,
+  for the Son of Man is coming at an hour you do not expect. ^41 Peter said, Lord, are you telling this parable
+  for us or for all? ^42 And the Lord said, Who then is the faithful and wise manager, whom his master will set
+  over his household, to give them their portion of food at the proper time? ^43 Blessed is that servant whom his
+  master will find so doing when he comes. ^44 Truly, I say to you, he will set him over all his possessions. ^45
+  But if that servant says to himself, My master is delayed in coming, and begins to beat the male and female
+  servants, and to eat and drink and get drunk, ^46 the master of that servant will come on a day when he does not
+  expect him and at an hour he does not know, and will cut him in pieces and put him with the unfaithful. ^47 And
+  that servant who knew his master's will but did not get ready or act according to his will, will receive a
+  severe beating. ^48 But the one who did not know, and did what deserved a beating, will receive a light beating.
+  Everyone to whom much was given, of him much will be required, and from him to whom they entrusted much, they
+  will demand the more. ^49 I came to cast fire on the earth, and would that it were already kindled! ^50 I have a
+  baptism to be baptized with, and how great is my distress until it is accomplished! ^51 Do you think that I have
+  come to give peace on earth? No, I tell you, but rather division. ^52 For from now on in one house there will be
+  five divided, three against two and two against three. ^53 They will be divided, father against son and son
+  against father, mother against daughter and daughter against mother, mother-in-law against her daughter-in-law
+  and daughter-in-law against mother-in-law. ^54 He also said to the crowds, When you see a cloud rising in the
+  west, you say at once, A shower is coming. And so it happens. ^55 And when you see the south wind blowing, you
+  say, There will be scorching heat, and it happens. ^56 You hypocrites! You know how to interpret the appearance
+  of earth and sky, but why do you not know how to interpret the present time? ^57 And why do you not judge for
+  yourselves what is right? ^58 As you go with your accuser before the magistrate, make an effort to settle with
+  him on the way, lest he drag you to the judge, and the judge hand you over to the officer, and the officer put
+  you in prison. ^59 I tell you, you will never get out until you have paid the very last penny. (ESV)
 
   Psalms 27:10 - For my father and my mother have forsaken me, but the LORD will take me in. (ESV)
 
@@ -143433,36 +143438,36 @@ practicing sin as God wants, and trust that God will take care of us:
   will become of the ungodly and the sinner? Therefore let those who suffer according to God's will entrust their
   souls to a faithful Creator while doing good. (ESV)
 
-  Colossians 1:3-29 - ^{3} We always thank God, the Father of our Lord Jesus Christ, when we pray for you, ^{4}
-  since we heard of your faith in Christ Jesus and of the love that you have for all the saints, ^{5} because of
-  the hope laid up for you in heaven. Of this you have heard before in the word of the truth, the gospel, ^{6}
-  which has come to you, as indeed in the whole world it is bearing fruit and growing—as it also does among you,
-  since the day you heard it and understood the grace of God in truth, ^{7} just as you learned it from Epaphras
-  our beloved fellow servant. He is a faithful minister of Christ on your behalf ^{8} and has made known to us
-  your love in the Spirit. ^{9} And so, from the day we heard, we have not ceased to pray for you, asking that you
-  may be filled with the knowledge of his will in all spiritual wisdom and understanding, ^{10} so as to walk in a
-  manner worthy of the Lord, fully pleasing to him, bearing fruit in every good work and increasing in the
-  knowledge of God. ^{11} May you be strengthened with all power, according to his glorious might, for all
-  endurance and patience with joy, ^{12} giving thanks to the Father, who has qualified you to share in the
-  inheritance of the saints in light. ^{13} He has delivered us from the domain of darkness and transferred us to
-  the kingdom of his beloved Son, ^{14} in whom we have redemption, the forgiveness of sins. ^{15} He is the image
-  of the invisible God, the firstborn of all creation. ^{16} For by him all things were created, in heaven and on
-  earth, visible and invisible, whether thrones or dominions or rulers or authorities—all things were created
-  through him and for him. ^{17} And he is before all things, and in him all things hold together. ^{18} And he is
-  the head of the body, the church. He is the beginning, the firstborn from the dead, that in everything he might
-  be preeminent. ^{19} For in him all the fullness of God was pleased to dwell, ^{20} and through him to reconcile
-  to himself all things, whether on earth or in heaven, making peace by the blood of his cross. ^{21} And you, who
-  once were alienated and hostile in mind, doing evil deeds, ^{22} he has now reconciled in his body of flesh by
-  his death, in order to present you holy and blameless and above reproach before him, ^{23} if indeed you
-  continue in the faith, stable and steadfast, not shifting from the hope of the gospel that you heard, which has
-  been proclaimed in all creation under heaven, and of which I, Paul, became a minister. ^{24} Now I rejoice in my
-  sufferings for your sake, and in my flesh I am filling up what is lacking in Christ's afflictions for the sake
-  of his body, that is, the church, ^{25} of which I became a minister according to the stewardship from God that
-  was given to me for you, to make the word of God fully known, ^{26} the mystery hidden for ages and generations
-  but now revealed to his saints. ^{27} To them God chose to make known how great among the Gentiles are the
-  riches of the glory of this mystery, which is Christ in you, the hope of glory. ^{28} Him we proclaim, warning
-  everyone and teaching everyone with all wisdom, that we may present everyone mature in Christ. ^{29} For this I
-  toil, struggling with all his energy that he powerfully works within me. (ESV)
+  Colossians 1:3-29 - ^3 We always thank God, the Father of our Lord Jesus Christ, when we pray for you, ^4 since
+  we heard of your faith in Christ Jesus and of the love that you have for all the saints, ^5 because of the hope
+  laid up for you in heaven. Of this you have heard before in the word of the truth, the gospel, ^6 which has come
+  to you, as indeed in the whole world it is bearing fruit and growing—as it also does among you, since the day
+  you heard it and understood the grace of God in truth, ^7 just as you learned it from Epaphras our beloved
+  fellow servant. He is a faithful minister of Christ on your behalf ^8 and has made known to us your love in the
+  Spirit. ^9 And so, from the day we heard, we have not ceased to pray for you, asking that you may be filled with
+  the knowledge of his will in all spiritual wisdom and understanding, ^10 so as to walk in a manner worthy of the
+  Lord, fully pleasing to him, bearing fruit in every good work and increasing in the knowledge of God. ^11 May
+  you be strengthened with all power, according to his glorious might, for all endurance and patience with joy,
+  ^12 giving thanks to the Father, who has qualified you to share in the inheritance of the saints in light. ^13
+  He has delivered us from the domain of darkness and transferred us to the kingdom of his beloved Son, ^14 in
+  whom we have redemption, the forgiveness of sins. ^15 He is the image of the invisible God, the firstborn of all
+  creation. ^16 For by him all things were created, in heaven and on earth, visible and invisible, whether thrones
+  or dominions or rulers or authorities—all things were created through him and for him. ^17 And he is before all
+  things, and in him all things hold together. ^18 And he is the head of the body, the church. He is the
+  beginning, the firstborn from the dead, that in everything he might be preeminent. ^19 For in him all the
+  fullness of God was pleased to dwell, ^20 and through him to reconcile to himself all things, whether on earth
+  or in heaven, making peace by the blood of his cross. ^21 And you, who once were alienated and hostile in mind,
+  doing evil deeds, ^22 he has now reconciled in his body of flesh by his death, in order to present you holy and
+  blameless and above reproach before him, ^23 if indeed you continue in the faith, stable and steadfast, not
+  shifting from the hope of the gospel that you heard, which has been proclaimed in all creation under heaven, and
+  of which I, Paul, became a minister. ^24 Now I rejoice in my sufferings for your sake, and in my flesh I am
+  filling up what is lacking in Christ's afflictions for the sake of his body, that is, the church, ^25 of which I
+  became a minister according to the stewardship from God that was given to me for you, to make the word of God
+  fully known, ^26 the mystery hidden for ages and generations but now revealed to his saints. ^27 To them God
+  chose to make known how great among the Gentiles are the riches of the glory of this mystery, which is Christ in
+  you, the hope of glory. ^28 Him we proclaim, warning everyone and teaching everyone with all wisdom, that we may
+  present everyone mature in Christ. ^29 For this I toil, struggling with all his energy that he powerfully works
+  within me. (ESV)
 
   I John 2:15 - Do not love the world or the things in the world. If anyone loves the world, the love of the
   Father is not in him. (ESV)
@@ -145217,19 +145222,19 @@ says we are laying up a good foundation for the future:
   to be rich in good works, to be generous and ready to share, thus storing up treasure for themselves as a good
   foundation for the future, so that they may take hold of that which is truly life. (ESV)
 
-  II Peter 1:3-12 - ^{3} His divine power has granted to us all things that pertain to life and godliness, through
-  the knowledge of him who called us to his own glory and excellence, ^{4} by which he has granted to us his
+  II Peter 1:3-12 - ^3 His divine power has granted to us all things that pertain to life and godliness, through
+  the knowledge of him who called us to his own glory and excellence, ^4 by which he has granted to us his
   precious and very great promises, so that through them you may become partakers of the divine nature, having
-  escaped from the corruption that is in the world because of sinful desire. ^{5} For this very reason, make every
-  effort to supplement your faith with virtue, and virtue with knowledge, ^{6} and knowledge with self-control,
-  and self-control with steadfastness, and steadfastness with godliness, ^{7} and godliness with brotherly
-  affection, and brotherly affection with love. ^{8} For if these qualities are yours and are increasing, they
-  keep you from being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^{9} For whoever lacks
-  these qualities is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins.
-  ^{10} Therefore, brothers, be all the more diligent to make your calling and election sure, for if you practice
-  these qualities you will never fall. ^{11} For in this way there will be richly provided for you an entrance
-  into the eternal kingdom of our Lord and Savior Jesus Christ. ^{12} Therefore I intend always to remind you of
-  these qualities, though you know them and are established in the truth that you have. (ESV)
+  escaped from the corruption that is in the world because of sinful desire. ^5 For this very reason, make every
+  effort to supplement your faith with virtue, and virtue with knowledge, ^6 and knowledge with self-control, and
+  self-control with steadfastness, and steadfastness with godliness, ^7 and godliness with brotherly affection,
+  and brotherly affection with love. ^8 For if these qualities are yours and are increasing, they keep you from
+  being ineffective or unfruitful in the knowledge of our Lord Jesus Christ. ^9 For whoever lacks these qualities
+  is so nearsighted that he is blind, having forgotten that he was cleansed from his former sins. ^10 Therefore,
+  brothers, be all the more diligent to make your calling and election sure, for if you practice these qualities
+  you will never fall. ^11 For in this way there will be richly provided for you an entrance into the eternal
+  kingdom of our Lord and Savior Jesus Christ. ^12 Therefore I intend always to remind you of these qualities,
+  though you know them and are established in the truth that you have. (ESV)
 
 We don't want "sinful desire". Jesus searches the hearts and minds:
 
@@ -146002,8 +146007,8 @@ apparent to them.
   John 8:47 - Whoever is of God hears the words of God. The reason why you do not hear them is that you are not of
   God. (ESV)
 
-  John 8:42,16:27 - ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and
-  I am here. I came not of my own accord, but he sent me. ^{27} for the Father himself loves you, because you have
+  John 8:42,16:27 - ^42 Jesus said to them, If God were your Father, you would love me, for I came from God and I
+  am here. I came not of my own accord, but he sent me. ^27 for the Father himself loves you, because you have
   loved me and have believed that I came from God. (ESV)
 
 But I have confidence that those who are 'of God' will naturally hear Jesus' words and they still have to come to
@@ -146099,25 +146104,24 @@ I'm very sick and tired of being asked questions about my "mum and dad", alike b
 believers and by unbelievers, suggesting that I "can't stay at my mum and dad's forever." But my Father is God
 Himself and my mother is heavenly Jerusalem, and I do want to remain in God's house forever:
 
-  John 8:31-47 - ^{31} So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-  past tense') in him, If you abide in my word, you are truly my disciples, ^{32} and you will know the truth, and
-  the truth will set you free. ^{33} They answered him, We are offspring of Abraham and have never been enslaved
-  to anyone. How is it that you say, You will become free? ^{34} Jesus answered them, Truly, truly, I say to you,
-  everyone who commits sin is a slave to sin. ^{35} The slave does not remain in the house forever; the son
-  remains forever. ^{36} So if the Son sets you free, you will be free indeed. ^{37} I know that you are offspring
-  of Abraham; yet you seek to kill me because my word finds no place in you. ^{38} I speak of what I have seen
-  with my Father, and you do what you have heard from your father. ^{39} They answered him, Abraham is our father.
-  Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, ^{40} but now you seek
-  to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. ^{41} You are
-  doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even
-  God. ^{42} Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he sent me. ^{43} Why do you not understand what I say? It is because you cannot
-  bear to hear my word. ^{44} You are of your father the devil, and your will is to do your father's desires. He
-  was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When
-  he lies, he speaks out of his own character, for he is a liar and the father of lies. ^{45} But because I tell
-  the truth, you do not believe me. ^{46} Which one of you convicts me of sin? If I tell the truth, why do you not
-  believe me? ^{47} Whoever is of God hears the words of God. The reason why you do not hear them is that you are
-  not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 The Bible says I'm "of the day". I'm not part of any "night watch". I've been born-again, Christ has certainly
 shone on me and God sees me. When demons have been attacking me, and when the devil has been trying to hold me
@@ -146225,29 +146229,29 @@ permission, etc.:
   the weaker vessel, since they are heirs with you of the grace of life, so that your prayers may not be hindered.
   (ESV)
 
-  I Corinthians 7:10-28 - ^{10} To the married I give this charge (not I, but the Lord): the wife should not
-  separate from her husband ^{11} (but if she does, she should remain unmarried or else be reconciled to her
-  husband), and the husband should not divorce his wife. ^{12} To the rest I say (I, not the Lord) that if any
-  brother has a wife who is an unbeliever, and she consents to live with him, he should not divorce her. ^{13} If
-  any woman has a husband who is an unbeliever, and he consents to live with her, she should not divorce him.
-  ^{14} For the unbelieving husband is made holy because of his wife, and the unbelieving wife is made holy
-  because of her husband. Otherwise your children would be unclean, but as it is, they are holy. ^{15} But if the
-  unbelieving partner separates, let it be so. In such cases the brother or sister is not enslaved. God has called
-  you to peace. ^{16} Wife, how do you know whether you will save your husband? Husband, how do you know whether
-  you will save your wife? ^{17} Only let each person lead the life that the Lord has assigned to him, and to
-  which God has called him. This is my rule in all the churches. ^{18} Was anyone at the time of his call already
-  circumcised? Let him not seek to remove the marks of circumcision. Was anyone at the time of his call
-  uncircumcised? Let him not seek circumcision. ^{19} For neither circumcision counts for anything nor
-  uncircumcision, but keeping the commandments of God. ^{20} Each one should remain in the condition in which he
-  was called. ^{21} Were you a slave when called? Do not be concerned about it. But if you can gain your freedom,
-  avail yourself of the opportunity. ^{22} For he who was called in the Lord as a slave is a freedman of the Lord.
-  Likewise he who was free when called is a slave of Christ. ^{23} You were bought with a price; do not become
-  slaves of men. ^{24} So, brothers, in whatever condition each was called, there let him remain with God. ^{25}
-  Now concerning the betrothed, I have no command from the Lord, but I give my judgment as one who by the Lord's
-  mercy is trustworthy. ^{26} I think that in view of the present distress it is good for a person to remain as he
-  is. ^{27} Are you bound to a wife? Do not seek to be free. Are you free from a wife? Do not seek a wife. ^{28}
-  But if you do marry, you have not sinned, and if a betrothed woman marries, she has not sinned. Yet those who
-  marry will have worldly troubles, and I would spare you that. (ESV)
+  I Corinthians 7:10-28 - ^10 To the married I give this charge (not I, but the Lord): the wife should not
+  separate from her husband ^11 (but if she does, she should remain unmarried or else be reconciled to her
+  husband), and the husband should not divorce his wife. ^12 To the rest I say (I, not the Lord) that if any
+  brother has a wife who is an unbeliever, and she consents to live with him, he should not divorce her. ^13 If
+  any woman has a husband who is an unbeliever, and he consents to live with her, she should not divorce him. ^14
+  For the unbelieving husband is made holy because of his wife, and the unbelieving wife is made holy because of
+  her husband. Otherwise your children would be unclean, but as it is, they are holy. ^15 But if the unbelieving
+  partner separates, let it be so. In such cases the brother or sister is not enslaved. God has called you to
+  peace. ^16 Wife, how do you know whether you will save your husband? Husband, how do you know whether you will
+  save your wife? ^17 Only let each person lead the life that the Lord has assigned to him, and to which God has
+  called him. This is my rule in all the churches. ^18 Was anyone at the time of his call already circumcised? Let
+  him not seek to remove the marks of circumcision. Was anyone at the time of his call uncircumcised? Let him not
+  seek circumcision. ^19 For neither circumcision counts for anything nor uncircumcision, but keeping the
+  commandments of God. ^20 Each one should remain in the condition in which he was called. ^21 Were you a slave
+  when called? Do not be concerned about it. But if you can gain your freedom, avail yourself of the opportunity.
+  ^22 For he who was called in the Lord as a slave is a freedman of the Lord. Likewise he who was free when called
+  is a slave of Christ. ^23 You were bought with a price; do not become slaves of men. ^24 So, brothers, in
+  whatever condition each was called, there let him remain with God. ^25 Now concerning the betrothed, I have no
+  command from the Lord, but I give my judgment as one who by the Lord's mercy is trustworthy. ^26 I think that in
+  view of the present distress it is good for a person to remain as he is. ^27 Are you bound to a wife? Do not
+  seek to be free. Are you free from a wife? Do not seek a wife. ^28 But if you do marry, you have not sinned, and
+  if a betrothed woman marries, she has not sinned. Yet those who marry will have worldly troubles, and I would
+  spare you that. (ESV)
 
   I Corinthians 9:5 - Do we not have the right to take along a believing wife, as do the other apostles and the
   brothers of the Lord and Cephas? (ESV)
@@ -148258,7 +148262,7 @@ Date: 2026-12-03 Thu 00:00
 
 Author: Shane Mulligan
 
-Created: 2026-12-04 Fri 08:28
+Created: 2026-12-04 Fri 11:31
 
 Validate
 
