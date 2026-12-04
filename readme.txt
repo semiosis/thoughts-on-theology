@@ -29,9 +29,9 @@ us into Christ (I Corinthians 1:30) but we must remain in Him (John 15:1-6):
   I John 5:20 - And we know that the Son of God has come and has given us understanding, so that we may know him
   who is true; and we are in him who is true, in his Son Jesus Christ. He is the true God and eternal life. (ESV)
 
-  John 8:31-32 - So Jesus said to the Jews who had believed (G4100 pepisteukotas; having believed) in him, If you
-  abide (G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
-  you will know the truth (G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
+  John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
+  abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
+  you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
   free. (ESV)
 
   John 10:4-5 - When he has brought out all his own, he goes before them, and the sheep follow him, for they know
@@ -168,8 +168,8 @@ Truth is convicting (John 16:8-9). Grace without the truth that convicts is not 
 truth have come through Jesus Christ (John 1:14, John 14:6). Real love loves the truth and hates evil (Romans
 12:9). Real faith loves the truth (Mark 4:14-20, II Timothy 4:8).
 
-Love for evil or the world (G2889 kosmon) is not real love at all. But real love loves God (I John 2:15-17, I John
-4:7), doing as He commands (John 14:21) to love Him and our neighbour (Luke 10:27-28) including our family in
+Love for evil or the world ^(G2889 kosmon) is not real love at all. But real love loves God (I John 2:15-17, I
+John 4:7), doing as He commands (John 14:21) to love Him and our neighbour (Luke 10:27-28) including our family in
 Christ (John 13:34) the way we are commanded to (I John 5:2):
 
   Luke 11:43 - Woe to you Pharisees! For you love the best seat in the synagogues and greetings in the
@@ -198,7 +198,7 @@ for His promise (Hebrews 11:8):
   attempted to do the same, were drowned. (ESV)
 
   Exodus 14:31 - When Israel saw the great power which the LORD had used against the Egyptians, the people feared
-  the LORD, and they believed (H539 'aman) in the LORD and in His servant Moses. (ESV)
+  the LORD, and they believed ^(H539 'aman) in the LORD and in His servant Moses. (ESV)
 
   Exodus 14:14-16 - The LORD will fight for you, and you have only to be silent. The LORD said to Moses, Why do
   you cry to me? Tell the people of Israel to go forward. Lift up your staff, and stretch out your hand over the
@@ -273,7 +273,7 @@ obey the flesh after getting born-again. If we live by the spirit let us also wa
 after getting born-again, I believe it's important to abide in Christ's teachings and commandments.
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -306,7 +306,7 @@ into the process of salvation):
 
   Acts 2:46-47 - And day by day, attending the temple together and breaking bread in their homes, they received
   their food with glad and generous hearts, praising God and having favor with all the people. And the Lord added
-  to their number day by day those who were being saved (G4982 sōzomenous; were being saved). (ESV)
+  to their number day by day those who were being saved ^(G4982 sōzomenous; were being saved). (ESV)
 
 Being "made alive" is a gift that is gifted to us to save us from being enslaved to sin. This grace saves us:
 
@@ -408,25 +408,25 @@ saving faith is. This is important because we must abide in Jesus Christ's teach
 Christ and His words are so vital to remain in agreement with. The faith is needed first and good resting or good
 deeds are produced while holding good faith. From faith in Jesus and His words we do what He says:
 
-  Romans 10:3-11 - For, being ignorant of the righteousness that comes from God, and seeking to establish their
-  own, they did not submit to God's righteousness. For Christ is the end (G5056 telos) of the law for
-  righteousness to everyone who believes. For Moses writes about the righteousness that is based on the law, that
-  the person who does (G4160 poiēsas; having done / having practiced) the commandments shall live by them. But the
-  righteousness based on faith says, Do not say in your heart, Who will ascend into heaven? (that is, to bring
-  Christ down) or Who will descend into the abyss? (that is, to bring Christ up from the dead). But what does it
-  say? The word is near you, in your mouth and in your heart (that is, the word of faith that we proclaim);
-  because, if you confess (G3670 homologēsēs; from homologeó: To confess, to acknowledge, to agree) with your
-  mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. For
-  with the heart one believes and is justified, and with the mouth one confesses and is saved. For the Scripture
-  says, Everyone who believes in him will not be put to shame. (ESV)
+  Romans 10:3-11 - ^3 For, being ignorant of the righteousness that comes from God, and seeking to establish their
+  own, they did not submit to God's righteousness. ^4 For Christ is the end ^(G5056 telos) of the law for
+  righteousness to everyone who believes. ^5 For Moses writes about the righteousness that is based on the law,
+  that the person who does ^(G4160 poiēsas; having done / having practiced) the commandments shall live by them.
+  ^6 But the righteousness based on faith says, “Do not say in your heart, ‘Who will ascend into heaven?’” (that
+  is, to bring Christ down) ^7 or “‘Who will descend into the abyss?’” (that is, to bring Christ up from the
+  dead). ^8 But what does it say? “The word is near you, in your mouth and in your heart” (that is, the word of
+  faith that we proclaim); ^9 because, if you confess ^(G3670 homologēsēs; from homologeó: To confess, to
+  acknowledge, to agree) with your mouth that Jesus is Lord and believe in your heart that God raised him from the
+  dead, you will be saved. ^10 For with the heart one believes and is justified, and with the mouth one confesses
+  and is saved. ^11 For the Scripture says, “Everyone who believes in him will not be put to shame.” (ESV)
 
   Deuteronomy 30:11-14 - For this commandment that I command you today is not too hard for you, neither is it far
   off. It is not in heaven, that you should say, Who will ascend to heaven for us and bring it to us, that we may
   hear it and do it? Neither is it beyond the sea, that you should say, Who will go over the sea for us and bring
   it to us, that we may hear it and do it? But the word is very near you. It is in your mouth and in your heart,
-  so that you can do it (H6213 la·‘a·śō·ṯōw: that you may do it). (ESV)
+  so that you can do it ^(H6213 la·‘a·śō·ṯōw: that you may do it). (ESV)
 
-  Romans 10:4 - For Christ is the end of the law for righteousness to everyone who believes (G4100 pisteuonti;
+  Romans 10:4 - For Christ is the end of the law for righteousness to everyone who believes ^(G4100 pisteuonti;
   believing). (ESV)
 
   II John 1:9 - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have God.
@@ -505,11 +505,11 @@ the successful carrying out of external actions in the world):
   the circumcised by faith and the uncircumcised through faith. Do we then overthrow the law by this faith? By no
   means! On the contrary, we uphold the law. (ESV)
 
-The faith which a person is justified by is counted distinctly from (G5565 chōris) any corresponding external
+The faith which a person is justified by is counted distinctly from ^(G5565 chōris) any corresponding external
 actions and distinctly from any corresponding law of works (Galatians 3:12). The Old Covenant Law was pursued by
 some as though it was based on works and that is the problem:
 
-  Galatians 3:12 - But the law is not of faith, rather The one who does (G4160 poiēsas; having done) them shall
+  Galatians 3:12 - But the law is not of faith, rather The one who does ^(G4160 poiēsas; having done) them shall
   live by them. (ESV)
 
   Romans 9:30-32 - What shall we say, then? That Gentiles who did not pursue righteousness have attained it, that
@@ -518,15 +518,15 @@ some as though it was based on works and that is the problem:
   They have stumbled over the stumbling stone, (ESV)
 
   Romans 3:20-25 - For by works of the law no human being will be justified in his sight, since through the law
-  comes knowledge of sin. But now the righteousness of God has been manifested apart from (G5565 chōris) the law
-  (G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in
+  comes knowledge of sin. But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law
+  ^(G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in
   Jesus Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory
   of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put
   forward as a propitiation by his blood, to be received by faith. This was to show God's righteousness, because
   in his divine forbearance he had passed over former sins. (ESV)
 
-Faith 'alone' (G3440 monon; only) which the Apostle James speaks of (James 2:22-24), is not precisely the same
-thing as faith 'apart from' (G5565 chōris) works which the Apostle Paul speaks of (Romans 4:5).
+Faith 'alone' ^(G3440 monon; only) which the Apostle James speaks of (James 2:22-24), is not precisely the same
+thing as faith 'apart from' ^(G5565 chōris) works which the Apostle Paul speaks of (Romans 4:5).
 
 The Apostle Paul speaks of faith while "not working" (doing deeds), and so faith while "resting" (for example, in
 faith keeping the Sabbath command to rest).
@@ -542,10 +542,10 @@ So therefore, faith while resting from working is not alone because God still wo
 So it's not accurate to take Romans 4:5 and say this "faith without working" is faith that's alone without works.
 
 To make things confusing, people often talk about how a person is justified by "faith alone" while referring to
-Paul's writings. But Paul doesn't talk about faith alone (G3440 monon; only). Rather, Paul talks about faith
-"apart from" (G5565 chōris) works.
+Paul's writings. But Paul doesn't talk about faith alone ^(G3440 monon; only). Rather, Paul talks about faith
+"apart from" ^(G5565 chōris) works.
 
-Faith "apart from" (G5565 chōris) works is what is in the heart counted distinctly from any corresponding works
+Faith "apart from" ^(G5565 chōris) works is what is in the heart counted distinctly from any corresponding works
 (for example, faith working through love producing good deeds while abiding in Jesus Christ), or faith "apart
 from" works would be while having "ceased" working (Romans 4:5, Romans 6:22-23; i.e. the free gift), and God still
 working (John 6:28-29). This latter state of not working, yet having faith, is important for justification, I
@@ -578,11 +578,11 @@ to be.
 There is also "love for evil working lawlessness" (John 3:20, Romans 6:22-23; i.e. the wages of sin), which a
 person must cease doing.
 
-But a third state to be in is 'faith without working' (G2038 ergazomenō; working) (Romans 4:5, Romans 6:22-23;
+But a third state to be in is 'faith without working' ^(G2038 ergazomenō; working) (Romans 4:5, Romans 6:22-23;
 i.e. the free gift). We all must receive this (Romans 11:29-33, Proverbs 12:3), even the one who works has to have
-received this (i.e. have ceased trusting in themselves that they are in themselves righteous apart from (G5565
+received this (i.e. have ceased trusting in themselves that they are in themselves righteous apart from ^(G5565
 chōris) Jesus Christ and to have refrained from working in order to received the gift), because we must not be
-establishing a righteousness of our own which is apart from (G5565 chōris) Christ (Romans 10:3-11, John 15:1-6).
+establishing a righteousness of our own which is apart from ^(G5565 chōris) Christ (Romans 10:3-11, John 15:1-6).
 So there must be a point at which God affirms that we have recognised our own deeds have been evil, and we need
 His mercy, and we need forgiveness and atonement for the sin incurred due to our history of evil deeds, and had
 faith in Jesus Christ while resting/abstaining from working so as to not commit sin.
@@ -670,6 +670,25 @@ faith in Jesus (Romans 11:17-23):
   before him, if indeed you continue in the faith, stable and steadfast, not shifting from the hope of the gospel
   that you heard, which has been proclaimed in all creation under heaven, and of which I, Paul, became a minister.
   (ESV)
+
+I believe that someone with a genuine faith in Jesus Christ purifies themself as Jesus Himself is pure. So
+somebody with a genuine faith in Jesus Christ abstains from committing sin, and loves one-another in the truth (so
+that means, not in idolatry for example, not in murder, lying, stealing, coveting, etc.).
+
+  I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
+  sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
+  either seen him or known him. ^7 Little children, let no one deceive you. Whoever practices righteousness is
+  righteous, as he is righteous. ^8 Whoever makes a practice of sinning is of the devil, for the devil has been
+  sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. ^9 No one
+  born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he
+  has been born of God. ^10 By this it is evident who are the children of God, and who are the children of the
+  devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
+  For this is the message that you have heard from the beginning, that we should love one another. (ESV)
+
+  I Thessalonians 5:22-24 - Abstain from every form of evil. Now may the God of peace himself sanctify you
+  completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus
+  Christ. He who calls you is faithful; he will surely do it. (ESV)
 
 A person is saved by Jesus out from practicing wickedness (wickedness which which leads to death), and saved into
 practicing righteousness, the fruit of which leads to eternal life. At the start of the salvation journey a person
@@ -877,11 +896,11 @@ Those who have faith in Jesus have faith in Jesus in their own heart thanks to G
   your faith and hope are in God. (ESV)
 
 I Peter 1:21 (Interlinear)
-who (G3588 tous) by (G1223 di’) him (G846 autou) believe (G4103 pistous) in (G1519 eis) God (G2316 Theon) - (G3588
-ton) having raised up (G1453 egeiranta) Him (G846 auton) out from (G1537 ek) [the] dead (G3498 nekrōn) and (G2532
-kai) glory (G1391 doxan) Him (G846 autō) having given (G1325 donta) so as for (G5620 hōste) the (G3588 tēn) faith
-(G4102 pistin) of you (G4771 hymōn) and (G2532 kai) hope (G1680 elpida) to be (G1510 einai) in (G1519 eis) God
-(G2316 Theon)
+who ^(G3588 tous) by ^(G1223 di’) him ^(G846 autou) believe ^(G4103 pistous) in ^(G1519 eis) God ^(G2316 Theon) -
+^(G3588 ton) having raised up ^(G1453 egeiranta) Him ^(G846 auton) out from ^(G1537 ek) [the] dead ^(G3498 nekrōn)
+and ^(G2532 kai) glory ^(G1391 doxan) Him ^(G846 autō) having given ^(G1325 donta) so as for ^(G5620 hōste) the
+^(G3588 tēn) faith ^(G4102 pistin) of you ^(G4771 hymōn) and ^(G2532 kai) hope ^(G1680 elpida) to be ^(G1510
+einai) in ^(G1519 eis) God ^(G2316 Theon)
 
 If a person has faith in God then it's because of His grace. If a person has obedience in their heart to God then
 it's because of His grace. If a person has good works then it's because of God's grace.
@@ -925,7 +944,7 @@ save His people from their ins. So it is necessary to admit that one has sinned 
   Romans 3:19-25 - Now we know that whatever the law says it speaks to those who are under the law, so that every
   mouth may be stopped, and the whole world may be held accountable to God. For by works of the law no human being
   will be justified in his sight, since through the law comes knowledge of sin. But now the righteousness of God
-  has been manifested apart from (G5565 chōris) the law (G3551 nomou), although the Law and the Prophets bear
+  has been manifested apart from ^(G5565 chōris) the law ^(G3551 nomou), although the Law and the Prophets bear
   witness to it— the righteousness of God through faith in Jesus Christ for all who believe. For there is no
   distinction: for all have sinned and fall short of the glory of God, and are justified by his grace as a gift,
   through the redemption that is in Christ Jesus, whom God put forward as a propitiation by his blood, to be
@@ -1015,44 +1034,45 @@ Christ is condemned:
   had just come in and said to him, “Cornelius!” And fixing his gaze on him and being much alarmed, he said, “What
   is it, Lord?” And he said to him, “Your prayers and alms have ascended as a memorial before God.
 
-  Acts 10:21-45 - ^21 And Peter went down to the men and said, I am the one you are looking for. What is the
-  reason for your coming? ^22 And they said, Cornelius, a centurion, an upright and God-fearing man, who is well
+  Acts 10:21-27 - ^21 And Peter went down to the men and said, “I am the one you are looking for. What is the
+  reason for your coming?” ^22 And they said, “Cornelius, a centurion, an upright and God-fearing man, who is well
   spoken of by the whole Jewish nation, was directed by a holy angel to send for you to come to his house and to
-  hear what you have to say. ^23 So he invited them in to be his guests. The next day he rose and went away with
+  hear what you have to say.” ^23 So he invited them in to be his guests. The next day he rose and went away with
   them, and some of the brothers from Joppa accompanied him. ^24 And on the following day they entered Caesarea.
   Cornelius was expecting them and had called together his relatives and close friends. ^25 When Peter entered,
-  Cornelius met him and fell down at his feet and worshiped him. ^26 But Peter lifted him up, saying, Stand up; I
-  too am a man. ^27 And as he talked with him, he went in and found many persons gathered. ^28 And he said to
-  them, You yourselves know how unlawful it is for a Jew to associate with or to visit anyone of another nation,
-  but God has shown me that I should not call any person common or unclean. ^29 So when I was sent for, I came
-  without objection. I ask then why you sent for me. ^30 And Cornelius said, Four days ago, about this hour, I was
-  praying in my house at the ninth hour, and behold, a man stood before me in bright clothing ^31 and said,
-  Cornelius, your prayer has been heard and your alms have been remembered before God. ^32 Send therefore to Joppa
-  and ask for Simon who is called Peter. He is lodging in the house of Simon, a tanner, by the sea. ^33 So I sent
-  for you at once, and you have been kind enough to come. Now therefore we are all here in the presence of God to
-  hear all that you have been commanded by the Lord. ^34 So Peter opened his mouth and said: Truly I understand
-  that God shows no partiality, ^35 but in every nation anyone who fears him and does what is right is acceptable
-  to him. ^36 As for the word that he sent to Israel, preaching good news of peace through Jesus Christ (he is
-  Lord of all), ^37 you yourselves know what happened throughout all Judea, beginning from Galilee after the
-  baptism that John proclaimed: ^38 how God anointed Jesus of Nazareth with the Holy Spirit and with power. He
-  went about doing good and healing all who were oppressed by the devil, for God was with him. ^39 And we are
-  witnesses of all that he did both in the country of the Jews and in Jerusalem. They put him to death by hanging
-  him on a tree, ^40 but God raised him on the third day and made him to appear, ^41 not to all the people but to
-  us who had been chosen by God as witnesses, who ate and drank with him after he rose from the dead. ^42 And he
-  commanded us to preach to the people and to testify that he is the one appointed by God to be judge of the
-  living and the dead. ^43 To him all the prophets bear witness that everyone who believes in him receives
-  forgiveness of sins through his name. ^44 While Peter was still saying these things, the Holy Spirit fell on all
-  who heard the word. ^45 And the believers from among the circumcised who had come with Peter were amazed,
-  because the gift of the Holy Spirit was poured out even on the Gentiles. (ESV)
+  Cornelius met him and fell down at his feet and worshiped him. ^26 But Peter lifted him up, saying, “Stand up; I
+  too am a man.” ^27 And as he talked with him, he went in and found many persons gathered. (ESV)
 
-  Matthew 19:16-22 - And behold, a man came up to him, saying, Teacher, what good deed must I do to have eternal
-  life? And he said to him, Why do you ask me about what is good? There is only one who is good. If you would
-  enter life, keep the commandments. He said to him, Which ones? And Jesus said, You shall not murder, You shall
-  not commit adultery, You shall not steal, You shall not bear false witness, Honor your father and mother, and,
-  You shall love your neighbor as yourself. The young man said to him, All these I have kept. What do I still
-  lack? Jesus said to him, If you would be perfect, go, sell what you possess and give to the poor, and you will
-  have treasure in heaven; and come, follow me. When the young man heard this he went away sorrowful, for he had
-  great possessions. (ESV)
+  Acts 10:28-45 - ^28 And he said to them, “You yourselves know how unlawful it is for a Jew to associate with or
+  to visit anyone of another nation, but God has shown me that I should not call any person common or unclean. ^29
+  So when I was sent for, I came without objection. I ask then why you sent for me.” ^30 And Cornelius said, “Four
+  days ago, about this hour, I was praying in my house at the ninth hour, and behold, a man stood before me in
+  bright clothing ^31 and said, ‘Cornelius, your prayer has been heard and your alms have been remembered before
+  God. ^32 Send therefore to Joppa and ask for Simon who is called Peter. He is lodging in the house of Simon, a
+  tanner, by the sea.’ ^33 So I sent for you at once, and you have been kind enough to come. Now therefore we are
+  all here in the presence of God to hear all that you have been commanded by the Lord.” ^34 So Peter opened his
+  mouth and said: “Truly I understand that God shows no partiality, ^35 but in every nation anyone who fears him
+  and does what is right is acceptable to him. ^36 As for the word that he sent to Israel, preaching good news of
+  peace through Jesus Christ (he is Lord of all), ^37 you yourselves know what happened throughout all Judea,
+  beginning from Galilee after the baptism that John proclaimed: ^38 how God anointed Jesus of Nazareth with the
+  Holy Spirit and with power. He went about doing good and healing all who were oppressed by the devil, for God
+  was with him. ^39 And we are witnesses of all that he did both in the country of the Jews and in Jerusalem. They
+  put him to death by hanging him on a tree, ^40 but God raised him on the third day and made him to appear, ^41
+  not to all the people but to us who had been chosen by God as witnesses, who ate and drank with him after he
+  rose from the dead. ^42 And he commanded us to preach to the people and to testify that he is the one appointed
+  by God to be judge of the living and the dead. ^43 To him all the prophets bear witness that everyone who
+  believes in him receives forgiveness of sins through his name.” ^44 While Peter was still saying these things,
+  the Holy Spirit fell on all who heard the word. ^45 And the believers from among the circumcised who had come
+  with Peter were amazed, because the gift of the Holy Spirit was poured out even on the Gentiles. (ESV)
+
+  Matthew 19:16-22 - ^16 And behold, a man came up to him, saying, “Teacher, what good deed must I do to have
+  eternal life?” ^17 And he said to him, “Why do you ask me about what is good? There is only one who is good. If
+  you would enter life, keep the commandments.” ^18 He said to him, “Which ones?” And Jesus said, “You shall not
+  murder, You shall not commit adultery, You shall not steal, You shall not bear false witness, ^19 Honor your
+  father and mother, and, You shall love your neighbor as yourself.” ^20 The young man said to him, “All these I
+  have kept. What do I still lack?” ^21 Jesus said to him, “If you would be perfect, go, sell what you possess and
+  give to the poor, and you will have treasure in heaven; and come, follow me.” ^22 When the young man heard this
+  he went away sorrowful, for he had great possessions. (ESV)
 
 And God has commanded all people everywhere to repent, to turn away from evil and to put their faith in Him by
 faith in His Son and to love one another as commanded:
@@ -1131,7 +1151,7 @@ with the circumcision of the heart to love God with their whole heart, practicin
 commandments which involves having love for God and for God's children:
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -1214,9 +1234,9 @@ person is saved by means of believing in Jesus Christ. The way in which a person
 That's how to read this verse:
 
 Acts 15:11 (Interlinear)
-But (G235 alla) by (G1223 dia) the (G3588 tēs) grace (G5485 charitos) of (G3588 tou) [the] Lord (G2962 Kyriou)
-Jesus (G2424 Iēsou) we believe (G4100 pisteuomen) to be saved (G4982 sōthēnai) in (G2596 kath’) same (G3739 hon)
-manner (G5158 tropon) they also (G2548 kakeinoi)
+But ^(G235 alla) by ^(G1223 dia) the ^(G3588 tēs) grace ^(G5485 charitos) of ^(G3588 tou) [the] Lord ^(G2962
+Kyriou) Jesus ^(G2424 Iēsou) we believe ^(G4100 pisteuomen) to be saved ^(G4982 sōthēnai) in ^(G2596 kath’) same
+^(G3739 hon) manner ^(G5158 tropon) they also ^(G2548 kakeinoi)
 
 The obedience by which a Christian is saved is obedience to God (Acts 5:32) including to Jesus Christ (Hebrews
 5:8-9).
@@ -1229,10 +1249,10 @@ To will, have in mind, intend: 1. to be resolved or determined, to purpose, 2. t
 like to do a thing, be fond of doing, 4. to take delight in, have pleasure
 
 Acts 7:39 (Interlinear)
-to whom not were willing (G2309 ēthelēsan) obedient (G5255 hypēkooi) to be the fathers of us but thrust [him] away
-(G683 apōsanto) and turned back (G4762 estraphēsan) in the hearts of them to Egypt
+to whom not were willing ^(G2309 ēthelēsan) obedient ^(G5255 hypēkooi) to be the fathers of us but thrust [him]
+away ^(G683 apōsanto) and turned back ^(G4762 estraphēsan) in the hearts of them to Egypt
 
-G3980 Peitharchein
+^G3980 Peitharchein
 From peitharcheó: Obedient to, to obey, to be persuaded by authority, to follow commands.
  1. to be persuaded by a ruler;
  2. {genitive case} to submit to authority;
@@ -1243,37 +1263,37 @@ and is "heeding God's instruction", and necessitates having "love for God" (Psal
 Corinthians 13:2-3) and faith (Hebrews 11:8, Romans 14:23) in the heart (Romans 10:8-10):
 
   Acts 5:32 - And we are witnesses to these things, and so is the Holy Spirit, whom God has given to those who
-  obey (G3980 peitharchousin; from peitharcheó: Obedient to, to obey, to be persuaded by authority, to follow
+  obey ^(G3980 peitharchousin; from peitharcheó: Obedient to, to obey, to be persuaded by authority, to follow
   commands) him. (ESV)
 
 Acts 5:32 (Interlinear)
-And we are witnesses of the things these and also the Spirit - Holy whom has given - God to those obeying (G3980
+And we are witnesses of the things these and also the Spirit - Holy whom has given - God to those obeying ^(G3980
 peitharchousin; from peitharcheó: Obedient to, to obey, to be persuaded by authority, to follow commands) him
 
   Acts 27:21 - Since they had been without food for a long time, Paul stood up among them and said, Men, you
-  should have listened (G3980 peitharchēsantas; from peitharcheó: Obedient to, to obey, to be persuaded by
+  should have listened ^(G3980 peitharchēsantas; from peitharcheó: Obedient to, to obey, to be persuaded by
   authority, to follow commands) to me and not have set sail from Crete and incurred this injury and loss. (ESV)
 
 Acts 27:21 (Interlinear)
 much also time without food there being at that time having stood up - Paul in midst of them said It behoved [you]
-indeed O men having been obedient (G3980 peitharchēsantas; from peitharcheó: Obedient to, to obey, to be persuaded
-by authority, to follow commands) to me not to have set sail from - Crete to have incurred moreover the disaster
-this and the loss
+indeed O men having been obedient ^(G3980 peitharchēsantas; from peitharcheó: Obedient to, to obey, to be
+persuaded by authority, to follow commands) to me not to have set sail from - Crete to have incurred moreover the
+disaster this and the loss
 
-  Titus 3:1 - Remind them to be submissive to rulers and authorities, to be obedient (G3980 peitharchein; from
+  Titus 3:1 - Remind them to be submissive to rulers and authorities, to be obedient ^(G3980 peitharchein; from
   peitharcheó: Obedient to, to obey, to be persuaded by authority, to follow commands, to be ready for every good
   work, (ESV)
 
 Titus 3:1 (Interlinear)
-Remind them to rulers to authorities to be subject to be obedient (G3980 peitharchein; from peitharcheó: Obedient
-to, to obey, to be persuaded by authority, to follow commands for every work (G2041 ergon) good (G18 agathon)
-ready (G2092 hetoimous) to be (G1510 einai)
+Remind them to rulers to authorities to be subject to be obedient ^(G3980 peitharchein; from peitharcheó: Obedient
+to, to obey, to be persuaded by authority, to follow commands for every work ^(G2041 ergon) good ^(G18 agathon)
+ready ^(G2092 hetoimous) to be ^(G1510 einai)
 
-  Acts 5:29 - But Peter and the apostles answered, We must obey (G3980 Peitharchein; from peitharcheó: Obedient
+  Acts 5:29 - But Peter and the apostles answered, We must obey ^(G3980 Peitharchein; from peitharcheó: Obedient
   to, to obey, to be persuaded by authority, to follow commands) God rather than men. (ESV)
 
 Acts 5:29 (Interlinear)
-answering moreover Peter and the apostles said To obey (G3980 Peitharchein; from peitharcheó: Obedient to, to
+answering moreover Peter and the apostles said To obey ^(G3980 Peitharchein; from peitharcheó: Obedient to, to
 obey, to be persuaded by authority, to follow commands) it is necessary God rather than men
 
 And obedience must continue too (Romans 6:16-18, Romans 2:8) to God's commandments for us being unburdensome (I
@@ -1403,14 +1423,14 @@ Christ, seeking to please Father God who sees everything:
   II Timothy 2:19 - But God's firm foundation stands, bearing this seal: The Lord knows those who are his, and,
   Let everyone who names the name of the Lord depart from iniquity. (ESV)
 
-  John 12:44-50 - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me.
-  And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me
-  may not remain in darkness. If anyone hears my words and does not keep them, I do not judge (G2919 krinō: do
-  judge) him; for I did not come to judge the world but to save the world. The one who rejects me and does not
-  receive my words has a judge; the word that I have spoken will judge him on the last day. For I have not spoken
-  on my own authority, but the Father who sent me has himself given me a commandment—what to say and what to
-  speak. And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me.
-  (ESV)
+  John 12:44-50 - ^44 And Jesus cried out and said, “Whoever believes in me, believes not in me but in him who
+  sent me. ^45 And whoever sees me sees him who sent me. ^46 I have come into the world as light, so that whoever
+  believes in me may not remain in darkness. ^47 If anyone hears my words and does not keep them, I do not judge
+  ^(G2919 krinō: do judge) him; for I did not come to judge the world but to save the world. ^48 The one who
+  rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last
+  day. ^49 For I have not spoken on my own authority, but the Father who sent me has himself given me a
+  commandment—what to say and what to speak. ^50 And I know that his commandment is eternal life. What I say,
+  therefore, I say as the Father has told me.” (ESV)
 
 Polycarp 6:1
 And the presbyters also must be compassionate, merciful towards all men, turning back the sheep that are gone
@@ -1442,9 +1462,9 @@ from His Father "do" what He commands. So there is a knowing that comes not just
   John 17:3 - And this is eternal life, that they know you the only true God, and Jesus Christ whom you have sent.
   (ESV)
 
-  John 8:31-32 - So Jesus said to the Jews who had believed (G4100 pepisteukotas; having believed) in him, If you
-  abide (G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
-  you will know the truth (G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
+  John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
+  abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
+  you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
   free. (ESV)
 
   John 17:8 - For I have given them the words that you gave me, and they have received them and have come to know
@@ -1473,31 +1493,31 @@ and not merely hearing:
   of the word and not a doer, he is like a man who looks intently at his natural face in a mirror. For he looks at
   himself and goes away and at once forgets what he was like. (ESV)
 
-  Matthew 13:9-15 - He who has ears, let him hear. Then the disciples came and said to him, Why do you speak to
-  them in parables? And he answered them, To you it has been given to know the secrets of the kingdom of heaven,
-  but to them it has not been given. For to the one who has, more will be given, and he will have an abundance,
-  but from the one who has not, even what he has will be taken away. This is why I speak to them in parables,
-  because seeing they do not see, and hearing they do not hear, nor do they understand. Indeed, in their case the
-  prophecy of Isaiah is fulfilled that says: You will indeed hear but never understand, and you will indeed see
-  but never perceive. For this people's heart has grown dull, and with their ears they can barely hear, and their
-  eyes they have closed, lest they should see with their eyes and hear with their ears and understand with their
-  heart and turn, and I would heal them. (ESV)
+  Matthew 13:9-15 - ^9 He who has ears, let him hear.”/ ^10 Then the disciples came and said to him, “Why do you
+  speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
+  kingdom of heaven, but to them it has not been given. ^12 For to the one who has, more will be given, and he
+  will have an abundance, but from the one who has not, even what he has will be taken away. ^13 This is why I
+  speak to them in parables, because seeing they do not see, and hearing they do not hear, nor do they understand.
+  ^14 Indeed, in their case the prophecy of Isaiah is fulfilled that says: ‘You will indeed hear but never
+  understand, and you will indeed see but never perceive. ^15 For this people's heart has grown dull, and with
+  their ears they can barely hear, and their eyes they have closed, lest they should see with their eyes and hear
+  with their ears and understand with their heart and turn, and I would heal them.’ (ESV)
 
 A person who has been forgiven much, loves much. So somebody who is forgiven by Jesus will love Jesus, and a
 person who loves Jesus will be "law of faith"-abiding (John 14:15, Romans 3:27, I Corinthians 9:21, Matthew
 13:41):
 
-  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
-  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
-  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
-  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
-  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
-  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
-  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
-  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
-  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, “Simon, I have something to say to you.” And he answered,
+  “Say it, Teacher.” ^41 “A certain moneylender had two debtors. One owed five hundred denarii, and the other
+  fifty. ^42 When they could not pay, he cancelled the debt of both. Now which of them will love him more?” ^43
+  Simon answered, “The one, I suppose, for whom he cancelled the larger debt.” And he said to him, “You have
+  judged rightly.” ^44 Then turning toward the woman he said to Simon, “Do you see this woman? I entered your
+  house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair.
+  ^45 You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint
+  my head with oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are
+  many, are forgiven—for she loved much. But he who is forgiven little, loves little.” ^48 And he said to her,
+  “Your sins are forgiven.” ^49 Then those who were at table with him began to say among themselves, “Who is this,
+  who even forgives sins?” ^50 And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
 
   John 14:15 - If you love me, you will keep my commandments. (ESV)
 
@@ -1518,17 +1538,17 @@ person who loves Jesus will be "law of faith"-abiding (John 14:15, Romans 3:27, 
 When a person is forgiven, they are now someone who loves the truth, even the truth that we have first been loved
 by God:
 
-  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
-  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
-  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
-  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
-  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
-  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
-  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
-  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
-  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, “Simon, I have something to say to you.” And he answered,
+  “Say it, Teacher.” ^41 “A certain moneylender had two debtors. One owed five hundred denarii, and the other
+  fifty. ^42 When they could not pay, he cancelled the debt of both. Now which of them will love him more?” ^43
+  Simon answered, “The one, I suppose, for whom he cancelled the larger debt.” And he said to him, “You have
+  judged rightly.” ^44 Then turning toward the woman he said to Simon, “Do you see this woman? I entered your
+  house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair.
+  ^45 You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint
+  my head with oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are
+  many, are forgiven—for she loved much. But he who is forgiven little, loves little.” ^48 And he said to her,
+  “Your sins are forgiven.” ^49 Then those who were at table with him began to say among themselves, “Who is this,
+  who even forgives sins?” ^50 And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
 
 The Law points out sin, and for those who by walking by the flesh are "under the law" (Galatians 5:18), the law
 should convict them of sin:
@@ -1582,7 +1602,7 @@ God makes a believer born-again at some point as they are believing, and this is
 deeds of the flesh:
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -1633,8 +1653,8 @@ God disciplines every son He receives:
 God disciplines us in advance so that we will not be condemned along with the world:
 
 I Corinthians 11:32 (Interlinear)
-Being judged (G2919 krinomenoi) however by the Lord we are disciplined (G3811 paideuometha) that not with the
-world we should be condemned (G2632 katakrithōmen)
+Being judged ^(G2919 krinomenoi) however by the Lord we are disciplined ^(G3811 paideuometha) that not with the
+world we should be condemned ^(G2632 katakrithōmen)
 
 It's important to receive correction from God's discipline:
 
@@ -1756,7 +1776,7 @@ Loving our neighbour involves also loving those who hate us:
   heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For
   if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you
   greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You
-  therefore must be perfect (G5046 teleioi; complete, mature), as your heavenly Father is perfect. (ESV)
+  therefore must be perfect ^(G5046 teleioi; complete, mature), as your heavenly Father is perfect. (ESV)
 
   Luke 6:32-36 - If you love those who love you, what benefit is that to you? For even sinners love those who love
   them. And if you do good to those who do good to you, what benefit is that to you? For even sinners do the same.
@@ -1776,7 +1796,7 @@ Agape love entails and begets faith and hope:
 
   I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
   does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
-  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
@@ -1937,10 +1957,10 @@ The "sons of disobedience" are not sons of God:
 A person who is sinful who has turned to have faith in Jesus can appeal to God for mercy, and if God grants
 justification then they have access to sanctification. This may be a turning point for someone:
 
-  Romans 4:4-6 - Now to the one who works (G2038 ergazomenō; is working for payment), his wages are not counted as
-  a gift but as his due. And to the one who does not work (G2038 ergazomenō; is working for payment) but trusts
-  him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing
-  of the one to whom God counts righteousness apart from (G5565 chōris) works (G2041 ergōn): (ESV)
+  Romans 4:4-6 - Now to the one who works ^(G2038 ergazomenō; is working for payment), his wages are not counted
+  as a gift but as his due. And to the one who does not work ^(G2038 ergazomenō; is working for payment) but
+  trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the
+  blessing of the one to whom God counts righteousness apart from ^(G5565 chōris) works ^(G2041 ergōn): (ESV)
 
   Psalms 51:1-2 - Have mercy on me, O God, according to your steadfast love; according to your abundant mercy blot
   out my transgressions. To the choirmaster. A Psalm of David, when Nathan the prophet went to him, after he had
@@ -1978,23 +1998,23 @@ Good                                                     Evil
 Faith working righteousness (John 3:21, John 4:34, Galatians 6:7-10, John     Love for evil working lawlessness
 6:27)                                                                         (John 3:20, Romans 6:22-23; i.e.
 the wages of sin, Proverbs 16:3-4)
-Faith without working (G2038 ergazomenō; working) (Romans 4:5, Romans
+Faith without working ^(G2038 ergazomenō; working) (Romans 4:5, Romans
 6:22-23; i.e. the free gift, John 9:4). We all must receive this (Romans
 11:29-33, Proverbs 12:3), even the one who works has to have received this
 (i.e. have ceased trusting in themselves that they are in themselves
-righteous apart from (G5565 chōris) Jesus Christ and to have refrained from
+righteous apart from ^(G5565 chōris) Jesus Christ and to have refrained from
 working in order to received the gift), because we must not be establishing    
-a righteousness of our own which is apart from (G5565 chōris) Christ (Romans
-10:3-11, John 15:1-6). So there must be a point at which God affirms that we
-have recognised our own deeds have been evil, and we need His mercy, and we
-need forgiveness and atonement for the sin incurred due to our history of
-evil deeds, and had faith in Jesus Christ while resting/abstaining from
-working so as to not commit sin.
+a righteousness of our own which is apart from ^(G5565 chōris) Christ
+(Romans 10:3-11, John 15:1-6). So there must be a point at which God affirms
+that we have recognised our own deeds have been evil, and we need His mercy,
+and we need forgiveness and atonement for the sin incurred due to our
+history of evil deeds, and had faith in Jesus Christ while
+resting/abstaining from working so as to not commit sin.
 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-The cessation of working/deeding (G2038 ergazomenō; working) in Romans 4:5 is a differnet type of working to the
-work (G2038 ergazesthai) in II Thessalonians 3:10 because in Romans 4:5 it is a cessation of working to stop doing
-bad works, and into a state of rest that is recognising one's ungodliness, and history of ungodly deeds, but
+The cessation of working/deeding ^(G2038 ergazomenō; working) in Romans 4:5 is a differnet type of working to the
+work ^(G2038 ergazesthai) in II Thessalonians 3:10 because in Romans 4:5 it is a cessation of working to stop
+doing bad works, and into a state of rest that is recognising one's ungodliness, and history of ungodly deeds, but
 having faith in Jesus, and that is relying on the righteousness of God in Christ Jesus alone. But having received
 this forgiveness does not mean at all mean a permanent cessation of working or doing deeds for wages (John
 4:32-34). Ongoing deeds, even in obedience are both guaranteed (John 14:12), even though it is God working in us,
@@ -2039,10 +2059,10 @@ mission. I… I cannot.
   Romans 14:23 - But whoever has doubts is condemned if he eats, because the eating is not from faith. For
   whatever does not proceed from faith is sin. (ESV)
 
-  Romans 4:4-6 - Now to the one who works (G2038 ergazomenō; is working for payment), his wages are not counted as
-  a gift but as his due. And to the one who does not work (G2038 ergazomenō; is working for payment) but trusts
-  him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing
-  of the one to whom God counts righteousness apart from (G5565 chōris) works (G2041 ergōn): (ESV)
+  Romans 4:4-6 - Now to the one who works ^(G2038 ergazomenō; is working for payment), his wages are not counted
+  as a gift but as his due. And to the one who does not work ^(G2038 ergazomenō; is working for payment) but
+  trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the
+  blessing of the one to whom God counts righteousness apart from ^(G5565 chōris) works ^(G2041 ergōn): (ESV)
 
   John 9:4 - We must work the works of him who sent me while it is day; night is coming, when no one can work.
   (ESV)
@@ -2105,8 +2125,8 @@ actuality, while still holding faith, so doing so obediently, not resting, say, 
   talk nor crude joking, which are out of place, but instead let there be thanksgiving. For you may be sure of
   this, that everyone who is sexually immoral or impure, or who is covetous (that is, an idolater), has no
   inheritance in the kingdom of Christ and God. Let no one deceive you with empty words, for because of these
-  things the wrath of God comes upon the sons of disobedience. Therefore do not associate (G1096 ginesthe; be)
-  (G4830 symmetochoi; partakers) with them; for at one time you were darkness, but now you are light in the Lord.
+  things the wrath of God comes upon the sons of disobedience. Therefore do not associate ^(G1096 ginesthe; be)
+  ^(G4830 symmetochoi; partakers) with them; for at one time you were darkness, but now you are light in the Lord.
   Walk as children of light (for the fruit of light is found in all that is good and right and true), and try to
   discern what is pleasing to the Lord. Take no part in the unfruitful works of darkness, but instead expose them.
   For it is shameful even to speak of the things that they do in secret. But when anything is exposed by the
@@ -2362,11 +2382,11 @@ with, but also those who reject Jesus Christ's teachings on godliness we are ins
 from. To abide in Jesus Christ's teachings involves agreeing with His teachings and heeding His teachings
 producing godly behaviour:
 
-  I Timothy 6:3-5 - ^3 If any man teach otherwise, and consent not to wholesome words (G3056 logos), even the
-  words of our Lord Jesus (G2424 Iesous) Christ (G5547 Christos), and to the doctrine which is according to
-  godliness (G2150 eusebeia); ^4 He is proud, knowing nothing, but doting about questions and strifes of words,
-  whereof cometh envy, strife, railings, evil (G4190 poneros) surmisings, ^5 Perverse disputings of men of corrupt
-  minds, and destitute of the truth, supposing that gain is godliness: from such withdraw thyself. (KJV)
+  I Timothy 6:3-5 - ^3 If any man teach otherwise, and consent not to wholesome words ^(G3056 logos), even the
+  words of our Lord Jesus ^(G2424 Iesous) Christ ^(G5547 Christos), and to the doctrine which is according to
+  godliness ^(G2150 eusebeia); ^4 He is proud, knowing nothing, but doting about questions and strifes of words,
+  whereof cometh envy, strife, railings, evil ^(G4190 poneros) surmisings, ^5 Perverse disputings of men of
+  corrupt minds, and destitute of the truth, supposing that gain is godliness: from such withdraw thyself. (KJV)
 
   I Timothy 6:3-5 - ^3 If anyone teaches a different doctrine and does not agree with the sound words of our Lord
   Jesus Christ and the teaching that accords with godliness, ^4 he is puffed up with conceit and understands
@@ -2379,25 +2399,25 @@ I Timothy 6:3 (Interlinear)
 ─────────────────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration         Greek              Translation          Grammar
 ─────────────────────────────────────────────────────────────────────────────────────────
-G1487         ei                εἴ                 If                        Conj
-G5100         tis               τις                anyone                    IPro-NMS
-G2085         heterodidaskalei  ἑτεροδιδασκαλεῖ ,  teaches another doctrine  V-PIA-3S
-G2532         kai               καὶ                and                       Conj
-G3361         mē                μὴ                 not                       Adv
-G4334         proserchetai      προσέρχεται        draw near                 V-PIM/P-3S
-G5198         hygiainousin      ὑγιαίνουσιν        being sound               V-PPA-DMP
-G3056         logois            λόγοις ,           in [the] words            N-DMP
-G3588         tois              τοῖς               -                         Art-DMP
-G3588         tou               τοῦ                of the                    Art-GMS
-G2962         Kyriou            Κυρίου             Lord                      N-GMS
-G1473         hēmōn             ἡμῶν ,             of us                     PPro-G1P
-G2424         Iēsou             Ἰησοῦ              Jesus                     N-GMS
-G5547         Christou          Χριστοῦ ,          Christ                    N-GMS
-G2532         kai               καὶ                and                       Conj
-G3588         tē                τῇ                 the                       Art-DFS
-G2596         kat’              κατ’               according to              Prep
-G2150         eusebeian         εὐσέβειαν          godliness                 N-AFS
-G1319         didaskalia        διδασκαλίᾳ ,       teaching                  N-DFS
+^G1487        ei                εἴ                 If                        Conj
+^G5100        tis               τις                anyone                    IPro-NMS
+^G2085        heterodidaskalei  ἑτεροδιδασκαλεῖ ,  teaches another doctrine  V-PIA-3S
+^G2532        kai               καὶ                and                       Conj
+^G3361        mē                μὴ                 not                       Adv
+^G4334        proserchetai      προσέρχεται        draw near                 V-PIM/P-3S
+^G5198        hygiainousin      ὑγιαίνουσιν        being sound               V-PPA-DMP
+^G3056        logois            λόγοις ,           in [the] words            N-DMP
+^G3588        tois              τοῖς               -                         Art-DMP
+^G3588        tou               τοῦ                of the                    Art-GMS
+^G2962        Kyriou            Κυρίου             Lord                      N-GMS
+^G1473        hēmōn             ἡμῶν ,             of us                     PPro-G1P
+^G2424        Iēsou             Ἰησοῦ              Jesus                     N-GMS
+^G5547        Christou          Χριστοῦ ,          Christ                    N-GMS
+^G2532        kai               καὶ                and                       Conj
+^G3588        tē                τῇ                 the                       Art-DFS
+^G2596        kat’              κατ’               according to              Prep
+^G2150        eusebeian         εὐσέβειαν          godliness                 N-AFS
+^G1319        didaskalia        διδασκαλίᾳ ,       teaching                  N-DFS
 ─────────────────────────────────────────────────────────────────────────────────────────
 
 I Timothy 6:4 (Interlinear)
@@ -2405,23 +2425,23 @@ I Timothy 6:4 (Interlinear)
 ─────────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration      Greek          Translation         Grammar
 ─────────────────────────────────────────────────────────────────────────────────
-G5187         tetyphōtai       τετύφωται ,    he is puffed up       V-RIM/P-3S
-G3367         mēden            μηδὲν          nothing               Adj-ANS
-G1987         epistamenos      ἐπιστάμενος ,  knowing               V-PPM/P-NMS
-G235          alla             ἀλλὰ           but                   Conj
-G3552         nosōn            νοσῶν          unhealthy             V-PPA-NMS
-G4012         peri             περὶ           about                 Prep
-G2214         zētēseis         ζητήσεις       controversies         N-AFP
-G2532         kai              καὶ            and                   Conj
-G3055         logomachias      λογομαχίας ,   disputes about words  N-AFP
-G1537         ex               ἐξ             out of                Prep
-G3739         hōn              ὧν             which                 RelPro-GFP
-G1096         ginetai          γίνεται        come                  V-PIM/P-3S
-G5355         phthonos         φθόνος ,       envy                  N-NMS
-G2054         eris             ἔρις ,         strife                N-NFS
-G988          blasphēmiai      βλασφημίαι ,   slander               N-NFP
-G5283         hyponoiai        ὑπόνοιαι       suspicions            N-NFP
-G4190         ponērai          πονηραί ,      evil                  Adj-NFP
+^G5187        tetyphōtai       τετύφωται ,    he is puffed up       V-RIM/P-3S
+^G3367        mēden            μηδὲν          nothing               Adj-ANS
+^G1987        epistamenos      ἐπιστάμενος ,  knowing               V-PPM/P-NMS
+^G235         alla             ἀλλὰ           but                   Conj
+^G3552        nosōn            νοσῶν          unhealthy             V-PPA-NMS
+^G4012        peri             περὶ           about                 Prep
+^G2214        zētēseis         ζητήσεις       controversies         N-AFP
+^G2532        kai              καὶ            and                   Conj
+^G3055        logomachias      λογομαχίας ,   disputes about words  N-AFP
+^G1537        ex               ἐξ             out of                Prep
+^G3739        hōn              ὧν             which                 RelPro-GFP
+^G1096        ginetai          γίνεται        come                  V-PIM/P-3S
+^G5355        phthonos         φθόνος ,       envy                  N-NMS
+^G2054        eris             ἔρις ,         strife                N-NFS
+^G988         blasphēmiai      βλασφημίαι ,   slander               N-NFP
+^G5283        hyponoiai        ὑπόνοιαι       suspicions            N-NFP
+^G4190        ponērai          πονηραί ,      evil                  Adj-NFP
 ─────────────────────────────────────────────────────────────────────────────────
 
 I Timothy 6:5 (Interlinear)
@@ -2429,24 +2449,24 @@ I Timothy 6:5 (Interlinear)
 ─────────────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration      Greek            Translation           Grammar
 ─────────────────────────────────────────────────────────────────────────────────────
-G3859         diaparatribai    διαπαρατριβαὶ  [and] constant frictions  N-NFP
-G1311         diephtharmenōn   διεφθαρμένων   corrupted                 V-RPM/P-GMP
-G444          anthrōpōn        ἀνθρώπων       among men                 N-GMP
-G3588         ton              τὸν            -                         Art-AMS
-G3563         noun             νοῦν ,         in mind                   N-AMS
-G2532         kai              καὶ            and                       Conj
-G650          apesterēmenōn    ἀπεστερημένων  destitute                 V-RPM/P-GMP
-G3588         tēs              τῆς            of the                    Art-GFS
-G225          alētheias        ἀληθείας ,     truth                     N-GFS
-G3543         nomizontōn       νομιζόντων     holding                   V-PPA-GMP
-G4200         porismon         πορισμὸν       a means of gain           N-AMS
-G1510         einai            εἶναι          to be                     V-PNA
-G3588         tēn              τὴν            -                         Art-AFS
-G2150         eusebeian        εὐσέβειαν .    godliness                 N-AFS
-G868          Aphistaso        ⧼Ἀφίστασο      Withdraw                  V-PMM-2S
-G575          apo              ἀπὸ            from                      Prep
-G3588         tōn              τῶν            from                      Art-GMP
-G5108         toioutōn         τοιούτων⧽      such                      DPro-GNP
+^G3859        diaparatribai    διαπαρατριβαὶ  [and] constant frictions  N-NFP
+^G1311        diephtharmenōn   διεφθαρμένων   corrupted                 V-RPM/P-GMP
+^G444         anthrōpōn        ἀνθρώπων       among men                 N-GMP
+^G3588        ton              τὸν            -                         Art-AMS
+^G3563        noun             νοῦν ,         in mind                   N-AMS
+^G2532        kai              καὶ            and                       Conj
+^G650         apesterēmenōn    ἀπεστερημένων  destitute                 V-RPM/P-GMP
+^G3588        tēs              τῆς            of the                    Art-GFS
+^G225         alētheias        ἀληθείας ,     truth                     N-GFS
+^G3543        nomizontōn       νομιζόντων     holding                   V-PPA-GMP
+^G4200        porismon         πορισμὸν       a means of gain           N-AMS
+^G1510        einai            εἶναι          to be                     V-PNA
+^G3588        tēn              τὴν            -                         Art-AFS
+^G2150        eusebeian        εὐσέβειαν .    godliness                 N-AFS
+^G868         Aphistaso        ⧼Ἀφίστασο      Withdraw                  V-PMM-2S
+^G575         apo              ἀπὸ            from                      Prep
+^G3588        tōn              τῶν            from                      Art-GMP
+^G5108        toioutōn         τοιούτων⧽      such                      DPro-GNP
 ─────────────────────────────────────────────────────────────────────────────────────
 
   I Corinthians 5:7-13 - Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For
@@ -2825,8 +2845,8 @@ things for which the wrath of God comes:
   talk nor crude joking, which are out of place, but instead let there be thanksgiving. For you may be sure of
   this, that everyone who is sexually immoral or impure, or who is covetous (that is, an idolater), has no
   inheritance in the kingdom of Christ and God. Let no one deceive you with empty words, for because of these
-  things the wrath of God comes upon the sons of disobedience. Therefore do not associate (G1096 ginesthe; be)
-  (G4830 symmetochoi; partakers) with them; for at one time you were darkness, but now you are light in the Lord.
+  things the wrath of God comes upon the sons of disobedience. Therefore do not associate ^(G1096 ginesthe; be)
+  ^(G4830 symmetochoi; partakers) with them; for at one time you were darkness, but now you are light in the Lord.
   Walk as children of light (for the fruit of light is found in all that is good and right and true), and try to
   discern what is pleasing to the Lord. Take no part in the unfruitful works of darkness, but instead expose them.
   For it is shameful even to speak of the things that they do in secret. But when anything is exposed by the
@@ -2945,7 +2965,7 @@ faith in Jesus so that the deeds that we do, coming from faith, are good deeds (
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
   John 12:47-48 - If anyone hears my words and does not keep them, I do not judge him; for I did not come to judge
@@ -2997,7 +3017,7 @@ to love our neighbour:
   Romans 14:23 - But whoever has doubts is condemned if he eats, because the eating is not from faith. For
   whatever does not proceed from faith is sin. (ESV)
 
-  Romans 3:28 - For we hold that one is justified by faith apart from (G5565 chōris) works of the law. (ESV)
+  Romans 3:28 - For we hold that one is justified by faith apart from ^(G5565 chōris) works of the law. (ESV)
 
   Romans 5:1 - Therefore, since we have been justified by faith, we have peace with God through our Lord Jesus
   Christ. (ESV)
@@ -3412,10 +3432,10 @@ Kingdom of God as we behold the glory of the Lord Jesus:
   talk nor crude joking, which are out of place, but instead let there be thanksgiving. For you may be sure of
   this, that everyone who is sexually immoral or impure, or who is covetous (that is, an idolater), has no
   inheritance in the kingdom of Christ and God. Let no one deceive you with empty words, for because of these
-  things the wrath of God comes upon the sons of disobedience. Therefore do not associate (G1096 ginesthe; be)
-  (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness, but now you are light in the Lord.
-  Walk as children of light (for the fruit of light is found in all that is good and right and true), and try to
-  discern what is pleasing to the Lord. (ESV)
+  things the wrath of God comes upon the sons of disobedience. Therefore do not associate ^(G1096 ginesthe; be)
+  ^(G4830 symmetochoi; partakers) wiith them; for at one time you were darkness, but now you are light in the
+  Lord. Walk as children of light (for the fruit of light is found in all that is good and right and true), and
+  try to discern what is pleasing to the Lord. (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -3529,14 +3549,14 @@ example) then I do not think they could have a genuine faith in God or in Jesus 
 Jesus, a person would continue abiding in His teachings, walking as He walked. Denying oneself involves denying
 the old life and following Jesus means walking in the new life:
 
-  Matthew 19:16-22 - And behold, a man came up to him, saying, Teacher, what good deed must I do to have eternal
-  life? And he said to him, Why do you ask me about what is good? There is only one who is good. If you would
-  enter life, keep the commandments. He said to him, Which ones? And Jesus said, You shall not murder, You shall
-  not commit adultery, You shall not steal, You shall not bear false witness, Honor your father and mother, and,
-  You shall love your neighbor as yourself. The young man said to him, All these I have kept. What do I still
-  lack? Jesus said to him, If you would be perfect, go, sell what you possess and give to the poor, and you will
-  have treasure in heaven; and come, follow me. When the young man heard this he went away sorrowful, for he had
-  great possessions. (ESV)
+  Matthew 19:16-22 - ^16 And behold, a man came up to him, saying, “Teacher, what good deed must I do to have
+  eternal life?” ^17 And he said to him, “Why do you ask me about what is good? There is only one who is good. If
+  you would enter life, keep the commandments.” ^18 He said to him, “Which ones?” And Jesus said, “You shall not
+  murder, You shall not commit adultery, You shall not steal, You shall not bear false witness, ^19 Honor your
+  father and mother, and, You shall love your neighbor as yourself.” ^20 The young man said to him, “All these I
+  have kept. What do I still lack?” ^21 Jesus said to him, “If you would be perfect, go, sell what you possess and
+  give to the poor, and you will have treasure in heaven; and come, follow me.” ^22 When the young man heard this
+  he went away sorrowful, for he had great possessions. (ESV)
 
   Mark 10:17-22 - And as he was setting out on his journey, a man ran up and knelt before him and asked him, Good
   Teacher, what must I do to inherit eternal life? And Jesus said to him, Why do you call me good? No one is good
@@ -3726,7 +3746,7 @@ born-again of the spirit? It's mysterious (John 3:6-8) but it's partly not a mys
 away from sin and has faith in Jesus will get born-again (Ezekiel 18:31, John 11:25-27):
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -3768,12 +3788,12 @@ witness; not rendering evil for evil or railing for railing or blow for blow or 
   his resurrection, and may share his sufferings, becoming like him in his death, that by any means possible I may
   attain the resurrection from the dead. (ESV)
 
-  Philippians 3:12 - Not that I have already obtained this or am already perfect, but I press on (G1377 diōkō; I
+  Philippians 3:12 - Not that I have already obtained this or am already perfect, but I press on ^(G1377 diōkō; I
   am pursuing) to make it my own, because Christ Jesus has made me his own. (ESV)
 
 HELPS Word-studies
-(G1377 diṓkō) – properly, aggressively chase, like a hunter pursuing a catch (prize). (G1377 diṓkō) is used
-positively ("earnestly pursue") and negatively ("zealously persecute, hunt down"). In each case, (G1377 diṓkō)
+^(G1377 diṓkō) – properly, aggressively chase, like a hunter pursuing a catch (prize). ^(G1377 diṓkō) is used
+positively ("earnestly pursue") and negatively ("zealously persecute, hunt down"). In each case, ^(G1377 diṓkō)
 means pursue with all haste ("chasing" after), earnestly desiring to overtake (apprehend)
 
   Philippians 3:13 - Brothers, I do not consider that I have made it my own (G2638 kateilēphenai; to have taken
@@ -3890,9 +3910,9 @@ The Gospel is able to build a person up to give them an inheritance among all th
 those who have been sanctified, who have been cleaned up that they no longer practice ungodliness, and love in the
 way God requires):
 
-  Acts 20:32 - And now I commend you to God and to the word of his grace, which is able (G1410 dynamenō; being
-  able) to build you up (G3618 oikodomēsai; to build up) and to give you the inheritance among all those who are
-  sanctified (G37 hēgiasmenois; having been sanctified). (ESV)
+  Acts 20:32 - And now I commend you to God and to the word of his grace, which is able ^(G1410 dynamenō; being
+  able) to build you up ^(G3618 oikodomēsai; to build up) and to give you the inheritance among all those who are
+  sanctified ^(G37 hēgiasmenois; having been sanctified). (ESV)
 
 We must heed God's word even given through Jesus Christ, receiving God's testimony, even of His Son, Jesus Christ,
 rather than be led astray by earthly/worldly words, and in trusting God, we set our seal that God is true. This
@@ -3996,7 +4016,7 @@ us:
   Father loves whoever has been born of him. By this we know that we love the children of God, when we love God
   and obey his commandments. (ESV)
 
-  Philippians 2:13 - For it is God which worketh in you both to will and to do of his good pleasure (G2107
+  Philippians 2:13 - For it is God which worketh in you both to will and to do of his good pleasure ^(G2107
   eudokias; good desire). (KJV)
 
 The good deeds done in faith are not contrived as God provides (sets up) the deeds to do and works through the
@@ -4058,15 +4078,15 @@ A person who is being taught by Father God, comes to Jesus (John 6:45).
 This person must be holding fast to what they hear. So as we learn from God's word we need to hold fast to what we
 have heard:
 
-  Matthew 13:9-15 - He who has ears, let him hear. Then the disciples came and said to him, Why do you speak to
-  them in parables? And he answered them, To you it has been given to know the secrets of the kingdom of heaven,
-  but to them it has not been given. For to the one who has, more will be given, and he will have an abundance,
-  but from the one who has not, even what he has will be taken away. This is why I speak to them in parables,
-  because seeing they do not see, and hearing they do not hear, nor do they understand. Indeed, in their case the
-  prophecy of Isaiah is fulfilled that says: You will indeed hear but never understand, and you will indeed see
-  but never perceive. For this people's heart has grown dull, and with their ears they can barely hear, and their
-  eyes they have closed, lest they should see with their eyes and hear with their ears and understand with their
-  heart and turn, and I would heal them. (ESV)
+  Matthew 13:9-15 - ^9 He who has ears, let him hear.”/ ^10 Then the disciples came and said to him, “Why do you
+  speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
+  kingdom of heaven, but to them it has not been given. ^12 For to the one who has, more will be given, and he
+  will have an abundance, but from the one who has not, even what he has will be taken away. ^13 This is why I
+  speak to them in parables, because seeing they do not see, and hearing they do not hear, nor do they understand.
+  ^14 Indeed, in their case the prophecy of Isaiah is fulfilled that says: ‘You will indeed hear but never
+  understand, and you will indeed see but never perceive. ^15 For this people's heart has grown dull, and with
+  their ears they can barely hear, and their eyes they have closed, lest they should see with their eyes and hear
+  with their ears and understand with their heart and turn, and I would heal them.’ (ESV)
 
 We must be willing to come to Jesus:
 
@@ -4136,15 +4156,15 @@ parables could not understand. The more we believe and understand, the more will
 understand. So we need to hold fast God's word, retain it, and persevere with it and rebuke and refute those who
 contradict it:
 
-  Matthew 13:9-15 - He who has ears, let him hear. Then the disciples came and said to him, Why do you speak to
-  them in parables? And he answered them, To you it has been given to know the secrets of the kingdom of heaven,
-  but to them it has not been given. For to the one who has, more will be given, and he will have an abundance,
-  but from the one who has not, even what he has will be taken away. This is why I speak to them in parables,
-  because seeing they do not see, and hearing they do not hear, nor do they understand. Indeed, in their case the
-  prophecy of Isaiah is fulfilled that says: You will indeed hear but never understand, and you will indeed see
-  but never perceive. For this people's heart has grown dull, and with their ears they can barely hear, and their
-  eyes they have closed, lest they should see with their eyes and hear with their ears and understand with their
-  heart and turn, and I would heal them. (ESV)
+  Matthew 13:9-15 - ^9 He who has ears, let him hear.”/ ^10 Then the disciples came and said to him, “Why do you
+  speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
+  kingdom of heaven, but to them it has not been given. ^12 For to the one who has, more will be given, and he
+  will have an abundance, but from the one who has not, even what he has will be taken away. ^13 This is why I
+  speak to them in parables, because seeing they do not see, and hearing they do not hear, nor do they understand.
+  ^14 Indeed, in their case the prophecy of Isaiah is fulfilled that says: ‘You will indeed hear but never
+  understand, and you will indeed see but never perceive. ^15 For this people's heart has grown dull, and with
+  their ears they can barely hear, and their eyes they have closed, lest they should see with their eyes and hear
+  with their ears and understand with their heart and turn, and I would heal them.’ (ESV)
 
   Titus 1:9-14 - He must hold firm to the trustworthy word as taught, so that he may be able to give instruction
   in sound doctrine and also to rebuke those who contradict it. For there are many who are insubordinate, empty
@@ -4326,7 +4346,7 @@ the sin, but since they are a believer, they are born-again. They are baptized i
 and they are born-again.
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -4424,14 +4444,14 @@ into the process of salvation):
 
   Acts 2:46-47 - And day by day, attending the temple together and breaking bread in their homes, they received
   their food with glad and generous hearts, praising God and having favor with all the people. And the Lord added
-  to their number day by day those who were being saved (G4982 sōzomenous; were being saved). (ESV)
+  to their number day by day those who were being saved ^(G4982 sōzomenous; were being saved). (ESV)
 
 At some stage, a person will get born-again, but as a believer. For eternal life, they must be a born-again
 believer (John 11:25-27). I think then a person can have Christ dwelling in their heart (Ephesians 3:14-19), even
 before getting "born-again" of the seed of the word of God that is in them:
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -4466,8 +4486,8 @@ We need the spirit of Jesus Christ dwelling inside of us in order to belong to H
   condemned sin in the flesh, ^4 in order that the righteous requirement of the law might be fulfilled in us, who
   walk not according to the flesh but according to the Spirit. ^5 For those who live according to the flesh set
   their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things
-  of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life
-  and peace. ^7 For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  of the Spirit. ^6 To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. ^7 For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to
   God's law; indeed, it cannot. ^8 Those who are in the flesh cannot please God. ^9 You, however, are not in the
   flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of
   Christ does not belong to him. ^10 But if Christ is in you, although the body is dead because of sin, the Spirit
@@ -4611,7 +4631,7 @@ will never die. Notice how there is potentially a believer before and after gett
 born-again of the spirit at some point while they are believing in Jesus Christ:
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -4702,8 +4722,8 @@ John 10:1, I John 3:4, I Peter 4:1-5):
 
 Isaiah 61:3 (Interlinear)
 to appoint to mourners in Zion to give to them beauty instead of ashes the oil of joy instead of mourning a
-garment of praise instead of a spirit of dullness and will be called to them oaks (H352 ’ê·lê) of righteousness
-(H6664 haṣ·ṣe·ḏeq,) the planting (H4302 maṭ·ṭa‘) of YHWH (H3068 Yah·weh) for His being glorified (H6286
+garment of praise instead of a spirit of dullness and will be called to them oaks ^(H352 ’ê·lê) of righteousness
+^(H6664 haṣ·ṣe·ḏeq,) the planting ^(H4302 maṭ·ṭa‘) of YHWH ^(H3068 Yah·weh) for His being glorified ^(H6286
 lə·hiṯ·pā·’êr.)
 
 Jesus taught words from His Father, and so a person receiving Jesus and His words, or the words of God that have
@@ -4807,7 +4827,7 @@ baptism is an appeal to God to die and be reborn, born-again of the spirit, made
   an appeal to God for a good conscience, through the resurrection of Jesus Christ, (ESV)
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -4907,22 +4927,22 @@ John 1:12 (Interlinear)
 ─────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek     Translation   Grammar
 ─────────────────────────────────────────────────────────────────────
-G3745         hosoi            ὅσοι         as many as   RelPro-NMP
-G1161         de               δὲ           however      Conj
-G2983         elabon           ἔλαβον       received     V-AIA-3P
-G846          auton            αὐτόν ,      him          PPro-AM3S
-G1325         edōken           ἔδωκεν       he gave      V-AIA-3S
-G846          autois           αὐτοῖς       to them      PPro-DM3P
-G1849         exousian         ἐξουσίαν ,   authority    N-AFS
-G5043         tekna            τέκνα        children     N-ANP
-G2316         Theou            Θεοῦ         of God       N-GMS
-G1096         genesthai        γενέσθαι ,   to be        V-ANM
-G3588         tois             τοῖς         to those     Art-DMP
-G4100         pisteuousin      πιστεύουσιν  believing    V-PPA-DMP
-G1519         eis              εἰς          on           Prep
-G3588         to               τὸ           the          Art-ANS
-G3686         onoma            ὄνομα        name         N-ANS
-G846          autou            αὐτοῦ ,      of him       PPro-GM3S
+^G3745        hosoi            ὅσοι         as many as   RelPro-NMP
+^G1161        de               δὲ           however      Conj
+^G2983        elabon           ἔλαβον       received     V-AIA-3P
+^G846         auton            αὐτόν ,      him          PPro-AM3S
+^G1325        edōken           ἔδωκεν       he gave      V-AIA-3S
+^G846         autois           αὐτοῖς       to them      PPro-DM3P
+^G1849        exousian         ἐξουσίαν ,   authority    N-AFS
+^G5043        tekna            τέκνα        children     N-ANP
+^G2316        Theou            Θεοῦ         of God       N-GMS
+^G1096        genesthai        γενέσθαι ,   to be        V-ANM
+^G3588        tois             τοῖς         to those     Art-DMP
+^G4100        pisteuousin      πιστεύουσιν  believing    V-PPA-DMP
+^G1519        eis              εἰς          on           Prep
+^G3588        to               τὸ           the          Art-ANS
+^G3686        onoma            ὄνομα        name         N-ANS
+^G846         autou            αὐτοῦ ,      of him       PPro-GM3S
 ─────────────────────────────────────────────────────────────────────
 
   John 13:20 - Truly, truly, I say to you, whoever receives the one I send receives me, and whoever receives me
@@ -5142,8 +5162,8 @@ will of God:
   Matthew 25:30 - And cast the worthless servant into the outer darkness. In that place there will be weeping and
   gnashing of teeth. (ESV)
 
-  Luke 12:47 - And that servant who knew his master's will but did not get ready (G2090 hetoimasas; having
-  prepared) or act (G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
+  Luke 12:47 - And that servant who knew his master's will but did not get ready ^(G2090 hetoimasas; having
+  prepared) or act ^(G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
 
   I Peter 2:15-25 - For this is the will of God, that by doing good you should put to silence the ignorance of
   foolish people. Live as people who are free, not using your freedom as a cover-up for evil, but living as
@@ -5168,10 +5188,10 @@ glory. But if a sinful person appeals to God for mercy, in faith then God may ju
 does want to be healed to practice righteousness ('wash me thoroughly from my iniquity'). But we must continue in
 faith:
 
-  Romans 4:4-6 - Now to the one who works (G2038 ergazomenō; is working for payment), his wages are not counted as
-  a gift but as his due. And to the one who does not work (G2038 ergazomenō; is working for payment) but trusts
-  him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing
-  of the one to whom God counts righteousness apart from (G5565 chōris) works (G2041 ergōn): (ESV)
+  Romans 4:4-6 - Now to the one who works ^(G2038 ergazomenō; is working for payment), his wages are not counted
+  as a gift but as his due. And to the one who does not work ^(G2038 ergazomenō; is working for payment) but
+  trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the
+  blessing of the one to whom God counts righteousness apart from ^(G5565 chōris) works ^(G2041 ergōn): (ESV)
 
   Colossians 1:21-23 - And you, who once were alienated and hostile in mind, doing evil deeds, he has now
   reconciled in his body of flesh by his death, in order to present you holy and blameless and above reproach
@@ -5179,22 +5199,22 @@ faith:
   that you heard, which has been proclaimed in all creation under heaven, and of which I, Paul, became a minister.
   (ESV)
 
-We must not be those who work (G2038 ergazomenoi) lawlessness:
+We must not be those who work ^(G2038 ergazomenoi) lawlessness:
 
 Matthew 7:23 (Interlinear)
-And (G2532 kai) then (G5119 tote) I will declare (G3670 homologēsō) to them (G846 autois) - (G3754 hoti) Never
-(G3763 Oudepote) knew I (G1097 egnōn) you (G4771 hymas) depart you (G672 apochōreite) from (G575 ap’) me (G1473
-emou) those (G3588 hoi) working (G2038 ergazomenoi) - (G3588 tēn) lawlessness (G458 anomian)
+And ^(G2532 kai) then ^(G5119 tote) I will declare ^(G3670 homologēsō) to them ^(G846 autois) - ^(G3754 hoti)
+Never ^(G3763 Oudepote) knew I ^(G1097 egnōn) you ^(G4771 hymas) depart you ^(G672 apochōreite) from ^(G575 ap’)
+me ^(G1473 emou) those ^(G3588 hoi) working ^(G2038 ergazomenoi) - ^(G3588 tēn) lawlessness ^(G458 anomian)
 
-We must be those who do (G4160 poiōn) righteousness:
+We must be those who do ^(G4160 poiōn) righteousness:
 
 I John 3:10 (Interlinear)
-Through (G1722 en) this (G3778 toutō) manifest (G5318 phanera) are (G1510 estin) the (G3588 ta) children (G5043
-tekna) - (G3588 tou) of God (G2316 Theou) and (G2532 kai) the (G3588 ta) children (G5043 tekna) of the (G3588 tou)
-devil (G1228 diabolou) Anyone (G3956 pas) - (G3588 ho) not (G3361 mē) practicing (G4160 poiōn) righteousness
-(G1343 dikaiosynēn) not (G3756 ouk) is (G1510 estin) of (G1537 ek) - (G3588 tou) God (G2316 Theou) and also (G2532
-kai) the [one] (G3588 ho) not (G3361 mē) loving (G25 agapōn) the (G3588 ton) brother (G80 adelphon) of him (G846
-autou)
+Through ^(G1722 en) this ^(G3778 toutō) manifest ^(G5318 phanera) are ^(G1510 estin) the ^(G3588 ta) children
+^(G5043 tekna) - ^(G3588 tou) of God ^(G2316 Theou) and ^(G2532 kai) the ^(G3588 ta) children ^(G5043 tekna) of
+the ^(G3588 tou) devil ^(G1228 diabolou) Anyone ^(G3956 pas) - ^(G3588 ho) not ^(G3361 mē) practicing ^(G4160
+poiōn) righteousness ^(G1343 dikaiosynēn) not ^(G3756 ouk) is ^(G1510 estin) of ^(G1537 ek) - ^(G3588 tou) God
+^(G2316 Theou) and also ^(G2532 kai) the [one] ^(G3588 ho) not ^(G3361 mē) loving ^(G25 agapōn) the ^(G3588 ton)
+brother ^(G80 adelphon) of him ^(G846 autou)
 
   Psalms 51:1-4 - Have mercy on me, O God, according to your steadfast love; according to your abundant mercy blot
   out my transgressions. To the choirmaster. A Psalm of David, when Nathan the prophet went to him, after he had
@@ -5310,14 +5330,14 @@ Christ, Word of God) and Holy Spririt, and His words:
   John 14:12 - Truly, truly, I say to you, whoever believes in me will also do the works that I do; and greater
   works than these will he do, because I am going to the Father. (ESV)
 
-  John 12:44-50 - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me.
-  And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me
-  may not remain in darkness. If anyone hears my words and does not keep them, I do not judge (G2919 krinō: do
-  judge) him; for I did not come to judge the world but to save the world. The one who rejects me and does not
-  receive my words has a judge; the word that I have spoken will judge him on the last day. For I have not spoken
-  on my own authority, but the Father who sent me has himself given me a commandment—what to say and what to
-  speak. And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me.
-  (ESV)
+  John 12:44-50 - ^44 And Jesus cried out and said, “Whoever believes in me, believes not in me but in him who
+  sent me. ^45 And whoever sees me sees him who sent me. ^46 I have come into the world as light, so that whoever
+  believes in me may not remain in darkness. ^47 If anyone hears my words and does not keep them, I do not judge
+  ^(G2919 krinō: do judge) him; for I did not come to judge the world but to save the world. ^48 The one who
+  rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last
+  day. ^49 For I have not spoken on my own authority, but the Father who sent me has himself given me a
+  commandment—what to say and what to speak. ^50 And I know that his commandment is eternal life. What I say,
+  therefore, I say as the Father has told me.” (ESV)
 
 Is this Pharisee correct here (Luke 7:39) in saying the woman is a sinner? The woman is at that time worshiping
 Jesus Christ so in that sense I would say she is "not a sinner" because I believe she is "born of God" and from
@@ -5667,10 +5687,10 @@ doesn't mean that they do not have faith. But we do need to bring holiness to co
 God is revealed from heaven against all ungodliness and unrighteousness of men, who by their unrighteousness
 suppress the truth":
 
-  Romans 4:4-6 - Now to the one who works (G2038 ergazomenō; is working for payment), his wages are not counted as
-  a gift but as his due. And to the one who does not work (G2038 ergazomenō; is working for payment) but trusts
-  him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing
-  of the one to whom God counts righteousness apart from (G5565 chōris) works (G2041 ergōn): (ESV)
+  Romans 4:4-6 - Now to the one who works ^(G2038 ergazomenō; is working for payment), his wages are not counted
+  as a gift but as his due. And to the one who does not work ^(G2038 ergazomenō; is working for payment) but
+  trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the
+  blessing of the one to whom God counts righteousness apart from ^(G5565 chōris) works ^(G2041 ergōn): (ESV)
 
   Romans 1:18-25 - For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of
   men, who by their unrighteousness suppress the truth. For what can be known about God is plain to them, because
@@ -6008,7 +6028,7 @@ the truth rather than from the love of evil:
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
   I John 3:6-18 - ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or
@@ -6087,7 +6107,7 @@ person is disregarding Jesus' teachings then I don't think they are truly accept
   him. (ESV)
 
 Walking righteously, a person would not be inventing wicked thoughts. Rather, the righteous may, for example, be
-thinking of ways to please God with the willing intention (G2309 ēthelēsan) of maybe doing something hoping to
+thinking of ways to please God with the willing intention ^(G2309 ēthelēsan) of maybe doing something hoping to
 please God in their actions out of faith in God's word.
 
 blueletterbible.org: G2309 - thelo - Strong's Greek Lexicon {KJV}
@@ -6095,8 +6115,8 @@ To will, have in mind, intend: 1) to be resolved or determined, to purpose, 2) t
 like to do a thing, be fond of doing, 4) to take delight in, have pleasure
 
 Acts 7:39 (Interlinear)
-to whom not were willing (G2309 ēthelēsan) obedient (G5255 hypēkooi) to be the fathers of us but thrust [him] away
-(G683 apōsanto) and turned back (G4762 estraphēsan) in the hearts of them to Egypt
+to whom not were willing ^(G2309 ēthelēsan) obedient ^(G5255 hypēkooi) to be the fathers of us but thrust [him]
+away ^(G683 apōsanto) and turned back ^(G4762 estraphēsan) in the hearts of them to Egypt
 
 But the wicked devise evil thoughts, evil plans, etc. The mind of the wicked is not by faith obeying God's word:
 
@@ -6107,7 +6127,7 @@ But the wicked devise evil thoughts, evil plans, etc. The mind of the wicked is 
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
 Jesus being separated from sinners (Hebrews 7:26) in the heavenly places certainly implies that the person who is
@@ -6166,7 +6186,7 @@ goeth before – love toward God and Christ and toward our neighbor. For if any 
 hath fulfilled the commandment of righteousness; for he that hath love is far from all sin.
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -6221,7 +6241,7 @@ It's important to go on in faith in the truth and love for the truth, holding fa
 
   Hebrews 6:4-6 - For it is impossible to restore again to repentance those who have once been enlightened, who
   have tasted the heavenly gift, and have shared in the Holy Spirit, and have tasted the goodness of the word of
-  God and the powers of the age to come, if they then fall away (G3895 parapesontas), since they are crucifying
+  God and the powers of the age to come, if they then fall away ^(G3895 parapesontas), since they are crucifying
   once again the Son of God to their own harm and holding him up to contempt. (ESV)
 
   Hebrews 12:17 - For you know that afterward, when he desired to inherit the blessing, he was rejected, for he
@@ -6261,11 +6281,11 @@ At the end of sanctification, obeying the truth for a sincere love of our family
   leads to sanctification and its end, eternal life. For the wages of sin is death, but the free gift of God is
   eternal life in Christ Jesus our Lord. (ESV)
 
-  Romans 2:6-11 - He will render to each one according to his works (G2041 erga; deeds): to those who by patience
+  Romans 2:6-11 - He will render to each one according to his works ^(G2041 erga; deeds): to those who by patience
   in well-doing seek for glory and honor and immortality, he will give eternal life; but for those who are
   self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and fury. There will be
-  tribulation and distress for every human being who does (G2716 katergazomenou) evil, the Jew first and also the
-  Greek, but glory and honor and peace for everyone who does (G2038 ergazomenō; is working for payment) good, the
+  tribulation and distress for every human being who does ^(G2716 katergazomenou) evil, the Jew first and also the
+  Greek, but glory and honor and peace for everyone who does ^(G2038 ergazomenō; is working for payment) good, the
   Jew first and also the Greek. For God shows no partiality. (ESV)
 
   I John 3:13-16 - Do not be surprised, brothers, that the world hates you. We know that we have passed out of
@@ -6797,17 +6817,17 @@ Luke 22:27 (Interlinear)
 
 Who indeed [is] greater, the [one] reclining or the [one] serving?
 
-  who (G5101 tis) indeed (G1063 gar) [is] greater (G3173 meizōn) the [one] (G3588 ho) reclining (G345 anakeimenos)
-  or (G2228 ē) the [one] (G3588 ho) serving (G1247 diakonōn)
+  who ^(G5101 tis) indeed ^(G1063 gar) [is] greater ^(G3173 meizōn) the [one] ^(G3588 ho) reclining ^(G345
+  anakeimenos) or ^(G2228 ē) the [one] ^(G3588 ho) serving ^(G1247 diakonōn)
 
 [Is] not the [one] reclining?
 
-  [Is] not (G3780 ouchi) the [one] (G3588 ho) reclining (G345 anakeimenos)
+  [Is] not ^(G3780 ouchi) the [one] ^(G3588 ho) reclining ^(G345 anakeimenos)
 
 I, however, in [the] midst of you am as the [One] serving.
 
-  I (G1473 egō) however (G1161 de) in (G1722 en) [the] midst (G3319 mesō) of you (G4771 hymōn) am (G1510 eimi) as
-  (G5613 hōs) the [One] (G3588 ho) serving (G1247 diakonōn)
+  I ^(G1473 egō) however ^(G1161 de) in ^(G1722 en) [the] midst ^(G3319 mesō) of you ^(G4771 hymōn) am ^(G1510
+  eimi) as ^(G5613 hōs) the [One] ^(G3588 ho) serving ^(G1247 diakonōn)
 
 So in God's Kingdom lead by example, rather than enforce by 'lording' (Nehemiah 5:15, I Peter 5:1-3, II
 Thessalonians 3:9, Philippians 3:17, Philippians 4:9, I Thessalonians 1:5-6).
@@ -6886,7 +6906,7 @@ In faith and love, keep Jesus' word:
   Psalms 40:8 - I desire to do your will, O my God; your law is within my heart. (ESV)
 
   III John 1:3 - For I rejoiced greatly when the brothers came and testified to your truth, as indeed you are
-  walking in the truth (G225 alētheia; truth, reality; i.e. walking in reality). (ESV)
+  walking in the truth ^(G225 alētheia; truth, reality; i.e. walking in reality). (ESV)
 
 If we do what Jesus commands us then we will love one-another (John 15:14-17, I John 5:1-2):
 
@@ -6907,9 +6927,9 @@ hath fulfilled the commandment of righteousness; for he that hath love is far fr
 Those people who are set free from committing sin are disciples of Jesus Christ who have love for their family in
 Christ:
 
-  John 8:31-32 - So Jesus said to the Jews who had believed (G4100 pepisteukotas; having believed) in him, If you
-  abide (G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
-  you will know the truth (G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
+  John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
+  abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
+  you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
   free. (ESV)
 
   John 17:8 - For I have given them the words that you gave me, and they have received them and have come to know
@@ -7209,10 +7229,10 @@ continue on in the teaching of Christ:
 
 • youtube.com: MAYBE THESE AREN ' T THE LAST DAYS ?? {@ WatchmanRiver }
 
-  Romans 4:4-6 - Now to the one who works (G2038 ergazomenō; is working for payment), his wages are not counted as
-  a gift but as his due. And to the one who does not work (G2038 ergazomenō; is working for payment) but trusts
-  him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing
-  of the one to whom God counts righteousness apart from (G5565 chōris) works (G2041 ergōn): (ESV)
+  Romans 4:4-6 - Now to the one who works ^(G2038 ergazomenō; is working for payment), his wages are not counted
+  as a gift but as his due. And to the one who does not work ^(G2038 ergazomenō; is working for payment) but
+  trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the
+  blessing of the one to whom God counts righteousness apart from ^(G5565 chōris) works ^(G2041 ergōn): (ESV)
 
   Ephesians 1:13-14 - In him you also, when you heard the word of truth, the gospel of your salvation, and
   believed in him, were sealed with the promised Holy Spirit, who is the guarantee of our inheritance until we
@@ -7245,8 +7265,8 @@ is to be honored as a father (Malachi 1:6). Jesus Christ is to be honored just a
 (John 5:23). Jesus Christ certainly worshipped God His Father:
 
 Luke 4:8 (Interlinear)
-And answering Jesus said to him it has been written You will worship [the] Lord (G2962 Kyrion) - God (G2316 Theon)
-of you (G4771 sou) and him only will you serve
+And answering Jesus said to him it has been written You will worship [the] Lord ^(G2962 Kyrion) - God ^(G2316
+Theon) of you ^(G4771 sou) and him only will you serve
 
   John 20:17 - Jesus said to her, Do not cling to me, for I have not yet ascended to the Father; but go to my
   brothers and say to them, I am ascending to my Father and your Father, to my God and your God. (ESV)
@@ -7471,7 +7491,7 @@ Paul only claimed the title. Paul's teaching should never contradict or override
   heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For
   if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you
   greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You
-  therefore must be perfect (G5046 teleioi; complete, mature), as your heavenly Father is perfect. (ESV)
+  therefore must be perfect ^(G5046 teleioi; complete, mature), as your heavenly Father is perfect. (ESV)
 
   Luke 11:2-13 - And he said to them, When you pray, say: Father, hallowed be your name. Your kingdom come. Give
   us each day our daily bread, and forgive us our sins, for we ourselves forgive everyone who is indebted to us.
@@ -7580,10 +7600,10 @@ doesn't mean a permament cessation of doing deeds, though (John 14:12, John 4:32
   (ESV)
 
 Romans 2:9 (Interlinear)
-tribulation (G2347 thlipsis) and (G2532 kai) distress (G4730 stenochōria) upon (G1909 epi) every (G3956 pasan)
-soul (G5590 psychēn) of man (G444 anthrōpou) - (G3588 tou) working (G2716 katergazomenou) - (G3588 to) evil (G2556
-kakon) of Jewish (G2453 Ioudaiou) both (G5037 te) first (G4412 prōton) and also (G2532 kai) of Greek (G1672
-Hellēnos)
+tribulation ^(G2347 thlipsis) and ^(G2532 kai) distress ^(G4730 stenochōria) upon ^(G1909 epi) every ^(G3956
+pasan) soul ^(G5590 psychēn) of man ^(G444 anthrōpou) - ^(G3588 tou) working ^(G2716 katergazomenou) - ^(G3588 to)
+evil ^(G2556 kakon) of Jewish ^(G2453 Ioudaiou) both ^(G5037 te) first ^(G4412 prōton) and also ^(G2532 kai) of
+Greek ^(G1672 Hellēnos)
 
 "Has rested" doesn't mean "has permanently rested", though:
 
@@ -7661,26 +7681,26 @@ boldness and not be ashamed before Him:
   ────────────────────────────────────────────────────────────────────────
    Strongs Code  Transliteration     Greek       Translation     Grammar
   ────────────────────────────────────────────────────────────────────────
-   G2532         Kai              Καὶ          And              Conj
-   G3568         nyn              νῦν ,        now              Adv
-   G5040         teknia           τεκνία ,     little children  N-VNP
-   G3306         menete           μένετε       abide            V-PMA-2P
-   G1722         en               ἐν           in               Prep
-   G846          autō             αὐτῷ ,       him              PPro-DM3S
-   G2443         hina             ἵνα          that             Conj
-   G1437         ean              ἐὰν          when             Conj
-   G5319         phanerōthē       φανερωθῇ     he appears       V-ASP-3S
-   G2192         schōmen          σχῶμεν       we might have    V-ASA-1P
-   G3954         parrēsian        παρρησίαν ,  boldness         N-AFS
-   G2532         kai              καὶ          and              Conj
-   G3361         mē               μὴ           not              Adv
-   G153          aischynthōmen    αἰσχυνθῶμεν  be ashamed       V-ASP-1P
-   G575          ap’              ἀπ’          before           Prep
-   G846          autou            αὐτοῦ ,      him              PPro-GM3S
-   G1722         en               ἐν           at               Prep
-   G3588         tē               τῇ           the              Art-DFS
-   G3952         parousia         παρουσίᾳ     coming           N-DFS
-   G846          autou            αὐτοῦ .      of him           PPro-GM3S
+   ^G2532        Kai              Καὶ          And              Conj
+   ^G3568        nyn              νῦν ,        now              Adv
+   ^G5040        teknia           τεκνία ,     little children  N-VNP
+   ^G3306        menete           μένετε       abide            V-PMA-2P
+   ^G1722        en               ἐν           in               Prep
+   ^G846         autō             αὐτῷ ,       him              PPro-DM3S
+   ^G2443        hina             ἵνα          that             Conj
+   ^G1437        ean              ἐὰν          when             Conj
+   ^G5319        phanerōthē       φανερωθῇ     he appears       V-ASP-3S
+   ^G2192        schōmen          σχῶμεν       we might have    V-ASA-1P
+   ^G3954        parrēsian        παρρησίαν ,  boldness         N-AFS
+   ^G2532        kai              καὶ          and              Conj
+   ^G3361        mē               μὴ           not              Adv
+   ^G153         aischynthōmen    αἰσχυνθῶμεν  be ashamed       V-ASP-1P
+   ^G575         ap’              ἀπ’          before           Prep
+   ^G846         autou            αὐτοῦ ,      him              PPro-GM3S
+   ^G1722        en               ἐν           at               Prep
+   ^G3588        tē               τῇ           the              Art-DFS
+   ^G3952        parousia         παρουσίᾳ     coming           N-DFS
+   ^G846         autou            αὐτοῦ .      of him           PPro-GM3S
   ────────────────────────────────────────────────────────────────────────
 
 And a person who loves Jesus Christ will be law-abiding by the law of Christ Jesus meaning that they will be
@@ -7700,7 +7720,7 @@ sanctified, and that's a promise:
 
   Matthew 13:40-43 - Just as the weeds are gathered and burned with fire, so will it be at the close of the age.
   The Son of Man will send his angels, and they will gather out of his kingdom all causes of sin and all
-  law-breakers (G4160 poiountas 3588 tēn G458 anomian; practicing lawlessness), and throw them into the fiery
+  law-breakers ^(G4160 poiountas 3588 tēn G458 anomian; practicing lawlessness), and throw them into the fiery
   furnace. In that place there will be weeping and gnashing of teeth. Then the righteous will shine like the sun
   in the kingdom of their Father. He who has ears, let him hear. (ESV)
 
@@ -7795,7 +7815,7 @@ from Jesus then they must now love Jesus Christ (Luke 7:40-50) in their heart:
   Acts 26:18 - to open their eyes, so that they may turn from darkness to light and from the power of Satan to
   God, that they may receive forgiveness of sins and a place among those who are sanctified by faith in me. (ESV)
 
-Christians must be law-abiding (G1772 ennomos; lawful to, law-abiding to, in the law of) by Jesus' commandments
+Christians must be law-abiding ^(G1772 ennomos; lawful to, law-abiding to, in the law of) by Jesus' commandments
 (Matthew 13:38-43, I John 3:23-24, I Corinthians 9:21) but not under the Book of the Law (Galatians 3:10,
 Galatians 3:23) and not reliant on the works of the law (Romans 3:20), the works of the Law being inclusive of the
 external actions.
@@ -7911,7 +7931,7 @@ was called "Jesus". For he will save his people from their sins.
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
   Luke 13:3 - No, I tell you; but unless you repent, you will all likewise perish. (ESV)
@@ -7969,7 +7989,7 @@ words:
   Father loves whoever has been born of him. By this we know that we love the children of God, when we love God
   and obey his commandments. (ESV)
 
-Christians are justified by the law of faith in Jesus Christ (Romans 3:26-28) apart from (G5565 chōris) the works
+Christians are justified by the law of faith in Jesus Christ (Romans 3:26-28) apart from ^(G5565 chōris) the works
 of the law (Romans 3:20-22) and rather than by the Old Covenant Law. It's faith in heart which God sees (Romans
 10:10).
 
@@ -8009,7 +8029,7 @@ The person who rejects Jesus is condemned already in an immediate sense:
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
   John 3:17-21 - For God did not send his Son into the world to condemn the world, but in order that the world
@@ -8017,7 +8037,7 @@ The person who rejects Jesus is condemned already in an immediate sense:
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
 An unbelieving person is not only already condemned but is also storing up wrath for themself for the day of
@@ -8096,15 +8116,15 @@ So as we go on as believers, we must hold fast to what is true (retaining the wo
   Luke 8:18 - Take care then how you hear, for to the one who has, more will be given, and from the one who has
   not, even what he thinks that he has will be taken away. (ESV)
 
-  Matthew 13:9-15 - He who has ears, let him hear. Then the disciples came and said to him, Why do you speak to
-  them in parables? And he answered them, To you it has been given to know the secrets of the kingdom of heaven,
-  but to them it has not been given. For to the one who has, more will be given, and he will have an abundance,
-  but from the one who has not, even what he has will be taken away. This is why I speak to them in parables,
-  because seeing they do not see, and hearing they do not hear, nor do they understand. Indeed, in their case the
-  prophecy of Isaiah is fulfilled that says: You will indeed hear but never understand, and you will indeed see
-  but never perceive. For this people's heart has grown dull, and with their ears they can barely hear, and their
-  eyes they have closed, lest they should see with their eyes and hear with their ears and understand with their
-  heart and turn, and I would heal them. (ESV)
+  Matthew 13:9-15 - ^9 He who has ears, let him hear.”/ ^10 Then the disciples came and said to him, “Why do you
+  speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
+  kingdom of heaven, but to them it has not been given. ^12 For to the one who has, more will be given, and he
+  will have an abundance, but from the one who has not, even what he has will be taken away. ^13 This is why I
+  speak to them in parables, because seeing they do not see, and hearing they do not hear, nor do they understand.
+  ^14 Indeed, in their case the prophecy of Isaiah is fulfilled that says: ‘You will indeed hear but never
+  understand, and you will indeed see but never perceive. ^15 For this people's heart has grown dull, and with
+  their ears they can barely hear, and their eyes they have closed, lest they should see with their eyes and hear
+  with their ears and understand with their heart and turn, and I would heal them.’ (ESV)
 
   Hebrews 2:1 - Therefore we must pay much closer attention to what we have heard, lest we drift away from it.
   (ESV)
@@ -8122,15 +8142,15 @@ and not merely hearing:
   of the word and not a doer, he is like a man who looks intently at his natural face in a mirror. For he looks at
   himself and goes away and at once forgets what he was like. (ESV)
 
-  Matthew 13:9-15 - He who has ears, let him hear. Then the disciples came and said to him, Why do you speak to
-  them in parables? And he answered them, To you it has been given to know the secrets of the kingdom of heaven,
-  but to them it has not been given. For to the one who has, more will be given, and he will have an abundance,
-  but from the one who has not, even what he has will be taken away. This is why I speak to them in parables,
-  because seeing they do not see, and hearing they do not hear, nor do they understand. Indeed, in their case the
-  prophecy of Isaiah is fulfilled that says: You will indeed hear but never understand, and you will indeed see
-  but never perceive. For this people's heart has grown dull, and with their ears they can barely hear, and their
-  eyes they have closed, lest they should see with their eyes and hear with their ears and understand with their
-  heart and turn, and I would heal them. (ESV)
+  Matthew 13:9-15 - ^9 He who has ears, let him hear.”/ ^10 Then the disciples came and said to him, “Why do you
+  speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
+  kingdom of heaven, but to them it has not been given. ^12 For to the one who has, more will be given, and he
+  will have an abundance, but from the one who has not, even what he has will be taken away. ^13 This is why I
+  speak to them in parables, because seeing they do not see, and hearing they do not hear, nor do they understand.
+  ^14 Indeed, in their case the prophecy of Isaiah is fulfilled that says: ‘You will indeed hear but never
+  understand, and you will indeed see but never perceive. ^15 For this people's heart has grown dull, and with
+  their ears they can barely hear, and their eyes they have closed, lest they should see with their eyes and hear
+  with their ears and understand with their heart and turn, and I would heal them.’ (ESV)
 
 Jesus has died for our sins. Receiving this salvation is a matter of having faith in Jesus Christ, abiding in His
 commandments:
@@ -8158,17 +8178,17 @@ commandments:
   John 17:3 - And this is eternal life, that they know you the only true God, and Jesus Christ whom you have sent.
   (ESV)
 
-  Romans 10:3-11 - For, being ignorant of the righteousness that comes from God, and seeking to establish their
-  own, they did not submit to God's righteousness. For Christ is the end (G5056 telos) of the law for
-  righteousness to everyone who believes. For Moses writes about the righteousness that is based on the law, that
-  the person who does (G4160 poiēsas; having done / having practiced) the commandments shall live by them. But the
-  righteousness based on faith says, Do not say in your heart, Who will ascend into heaven? (that is, to bring
-  Christ down) or Who will descend into the abyss? (that is, to bring Christ up from the dead). But what does it
-  say? The word is near you, in your mouth and in your heart (that is, the word of faith that we proclaim);
-  because, if you confess (G3670 homologēsēs; from homologeó: To confess, to acknowledge, to agree) with your
-  mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. For
-  with the heart one believes and is justified, and with the mouth one confesses and is saved. For the Scripture
-  says, Everyone who believes in him will not be put to shame. (ESV)
+  Romans 10:3-11 - ^3 For, being ignorant of the righteousness that comes from God, and seeking to establish their
+  own, they did not submit to God's righteousness. ^4 For Christ is the end ^(G5056 telos) of the law for
+  righteousness to everyone who believes. ^5 For Moses writes about the righteousness that is based on the law,
+  that the person who does ^(G4160 poiēsas; having done / having practiced) the commandments shall live by them.
+  ^6 But the righteousness based on faith says, “Do not say in your heart, ‘Who will ascend into heaven?’” (that
+  is, to bring Christ down) ^7 or “‘Who will descend into the abyss?’” (that is, to bring Christ up from the
+  dead). ^8 But what does it say? “The word is near you, in your mouth and in your heart” (that is, the word of
+  faith that we proclaim); ^9 because, if you confess ^(G3670 homologēsēs; from homologeó: To confess, to
+  acknowledge, to agree) with your mouth that Jesus is Lord and believe in your heart that God raised him from the
+  dead, you will be saved. ^10 For with the heart one believes and is justified, and with the mouth one confesses
+  and is saved. ^11 For the Scripture says, “Everyone who believes in him will not be put to shame.” (ESV)
 
   I John 3:23 - And this is his commandment, that we believe in the name of his Son Jesus Christ and love one
   another, just as he has commanded us. (ESV)
@@ -8206,8 +8226,8 @@ to provide from their mouth a confession that Jesus is the Son of God. God can s
 are actually believers, but I can't see everything from God's perspective, and so I think I should separate from
 them, because I feel frequently opposed by them.
 
-Romans 3:21 speaks of the righteousness (G1343 dikaiosynē) of God (G2316 Theou) apart from (G5565 chōris) law
-(G3551 nomou). The righteousness of God through faith in Jesus is that righteousness. Simply put, God sees when
+Romans 3:21 speaks of the righteousness ^(G1343 dikaiosynē) of God ^(G2316 Theou) apart from ^(G5565 chōris) law
+^(G3551 nomou). The righteousness of God through faith in Jesus is that righteousness. Simply put, God sees when
 someone has faith in Jesus Christ and someone who abides in Jesus Christ's commandments has it, not commending
 themselves and comparing themselves with others II Corinthians 10:11-12 but, rather, seeking to please God who
 sees the heart.
@@ -8246,10 +8266,10 @@ bodies.
   gives his Holy Spirit to you. (ESV)
 
 Ephesians 5:28 (Interlinear)
-So (G3779 houtōs) ought (G3784 opheilousin) also (G2532 kai) - (G3588 hoi) husbands (G435 andres) to love (G25
-agapan) the (G3588 tas) of themselves (G1438 heautōn) wives (G1135 gynaikas) as (G5613 hōs) the (G3588 ta) of
-themselves (G1438 heautōn) bodies (G4983 sōmata) the [one] (G3588 ho) loving (G25 agapōn) the (G3588 tēn) of
-himself (G1438 heautou) wife (G1135 gynaika) himself (G1438 heauton) loves (G25 agapa)
+So ^(G3779 houtōs) ought ^(G3784 opheilousin) also ^(G2532 kai) - ^(G3588 hoi) husbands ^(G435 andres) to love
+^(G25 agapan) the ^(G3588 tas) of themselves ^(G1438 heautōn) wives ^(G1135 gynaikas) as ^(G5613 hōs) the ^(G3588
+ta) of themselves ^(G1438 heautōn) bodies ^(G4983 sōmata) the [one] ^(G3588 ho) loving ^(G25 agapōn) the ^(G3588
+tēn) of himself ^(G1438 heautou) wife ^(G1135 gynaika) himself ^(G1438 heauton) loves ^(G25 agapa)
 
 We must make it our aim to please God without hypocrisy (Luke 12:1-9, II Timothy 2:5):
 
@@ -8279,10 +8299,10 @@ Apostles who preached the Gospel to us and the prophets who proclaimed beforehan
 zealous as touching that which is good, abstaining from offenses and from the false brethren and from them that
 bear the name of the Lord in hypocrisy, who lead foolish men astray.
 
-And it's apart from the (G5565 chōris) the works of the law that we are justified by:
+And it's apart from the ^(G5565 chōris) the works of the law that we are justified by:
 
-  Romans 3:28 - For we hold that one is justified by faith apart from works (G2041 ergōn; works) of the law (G3551
-  nomou; of the Law). (ESV)
+  Romans 3:28 - For we hold that one is justified by faith apart from works ^(G2041 ergōn; works) of the law
+  ^(G3551 nomou; of the Law). (ESV)
 
 Now imagine if someone called God their father, but in a way that was displeasing to God because their heart
 wasn't right. So doing what Jesus says without hypocrisy is clearly also about a correct heart posture towards
@@ -8314,10 +8334,10 @@ commandments / law associated with that faith that the person who is commended w
 11:8). Walking by faith involves seeking to please God as opposed to committing sin (Romans 14:23, Hebrews
 11:24-25, I John 3:4, Hebrews 12:4, Hebrews 10:26-29).
 
-The righteousness (G1343 dikaiosynē) of God (G2316 Theou) apart from (G5565 chōris) law (G3551 nomou) certainly
-means that there is an "alien" righteousness that a person can have by faith in the person who is righteous, Jesus
-Christ. I think of it a bit like a "pointer" in computer programming. That faith is not a hatred of Jesus Christ,
-but is a love for Jesus Christ.
+The righteousness ^(G1343 dikaiosynē) of God ^(G2316 Theou) apart from ^(G5565 chōris) law ^(G3551 nomou)
+certainly means that there is an "alien" righteousness that a person can have by faith in the person who is
+righteous, Jesus Christ. I think of it a bit like a "pointer" in computer programming. That faith is not a hatred
+of Jesus Christ, but is a love for Jesus Christ.
 
   Galatians 2:16 - having known also that a man is not declared righteous by works of law, if not through the
   faith of Jesus Christ, also we in Christ Jesus did believe, that we might be declared righteous by the faith of
@@ -8390,7 +8410,7 @@ I think the crux of the issue is whether or not a person loves Jesus for who He 
 Because when a person is forgiven by Jesus, they are now a person who loves, and when a person loves Jesus they
 are forgiven.
 
-The faith in Jesus Christ which a person is justified by is counted distinctly from (G5565 chōris) any associated
+The faith in Jesus Christ which a person is justified by is counted distinctly from ^(G5565 chōris) any associated
 external actions, and apart from the Law (i.e. the Torah: Genesis, Exodus, Leviticus, Numbers and Deuteronomy).
 
   Romans 3:21-24
@@ -8409,10 +8429,11 @@ The word chōris in a statement "A chōris B" doesn't mean that B does not exist
 where B is not taken into account", or "A distinct from B". So chōris means "without taking into account" or "as
 distinct from":
 
-  Matthew 14:21 - And those who ate were about five thousand men, besides (G5565 chōris) women and children. (ESV)
+  Matthew 14:21 - And those who ate were about five thousand men, besides ^(G5565 chōris) women and children.
+  (ESV)
 
-It would also be semantically correct to say, "deeds (G2041 ergōn; works) apart from (G5565 chōris) faith". Deeds
-apart from faith would be the external actions.
+It would also be semantically correct to say, "deeds ^(G2041 ergōn; works) apart from ^(G5565 chōris) faith".
+Deeds apart from faith would be the external actions.
 
 See how in his heart, Paul is willing, and in his mind he serves the law of God. But Paul is not reliant on his
 external actions (i.e. works). But works/deeds really talk about "both faith and external action united". Real
@@ -8598,23 +8619,23 @@ matter of faith and love for the truth in the heart that is strongly linked to a
 thing (I John 3:6-18, Romans 7:17-23), and their "way" of walking (Proverbs 1:28-31, Hebrews 13:7) and obeying
 Jesus does save (Hebrews 5:7-14) and God works through that person (Philippians 2:12-13).
 
-But it's faith apart from (G5565 chōris) works, which is counted. That is to say, it's the heart attitude of faith
-that is distinctly from any external action (think heart intention vs the external appearance of the outcome).
-Think Abel's faith as opposed to the evil in Cain's heart. They both had deeds, but only Abel had the faith which
-God commended, so Abel's deeds were good deeds. But from the love of evil in the heart, Cain had evil deeds. Deed
-= heart intention + external action. The external action isn't more important than having a loving faith in the
-heart (I Corinthians 13:2-3). We don't rely on the successful carrying out of the external action (Romans 7:17-23)
-or what we can observe from external appearances (II Corinthians 5:12), in order to have confidence (I John
-4:16-17) for the day of judgement. Rather, we should simply have genuine faith in Jesus and leave the commending
-to God. Real faith isn't anti-obedience, nor against imitating Jesus, nor against sincerely desiring to do good
-deeds, nor against resisting committing sin, but real faith need to recognise that without Jesus Christ's blood
-being shed, there is no atonement for sin. If a person rejects Jesus for who He is (i.e. Christ, Son of God) then
-it doesn't matter what good deeds they did or thought they had done (Ezekiel 18:20-24) as they're condemned (John
-8:23-24, John 3:17-21) for hating God. And so they must repent from disbelief and into having faith in Jesus in
-order to not perish (Luke 13:3). Jesus is God's righteousness revealed, and He practiced righteousness, and we
-must love righteousness rather than wickedness, and whether or not a person agrees with the person and work of
-Jesus Christ is basically, the ultimate test of that. From a love of righteousness, a person will produce good
-deeds.
+But it's faith apart from ^(G5565 chōris) works, which is counted. That is to say, it's the heart attitude of
+faith that is distinctly from any external action (think heart intention vs the external appearance of the
+outcome). Think Abel's faith as opposed to the evil in Cain's heart. They both had deeds, but only Abel had the
+faith which God commended, so Abel's deeds were good deeds. But from the love of evil in the heart, Cain had evil
+deeds. Deed = heart intention + external action. The external action isn't more important than having a loving
+faith in the heart (I Corinthians 13:2-3). We don't rely on the successful carrying out of the external action
+(Romans 7:17-23) or what we can observe from external appearances (II Corinthians 5:12), in order to have
+confidence (I John 4:16-17) for the day of judgement. Rather, we should simply have genuine faith in Jesus and
+leave the commending to God. Real faith isn't anti-obedience, nor against imitating Jesus, nor against sincerely
+desiring to do good deeds, nor against resisting committing sin, but real faith need to recognise that without
+Jesus Christ's blood being shed, there is no atonement for sin. If a person rejects Jesus for who He is (i.e.
+Christ, Son of God) then it doesn't matter what good deeds they did or thought they had done (Ezekiel 18:20-24) as
+they're condemned (John 8:23-24, John 3:17-21) for hating God. And so they must repent from disbelief and into
+having faith in Jesus in order to not perish (Luke 13:3). Jesus is God's righteousness revealed, and He practiced
+righteousness, and we must love righteousness rather than wickedness, and whether or not a person agrees with the
+person and work of Jesus Christ is basically, the ultimate test of that. From a love of righteousness, a person
+will produce good deeds.
 
 We do need to be saved into becoming producers of good deeds (Romans 2:9-11, John 8:34-35,36,42,51, Romans
 6:16-18), rather than to remain enslaved to doing evil deeds.
@@ -8769,12 +8790,12 @@ Justification clearly does not mean the same thing as salvation as Romans 10:10 
 justified for having faith in Jesus Christ in their heart then they can be saved (they then may call out to God
 for deliverance saying, for example, "Please save me, LORD Jesus Christ, Yahweh, Son of God."):
 
-  Romans 3:21,9:31,10:4-10 - But now the righteousness of God has been manifested apart from (G5565 chōris) the
-  law (G3551 nomou), although the Law and the Prophets bear witness to it— but that Israel who pursued a law that
+  Romans 3:21,9:31,10:4-10 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the
+  law ^(G3551 nomou), although the Law and the Prophets bear witness to it— but that Israel who pursued a law that
   would lead to righteousness did not succeed in reaching that law. For Christ is the end of the law for
   righteousness to everyone who believes. For Moses writes about the righteousness that is based on the law, that
-  the person who does (G4160 poiēsas; having done / having practiced) the commandments shall live by them. But the
-  righteousness based on faith says, Do not say in your heart, Who will ascend into heaven? (that is, to bring
+  the person who does ^(G4160 poiēsas; having done / having practiced) the commandments shall live by them. But
+  the righteousness based on faith says, Do not say in your heart, Who will ascend into heaven? (that is, to bring
   Christ down) or Who will descend into the abyss? (that is, to bring Christ up from the dead). But what does it
   say? The word is near you, in your mouth and in your heart (that is, the word of faith that we proclaim);
   because, if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from
@@ -8819,11 +8840,11 @@ the successful carrying out of external actions in the world):
   the circumcised by faith and the uncircumcised through faith. Do we then overthrow the law by this faith? By no
   means! On the contrary, we uphold the law. (ESV)
 
-The faith which a person is justified by is counted distinctly from (G5565 chōris) any corresponding external
+The faith which a person is justified by is counted distinctly from ^(G5565 chōris) any corresponding external
 actions and distinctly from any corresponding law of works (Galatians 3:12). The Old Covenant Law was pursued by
 some as though it was based on works and that is the problem:
 
-  Galatians 3:12 - But the law is not of faith, rather The one who does (G4160 poiēsas; having done) them shall
+  Galatians 3:12 - But the law is not of faith, rather The one who does ^(G4160 poiēsas; having done) them shall
   live by them. (ESV)
 
   Romans 9:30-32 - What shall we say, then? That Gentiles who did not pursue righteousness have attained it, that
@@ -8941,7 +8962,7 @@ kardia) of you (G4771 sou) Who (G5101 Tis) will ascend (G305 anabēsetai) into (
   off. It is not in heaven, that you should say, Who will ascend to heaven for us and bring it to us, that we may
   hear it and do it? Neither is it beyond the sea, that you should say, Who will go over the sea for us and bring
   it to us, that we may hear it and do it? But the word is very near you. It is in your mouth and in your heart,
-  so that you can do it (H6213 la·‘a·śō·ṯōw: that you may do it). (ESV)
+  so that you can do it ^(H6213 la·‘a·śō·ṯōw: that you may do it). (ESV)
 
 Faith is in the heart and confession is speaking the same as God. Justification is given to those who God commends
 as having faith in Jesus Christ and is a "here and now" thing for a "here and now" doing of faith (i.e. in the
@@ -8987,14 +9008,15 @@ Stop desiring evil and instead love the truth of God. If you want to come to bel
   of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 Mark 1:15 (Interlinear)
-and saying - Has been fulfilled the time and has drawn near the kingdom - of God repent and believe in the gospel
+^and ^saying ^- ^Has been fulfilled ^the ^time ^and ^has drawn near ^the ^kingdom ^- ^of God repent ^and ^believe
+^in ^the ^gospel
 
   John 20:27 - Then he said to Thomas, Put your finger here, and see my hands; and put out your hand, and place it
   in my side. Do not disbelieve, but believe. (ESV)
 
 Acts 28:24 (Interlinear)
-And (G2532 kai) some (G3588 hoi) indeed (G3303 men) were persuaded of (G3982 epeithonto) the things (G3588 tois)
-he is speaking (G3004 legomenois) some (G3588 hoi) however (G1161 de) disbelieved (G569 ēpistoun)
+And ^(G2532 kai) some ^(G3588 hoi) indeed ^(G3303 men) were persuaded of ^(G3982 epeithonto) the things ^(G3588
+tois) he is speaking ^(G3004 legomenois) some ^(G3588 hoi) however ^(G1161 de) disbelieved ^(G569 ēpistoun)
 
 Do the will of God, like Jesus Christ and like Abraham:
 
@@ -9018,7 +9040,7 @@ and love one-another (I John 3:23-24) as commanded (Romans 13:9)
 • John 6:40 - For this is the will of my Father, that everyone who looks on the Son and believes in him
 should have eternal life, and I will raise him up on the last day. (ESV)
 • Continuing to have faith in Jesus:
-• John 6:40 - For this is the will of my Father, that everyone who looks on (G2334 theōrōn; is
+• John 6:40 - For this is the will of my Father, that everyone who looks on ^(G2334 theōrōn; is
 beholding; V-PPA-NMS) the Son and believes in him should have eternal life, and I will raise him up
 on the last day. (ESV)
 • II John 1:9 - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have
@@ -9155,8 +9177,8 @@ will of God:
   Matthew 25:30 - And cast the worthless servant into the outer darkness. In that place there will be weeping and
   gnashing of teeth. (ESV)
 
-  Luke 12:47 - And that servant who knew his master's will but did not get ready (G2090 hetoimasas; having
-  prepared) or act (G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
+  Luke 12:47 - And that servant who knew his master's will but did not get ready ^(G2090 hetoimasas; having
+  prepared) or act ^(G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
 
 Holding faith in Jesus while going through suffering is sanctifying. Obeying Jesus while going through suffering
 is sanctifying. Suffering in and of itself is not sanctifying.
@@ -9334,7 +9356,7 @@ By faith obeying Jesus Christ leads to getting born-again. Obedience doesn't sta
 born-again:
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -9375,7 +9397,8 @@ enter the Kingdom of God:
   John 16:27 - for the Father himself loves you, because you have loved me and have believed that I came from God.
   (ESV)
 
-  Romans 6:7 - for he who has died has been justified (G1344 dedikaiōtai; has been freed/aquitted) from sin. (LSB)
+  Romans 6:7 - for he who has died has been justified ^(G1344 dedikaiōtai; has been freed/aquitted) from sin.
+  (LSB)
 
   Acts 13:38-39 - Let it be known to you therefore, brothers, that through this man forgiveness of sins is
   proclaimed to you, and by him everyone who believes is freed from everything from which you could not be freed
@@ -9582,7 +9605,7 @@ Loving our neighbouor involves also those neighbours who hate us:
   heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For
   if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you
   greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You
-  therefore must be perfect (G5046 teleioi; complete, mature), as your heavenly Father is perfect. (ESV)
+  therefore must be perfect ^(G5046 teleioi; complete, mature), as your heavenly Father is perfect. (ESV)
 
 The desires of the flesh are opposed to the desires of the Spirit. Those who walk by the flesh are "under the
 law", and the law is laid down for such people, and that is in accordance with the glorious gospel of God. And so
@@ -9720,20 +9743,20 @@ Mark 1:4 (Interlinear)
 ─────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek      Translation    Grammar
 ─────────────────────────────────────────────────────────────────────
-G1096         egeneto          ἐγένετο     came           V-AIM-3S
-G2491         Iōannēs          Ἰωάννης* ,  John           N-NMS
-G3588         ho               ὁ           -              Art-NMS
-G907          baptizōn         βαπτίζων    baptizing      V-PPA-NMS
-G1722         en               ἐν          in             Prep
-G3588         tē               τῇ          the            Art-DFS
-G2048         erēmō            ἐρήμῳ ,     wilderness     Adj-DFS
-G2532         kai              [καὶ]       and            Conj
-G2784         kēryssōn         κηρύσσων    proclaiming    V-PPA-NMS
-G908          baptisma         βάπτισμα    [a] baptism    N-ANS
-G3341         metanoias        μετανοίας   of repentance  N-GFS
-G1519         eis              εἰς         for            Prep
-G859          aphesin          ἄφεσιν      forgiveness    N-AFS
-G266          hamartiōn        ἁμαρτιῶν .  of sins        N-GFP
+^G1096        egeneto          ἐγένετο     came           V-AIM-3S
+^G2491        Iōannēs          Ἰωάννης* ,  John           N-NMS
+^G3588        ho               ὁ           -              Art-NMS
+^G907         baptizōn         βαπτίζων    baptizing      V-PPA-NMS
+^G1722        en               ἐν          in             Prep
+^G3588        tē               τῇ          the            Art-DFS
+^G2048        erēmō            ἐρήμῳ ,     wilderness     Adj-DFS
+^G2532        kai              [καὶ]       and            Conj
+^G2784        kēryssōn         κηρύσσων    proclaiming    V-PPA-NMS
+^G908         baptisma         βάπτισμα    [a] baptism    N-ANS
+^G3341        metanoias        μετανοίας   of repentance  N-GFS
+^G1519        eis              εἰς         for            Prep
+^G859         aphesin          ἄφεσιν      forgiveness    N-AFS
+^G266         hamartiōn        ἁμαρτιῶν .  of sins        N-GFP
 ─────────────────────────────────────────────────────────────────────
 
 Luke 3:3 (Interlinear)
@@ -9741,20 +9764,20 @@ Luke 3:3 (Interlinear)
 ──────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek        Translation       Grammar
 ──────────────────────────────────────────────────────────────────────────
-G2532         kai              καὶ         And                 Conj
-G2064         ēlthen           ἦλθεν       he went             V-AIA-3S
-G1519         eis              εἰς         into                Prep
-G3956         pasan            πᾶσαν       all                 Adj-AFS
-G3588         tēn              τὴν         the                 Art-AFS
-G4066         perichōron       περίχωρον   surrounding region  Adj-AFS
-G3588         tou              τοῦ         the                 Art-GMS
-G2446         Iordanou         Ἰορδάνου ,  Jordan              N-GMS
-G2784         kēryssōn         κηρύσσων    proclaiming         V-PPA-NMS
-G908          baptisma         βάπτισμα    a baptism           N-ANS
-G3341         metanoias        μετανοίας   of repentance       N-GFS
-G1519         eis              εἰς         for                 Prep
-G859          aphesin          ἄφεσιν      forgiveness         N-AFS
-G266          hamartiōn        ἁμαρτιῶν ;  of sins             N-GFP
+^G2532        kai              καὶ         And                 Conj
+^G2064        ēlthen           ἦλθεν       he went             V-AIA-3S
+^G1519        eis              εἰς         into                Prep
+^G3956        pasan            πᾶσαν       all                 Adj-AFS
+^G3588        tēn              τὴν         the                 Art-AFS
+^G4066        perichōron       περίχωρον   surrounding region  Adj-AFS
+^G3588        tou              τοῦ         the                 Art-GMS
+^G2446        Iordanou         Ἰορδάνου ,  Jordan              N-GMS
+^G2784        kēryssōn         κηρύσσων    proclaiming         V-PPA-NMS
+^G908         baptisma         βάπτισμα    a baptism           N-ANS
+^G3341        metanoias        μετανοίας   of repentance       N-GFS
+^G1519        eis              εἰς         for                 Prep
+^G859         aphesin          ἄφεσιν      forgiveness         N-AFS
+^G266         hamartiōn        ἁμαρτιῶν ;  of sins             N-GFP
 ──────────────────────────────────────────────────────────────────────────
 
 Luke 17:3 (Interlinear)
@@ -9762,20 +9785,20 @@ Luke 17:3 (Interlinear)
 ───────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek       Translation       Grammar
 ───────────────────────────────────────────────────────────────────────────
-G4337         prosechete       προσέχετε    Take heed         V-PMA-2P
-G1438         heautois         ἑαυτοῖς :    to yourselves     RefPro-DM3P
-G1437         ean              ἐὰν          if                Conj
-G264          hamartē          ἁμάρτῃ       should sin        V-ASA-3S
-G3588         ho               ὁ            the               Art-NMS
-G80           adelphos         ἀδελφός      brother           N-NMS
-G4771         sou              σου ,        of you            PPro-G2S
-G2008         epitimēson       ἐπιτίμησον   rebuke            V-AMA-2S
-G846          autō             αὐτῷ ;       him               PPro-DM3S
-G2532         kai              καὶ          and               Conj
-G1437         ean              ἐὰν          if                Conj
-G3340         metanoēsē        μετανοήσῃ ,  he should repent  V-ASA-3S
-G863          aphes            ἄφες         forgive           V-AMA-2S
-G846          autō             αὐτῷ .       him               PPro-DM3S
+^G4337        prosechete       προσέχετε    Take heed         V-PMA-2P
+^G1438        heautois         ἑαυτοῖς :    to yourselves     RefPro-DM3P
+^G1437        ean              ἐὰν          if                Conj
+^G264         hamartē          ἁμάρτῃ       should sin        V-ASA-3S
+^G3588        ho               ὁ            the               Art-NMS
+^G80          adelphos         ἀδελφός      brother           N-NMS
+^G4771        sou              σου ,        of you            PPro-G2S
+^G2008        epitimēson       ἐπιτίμησον   rebuke            V-AMA-2S
+^G846         autō             αὐτῷ ;       him               PPro-DM3S
+^G2532        kai              καὶ          and               Conj
+^G1437        ean              ἐὰν          if                Conj
+^G3340        metanoēsē        μετανοήσῃ ,  he should repent  V-ASA-3S
+^G863         aphes            ἄφες         forgive           V-AMA-2S
+^G846         autō             αὐτῷ .       him               PPro-DM3S
 ───────────────────────────────────────────────────────────────────────────
 
 Luke 17:4 (Interlinear)
@@ -9783,23 +9806,23 @@ Luke 17:4 (Interlinear)
 ───────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek      Translation      Grammar
 ───────────────────────────────────────────────────────────────────────
-G2532         kai              καὶ        And               Conj
-G1437         ean              ἐὰν        if                Conj
-G2034         heptakis         ἑπτάκις    seven times       Adv
-G3588         tēs              τῆς        in the            Art-GFS
-G2250         hēmeras          ἡμέρας     day               N-GFS
-G264          hamartēsē        ἁμαρτήσῃ   he should sin     V-ASA-3S
-G1519         eis              εἰς        against           Prep
-G4771         se               σὲ ,       you               PPro-A2S
-G2532         kai              καὶ        and               Conj
-G2034         heptakis         ἑπτάκις    seven times       Adv
-G1994         epistrepsē       ἐπιστρέψῃ  should return     V-ASA-3S
-G4314         pros             πρὸς       to                Prep
-G4771         se               σὲ ,       you               PPro-A2S
-G3004         legōn            λέγων      saying            V-PPA-NMS
-G3340         Metanoō          Μετανοῶ ,  I repent          V-PIA-1S
-G863          aphēseis         ἀφήσεις    you will forgive  V-FIA-2S
-G846          autō             αὐτῷ .     him               PPro-DM3S
+^G2532        kai              καὶ        And               Conj
+^G1437        ean              ἐὰν        if                Conj
+^G2034        heptakis         ἑπτάκις    seven times       Adv
+^G3588        tēs              τῆς        in the            Art-GFS
+^G2250        hēmeras          ἡμέρας     day               N-GFS
+^G264         hamartēsē        ἁμαρτήσῃ   he should sin     V-ASA-3S
+^G1519        eis              εἰς        against           Prep
+^G4771        se               σὲ ,       you               PPro-A2S
+^G2532        kai              καὶ        and               Conj
+^G2034        heptakis         ἑπτάκις    seven times       Adv
+^G1994        epistrepsē       ἐπιστρέψῃ  should return     V-ASA-3S
+^G4314        pros             πρὸς       to                Prep
+^G4771        se               σὲ ,       you               PPro-A2S
+^G3004        legōn            λέγων      saying            V-PPA-NMS
+^G3340        Metanoō          Μετανοῶ ,  I repent          V-PIA-1S
+^G863         aphēseis         ἀφήσεις    you will forgive  V-FIA-2S
+^G846         autō             αὐτῷ .     him               PPro-DM3S
 ───────────────────────────────────────────────────────────────────────
 
 Luke 24:47 (Interlinear)
@@ -9807,23 +9830,23 @@ Luke 24:47 (Interlinear)
 ───────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration      Greek        Translation      Grammar
 ───────────────────────────────────────────────────────────────────────────
-G2532         kai              καὶ            and               Conj
-G2784         kērychthēnai     κηρυχθῆναι     to be proclaimed  V-ANP
-G1909         epi              ἐπὶ            in                Prep
-G3588         tō               τῷ             the               Art-DNS
-G3686         onomati          ὀνόματι        name              N-DNS
-G846          autou            αὐτοῦ          of him            PPro-GM3S
-G3341         metanoian        μετάνοιαν      repentance        N-AFS
-G1519         eis              εἰς            and               Prep
-G859          aphesin          ἄφεσιν         forgiveness       N-AFS
-G266          hamartiōn        ἁμαρτιῶν ,     of sins           N-GFP
-G1519         eis              εἰς            to                Prep
-G3956         panta            πάντα          all               Adj-ANP
-G3588         ta               τὰ             -                 Art-ANP
-G1484         ethnē            ἔθνη ,         nations           N-ANP
-G756          arxamenoi        ἀρξάμενοι      having begun      V-APM-NMP
-G575          apo              ἀπὸ            at                Prep
-G2419         Ierousalēm       Ἰερουσαλήμ* .  Jerusalem         N-GFS
+^G2532        kai              καὶ            and               Conj
+^G2784        kērychthēnai     κηρυχθῆναι     to be proclaimed  V-ANP
+^G1909        epi              ἐπὶ            in                Prep
+^G3588        tō               τῷ             the               Art-DNS
+^G3686        onomati          ὀνόματι        name              N-DNS
+^G846         autou            αὐτοῦ          of him            PPro-GM3S
+^G3341        metanoian        μετάνοιαν      repentance        N-AFS
+^G1519        eis              εἰς            and               Prep
+^G859         aphesin          ἄφεσιν         forgiveness       N-AFS
+^G266         hamartiōn        ἁμαρτιῶν ,     of sins           N-GFP
+^G1519        eis              εἰς            to                Prep
+^G3956        panta            πάντα          all               Adj-ANP
+^G3588        ta               τὰ             -                 Art-ANP
+^G1484        ethnē            ἔθνη ,         nations           N-ANP
+^G756         arxamenoi        ἀρξάμενοι      having begun      V-APM-NMP
+^G575         apo              ἀπὸ            at                Prep
+^G2419        Ierousalēm       Ἰερουσαλήμ* .  Jerusalem         N-GFS
 ───────────────────────────────────────────────────────────────────────────
 
 Acts 2:38 (Interlinear)
@@ -9831,33 +9854,33 @@ Acts 2:38 (Interlinear)
 ───────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration      Greek        Translation      Grammar
 ───────────────────────────────────────────────────────────────────────────
-G4074         Petros           Πέτρος         Peter             N-NMS
-G1161         de               δὲ             moreover          Conj
-G4314         pros             πρὸς           to                Prep
-G846          autous           αὐτούς ,       them              PPro-AM3P
-G3340         Metanoēsate      Μετανοήσατε ,  Repent            V-AMA-2P
-G5346         phēsin           [φησίν] ,      says              V-PIA-3S
-G2532         kai              καὶ            and               Conj
-G907          baptisthētō      βαπτισθήτω ,   be baptized       V-AMP-3S
-G1538         hekastos         ἕκαστος        every one         Adj-NMS
-G4771         hymōn            ὑμῶν ,         of you            PPro-G2P
-G1909         epi              ἐπὶ            in                Prep
-G3588         tō               τῷ             the               Art-DNS
-G3686         onomati          ὀνόματι        name              N-DNS
-G2424         Iēsou            Ἰησοῦ          of Jesus          N-GMS
-G5547         Christou         Χριστοῦ ,      Christ            N-GMS
-G1519         eis              εἰς            for the           Prep
-G859          aphesin          ἄφεσιν         forgiveness       N-AFS
-G3588         tōn              τῶν            -                 Art-GFP
-G266          hamartiōn        ἁμαρτιῶν       of sins           N-GFP
-G4771         hymōn            ὑμῶν ,         your              PPro-G2P
-G2532         kai              καὶ            and               Conj
-G2983         lēmpsesthe       λήμψεσθε       you will receive  V-FIM-2P
-G3588         tēn              τὴν            the               Art-AFS
-G1431         dōrean           δωρεὰν         gift              N-AFS
-G3588         tou              τοῦ            of the            Art-GNS
-G40           Hagiou           Ἁγίου          Holy              Adj-GNS
-G4151         Pneumatos        Πνεύματος .    Spirit            N-GNS
+^G4074        Petros           Πέτρος         Peter             N-NMS
+^G1161        de               δὲ             moreover          Conj
+^G4314        pros             πρὸς           to                Prep
+^G846         autous           αὐτούς ,       them              PPro-AM3P
+^G3340        Metanoēsate      Μετανοήσατε ,  Repent            V-AMA-2P
+^G5346        phēsin           [φησίν] ,      says              V-PIA-3S
+^G2532        kai              καὶ            and               Conj
+^G907         baptisthētō      βαπτισθήτω ,   be baptized       V-AMP-3S
+^G1538        hekastos         ἕκαστος        every one         Adj-NMS
+^G4771        hymōn            ὑμῶν ,         of you            PPro-G2P
+^G1909        epi              ἐπὶ            in                Prep
+^G3588        tō               τῷ             the               Art-DNS
+^G3686        onomati          ὀνόματι        name              N-DNS
+^G2424        Iēsou            Ἰησοῦ          of Jesus          N-GMS
+^G5547        Christou         Χριστοῦ ,      Christ            N-GMS
+^G1519        eis              εἰς            for the           Prep
+^G859         aphesin          ἄφεσιν         forgiveness       N-AFS
+^G3588        tōn              τῶν            -                 Art-GFP
+^G266         hamartiōn        ἁμαρτιῶν       of sins           N-GFP
+^G4771        hymōn            ὑμῶν ,         your              PPro-G2P
+^G2532        kai              καὶ            and               Conj
+^G2983        lēmpsesthe       λήμψεσθε       you will receive  V-FIM-2P
+^G3588        tēn              τὴν            the               Art-AFS
+^G1431        dōrean           δωρεὰν         gift              N-AFS
+^G3588        tou              τοῦ            of the            Art-GNS
+^G40          Hagiou           Ἁγίου          Holy              Adj-GNS
+^G4151        Pneumatos        Πνεύματος .    Spirit            N-GNS
 ───────────────────────────────────────────────────────────────────────────
 
 Acts 5:31 (Interlinear)
@@ -9865,24 +9888,24 @@ Acts 5:31 (Interlinear)
 ───────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek     Translation   Grammar
 ───────────────────────────────────────────────────────────────────
-G3778         touton           τοῦτον      Him          DPro-AMS
-G3588         ho               ὁ           -            Art-NMS
-G2316         Theos            Θεὸς ,      God          N-NMS
-G747          Archēgon         Ἀρχηγὸν     Prince       N-AMS
-G2532         kai              καὶ         and          Conj
-G4990         Sōtēra           Σωτῆρα ,    Savior       N-AMS
-G5312         hypsōsen         ὕψωσεν ,    exalted      V-AIA-3S
-G3588         tē               τῇ          by the       Art-DFS
-G1188         dexia            δεξιᾷ       right hand   Adj-DFS
-G846          autou            αὐτοῦ ,     of him       PPro-GM3S
-G3588         tou              τοῦ         -            Art-GNS
-G1325         dounai           δοῦναι      to give      V-ANA
-G3341         metanoian        μετάνοιαν   repentance   N-AFS
-G3588         tō               τῷ          -            Art-DMS
-G2474         Israēl           Ἰσραὴλ ,    to Israel    N-DMS
-G2532         kai              καὶ         and          Conj
-G859          aphesin          ἄφεσιν      forgiveness  N-AFS
-G266          hamartiōn        ἁμαρτιῶν .  of sins      N-GFP
+^G3778        touton           τοῦτον      Him          DPro-AMS
+^G3588        ho               ὁ           -            Art-NMS
+^G2316        Theos            Θεὸς ,      God          N-NMS
+^G747         Archēgon         Ἀρχηγὸν     Prince       N-AMS
+^G2532        kai              καὶ         and          Conj
+^G4990        Sōtēra           Σωτῆρα ,    Savior       N-AMS
+^G5312        hypsōsen         ὕψωσεν ,    exalted      V-AIA-3S
+^G3588        tē               τῇ          by the       Art-DFS
+^G1188        dexia            δεξιᾷ       right hand   Adj-DFS
+^G846         autou            αὐτοῦ ,     of him       PPro-GM3S
+^G3588        tou              τοῦ         -            Art-GNS
+^G1325        dounai           δοῦναι      to give      V-ANA
+^G3341        metanoian        μετάνοιαν   repentance   N-AFS
+^G3588        tō               τῷ          -            Art-DMS
+^G2474        Israēl           Ἰσραὴλ ,    to Israel    N-DMS
+^G2532        kai              καὶ         and          Conj
+^G859         aphesin          ἄφεσιν      forgiveness  N-AFS
+^G266         hamartiōn        ἁμαρτιῶν .  of sins      N-GFP
 ───────────────────────────────────────────────────────────────────
 
 Acts 8:22 (Interlinear)
@@ -9890,26 +9913,26 @@ Acts 8:22 (Interlinear)
 ────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek        Translation     Grammar
 ────────────────────────────────────────────────────────────────────────
-G3340         metanoēson       μετανόησον  Repent             V-AMA-2S
-G3767         oun              οὖν         therefore          Conj
-G575          apo              ἀπὸ         of                 Prep
-G3588         tēs              τῆς         the                Art-GFS
-G2549         kakias           κακίας      wickedness         N-GFS
-G4771         sou              σου         of yours           PPro-G2S
-G3778         tautēs           ταύτης ,    this               DPro-GFS
-G2532         kai              καὶ         and                Conj
-G1189         deēthēti         δεήθητι     pray earnestly to  V-AMP-2S
-G3588         tou              τοῦ         the                Art-GMS
-G2962         Kyriou           Κυρίου ,    Lord               N-GMS
-G1487         ei               εἰ          if                 Conj
-G687          ara              ἄρα         indeed             Conj
-G863          aphethēsetai     ἀφεθήσεταί  will be forgiven   V-FIP-3S
-G4771         soi              σοι         you                PPro-D2S
-G3588         hē               ἡ           the                Art-NFS
-G1963         epinoia          ἐπίνοια     intent             N-NFS
-G3588         tēs              τῆς         of the             Art-GFS
-G2588         kardias          καρδίας     heart              N-GFS
-G4771         sou              σου ;       of you             PPro-G2S
+^G3340        metanoēson       μετανόησον  Repent             V-AMA-2S
+^G3767        oun              οὖν         therefore          Conj
+^G575         apo              ἀπὸ         of                 Prep
+^G3588        tēs              τῆς         the                Art-GFS
+^G2549        kakias           κακίας      wickedness         N-GFS
+^G4771        sou              σου         of yours           PPro-G2S
+^G3778        tautēs           ταύτης ,    this               DPro-GFS
+^G2532        kai              καὶ         and                Conj
+^G1189        deēthēti         δεήθητι     pray earnestly to  V-AMP-2S
+^G3588        tou              τοῦ         the                Art-GMS
+^G2962        Kyriou           Κυρίου ,    Lord               N-GMS
+^G1487        ei               εἰ          if                 Conj
+^G687         ara              ἄρα         indeed             Conj
+^G863         aphethēsetai     ἀφεθήσεταί  will be forgiven   V-FIP-3S
+^G4771        soi              σοι         you                PPro-D2S
+^G3588        hē               ἡ           the                Art-NFS
+^G1963        epinoia          ἐπίνοια     intent             N-NFS
+^G3588        tēs              τῆς         of the             Art-GFS
+^G2588        kardias          καρδίας     heart              N-GFS
+^G4771        sou              σου ;       of you             PPro-G2S
 ────────────────────────────────────────────────────────────────────────
 
   Matthew 18:15 - If your brother sins against you, go and tell him his fault, between you and him alone. If he
@@ -10027,7 +10050,7 @@ Those who are the good soil have the love of truth (God's Word) in their heart (
   John 1:14 - And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son
   from the Father, full of grace and truth. (ESV)
 
-  John 14:6 - Jesus said to him, I am the way, and the truth (G225 alētheia), and the life. No one comes to the
+  John 14:6 - Jesus said to him, I am the way, and the truth ^(G225 alētheia), and the life. No one comes to the
   Father except through me. (ESV)
 
   I John 4:19-21 - We love because he first loved us. If anyone says, I love God, and hates his brother, he is a
@@ -10063,8 +10086,8 @@ will of God:
   Matthew 25:30 - And cast the worthless servant into the outer darkness. In that place there will be weeping and
   gnashing of teeth. (ESV)
 
-  Luke 12:47 - And that servant who knew his master's will but did not get ready (G2090 hetoimasas; having
-  prepared) or act (G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
+  Luke 12:47 - And that servant who knew his master's will but did not get ready ^(G2090 hetoimasas; having
+  prepared) or act ^(G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
 
 While God does draw people to Jesus Christ, that does't mean that the person who has been "called" will be saved.
 We have to continue on in the love of the truth. When someone loves the world or the things of the world, they are
@@ -10413,7 +10436,7 @@ good without fear of suffering and endure any suffering that may come from that:
   heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For
   if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you
   greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You
-  therefore must be perfect (G5046 teleioi; complete, mature), as your heavenly Father is perfect. (ESV)
+  therefore must be perfect ^(G5046 teleioi; complete, mature), as your heavenly Father is perfect. (ESV)
 
 Some people take that word in Matt 5:48 which is translated into English as "perfect" to mean "sinless
 perfection", but that's not what it means here. It's instructing to love not "only in part" but in a "complete"
@@ -10427,7 +10450,7 @@ way. God sends the rain on the just and the unjust. We should love others the wa
   confidence for the day of judgment, because as he is so also are we in this world. (ESV)
 
 There is no fear in agape love. "Perfect love" casts out fear. Perfect love is what Jesus embodies. The one
-fearing (G5399 phoboumenos) has the "fear torment" (G5401 phobos) (G2851 kolasin).
+fearing ^(G5399 phoboumenos) has the "fear torment" ^(G5401 phobos) ^(G2851 kolasin).
 
   I John 4:16-21 - So we have come to know and to believe the love that God has for us. God is love, and whoever
   abides in love abides in God, and God abides in him. By this is love perfected with us, so that we may have
@@ -10438,14 +10461,14 @@ fearing (G5399 phoboumenos) has the "fear torment" (G5401 phobos) (G2851 kolasin
   have from him: whoever loves God must also love his brother. (ESV)
 
 I John 4:18 (Interlinear)
-Fear (G5401 phobos) not (G3756 ouk) there is (G1510 estin) in (G1722 en) - (G3588 tē) love (G26 agapē) but (G235
-all’) - (G3588 hē) perfect (G5046 teleia) love (G26 agapē) out (G1854 exō) casts (G906 ballei) - (G3588 ton) fear
-(G5401 phobon) because (G3754 hoti) the (G3588 ho) fear (G5401 phobos) torment (G2851 kolasin) has (G2192 echei)
-the [one] (G3588 ho) moreover (G1161 de) fearing (G5399 phoboumenos) not (G3756 ou) has been perfected (G5048
-teteleiōtai) in (G1722 en) - (G3588 tē) love (G26 agapē)
+Fear ^(G5401 phobos) not ^(G3756 ouk) there is ^(G1510 estin) in ^(G1722 en) - ^(G3588 tē) love ^(G26 agapē) but
+^(G235 all’) - ^(G3588 hē) perfect ^(G5046 teleia) love ^(G26 agapē) out ^(G1854 exō) casts ^(G906 ballei) -
+^(G3588 ton) fear ^(G5401 phobon) because ^(G3754 hoti) the ^(G3588 ho) fear ^(G5401 phobos) torment ^(G2851
+kolasin) has ^(G2192 echei) the [one] ^(G3588 ho) moreover ^(G1161 de) fearing ^(G5399 phoboumenos) not ^(G3756
+ou) has been perfected ^(G5048 teteleiōtai) in ^(G1722 en) - ^(G3588 tē) love ^(G26 agapē)
 
   II Corinthians 7:1 - Since we have these promises, beloved, let us cleanse ourselves from every defilement of
-  body and spirit, bringing holiness to completion in the fear (G5401 phobō) of God (G2316 Theou). (ESV)
+  body and spirit, bringing holiness to completion in the fear ^(G5401 phobō) of God ^(G2316 Theou). (ESV)
 
 So Jesus Christ has demonstrated perfect love for us in enduring suffering for doing good. God is able to
 perfectly love us, and has demonstrated it. God has no fear of man. Jesus, the Son of God, being God also, does
@@ -10549,7 +10572,7 @@ Giving up one's life for Jesus' sake means for the sake of His mission:
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
 God has demonstrated perfect love for us.
@@ -10658,7 +10681,7 @@ Even Jesus Christ resisted temptation, I believe in the fear of God, His Father:
   destroy both soul and body in hell. (ESV)
 
   Hebrews 5:7 - In the days of his flesh, Jesus offered up prayers and supplications, with loud cries and tears,
-  to him who was able to save him from death, and he was heard because of his reverence (G2124 eulabeia; caution,
+  to him who was able to save him from death, and he was heard because of his reverence ^(G2124 eulabeia; caution,
   reverance, godly fear). (ESV)
 
   Hebrews 1:9 - You have loved righteousness and hated wickedness; therefore God, your God, has anointed you with
@@ -10968,9 +10991,9 @@ The Gospel is able to build a person up to give them an inheritance among all th
 those who have been sanctified, who have been cleaned up that they no longer practice ungodliness, and love in the
 way God requires):
 
-  Acts 20:32 - And now I commend you to God and to the word of his grace, which is able (G1410 dynamenō; being
-  able) to build you up (G3618 oikodomēsai; to build up) and to give you the inheritance among all those who are
-  sanctified (G37 hēgiasmenois; having been sanctified). (ESV)
+  Acts 20:32 - And now I commend you to God and to the word of his grace, which is able ^(G1410 dynamenō; being
+  able) to build you up ^(G3618 oikodomēsai; to build up) and to give you the inheritance among all those who are
+  sanctified ^(G37 hēgiasmenois; having been sanctified). (ESV)
 
 So in my understanding there is a distinction between entering and inheriting the Kingdom. To inherit the Kingdom
 of God, a person needs to have put on incorruption. I take it a person inherits the Kingdom of God with their
@@ -11051,19 +11074,19 @@ God draws a person to His Son Jesus as they learn from Him. Glory to God alone. 
 
 When a person starts having faith in Jesus Christ, they are sealed with the promised Holy Spirit.
 
-I think that "guarantee" might be too strong of a translation for (G728 ἀρραβών) it makes it sound as though
+I think that "guarantee" might be too strong of a translation for ^(G728 ἀρραβών) it makes it sound as though
 nothing could go wrong. But the Bible warns us that we must not "rebel", that rather we must continue in faith,
 not hardening our hearts (Hebrews 3:12-19, Ephesians 5:1-21), that we must not fall away by having an "evil,
 unbelieving heart". The Bible warns us that we must not practice the works of the flesh if we want to have an
 inheritance in the kingdom of Christ and God (Galatians 5:18-25):
 
   Ephesians 1:13-14 - In him you also, when you heard the word of truth, the gospel of your salvation, and
-  believed in him, were sealed with the promised Holy Spirit, who is the guarantee (G728 earnest, pledge, a token
+  believed in him, were sealed with the promised Holy Spirit, who is the guarantee ^(G728 earnest, pledge, a token
   of what is to come) of our inheritance until we acquire possession of it, to the praise of his glory. (ESV)
 
   II Timothy 4:7 - I have fought the good fight, I have finished the race, I have kept the faith. (ESV)
 
-(G728 earnest, pledge, a token of what is to come)
+^(G728 earnest, pledge, a token of what is to come)
 
  | Original Word: ἀρραβών
  | Part of Speech: Noun, Masculine
@@ -11086,9 +11109,9 @@ way God requires):
   deceive you with empty words, for because of these things the wrath of God comes upon the sons of disobedience.
   (ESV)
 
-  Acts 20:32 - And now I commend you to God and to the word of his grace, which is able (G1410 dynamenō; being
-  able) to build you up (G3618 oikodomēsai; to build up) and to give you the inheritance among all those who are
-  sanctified (G37 hēgiasmenois; having been sanctified). (ESV)
+  Acts 20:32 - And now I commend you to God and to the word of his grace, which is able ^(G1410 dynamenō; being
+  able) to build you up ^(G3618 oikodomēsai; to build up) and to give you the inheritance among all those who are
+  sanctified ^(G37 hēgiasmenois; having been sanctified). (ESV)
 
   Galatians 5:18-25 - But if you are led by the Spirit, you are not under the law. Now the works of the flesh are
   evident: sexual immorality, impurity, sensuality, idolatry, sorcery, enmity, strife, jealousy, fits of anger,
@@ -11200,7 +11223,7 @@ treasuring Jesus Christ and His word). That person at some stage on their walk d
 the Spirit):
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -11380,7 +11403,7 @@ But before and after being born-again of the spirit (baptised into Jesus Christ'
 abiding in Jesus Christ's commandments in order to remain in Him:
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -11463,8 +11486,8 @@ the body of sin (which the person born of God carries around) may be brought to 
 they may "enter the Kingdom of God":
 
   Romans 8:12-15 - So then, brothers, we are debtors, not to the flesh, to live according to the flesh. For if you
-  live according to the flesh you will die, but if by the Spirit you put to death (G2289 thanatoute) the deeds of
-  the body (G4983 sōmatos), you will live. For all who are led by the Spirit of God are sons of God. For you did
+  live according to the flesh you will die, but if by the Spirit you put to death ^(G2289 thanatoute) the deeds of
+  the body ^(G4983 sōmatos), you will live. For all who are led by the Spirit of God are sons of God. For you did
   not receive the spirit of slavery to fall back into fear, but you have received the Spirit of adoption as sons,
   by whom we cry, Abba! Father! (ESV)
 
@@ -11497,7 +11520,7 @@ This striving involves resisting evil, overcoming evil with good, while holding 
 
   Philippians 1:27-30 - Only let your manner of life be worthy of the gospel of Christ, so that whether I come and
   see you or am absent, I may hear of you that you are standing firm in one spirit, with one mind striving side by
-  side (G4866 synathlountes; striving together) for the faith of the gospel, and not frightened in anything by
+  side ^(G4866 synathlountes; striving together) for the faith of the gospel, and not frightened in anything by
   your opponents. This is a clear sign to them of their destruction, but of your salvation, and that from God. For
   it has been granted to you that for the sake of Christ you should not only believe in him but also suffer for
   his sake, engaged in the same conflict that you saw I had and now hear that I still have. (ESV)
@@ -11551,7 +11574,7 @@ redeemed only after that. The flesh must also die that it may also be redeemed (
 raptured alive):
 
   Romans 8:23 - And not only the creation, but we ourselves, who have the firstfruits of the Spirit, groan
-  inwardly as we wait eagerly for adoption as sons, the redemption of our bodies (G4983 sōmatos). (ESV)
+  inwardly as we wait eagerly for adoption as sons, the redemption of our bodies ^(G4983 sōmatos). (ESV)
 
   I Thessalonians 4:17 - Then we who are alive, who are left, will be caught up together with them in the clouds
   to meet the Lord in the air, and so we will always be with the Lord. (ESV)
@@ -11682,7 +11705,7 @@ keep God's law (Romans 7:9-13):
 Thirdly, Jesus Himself says that a believer, though they die, yet they will live:
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -11780,7 +11803,7 @@ they get born-again) that they might know that Jesus abides in them:
   in us, by the Spirit whom he has given us. (ESV)
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -11864,7 +11887,7 @@ Someone holding faith in Jesus will eventually get born-again if they haven't al
 repentance (faith involves turning away from sin):
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -12244,7 +12267,7 @@ believer receives their resurrection body (the physical death and rebirth of the
   I Corinthians 15:36 - You foolish person! What you sow does not come to life unless it dies. (ESV)
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -12252,9 +12275,9 @@ The Gospel is able to build a person up to give them an inheritance among all th
 those who have been sanctified, who have been cleaned up that they no longer practice ungodliness, and love in the
 way God requires):
 
-  Acts 20:32 - And now I commend you to God and to the word of his grace, which is able (G1410 dynamenō; being
-  able) to build you up (G3618 oikodomēsai; to build up) and to give you the inheritance among all those who are
-  sanctified (G37 hēgiasmenois; having been sanctified). (ESV)
+  Acts 20:32 - And now I commend you to God and to the word of his grace, which is able ^(G1410 dynamenō; being
+  able) to build you up ^(G3618 oikodomēsai; to build up) and to give you the inheritance among all those who are
+  sanctified ^(G37 hēgiasmenois; having been sanctified). (ESV)
 
 Real faith still has the fear of God in it, so when a person comes to faith, they come to faith preferring God to
 evil. When a person comes to God in faith, they are, in having faith, by definition not committing sin from the
@@ -12422,7 +12445,7 @@ against my will (like the Apostle Paul described in Romans 7):
   another earnestly from a pure heart, (ESV)
 
   II Corinthians 7:1 - Since we have these promises, beloved, let us cleanse ourselves from every defilement of
-  body and spirit, bringing holiness to completion in the fear (G5401 phobō) of God (G2316 Theou). (ESV)
+  body and spirit, bringing holiness to completion in the fear ^(G5401 phobō) of God ^(G2316 Theou). (ESV)
 
 A large contributor of the damage done is what appears to be a trap/snare which I think must have been an attack
 from Satan which I was attacked by shortly after I was born-again after I began resisting bad doctrine (including
@@ -12456,7 +12479,7 @@ gospel, and we must be participants:
   Philippians 1:1-11 - Paul and Timothy, servants of Christ Jesus, To all the saints in Christ Jesus who are at
   Philippi, with the overseers and deacons: Grace to you and peace from God our Father and the Lord Jesus Christ.
   I thank my God in all my remembrance of you, always in every prayer of mine for you all making my prayer with
-  joy, because of your partnership (G2842 koinónia; Fellowship, communion, participation, sharing) in the gospel
+  joy, because of your partnership ^(G2842 koinónia; Fellowship, communion, participation, sharing) in the gospel
   from the first day until now. And I am sure of this, that he who began a good work in you will bring it to
   completion at the day of Jesus Christ. It is right for me to feel this way about you all, because I hold you in
   my heart, for you are all partakers with me of grace, both in my imprisonment and in the defense and
@@ -12465,7 +12488,7 @@ gospel, and we must be participants:
   approve what is excellent, and so be pure and blameless for the day of Christ, filled with the fruit of
   righteousness that comes through Jesus Christ, to the glory and praise of God. (ESV)
 
-  I John 1:7 - But if we walk in the light, as he is in the light, we have fellowship (G2842 koinōnian;
+  I John 1:7 - But if we walk in the light, as he is in the light, we have fellowship ^(G2842 koinōnian;
   fellowship) with one another, and the blood of Jesus his Son cleanses us from all sin. (ESV)
 
 Whoever legitimately abides in Jesus will produce fruit (John 15:5, John 15:8, Luke 8:12-15, Matthew 25:22-23).
@@ -13015,7 +13038,7 @@ faith.
   wilderness: Prepare the way of the Lord, make his paths straight. Every valley shall be filled, and every
   mountain and hill shall be made low, and the crooked shall become straight, and the rough places shall become
   level ways, and all flesh shall see the salvation of God. He said therefore to the crowds that came out to be
-  baptized by him, You brood of vipers! Who warned you to flee from (G575 apo; from, away from, of, by) the wrath
+  baptized by him, You brood of vipers! Who warned you to flee from ^(G575 apo; from, away from, of, by) the wrath
   to come? Bear fruits in keeping with repentance. And do not begin to say to yourselves, We have Abraham as our
   father. For I tell you, God is able from these stones to raise up children for Abraham. Even now the axe is laid
   to the root of the trees. Every tree therefore that does not bear good fruit is cut down and thrown into the
@@ -13106,26 +13129,26 @@ We should just do what the Lord Jesus Christ says and disregard the advice of th
 
 The person who does not "work" but "does" faith in Jesus, that person's faith is counted as righteousness:
 
-  Romans 4:4-6 - Now to the one who works (G2038 ergazomenō; is working for payment), his wages are not counted as
-  a gift but as his due. And to the one who does not work (G2038 ergazomenō; is working for payment) but trusts
-  him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing
-  of the one to whom God counts righteousness apart from (G5565 chōris) works (G2041 ergōn): (ESV)
+  Romans 4:4-6 - Now to the one who works ^(G2038 ergazomenō; is working for payment), his wages are not counted
+  as a gift but as his due. And to the one who does not work ^(G2038 ergazomenō; is working for payment) but
+  trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the
+  blessing of the one to whom God counts righteousness apart from ^(G5565 chōris) works ^(G2041 ergōn): (ESV)
 
 A person who has been forgiven much, loves much. So somebody who is forgiven by Jesus will love Jesus, and a
 person who loves Jesus will be "law of faith"-abiding (John 14:15, Romans 3:27, I Corinthians 9:21, Matthew
 13:41):
 
-  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
-  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
-  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
-  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
-  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
-  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
-  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
-  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
-  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, “Simon, I have something to say to you.” And he answered,
+  “Say it, Teacher.” ^41 “A certain moneylender had two debtors. One owed five hundred denarii, and the other
+  fifty. ^42 When they could not pay, he cancelled the debt of both. Now which of them will love him more?” ^43
+  Simon answered, “The one, I suppose, for whom he cancelled the larger debt.” And he said to him, “You have
+  judged rightly.” ^44 Then turning toward the woman he said to Simon, “Do you see this woman? I entered your
+  house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair.
+  ^45 You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint
+  my head with oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are
+  many, are forgiven—for she loved much. But he who is forgiven little, loves little.” ^48 And he said to her,
+  “Your sins are forgiven.” ^49 Then those who were at table with him began to say among themselves, “Who is this,
+  who even forgives sins?” ^50 And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
 
   John 14:15 - If you love me, you will keep my commandments. (ESV)
 
@@ -13213,8 +13236,8 @@ have the love of God perfected in them:
   him, but whoever keeps his word, in him truly the love of God is perfected. By this we may be sure that we are
   in him: whoever says he abides in him ought to walk in the same way in which he walked. (ESV)
 
-  Romans 3:28 - For we hold that one is justified by faith apart from works (G2041 ergōn; works) of the law (G3551
-  nomou; of the Law). (ESV)
+  Romans 3:28 - For we hold that one is justified by faith apart from works ^(G2041 ergōn; works) of the law
+  ^(G3551 nomou; of the Law). (ESV)
 
   Romans 9:30-32 - What shall we say, then? That Gentiles who did not pursue righteousness have attained it, that
   is, a righteousness that is by faith; but that Israel who pursued a law that would lead to righteousness did not
@@ -13370,8 +13393,8 @@ Having knowledge of God involves having an understanding of Him. So the knowledg
 walking in His ways, and not merely "reading about" Him:
 
   I Timothy 6:20-21 - O Timothy, guard the deposit entrusted to you. Avoid the irreverent babble and
-  contradictions (G477 antitheseis; opposing ideas) of what is falsely called knowledge, for by professing it some
-  have swerved from the faith. Grace be with you. (ESV)
+  contradictions ^(G477 antitheseis; opposing ideas) of what is falsely called knowledge, for by professing it
+  some have swerved from the faith. Grace be with you. (ESV)
 
   Proverbs 1:7 - The fear of the LORD is the beginning of knowledge; fools despise wisdom and instruction. (ESV)
 
@@ -13398,8 +13421,8 @@ You don't eventually get humble after you figure things out.
 The Gospel of Jesus Christ does not contradict itself:
 
   I Timothy 6:20-21 - O Timothy, guard the deposit entrusted to you. Avoid the irreverent babble and
-  contradictions (G477 antitheseis; opposing ideas) of what is falsely called knowledge, for by professing it some
-  have swerved from the faith. Grace be with you. (ESV)
+  contradictions ^(G477 antitheseis; opposing ideas) of what is falsely called knowledge, for by professing it
+  some have swerved from the faith. Grace be with you. (ESV)
 
 This verse here does not say that effort is against faith. Just because it depends on God who has mercy, does not
 mean that effort is against faith. God may look at a person's efforts and decide to have mercy on them:
@@ -13484,9 +13507,9 @@ we should be doing as Jesus instructed (i.e. having faith in Him with love for o
   I John 2:5 - Whoever, however, keeps His word truly (in reality), in him the love of God has been perfected. By
   this we know that in Him we are. (Interlinear)
 
-  John 3:21 - The [one] however practicing (G4160 poiōn; doing) the truth (G225 alētheian) comes (G2064 erchetai)
-  to the Light (G5457 phōs) that may be manifest (G5319 phanerōthē) his works (G2041 erga) that in God (G2316
-  Theō) have been (G1510 estin) done (G2038 eirgasmena) (Interlinear)
+  John 3:21 - The [one] however practicing ^(G4160 poiōn; doing) the truth ^(G225 alētheian) comes ^(G2064
+  erchetai) to the Light ^(G5457 phōs) that may be manifest ^(G5319 phanerōthē) his works ^(G2041 erga) that in
+  God ^(G2316 Theō) have been ^(G1510 estin) done ^(G2038 eirgasmena) (Interlinear)
 
 Jesus is the Truth (John 14:6) and we must obey the Truth (Romans 2:8). Jesus is our Righteousness (I Corinthians
 1:30) if we keep His commandments from faith in and love for Him (John 14:1, John 14:15, Hebrews 1:8-9, John
@@ -13643,15 +13666,15 @@ heart:
   Ephesians 5:5-8 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (ESV)
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
   I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
   know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
-  him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
+  him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
   (ESV)
 
   III John 1:11 - Beloved, do not imitate evil but imitate good. Whoever does good is from God; whoever does evil
@@ -13730,7 +13753,7 @@ God and hate evil. And that's for our own good (Proverbs 8:35-36).
 With the fear of God we want to please God, not displease Him, and it's for our own good:
 
   Proverbs 6:16-19 - There are six things that the LORD hates, seven that are an abomination to him: haughty
-  (H7311 rā·mō·wṯ; haughty, proud) eyes, a lying tongue, and hands that shed innocent blood, a heart that devises
+  ^(H7311 rā·mō·wṯ; haughty, proud) eyes, a lying tongue, and hands that shed innocent blood, a heart that devises
   wicked plans, feet that make haste to run to evil, a false witness who breathes out lies, and one who sows
   discord among brothers. (ESV)
 
@@ -13741,21 +13764,21 @@ With the fear of God we want to please God, not displease Him, and it's for our 
   giving you cause to boast about us, so that you may be able to answer those who boast about outward appearance
   and not about what is in the heart. (ESV)
 
-We have to be "doers" (G4160 poiōn; doing) of Jesus' words, "doers" of the truth:
+We have to be "doers" ^(G4160 poiōn; doing) of Jesus' words, "doers" of the truth:
 
-  John 3:21 - The [one] however practicing (G4160 poiōn; doing) the truth (G225 alētheian) comes (G2064 erchetai)
-  to the Light (G5457 phōs) that may be manifest (G5319 phanerōthē) his works (G2041 erga) that in God (G2316
-  Theō) have been (G1510 estin) done (G2038 eirgasmena) (Interlinear)
+  John 3:21 - The [one] however practicing ^(G4160 poiōn; doing) the truth ^(G225 alētheian) comes ^(G2064
+  erchetai) to the Light ^(G5457 phōs) that may be manifest ^(G5319 phanerōthē) his works ^(G2041 erga) that in
+  God ^(G2316 Theō) have been ^(G1510 estin) done ^(G2038 eirgasmena) (Interlinear)
 
   John 3:17-21 - For God did not send his Son into the world to condemn the world, but in order that the world
   might be saved through him. Whoever believes in him is not condemned, but whoever does not believe is condemned
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
-  Luke 6:47-49 - Everyone who comes to me and hears my words and does (G4160 poiōn; doing) them, I will show you
+  Luke 6:47-49 - Everyone who comes to me and hears my words and does ^(G4160 poiōn; doing) them, I will show you
   what he is like: he is like a man building a house, who dug deep and laid the foundation on the rock. And when a
   flood arose, the stream broke against that house and could not shake it, because it had been well built. But the
   one who hears and does not do them is like a man who built a house on the ground without a foundation. When the
@@ -13789,14 +13812,14 @@ example) then I do not think they could have a genuine faith in God or in Jesus 
 Jesus, a person would continue abiding in His teachings, walking as He walked. Denying oneself involves denying
 the old life and following Jesus means walking in the new life:
 
-  Matthew 19:16-22 - And behold, a man came up to him, saying, Teacher, what good deed must I do to have eternal
-  life? And he said to him, Why do you ask me about what is good? There is only one who is good. If you would
-  enter life, keep the commandments. He said to him, Which ones? And Jesus said, You shall not murder, You shall
-  not commit adultery, You shall not steal, You shall not bear false witness, Honor your father and mother, and,
-  You shall love your neighbor as yourself. The young man said to him, All these I have kept. What do I still
-  lack? Jesus said to him, If you would be perfect, go, sell what you possess and give to the poor, and you will
-  have treasure in heaven; and come, follow me. When the young man heard this he went away sorrowful, for he had
-  great possessions. (ESV)
+  Matthew 19:16-22 - ^16 And behold, a man came up to him, saying, “Teacher, what good deed must I do to have
+  eternal life?” ^17 And he said to him, “Why do you ask me about what is good? There is only one who is good. If
+  you would enter life, keep the commandments.” ^18 He said to him, “Which ones?” And Jesus said, “You shall not
+  murder, You shall not commit adultery, You shall not steal, You shall not bear false witness, ^19 Honor your
+  father and mother, and, You shall love your neighbor as yourself.” ^20 The young man said to him, “All these I
+  have kept. What do I still lack?” ^21 Jesus said to him, “If you would be perfect, go, sell what you possess and
+  give to the poor, and you will have treasure in heaven; and come, follow me.” ^22 When the young man heard this
+  he went away sorrowful, for he had great possessions. (ESV)
 
   Mark 10:17-22 - And as he was setting out on his journey, a man ran up and knelt before him and asked him, Good
   Teacher, what must I do to inherit eternal life? And Jesus said to him, Why do you call me good? No one is good
@@ -13913,8 +13936,8 @@ Coming to Jesus doesn't have to take long. You can do it here and now:
   about me, yet you refuse to come to me that you may have life. I do not receive glory from people. But I know
   that you do not have the love of God within you. (ESV)
 
-  Romans 10:4-11 - For Christ is the end (G5056 telos) of the law for righteousness to everyone who believes. For
-  Moses writes about the righteousness that is based on the law, that the person who does (G4160 poiēsas; having
+  Romans 10:4-11 - For Christ is the end ^(G5056 telos) of the law for righteousness to everyone who believes. For
+  Moses writes about the righteousness that is based on the law, that the person who does ^(G4160 poiēsas; having
   done / having practiced) the commandments shall live by them. But the righteousness based on faith says, Do not
   say in your heart, Who will ascend into heaven? (that is, to bring Christ down) or Who will descend into the
   abyss? (that is, to bring Christ up from the dead). But what does it say? The word is near you, in your mouth
@@ -14023,8 +14046,8 @@ You who fear Yahweh trust in Yahweh their help and their shield He [is] (Interli
 Likewise, geniune love for God involves a hatred of evil:
 
 Psalms 97:10
-You who love (H157 ’ō·hă·ḇê) Yahweh (H3068 Yah·weh) hate (H8130 śin·’ū) evil (H7451 rā‘) He preserves the souls of
-His saints out of the hand of the wicked He delivers them (Interlinear)
+You who love ^(H157 ’ō·hă·ḇê) Yahweh ^(H3068 Yah·weh) hate ^(H8130 śin·’ū) evil ^(H7451 rā‘) He preserves the
+souls of His saints out of the hand of the wicked He delivers them (Interlinear)
 
   Romans 12:9 - Let love be genuine. Abhor what is evil; hold fast to what is good. (ESV)
 
@@ -14121,8 +14144,8 @@ against us:
   Ephesians 5:5-8 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (ESV)
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -14156,7 +14179,7 @@ are brought to repentance:
   must not indulge in sexual immorality as some of them did, and twenty-three thousand fell in a single day. We
   must not put Christ to the test, as some of them did and were destroyed by serpents, nor grumble, as some of
   them did and were destroyed by the Destroyer. Now these things happened to them as an example, but they were
-  written down for our instruction, on whom the end (G5056 telē) of the ages has come. (ESV)
+  written down for our instruction, on whom the end ^(G5056 telē) of the ages has come. (ESV)
 
   John 15:22-24 - If I had not come and spoken to them, they would not have been guilty of sin, but now they have
   no excuse for their sin. Whoever hates me hates my Father also. If I had not done among them the works that no
@@ -14165,8 +14188,8 @@ are brought to repentance:
   Mark 16:16 - Whoever believes and is baptized will be saved, but whoever does not believe will be condemned.
   (ESV)
 
-  John 3:18 - Whoever believes in him is not condemned (G2919 krinetai: is judged V-PIM/P-3S), but whoever does
-  not believe is condemned already (G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
+  John 3:18 - Whoever believes in him is not condemned ^(G2919 krinetai: is judged V-PIM/P-3S), but whoever does
+  not believe is condemned already ^(G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
   the name of the only Son of God. (ESV)
 
 We must practice the truth:
@@ -14203,13 +14226,13 @@ entails hatred of evil, and hatred of evil entails having faith in God:
 God is just when He justifies. God is right when He declares someone is walking rightly. When God justifies a
 person, then they have His righteousness:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
-  and are justified (G1344 dikaioumenoi; being justified) by his grace as a gift, through the redemption that is
+  and are justified ^(G1344 dikaioumenoi; being justified) by his grace as a gift, through the redemption that is
   in Christ Jesus, whom God put forward as a propitiation by his blood, to be received by faith. This was to show
   God's righteousness, because in his divine forbearance he had passed over former sins. It was to show his
-  righteousness at the present time, so that he might be just (G1342 dikaion; δίκαιον) and the justifier (G1344
+  righteousness at the present time, so that he might be just ^(G1342 dikaion; δίκαιον) and the justifier ^(G1344
   dikaiounta; justifying) of the one who has faith in Jesus. (ESV)
 
   Psalms 103:17-18 - But the steadfast love of the LORD is from everlasting to everlasting on those who fear him,
@@ -14269,8 +14292,8 @@ In Christ, new creation. The soul is who the person really is. New soul, new per
   the new has come. (ESV)
 
   Genesis 2:7 - And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath
-  of life; and man became a living soul (H120 hā·’ā·ḏām; the man) (H5315 lə·ne·peš; a soul; Soul, life, self,
-  person, heart, creature, mind, living being) (H2416 ḥay·yāh; living). (KJV)
+  of life; and man became a living soul ^(H120 hā·’ā·ḏām; the man) ^(H5315 lə·ne·peš; a soul; Soul, life, self,
+  person, heart, creature, mind, living being) ^(H2416 ḥay·yāh; living). (KJV)
 
   Matthew 23:9 - And call no man your father on earth, for you have one Father, who is in heaven. (ESV)
 
@@ -14429,8 +14452,8 @@ Jesus, if we love Him, if we have faith in Him:
 
   John 16:25-28 - I have said these things to you in figures of speech. The hour is coming when I will no longer
   speak to you in figures of speech but will tell you plainly about the Father. In that day you will ask in my
-  name, and I do not say to you that I will ask the Father on your behalf; for the Father himself loves (G5368
-  philei) you, because you have loved (G5368 pephilēkate) me and have believed that I came from God. I came from
+  name, and I do not say to you that I will ask the Father on your behalf; for the Father himself loves ^(G5368
+  philei) you, because you have loved ^(G5368 pephilēkate) me and have believed that I came from God. I came from
   the Father and have come into the world, and now I am leaving the world and going to the Father.
 
 God loved us first in sending Jesus Christ to die for our sins and raised to life for our justification so that we
@@ -14763,7 +14786,7 @@ God in a complete way involves not simply loving His word but loving His childre
   heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For
   if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you
   greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You
-  therefore must be perfect (G5046 teleioi; complete, mature), as your heavenly Father is perfect. (ESV)
+  therefore must be perfect ^(G5046 teleioi; complete, mature), as your heavenly Father is perfect. (ESV)
 
   I John 3:23-24 - And this is his commandment, that we believe in the name of his Son Jesus Christ and love one
   another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this
@@ -15150,7 +15173,7 @@ was called "Jesus". For he will save his people from their sins.
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
   Luke 13:3 - No, I tell you; but unless you repent, you will all likewise perish. (ESV)
@@ -15331,7 +15354,7 @@ everyone. It means love for the truth trusts in the truth:
 
   I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
   does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
-  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
@@ -15340,10 +15363,10 @@ trust in the truth:
 
   I John 4:1-3 - Beloved, do not believe every spirit, but test the spirits to see whether they are from God, for
   many false prophets have gone out into the world. By this you know the Spirit of God: every spirit that
-  confesses (G3670 homologeó, confesses, acknowledges, agrees) that Jesus Christ has come in the (G1722 en; in
-  [the form of]) flesh is from God, and every spirit that does not confess (G3670 homologeó, confess, acknowledge,
-  agree with) Jesus is not from God. This is the spirit of the antichrist, which you heard was coming and now is
-  in the world already. (ESV)
+  confesses ^(G3670 homologeó, confesses, acknowledges, agrees) that Jesus Christ has come in the (G1722 en; in
+  [the form of]) flesh is from God, and every spirit that does not confess ^(G3670 homologeó, confess,
+  acknowledge, agree with) Jesus is not from God. This is the spirit of the antichrist, which you heard was coming
+  and now is in the world already. (ESV)
 
 Christians are not supposed to trust everyone. We need to test the spirits. A human being has a spirit. And a
 person with a spirit has a will and a mind. We are not supposed to trust all human beings.
@@ -15374,7 +15397,7 @@ I have tried to comprehend and communicate the Scripture but I'm not infallible.
   that he is Christ's, let him remind himself that just as he is Christ's, so also are we. Let such a person
   understand that what we say by letter when absent, we do when present. Not that we dare to classify or compare
   ourselves with some of those who are commending themselves. But when they measure themselves by one another and
-  compare themselves with one another, they are without understanding. For it is not the one who commends (G4921
+  compare themselves with one another, they are without understanding. For it is not the one who commends ^(G4921
   synistanōn: commending) himself who is approved, but the one whom the Lord commends. (ESV)
 
   I Corinthians 3:7-15 - So neither he who plants nor he who waters is anything, but only God who gives the
@@ -15580,8 +15603,8 @@ his own authority, empowered by Father God. Jesus lays down His life that He may
   us all our trespasses, by canceling the record of debt that stood against us with its legal demands. This he set
   aside, nailing it to the cross. (ESV)
 
-  Romans 10:4-11 - For Christ is the end (G5056 telos) of the law for righteousness to everyone who believes. For
-  Moses writes about the righteousness that is based on the law, that the person who does (G4160 poiēsas; having
+  Romans 10:4-11 - For Christ is the end ^(G5056 telos) of the law for righteousness to everyone who believes. For
+  Moses writes about the righteousness that is based on the law, that the person who does ^(G4160 poiēsas; having
   done / having practiced) the commandments shall live by them. But the righteousness based on faith says, Do not
   say in your heart, Who will ascend into heaven? (that is, to bring Christ down) or Who will descend into the
   abyss? (that is, to bring Christ up from the dead). But what does it say? The word is near you, in your mouth
@@ -15629,7 +15652,7 @@ also brings every deed into judgement, whether good or evil (not just "one"):
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
   Ecclesiastes 12:13-14 - The end of the matter; all has been heard. Fear God and keep his commandments, for this
@@ -15774,8 +15797,8 @@ not only is he himself following Christ, seeking to imitate Christ, but that the
     • I Corinthians 11:1-3 - Be imitators of me, as I am of Christ. Now I commend you because you remember me in
       everything and maintain the traditions even as I delivered them to you. But I want you to understand that
       the head of every man is Christ, the head of a wife is her husband, and the head of Christ is God. (ESV)
-    • I Corinthians 11:1 (Interlinear) - Imitators (G3402 Mimētai) of me (G1473 mou) be (G1096 ginesthe) as (G2531
-      kathōs) I also [am] (G2504 kagō) of Christ (G5547 Christou)
+    • I Corinthians 11:1 (Interlinear) - Imitators ^(G3402 Mimētai) of me ^(G1473 mou) be ^(G1096 ginesthe) as
+      ^(G2531 kathōs) I also [am] ^(G2504 kagō) of Christ ^(G5547 Christou)
 
   Romans 14:4-6 - Who are you to pass judgment on the servant of another? It is before his own master that he
   stands or falls. And he will be upheld, for the Lord is able to make him stand. One person esteems one day as
@@ -15907,17 +15930,17 @@ truly has been forgiven by God must love in the truth and someone who does't lov
 forgiven because if they were forgiven they would love. And notice how the woman's faith is linked with the love
 she has:
 
-  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
-  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
-  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
-  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
-  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
-  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
-  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
-  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
-  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, “Simon, I have something to say to you.” And he answered,
+  “Say it, Teacher.” ^41 “A certain moneylender had two debtors. One owed five hundred denarii, and the other
+  fifty. ^42 When they could not pay, he cancelled the debt of both. Now which of them will love him more?” ^43
+  Simon answered, “The one, I suppose, for whom he cancelled the larger debt.” And he said to him, “You have
+  judged rightly.” ^44 Then turning toward the woman he said to Simon, “Do you see this woman? I entered your
+  house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair.
+  ^45 You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint
+  my head with oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are
+  many, are forgiven—for she loved much. But he who is forgiven little, loves little.” ^48 And he said to her,
+  “Your sins are forgiven.” ^49 Then those who were at table with him began to say among themselves, “Who is this,
+  who even forgives sins?” ^50 And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
 
   Romans 3:23-26 - for all have sinned and fall short of the glory of God, and are justified by his grace as a
   gift, through the redemption that is in Christ Jesus, whom God put forward as a propitiation by his blood, to be
@@ -15931,7 +15954,7 @@ continue in faith trusting Jesus Christ, being corrected by Him:
   I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
   know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
-  him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
+  him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
   (ESV)
 
   Romans 13:8-10 - Owe no one anything, except to love each other, for the one who loves another has fulfilled the
@@ -16056,7 +16079,7 @@ keep Jesus' commandments and forsake sin to come to know Jesus Christ:
   wilderness: Prepare the way of the Lord, make his paths straight. Every valley shall be filled, and every
   mountain and hill shall be made low, and the crooked shall become straight, and the rough places shall become
   level ways, and all flesh shall see the salvation of God. He said therefore to the crowds that came out to be
-  baptized by him, You brood of vipers! Who warned you to flee from (G575 apo; from, away from, of, by) the wrath
+  baptized by him, You brood of vipers! Who warned you to flee from ^(G575 apo; from, away from, of, by) the wrath
   to come? Bear fruits in keeping with repentance. And do not begin to say to yourselves, We have Abraham as our
   father. For I tell you, God is able from these stones to raise up children for Abraham. Even now the axe is laid
   to the root of the trees. Every tree therefore that does not bear good fruit is cut down and thrown into the
@@ -16068,7 +16091,7 @@ keep Jesus' commandments and forsake sin to come to know Jesus Christ:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
   I John 2:4 - The [one] saying, "I have known Him" and the commandments of Him not keeping, a liar he is, and in
@@ -16351,7 +16374,7 @@ Abraham's faith, Hebrews 11:8), that's how to be justified:
 Jesus is before all things (John 1:1-2) and is the ultimate servant (Matthew 23:8-11). He is pre-eminent
 (Colossians 1:15-20, John 8:56-58) and is our leader (Luke 22:26-27).
 
-Love is (G3173 meizōn; greater/older) than faith (i.e. the treasuring the truth is greater/most preceeding). So I
+Love is ^(G3173 meizōn; greater/older) than faith (i.e. the treasuring the truth is greater/most preceeding). So I
 think what we need to do is "with love for the truth have faith in Jesus Christ, the Only Begotten Son of God, and
 by faith obey Him":
 
@@ -16360,10 +16383,10 @@ by faith obey Him":
 
   Matthew 11:10-11 - This is he of whom it is written, Behold, I send my messenger before your face, who will
   prepare your way before you. Truly, I say to you, among those born of women there has arisen no one greater
-  (G3173 meizōn; greater/older) than John the Baptist. Yet the one who is least (G3398 mikroteros; the least) in
-  the kingdom of heaven is greater (G3173 meizōn; greater/older) than he. (ESV)
+  ^(G3173 meizōn; greater/older) than John the Baptist. Yet the one who is least ^(G3398 mikroteros; the least) in
+  the kingdom of heaven is greater ^(G3173 meizōn; greater/older) than he. (ESV)
 
-  Romans 9:12 - she was told, The older (G3173 meizōn; greater/older) will serve the younger. (ESV)
+  Romans 9:12 - she was told, The older ^(G3173 meizōn; greater/older) will serve the younger. (ESV)
 
   I Corinthians 13:13 - So now faith, hope, and love abide, these three; but the greatest (G3173 meizōn; [the]
   greatest, most preceeding) of these is love. (ESV)
@@ -16505,10 +16528,10 @@ Christ, as we trust and obey Jesus Christ. We should use our freedom to serve on
   and obey his commandments. (ESV)
 
   Galatians 5:13-14 - For you were called to freedom, brothers. Only do not use your freedom as an opportunity for
-  the flesh, but through love serve one another. For the whole law is fulfilled in one word (G3056 logō): You
+  the flesh, but through love serve one another. For the whole law is fulfilled in one word ^(G3056 logō): You
   shall love your neighbor as yourself. (ESV)
 
-G1247 diakoneó: To serve, to minister, to attend to
+^G1247 diakoneó: To serve, to minister, to attend to
 1. to be an attendant, to wait upon (menially or as a host, friend) 2. (figuratively) to serve as a teacher 3.
 (technically) to act as a Christian steward (deacon)
 
@@ -16518,11 +16541,11 @@ servent of Christ actually involves serving His family (i.e. those born of God):
   Matthew 20:25-28 - But Jesus called them to him and said, You know that the rulers of the Gentiles lord it over
   them, and their great ones exercise authority over them. It shall not be so among you. But whoever would be
   great among you must be your servant, and whoever would be first among you must be your slave, even as the Son
-  of Man came not to be served (G1247 diakonēthēnai: To serve, to minister, to attend to) but to serve (G1247
+  of Man came not to be served ^(G1247 diakonēthēnai: To serve, to minister, to attend to) but to serve ^(G1247
   diakonēsai: To serve, to minister, to attend to), and to give his life as a ransom for many. (ESV)
 
   Romans 14:17-18 - For the kingdom of God is not a matter of eating and drinking but of righteousness and peace
-  and joy in the Holy Spirit. Whoever thus serves (G1398 douleuó: To serve, to be a slave to, to be in bondage)
+  and joy in the Holy Spirit. Whoever thus serves ^(G1398 douleuó: To serve, to be a slave to, to be in bondage)
   Christ is acceptable to God and approved by men. (ESV)
 
 Our hearts are purified by faith in Jesus Christ, a faith that loves Jesus Christ, even the fact that God loved us
@@ -16620,7 +16643,7 @@ trusting/believing (G4100 pisteuo) in Him may not perish, but may have life ever
 "In this way" God "desired" to reveal these things:
 
 Matthew 11:25-26
-Yes Father for in this way (G3779 houtōs; in this way) desired (G2107 eudokia; [good] desired, well-pleasing) it
+Yes Father for in this way ^(G3779 houtōs; in this way) desired (G2107 eudokia; [good] desired, well-pleasing) it
 was before You
 
   Proverbs 11:4 - Riches do not profit in the day of wrath, but righteousness delivers from death. (ESV)
@@ -16701,7 +16724,7 @@ trusting/believing (G4100 pisteuo) in Him may not perish, but may have life ever
 "In this way" God "desired" to reveal these things:
 
 Matthew 11:25-26
-Yes Father for in this way (G3779 houtōs; in this way) desired (G2107 eudokia; [good] desired, well-pleasing) it
+Yes Father for in this way ^(G3779 houtōs; in this way) desired (G2107 eudokia; [good] desired, well-pleasing) it
 was before You
 
 Whoever has faith in Jesus Christ is able to not remain in darkness. Because we have all fallen short of Jesus'
@@ -16871,8 +16894,8 @@ Yes, love values. That means to agape love God and God's word involves valuing G
 Jesus Christ is worthy! Jesus Christ has worth! We must think so because we must have love for Him. And if a
 person gives no value to Jesus then it can't be love they have for Him:
 
-  Revelation of John 5:9-10 - And they sang a new song, saying, Worthy (G514 Axios) are you to take the scroll and
-  to open its seals, for you were slain, and by your blood you ransomed people for God from every tribe and
+  Revelation of John 5:9-10 - And they sang a new song, saying, Worthy ^(G514 Axios) are you to take the scroll
+  and to open its seals, for you were slain, and by your blood you ransomed people for God from every tribe and
   language and people and nation, and you have made them a kingdom and priests to our God, and they shall reign on
   the earth. (ESV)
 
@@ -16940,8 +16963,8 @@ God's friendship is conditional on our friendship with Jesus:
 
   John 16:25-28 - I have said these things to you in figures of speech. The hour is coming when I will no longer
   speak to you in figures of speech but will tell you plainly about the Father. In that day you will ask in my
-  name, and I do not say to you that I will ask the Father on your behalf; for the Father himself loves (G5368
-  philei) you, because you have loved (G5368 pephilēkate) me and have believed that I came from God. I came from
+  name, and I do not say to you that I will ask the Father on your behalf; for the Father himself loves ^(G5368
+  philei) you, because you have loved ^(G5368 pephilēkate) me and have believed that I came from God. I came from
   the Father and have come into the world, and now I am leaving the world and going to the Father.
 
 We must be friends with God rather than with the world. So we need real faith in God, faith that has the fear of
@@ -16968,7 +16991,7 @@ Christ who is the truth, and since God's Word is also truth, we must love in the
   love one another as I have loved you. Greater love has no one than this, that someone lays down his life for his
   friends. You are my friends if you do what I command you. (ESV)
 
-  John 14:21 - Whoever has my commandments and keeps them, he it is who loves (G25 agapōn; loving) me. And he who
+  John 14:21 - Whoever has my commandments and keeps them, he it is who loves ^(G25 agapōn; loving) me. And he who
   loves me will be loved by my Father, and I will love him and manifest myself to him. (ESV)
 
 Jesus loved us, so in remaining faithful and obedient to Father God He was resisting committing sin, and the
@@ -17015,8 +17038,8 @@ please God:
   the hand of the wicked. (ESV)
 
 Psalms 97:10
-You who love (H157 ’ō·hă·ḇê) Yahweh (H3068 Yah·weh) hate (H8130 śin·’ū) evil (H7451 rā‘) He preserves the souls of
-His saints out of the hand of the wicked He delivers them (Interlinear)
+You who love ^(H157 ’ō·hă·ḇê) Yahweh ^(H3068 Yah·weh) hate ^(H8130 śin·’ū) evil ^(H7451 rā‘) He preserves the
+souls of His saints out of the hand of the wicked He delivers them (Interlinear)
 
   Romans 12:9 - Let love be genuine. Abhor what is evil; hold fast to what is good. (ESV)
 
@@ -17319,7 +17342,7 @@ else. But we must also love our family in Christ:
 Real faith and genuine agape love and hope in God are "overlapping". Love believes and hopes. We've got to love
 the Truth, love Jesus Christ, love Jesus' words, love Father God, love Holy Spirit, love the Word of God:
 
-  I Corinthians 13:7 - Love bears all things, believes (G4100 pisteuei; believes) all things, hopes all things,
+  I Corinthians 13:7 - Love bears all things, believes ^(G4100 pisteuei; believes) all things, hopes all things,
   endures all things. (ESV)
 
 If we love Jesus then we will keep His commandment to have faith in Him:
@@ -17345,33 +17368,33 @@ truly has been forgiven by God must love in the truth and someone who does't lov
 forgiven because if they were forgiven they would love. And notice how the woman's faith is linked with the love
 she has:
 
-  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
-  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
-  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
-  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
-  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
-  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
-  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
-  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
-  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, “Simon, I have something to say to you.” And he answered,
+  “Say it, Teacher.” ^41 “A certain moneylender had two debtors. One owed five hundred denarii, and the other
+  fifty. ^42 When they could not pay, he cancelled the debt of both. Now which of them will love him more?” ^43
+  Simon answered, “The one, I suppose, for whom he cancelled the larger debt.” And he said to him, “You have
+  judged rightly.” ^44 Then turning toward the woman he said to Simon, “Do you see this woman? I entered your
+  house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair.
+  ^45 You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint
+  my head with oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are
+  many, are forgiven—for she loved much. But he who is forgiven little, loves little.” ^48 And he said to her,
+  “Your sins are forgiven.” ^49 Then those who were at table with him began to say among themselves, “Who is this,
+  who even forgives sins?” ^50 And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
 
-We have to be "doers" (G4160 poiōn; doing) of Jesus' words, "doers" of the truth:
+We have to be "doers" ^(G4160 poiōn; doing) of Jesus' words, "doers" of the truth:
 
-  John 3:21 - The [one] however practicing (G4160 poiōn; doing) the truth (G225 alētheian) comes (G2064 erchetai)
-  to the Light (G5457 phōs) that may be manifest (G5319 phanerōthē) his works (G2041 erga) that in God (G2316
-  Theō) have been (G1510 estin) done (G2038 eirgasmena) (Interlinear)
+  John 3:21 - The [one] however practicing ^(G4160 poiōn; doing) the truth ^(G225 alētheian) comes ^(G2064
+  erchetai) to the Light ^(G5457 phōs) that may be manifest ^(G5319 phanerōthē) his works ^(G2041 erga) that in
+  God ^(G2316 Theō) have been ^(G1510 estin) done ^(G2038 eirgasmena) (Interlinear)
 
   John 3:17-21 - For God did not send his Son into the world to condemn the world, but in order that the world
   might be saved through him. Whoever believes in him is not condemned, but whoever does not believe is condemned
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
-  Luke 6:47-49 - Everyone who comes to me and hears my words and does (G4160 poiōn; doing) them, I will show you
+  Luke 6:47-49 - Everyone who comes to me and hears my words and does ^(G4160 poiōn; doing) them, I will show you
   what he is like: he is like a man building a house, who dug deep and laid the foundation on the rock. And when a
   flood arose, the stream broke against that house and could not shake it, because it had been well built. But the
   one who hears and does not do them is like a man who built a house on the ground without a foundation. When the
@@ -17403,17 +17426,17 @@ False obedience is where there is no love for God in the heart:
 
 A person who is truly forgiven by Jesus will love Jesus:
 
-  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
-  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
-  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
-  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
-  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
-  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
-  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
-  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
-  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, “Simon, I have something to say to you.” And he answered,
+  “Say it, Teacher.” ^41 “A certain moneylender had two debtors. One owed five hundred denarii, and the other
+  fifty. ^42 When they could not pay, he cancelled the debt of both. Now which of them will love him more?” ^43
+  Simon answered, “The one, I suppose, for whom he cancelled the larger debt.” And he said to him, “You have
+  judged rightly.” ^44 Then turning toward the woman he said to Simon, “Do you see this woman? I entered your
+  house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair.
+  ^45 You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint
+  my head with oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are
+  many, are forgiven—for she loved much. But he who is forgiven little, loves little.” ^48 And he said to her,
+  “Your sins are forgiven.” ^49 Then those who were at table with him began to say among themselves, “Who is this,
+  who even forgives sins?” ^50 And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
 
 If anyone hates their brother they cannot love God:
 
@@ -17445,7 +17468,7 @@ it happen as we trust and obey Jesus Christ. But we've got to keep trusting Him:
   I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
   know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
-  him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
+  him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
   (ESV)
 
   Romans 11:21-23 - For if God did not spare the natural branches, neither will he spare you. Note then the
@@ -17457,8 +17480,8 @@ Jesus being the telos of the Law, doesn't mean the abolishment of the Law, but m
 must "abide" in the "telos" of the law. We're not trying to replace Jesus. We're endeavouring to imitate His love
 while holding faith in Him:
 
-  Romans 10:4-11 - For Christ is the end (G5056 telos) of the law for righteousness to everyone who believes. For
-  Moses writes about the righteousness that is based on the law, that the person who does (G4160 poiēsas; having
+  Romans 10:4-11 - For Christ is the end ^(G5056 telos) of the law for righteousness to everyone who believes. For
+  Moses writes about the righteousness that is based on the law, that the person who does ^(G4160 poiēsas; having
   done / having practiced) the commandments shall live by them. But the righteousness based on faith says, Do not
   say in your heart, Who will ascend into heaven? (that is, to bring Christ down) or Who will descend into the
   abyss? (that is, to bring Christ up from the dead). But what does it say? The word is near you, in your mouth
@@ -17473,8 +17496,8 @@ while holding faith in Him:
   men shall perish, and the discernment of their discerning men shall be hidden. (ESV)
 
 I Timothy 1:5 (Interlinear)
-And the goal (G5056 telos) of [our] instruction is love (G26 agapē) out of a pure heart and a conscience good and
-a faith sincere
+And the goal ^(G5056 telos) of [our] instruction is love ^(G26 agapē) out of a pure heart and a conscience good
+and a faith sincere
 
 As the Law can find fault in any of us imperfect humans, and as Jesus Christ fulfilled the Law without sinning, we
 have to receive Jesus and recognise that He's good. How we respond to Jesus Christ is important. If we love Jesus
@@ -17489,8 +17512,8 @@ attachment, as a matter of sentiment or feeling)
 
   John 16:25-28 - I have said these things to you in figures of speech. The hour is coming when I will no longer
   speak to you in figures of speech but will tell you plainly about the Father. In that day you will ask in my
-  name, and I do not say to you that I will ask the Father on your behalf; for the Father himself loves (G5368
-  philei) you, because you have loved (G5368 pephilēkate) me and have believed that I came from God. I came from
+  name, and I do not say to you that I will ask the Father on your behalf; for the Father himself loves ^(G5368
+  philei) you, because you have loved ^(G5368 pephilēkate) me and have believed that I came from God. I came from
   the Father and have come into the world, and now I am leaving the world and going to the Father.
 
   John 14:21 - Whoever has my commandments and keeps them, he it is who loves me. And he who loves me will be
@@ -17504,10 +17527,10 @@ and the fear of God in His heart Abraham was producing good deeds. That doesn't 
 for"). So the faith that justifies is faith that not only "believes" but "loves". There is an allegiance to the
 object of the belief:
 
-  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works (G2041
+  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works ^(G2041
   ergois; works/deeds); and the Scripture was fulfilled that says, Abraham believed God, and it was counted to him
   as righteousness—and he was called a friend of God. You see that a person is justified by works and not by faith
-  alone (G3440 monon; only). (ESV)
+  alone ^(G3440 monon; only). (ESV)
 
   Psalms 25:14 - The friendship of the LORD is for those who fear him, and he makes known to them his covenant.
   (ESV)
@@ -17764,19 +17787,19 @@ goodness. The closest we might get towards "being good" might be as one of those
 
 Faith versus the works of the law:
 
-  Romans 3:20 - For by works (G2041 ergōn; works) of the law (G3551 nomou; of [the] Law) no human being will be
+  Romans 3:20 - For by works ^(G2041 ergōn; works) of the law (G3551 nomou; of [the] Law) no human being will be
   justified in his sight, since through the law comes knowledge of sin. (ESV)
 
-  Romans 3:28 - For we hold that one is justified by faith apart from works (G2041 ergōn; works) of the law (G3551
-  nomou; of the Law). (ESV)
+  Romans 3:28 - For we hold that one is justified by faith apart from works ^(G2041 ergōn; works) of the law
+  ^(G3551 nomou; of the Law). (ESV)
 
-  Galatians 2:16 - yet we know that a person is not justified by works (G2041 ergōn; works) of the law (G3551
+  Galatians 2:16 - yet we know that a person is not justified by works ^(G2041 ergōn; works) of the law ^(G3551
   nomou; of law) but through faith in Jesus Christ, so we also have believed in Christ Jesus, in order to be
-  justified by faith in Christ and not by works (G2041 ergōn; works) of the law (G3551 nomou; of the Law), because
-  by works (G2041 ergōn; works) of the law (G3551 nomou; of the Law) no one will be justified. (ESV)
+  justified by faith in Christ and not by works ^(G2041 ergōn; works) of the law ^(G3551 nomou; of the Law),
+  because by works ^(G2041 ergōn; works) of the law ^(G3551 nomou; of the Law) no one will be justified. (ESV)
 
-  Romans 2:15 - They show that the work (G2041 ergon; work) of the (G3588 tou; of the) law (G3551 nomou; law) is
-  written on their hearts, while their conscience also bears witness, and their conflicting thoughts accuse or
+  Romans 2:15 - They show that the work ^(G2041 ergon; work) of the ^(G3588 tou; of the) law ^(G3551 nomou; law)
+  is written on their hearts, while their conscience also bears witness, and their conflicting thoughts accuse or
   even excuse them (ESV)
 
 James connects faith with works, like flesh is to spirit.
@@ -17796,21 +17819,21 @@ condemned because they were unable to complete some deed perfectly. However, God
   Matthew 23:28 - So you also outwardly appear righteous to others, but within you are full of hypocrisy and
   lawlessness. (ESV)
 
-  Galatians 3:2-14 - Let me ask you only this: Did you receive the Spirit by works (G2041 ergōn; works) of the law
-  (G3551 nomou; of [the] Law) or by hearing with faith? Are you so foolish? Having begun by the Spirit, are you
-  now being perfected by the flesh? Did you suffer so many things in vain—if indeed it was in vain? Does he who
-  supplies the Spirit to you and works miracles among you do so by works (G2041 ergōn; works) of the law (G3551
-  nomou; of the Law), or by hearing with faith— just as Abraham believed God, and it was counted to him as
+  Galatians 3:2-14 - Let me ask you only this: Did you receive the Spirit by works ^(G2041 ergōn; works) of the
+  law (G3551 nomou; of [the] Law) or by hearing with faith? Are you so foolish? Having begun by the Spirit, are
+  you now being perfected by the flesh? Did you suffer so many things in vain—if indeed it was in vain? Does he
+  who supplies the Spirit to you and works miracles among you do so by works (G2041 ergōn; works) of the law
+  (G3551 nomou; of the Law), or by hearing with faith— just as Abraham believed God, and it was counted to him as
   righteousness? Know then that it is those of faith who are the sons of Abraham. And the Scripture, foreseeing
   that God would justify the Gentiles by faith, preached the gospel beforehand to Abraham, saying, In you shall
   all the nations be blessed. So then, those who are of faith are blessed along with Abraham, the man of faith.
   For all who rely on works (G2041 ergōn; works) of the law (G3551 nomou; of [the] Law) are under a curse; for it
   is written, Cursed be everyone who does not abide by all things written in the Book of the Law, and do them. Now
   it is evident that no one is justified before God by the law, for The righteous shall live by faith. But the law
-  is not of faith, rather The one who does (G4160 poiēsas; having done, i.e. completing the doing; V-AAP-NSM) them
-  (G846 auta; these things) shall live by them. Christ redeemed us from the curse of the law by becoming a curse
-  for us—for it is written, Cursed is everyone who is hanged on a tree— so that in Christ Jesus the blessing of
-  Abraham might come to the Gentiles, so that we might receive the promised Spirit through faith. (ESV)
+  is not of faith, rather The one who does ^(G4160 poiēsas; having done, i.e. completing the doing; V-AAP-NSM)
+  them ^(G846 auta; these things) shall live by them. Christ redeemed us from the curse of the law by becoming a
+  curse for us—for it is written, Cursed is everyone who is hanged on a tree— so that in Christ Jesus the blessing
+  of Abraham might come to the Gentiles, so that we might receive the promised Spirit through faith. (ESV)
 
 V-AAP-NSM Aorist
 Is characterized by its emphasis on punctiliar action; that is, the concept of the verb is considered without
@@ -18002,8 +18025,8 @@ Father and Holy Jerusalem is their true mother.
 The soul is who the person really is. New soul, new person:
 
   Genesis 2:7 - And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath
-  of life; and man became a living soul (H120 hā·’ā·ḏām; the man) (H5315 lə·ne·peš; a soul; Soul, life, self,
-  person, heart, creature, mind, living being) (H2416 ḥay·yāh; living). (KJV)
+  of life; and man became a living soul ^(H120 hā·’ā·ḏām; the man) ^(H5315 lə·ne·peš; a soul; Soul, life, self,
+  person, heart, creature, mind, living being) ^(H2416 ḥay·yāh; living). (KJV)
 
 The way these Scriptures talk about "two in one bed, one will be taken and the other left" makes sense to me if
 thinking of a person as a person born of God inside the sinful flesh:
@@ -18047,7 +18070,7 @@ people is Heavenly Jerusalem:
   in the Spirit to a great, high mountain, and showed me the holy city Jerusalem coming down out of heaven from
   God, having the glory of God, its radiance like a most rare jewel, like a jasper, clear as crystal. (ESV)
 
-The land that the LORD (H3068 Yah·weh) gives is the "land of promises".
+The land that the LORD ^(H3068 Yah·weh) gives is the "land of promises".
 
   Exodus 20:12 - Honor your father and your mother, that your days may be long in the land that the LORD your God
   is giving you. (ESV)
@@ -18055,12 +18078,12 @@ The land that the LORD (H3068 Yah·weh) gives is the "land of promises".
   II Corinthians 1:20 - For all the promises of God find their Yes in him. That is why it is through him that we
   utter our Amen to God for his glory. (ESV)
 
-I believe that the fullness of the meaning of faith alone is not faith alone in Jesus' faith "apart from" (G5565
+I believe that the fullness of the meaning of faith alone is not faith alone in Jesus' faith "apart from" ^(G5565
 chōris) our faith in Him.
 
-Jesus says "apart from" (G5565 chōris) from Him a person can do nothing and that "apart from" (G5565 chōris) from
-Him a person is destined to be gathered to be burned. To not be "apart from" (G5565 chōris) Him (as in, to abide
-in Him) is to keep His commandments (and so have union with Him):
+Jesus says "apart from" ^(G5565 chōris) from Him a person can do nothing and that "apart from" ^(G5565 chōris)
+from Him a person is destined to be gathered to be burned. To not be "apart from" ^(G5565 chōris) Him (as in, to
+abide in Him) is to keep His commandments (and so have union with Him):
 
   John 15:4-7 - Abide in me, and I in you. As the branch cannot bear fruit by itself, unless it abides in the
   vine, neither can you, unless you abide in me. I am the vine; you are the branches. Whoever abides in me and I
@@ -18127,11 +18150,11 @@ One's previous parents (Hebrews 12:9), if they are born-again Christians would n
 in the Lord. Walking by the spirt, a person would properly refer to them as one's "brother and sister", rather
 than "father and mother". Walking by the flesh, a person would still refer to them as "father and mother".
 
-We need to be those who walk by the spirit, walk in the truth, in reality (G225 alētheia):
+We need to be those who walk by the spirit, walk in the truth, in reality ^(G225 alētheia):
 
-  John 3:21 - The [one] however practicing (G4160 poiōn; doing) the truth (G225 alētheian) comes (G2064 erchetai)
-  to the Light (G5457 phōs) that may be manifest (G5319 phanerōthē) his works (G2041 erga) that in God (G2316
-  Theō) have been (G1510 estin) done (G2038 eirgasmena) (Interlinear)
+  John 3:21 - The [one] however practicing ^(G4160 poiōn; doing) the truth ^(G225 alētheian) comes ^(G2064
+  erchetai) to the Light ^(G5457 phōs) that may be manifest ^(G5319 phanerōthē) his works ^(G2041 erga) that in
+  God ^(G2316 Theō) have been ^(G1510 estin) done ^(G2038 eirgasmena) (Interlinear)
 
 If a person wants to evangelise effectively to a "brother of the flesh" then I believe the best way is to stop
 calling them brother. If the person wanting to lead them to Jesus continues referring to them as a brother when
@@ -18556,7 +18579,8 @@ The "main" point of the "greater than"-ness, I believe is that it shows that Jes
 God:
 
   John 14:28 - You heard me say to you, I am going away, and I will come to you. If you loved me, you would have
-  rejoiced, because I am going to the Father, for the Father is greater than (G3173 meizōn; greater than) I. (ESV)
+  rejoiced, because I am going to the Father, for the Father is greater than ^(G3173 meizōn; greater than) I.
+  (ESV)
 
   John 13:12-16 - When he had washed their feet and put on his outer garments and resumed his place, he said to
   them, Do you understand what I have done to you? You call me Teacher and Lord, and you are right, for so I am.
@@ -18583,10 +18607,10 @@ indivisible from God, and I would say that the True God is the Father and the So
   the end of the age. (ESV)
 
 Matthew 28:19 (Interlinear)
-having gone (G4198 poreuthentes) therefore (G3767 oun) disciple (G3100 mathēteusate) all (G3956 panta) the (G3588
-ta) nations (G1484 ethnē) baptizing (G907 baptizontes) them (G846 autous) in (G1519 eis) the (G3588 to) name
-(G3686 onoma) of the (G3588 tou) Father (G3962 Patros) and (G2532 kai) of the (G3588 tou) Son (G5207 Huiou) and
-(G2532 kai) of the (G3588 tou) Holy (G40 Hagiou) Spirit (G4151 Pneumatos)
+having gone ^(G4198 poreuthentes) therefore ^(G3767 oun) disciple ^(G3100 mathēteusate) all ^(G3956 panta) the
+^(G3588 ta) nations ^(G1484 ethnē) baptizing ^(G907 baptizontes) them ^(G846 autous) in ^(G1519 eis) the ^(G3588
+to) name ^(G3686 onoma) of the ^(G3588 tou) Father ^(G3962 Patros) and ^(G2532 kai) of the ^(G3588 tou) Son
+^(G5207 Huiou) and ^(G2532 kai) of the ^(G3588 tou) Holy ^(G40 Hagiou) Spirit ^(G4151 Pneumatos)
 
 See: youtube.com: The Trinity Explained Like You've Never Heard It! {@ joel . cauley }
 
@@ -19299,7 +19323,7 @@ As Christians we endeavour to be justified in Christ as we trust and obey Him:
   that he is Christ's, let him remind himself that just as he is Christ's, so also are we. Let such a person
   understand that what we say by letter when absent, we do when present. Not that we dare to classify or compare
   ourselves with some of those who are commending themselves. But when they measure themselves by one another and
-  compare themselves with one another, they are without understanding. For it is not the one who commends (G4921
+  compare themselves with one another, they are without understanding. For it is not the one who commends ^(G4921
   synistanōn: commending) himself who is approved, but the one whom the Lord commends. (ESV)
 
 "Not doing commendably" would involve doing without faith:
@@ -19327,8 +19351,8 @@ As we seek God in faith (Hebrews 11:6) we should do so with a heart that loves J
 
   John 16:25-28 - I have said these things to you in figures of speech. The hour is coming when I will no longer
   speak to you in figures of speech but will tell you plainly about the Father. In that day you will ask in my
-  name, and I do not say to you that I will ask the Father on your behalf; for the Father himself loves (G5368
-  philei) you, because you have loved (G5368 pephilēkate) me and have believed that I came from God. I came from
+  name, and I do not say to you that I will ask the Father on your behalf; for the Father himself loves ^(G5368
+  philei) you, because you have loved ^(G5368 pephilēkate) me and have believed that I came from God. I came from
   the Father and have come into the world, and now I am leaving the world and going to the Father.
 
 There is a real change when God gives a person a new heart to obey Him and that person goes from being a "sinner"
@@ -19450,7 +19474,7 @@ So a person is killed (at the very least their body is killed) by sin (Romans 8:
 strengthened by the law (I Corinthians 15:56) and the wages (due payment) for sin is death (Romans 6:23).
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -19913,8 +19937,9 @@ It's very important to go on serving Christ Jesus because we want to reap eterna
   to the Spirit will from the Spirit reap eternal life. (ESV)
 
 Romans 7:4
-Likewise brothers of me also you have been put to death to the law through the body - of Christ for - to belong
-you to another to the [One] out from [the] dead having been raised so that we should bear fruit - to God
+^Likewise ^brothers ^of me ^also ^you ^have been put to death ^to the ^law ^through ^the ^body ^- ^of Christ ^for
+^- ^to belong ^you ^to another ^to the [One] ^out from [the] dead ^having been raised ^so that ^we should bear
+fruit ^- ^to God
 
   Romans 7:1-6 - Or do you not know, brothers—for I am speaking to those who know the law—that the law is binding
   on a person only as long as he lives? Thus a married woman is bound by law to her husband while he lives, but if
@@ -19929,8 +19954,8 @@ you to another to the [One] out from [the] dead having been raised so that we sh
 While in the flesh, the "passions of sins" empowered by the law were producing fruit leading to death:
 
 Romans 7:5
-While for we were in the flesh the passions - of sins that [were] through the law were at work in the members of
-us to the bringing forth of fruit - to death
+^While ^for ^we were ^in ^the ^flesh ^the ^passions ^- ^of sins ^that [were] ^through ^the ^law ^were at work ^in
+^the ^members ^of us ^to ^the ^bringing forth of fruit ^- ^to death
 
 So what the law does is empower sin's passions (if a person is walking by the flesh, that is):
 
@@ -19948,8 +19973,8 @@ So what the law does is empower sin's passions (if a person is walking by the fl
   by the Spirit. (ESV)
 
 John 6:63
-The Spirit it is - giving life the flesh not profits nothing The words that I speak to you spirit are and life
-they are
+^The ^Spirit ^it is ^- ^giving life ^the ^flesh ^not ^profits ^nothing ^The ^words ^that ^I ^speak ^to you ^spirit
+^are ^and ^life ^they are
 
   John 6:63 - It is the Spirit who gives life; the flesh is of no avail. The words that I have spoken to you are
   spirit and life. (ESV)
@@ -19981,7 +20006,7 @@ that comes from having sinned, and be set free from sin, their body being killed
 being given a new spirit that is alive which does submit to God's law.
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -20000,7 +20025,7 @@ the law fulfilled in us in reality, in light of the facts about Jesus.
   Romans 3:19-25 - Now we know that whatever the law says it speaks to those who are under the law, so that every
   mouth may be stopped, and the whole world may be held accountable to God. For by works of the law no human being
   will be justified in his sight, since through the law comes knowledge of sin. But now the righteousness of God
-  has been manifested apart from (G5565 chōris) the law (G3551 nomou), although the Law and the Prophets bear
+  has been manifested apart from ^(G5565 chōris) the law ^(G3551 nomou), although the Law and the Prophets bear
   witness to it— the righteousness of God through faith in Jesus Christ for all who believe. For there is no
   distinction: for all have sinned and fall short of the glory of God, and are justified by his grace as a gift,
   through the redemption that is in Christ Jesus, whom God put forward as a propitiation by his blood, to be
@@ -20098,7 +20123,7 @@ And Jesus must come to live inside a person:
 A "law-abiding faith" is a faith that agrees with the law in the heart, and wants to do what pleases God and do
 what is right in God's eyes. But sometimes even if we do want to / desire to do what is right, because of
 indwelling sin Romans 7:16-20), we sometimes don't, even though we do want to. God who is without sin always
-fulfills His promises. God carries out perfect deeds (Deuteronomy 32:4). And as Jesus Christ is the telos (G5056
+fulfills His promises. God carries out perfect deeds (Deuteronomy 32:4). And as Jesus Christ is the telos ^(G5056
 telos) of the Law for righteousnes to everyone who is believing, a "law-abiding faith" must continue to agree with
 and come into agreement with Jesus Christ and His teachings. We must be correctable by Jesus ongoingly. Jesus is
 our Master, so we trust and obey Jesus. We recognise that we are distinct from the indwelling sin that rebels
@@ -20161,7 +20186,7 @@ doing of them in reality, from the heart, out of a love for the truth (out of re
   but by the law of faith. For we hold that one is justified by faith apart from works of the law. (ESV)
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under (G1772 ennomos; lawful to, law-abiding to, in the law of) the law of Christ) that I might win those
+  but under ^(G1772 ennomos; lawful to, law-abiding to, in the law of) the law of Christ) that I might win those
   outside the law. (ESV)
 
   Hebrews 11:8 - By faith Abraham obeyed when he was called to go out to a place that he was to receive as an
@@ -20196,7 +20221,7 @@ God. A person who has the love of Jesus Christ in them is justified by that fact
 justified by being good but only in that the good that justifies them is the love for Jesus Christ that they have
 in their heart:
 
-  Romans 3:21-25 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-25 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -20244,7 +20269,7 @@ as commanded):
 
   Matthew 13:40-43 - Just as the weeds are gathered and burned with fire, so will it be at the close of the age.
   The Son of Man will send his angels, and they will gather out of his kingdom all causes of sin and all
-  law-breakers (G4160 poiountas 3588 tēn G458 anomian; practicing lawlessness), and throw them into the fiery
+  law-breakers ^(G4160 poiountas 3588 tēn G458 anomian; practicing lawlessness), and throw them into the fiery
   furnace. In that place there will be weeping and gnashing of teeth. Then the righteous will shine like the sun
   in the kingdom of their Father. He who has ears, let him hear. (ESV)
 
@@ -20271,7 +20296,7 @@ as commanded):
 
 God can compel a lawless spirit and that kind of "obedience" to God is not obedience in the same sense:
 
-  Luke 8:29 - For he had commanded (G3853 parēngellen; To command, to charge, to instruct) the unclean spirit to
+  Luke 8:29 - For he had commanded ^(G3853 parēngellen; To command, to charge, to instruct) the unclean spirit to
   come out of the man. (For many a time it had seized him. He was kept under guard and bound with chains and
   shackles, but he would break the bonds and be driven by the demon into the desert.) (ESV)
 
@@ -20281,7 +20306,7 @@ God can compel a lawless spirit and that kind of "obedience" to God is not obedi
 God can also compel the elements of nature to do His will:
 
   Luke 8:25 - He said to them, Where is your faith? And they were afraid, and they marveled, saying to one
-  another, Who then is this, that he commands (G2004 epitassei; To command, to order, to charge) even winds and
+  another, Who then is this, that he commands ^(G2004 epitassei; To command, to order, to charge) even winds and
   water, and they obey him? (ESV)
 
 We don't want to be those who resist God's will to the point where we are compelled to be summonned by God to
@@ -20304,18 +20329,18 @@ seem to acknowledge, but not really do so)
   heart and came trembling out of their fortresses. (ESV)
 
 Psalm 18:43
-You have delivered me (H6403 tə·pal·lə·ṭê·nî) from the strivings (H7379 mê·rî·ḇê) of the people (H5971 ‘ām) You
-have made me (H7760 tə·śî·mê·nî) the head (H7218 lə·rōš) of the nations (H1471 gō·w·yim;) a people (H5971 ‘am) not
-(H3808 lō-) I have known (H3045 yā·ḏa‘·tî) shall serve me (H5647 ya·‘aḇ·ḏū·nî.)
+You have delivered me ^(H6403 tə·pal·lə·ṭê·nî) from the strivings ^(H7379 mê·rî·ḇê) of the people ^(H5971 ‘ām) You
+have made me ^(H7760 tə·śî·mê·nî) the head ^(H7218 lə·rōš) of the nations ^(H1471 gō·w·yim;) a people ^(H5971 ‘am)
+not ^(H3808 lō-) I have known ^(H3045 yā·ḏa‘·tî) shall serve me ^(H5647 ya·‘aḇ·ḏū·nî.)
 
 Psalm 18:44
-As soon as (H8088 lə·šê·ma‘) they hear of me (H241 ’ō·zen) they obey (H8085 yiš·šā·mə·‘ū) me (lî;) the strangers
-(H1121 bə·nê-) the foreigners (H5236 nê·ḵār, to be untrue) submit (H3584 yə·ḵa·ḥă·šū-; act deceptively against
-(i.e. seem to acknowledge, but not really do so)) to me (lî.)
+As soon as ^(H8088 lə·šê·ma‘) they hear of me ^(H241 ’ō·zen) they obey ^(H8085 yiš·šā·mə·‘ū) me (lî;) the
+strangers ^(H1121 bə·nê-) the foreigners ^(H5236 nê·ḵār, to be untrue) submit ^(H3584 yə·ḵa·ḥă·šū-; act
+deceptively against (i.e. seem to acknowledge, but not really do so)) to me (lî.)
 
 Psalm 18:45
-Sons (H1121 bə·nê-) the foreigners (H5236 nê·ḵār) fade away (H5034 yib·bō·lū;) and come frightened (H2727
-wə·yaḥ·rə·ḡū,) from their hideouts (H4526 mim·mis·gə·rō·w·ṯê·hem.)
+Sons ^(H1121 bə·nê-) the foreigners ^(H5236 nê·ḵār) fade away ^(H5034 yib·bō·lū;) and come frightened ^(H2727
+wə·yaḥ·rə·ḡū,) from their hideouts ^(H4526 mim·mis·gə·rō·w·ṯê·hem.)
 
 God wants our desires to be for Him and for us to doers of love from a heart that treasures the truth. God wants
 us to be doers of love from a pure heart, good conscience and sincere faith:
@@ -20331,8 +20356,8 @@ Willing obedience to God with His commandments for us:
   II Corinthians 9:5 - So I thought it necessary to urge the brothers to go on ahead to you and arrange in advance
   for the gift you have promised, so that it may be ready as a willing gift, not as an exaction. (ESV)
 
-  Acts 10:42 - And he commanded (G3853 parēngellen; To command, to charge, to instruct) us to preach to the people
-  and to testify that he is the one appointed by God to be judge of the living and the dead. (ESV)
+  Acts 10:42 - And he commanded ^(G3853 parēngellen; To command, to charge, to instruct) us to preach to the
+  people and to testify that he is the one appointed by God to be judge of the living and the dead. (ESV)
 
   Philemon 1:13-14 - I would have been glad to keep him with me, in order that he might serve me on your behalf
   during my imprisonment for the gospel, but I preferred to do nothing without your consent in order that your
@@ -20560,7 +20585,7 @@ rock instead of speaking to it. But we must return to the love of the truth if w
 
   John 15:4-7 - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it
   remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches.
-  The one who remains in Me, and I in him, will bear much fruit. For apart from (G5565 chōris) Me you can do
+  The one who remains in Me, and I in him, will bear much fruit. For apart from ^(G5565 chōris) Me you can do
   nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are
   gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you
   wish, and it will be done for you. (engbsb2020eb)
@@ -20720,8 +20745,8 @@ Anyone who is antichrist is against Christ and is condemned:
   God sent not his Son into the world to condemn the world; but that the world through him might be saved. He that
   believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed
   in the name of the only begotten Son of God. And this is the condemnation, that light is come into the world,
-  and men loved darkness rather than (G3123 mallon, rather/more than, in preference to, instead of) light, because
-  their deeds were evil. (KJV)
+  and men loved darkness rather than ^(G3123 mallon, rather/more than, in preference to, instead of) light,
+  because their deeds were evil. (KJV)
 
 A person gets born-again (made alive) but must go on as a believer with the circumcision of the heart to love God
 with their heart, practicing righteousness abiding in Jesus' commandments which involves having love for God and
@@ -20765,7 +20790,7 @@ We need to confess our sins. We need to repent of them:
   is not in him, but whoever keeps his word, in him truly the love of God is perfected. By this we may be sure
   that we are in him: whoever says he abides in him ought to walk in the same way in which he walked. (ESV)
 
-When a person gets "born of God", they are now have an identity which is apart from (G5565 chōris) their flesh.
+When a person gets "born of God", they are now have an identity which is apart from ^(G5565 chōris) their flesh.
 They are now really the person who is "born of God". Now, to the person who has been "born of God", observing
 other people's behaviour, it may appear that sometimes other people are sometimes walking by the flesh, and
 sometimes walking by the spirit.
@@ -21055,25 +21080,26 @@ I know that it's faith in Jesus Christ in our heart that is what justifies us (J
   Romans 10:10 - For with the heart one believes and is justified, and with the mouth one confesses and is saved.
   (ESV)
 
-And it's apart from (G5565 chōris) the works of the law that we are justified. Faith is counted distinctly from
+And it's apart from ^(G5565 chōris) the works of the law that we are justified. Faith is counted distinctly from
 any corresponding external actions:
 
-  Romans 3:28 - For we hold that one is justified by faith apart from works (G2041 ergōn; works) of the law (G3551
-  nomou; of the Law). (ESV)
+  Romans 3:28 - For we hold that one is justified by faith apart from works ^(G2041 ergōn; works) of the law
+  ^(G3551 nomou; of the Law). (ESV)
 
 Deeds are external actions done either out of love for light or for darkness (i.e. either out of faith in the
 truth or out of faith in darkness):
 
 • Deed = Faith + ExternalActions
 
-The word chōris in a statement "A chōris B" doesn't mean that B does not exist. Rather, the statement means "A
-where B is not taken into account", or "A distinct from B". So chōris means "without taking into account" or "as
+The word ^chōris in a statement "A chōris B" doesn't mean that B does not exist. Rather, the statement means "A
+where B is not taken into account", or "A distinct from B". So ^chōris means "without taking into account" or "as
 distinct from":
 
-  Matthew 14:21 - And those who ate were about five thousand men, besides (G5565 chōris) women and children. (ESV)
+  Matthew 14:21 - And those who ate were about five thousand men, besides ^(G5565 chōris) women and children.
+  (ESV)
 
 The Hebrew word for Adam can mean either just Adam the man, or it can mean both Adam and Eve. It would be
-semantically correct to say "Adam apart from (G5565 chōris) Eve", or "Eve apart from Adam".
+semantically correct to say "Adam apart from ^(G5565 chōris) Eve", or "Eve apart from Adam".
 
 Man and woman, husband and wife are a single unit called Adam:
 
@@ -21082,29 +21108,29 @@ Genesis 5:2 (Interlinear)
 ─────────────────────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration  Hebrew      Translation                 Grammar
 ─────────────────────────────────────────────────────────────────────────────────────────────
-H2145         zā·ḵār           זכר      Male               N‑ms
-H5347         ū·nə·qê·ḇāh      ונקבה    and female         Conj‑w ¦ N‑fs
-H1254         bə·rā·’ām;       בראם     He created them    V‑Qal‑Perf‑3ms ¦ 3mp
-H1288         way·ḇā·reḵ       ויברך    and He blessed     Conj‑w ¦ V‑Piel‑ConsecImperf‑3ms
-H853          ’ō·ṯām,          אתם      them               DirObjM ¦ 3mp
-H7121         way·yiq·rā       ויקרא    and called         Conj‑w ¦ V‑Qal‑ConsecImperf‑3ms
-H853          ’eṯ-             את־      -                  DirObjM
-H8034         šə·mām           שמם      their name         N‑msc ¦ 3mp
-H120          ’ā·ḏām,          אדם      Man                N‑ms
-H3117         bə·yō·wm         ביום     in the day         Prep‑b ¦ N‑msc
-H1254         hib·bā·rə·’ām.   הבראם׃ס  they were created  V‑Nifal‑Inf ¦ 3mp
+^H2145        zā·ḵār           זכר      Male               N‑ms
+^H5347        ū·nə·qê·ḇāh      ונקבה    and female         Conj‑w ¦ N‑fs
+^H1254        bə·rā·’ām;       בראם     He created them    V‑Qal‑Perf‑3ms ¦ 3mp
+^H1288        way·ḇā·reḵ       ויברך    and He blessed     Conj‑w ¦ V‑Piel‑ConsecImperf‑3ms
+^H853         ’ō·ṯām,          אתם      them               DirObjM ¦ 3mp
+^H7121        way·yiq·rā       ויקרא    and called         Conj‑w ¦ V‑Qal‑ConsecImperf‑3ms
+^H853         ’eṯ-             את־      -                  DirObjM
+^H8034        šə·mām           שמם      their name         N‑msc ¦ 3mp
+^H120         ’ā·ḏām,          אדם      Man                N‑ms
+^H3117        bə·yō·wm         ביום     in the day         Prep‑b ¦ N‑msc
+^H1254        hib·bā·rə·’ām.   הבראם׃ס  they were created  V‑Nifal‑Inf ¦ 3mp
 ─────────────────────────────────────────────────────────────────────────────────────────────
 
-It would also be semantically correct to say, "deeds (G2041 ergōn; works) apart from (G5565 chōris) faith". Deeds
-apart from faith would be the external actions.
+It would also be semantically correct to say, "deeds ^(G2041 ergōn; works) apart from ^(G5565 chōris) faith".
+Deeds apart from faith would be the external actions.
 
 For example, giving a cookie to someone is an external action. But was it done in faith or not? Was the cookie
 given out of faith in God's word? And was it done in love or not? Was the cookie given to someone hoping they
 would enjoy the cookie, or hoping they would choke on it? And was it done in obedience to God's word or not? Faith
 is the heart attitudes of trust and obedience from a love of the truth.
 
-It's semantically correct to say, "faith apart from (G5565 chōris) works" also. But I do believe that when God
-judges on "deeds/works" (G2041 ergōn; works), He looks at the faith:
+It's semantically correct to say, "faith apart from ^(G5565 chōris) works" also. But I do believe that when God
+judges on "deeds/works" ^(G2041 ergōn; works), He looks at the faith:
 
   John 3:19 - And this is the judgment: the light has come into the world, and people loved the darkness rather
   than the light because their deeds were evil. (ESV)
@@ -21115,23 +21141,23 @@ The formula that Sproul has given is meant to convey 2 things:
 • a person who has the faith will also have works
 
 Sadly, I don't think the formula is able to do that accurately because it's "incorporating the external actions of
-deeds" into the very definition of what faith is. The way that the word (G2041 ergōn; works) is used in the NT, it
-would be more accurate to say that deeds incorporate faith, than to say faith incorporates deeds.
+deeds" into the very definition of what faith is. The way that the word ^(G2041 ergōn; works) is used in the NT,
+it would be more accurate to say that deeds incorporate faith, than to say faith incorporates deeds.
 
-We are justified by the faith in Jesus Christ apart from (G5565 chōris) works of the law. The use of the word
-(G5565 chōris) means that it's the faith rather than any existing works that justifies. So the faith could
+We are justified by the faith in Jesus Christ apart from ^(G5565 chōris) works of the law. The use of the word
+^(G5565 chōris) means that it's the faith rather than any existing works that justifies. So the faith could
 certainly have associated works, but it's the faith one is justified by rather than the external actions:
 
-  Romans 3:28 - For we hold that one is justified by faith apart from works (G2041 ergōn; works) of the law (G3551
-  nomou; of the Law). (ESV)
+  Romans 3:28 - For we hold that one is justified by faith apart from works ^(G2041 ergōn; works) of the law
+  ^(G3551 nomou; of the Law). (ESV)
 
-The word (G5565 chōris) is used not to show that Jesus doesn't exist, but that separate from Him, we cannot bear
+The word ^(G5565 chōris) is used not to show that Jesus doesn't exist, but that separate from Him, we cannot bear
 fruit. Just as how, even if separate from Jesus, Jesus would still exist, so too even if faith is counted separate
 from the works, the works still [may] exist:
 
   John 15:4-7 - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it
   remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches.
-  The one who remains in Me, and I in him, will bear much fruit. For apart from (G5565 chōris) Me you can do
+  The one who remains in Me, and I in him, will bear much fruit. For apart from ^(G5565 chōris) Me you can do
   nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are
   gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you
   wish, and it will be done for you. (engbsb2020eb)
@@ -21301,7 +21327,7 @@ Him, seeking Him in faith, and that means trusting and obeying and hoping in Jes
 
 And it's the faith trusting Jesus that is not "working for" justification but readily accepts the truth that God
 justifies whoever is presently trusting in Jesus Christ, even if they are ungodly, that is the faith that is
-counted as righteousness apart from (G5565 chōris) works. It's a faith that receives forgiveness from God while
+counted as righteousness apart from ^(G5565 chōris) works. It's a faith that receives forgiveness from God while
 trusting Jesus Christ. So that means when we truly are trusting and obeying Jesus Christ from the heart, there is
 forgiveness and peace with God.
 
@@ -21361,17 +21387,17 @@ truly has been forgiven by God must love in the truth and someone who does't lov
 forgiven because if they were forgiven they would love. And notice how the woman's faith is linked with the love
 she has:
 
-  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
-  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
-  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
-  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
-  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
-  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
-  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
-  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
-  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, “Simon, I have something to say to you.” And he answered,
+  “Say it, Teacher.” ^41 “A certain moneylender had two debtors. One owed five hundred denarii, and the other
+  fifty. ^42 When they could not pay, he cancelled the debt of both. Now which of them will love him more?” ^43
+  Simon answered, “The one, I suppose, for whom he cancelled the larger debt.” And he said to him, “You have
+  judged rightly.” ^44 Then turning toward the woman he said to Simon, “Do you see this woman? I entered your
+  house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair.
+  ^45 You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint
+  my head with oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are
+  many, are forgiven—for she loved much. But he who is forgiven little, loves little.” ^48 And he said to her,
+  “Your sins are forgiven.” ^49 Then those who were at table with him began to say among themselves, “Who is this,
+  who even forgives sins?” ^50 And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
 
 The faith that receives peace and forgiveness with God is not a "working for payment for ones deeds" faith, even
 though a person still will "do" / produce good deeds when they have good treasure (the love of God) in their
@@ -21389,11 +21415,11 @@ False obedience is where there is no love for God in the heart:
 That faith that is not based on one's past works is a presently trusting faith (John 14:1, Romans 8:1-4) that will
 produce good deeds naturally:
 
-  Romans 2:6-11 - He will render to each one according to his works (G2041 erga; deeds): to those who by patience
+  Romans 2:6-11 - He will render to each one according to his works ^(G2041 erga; deeds): to those who by patience
   in well-doing seek for glory and honor and immortality, he will give eternal life; but for those who are
   self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and fury. There will be
-  tribulation and distress for every human being who does (G2716 katergazomenou) evil, the Jew first and also the
-  Greek, but glory and honor and peace for everyone who does (G2038 ergazomenō; is working for payment) good, the
+  tribulation and distress for every human being who does ^(G2716 katergazomenou) evil, the Jew first and also the
+  Greek, but glory and honor and peace for everyone who does ^(G2038 ergazomenō; is working for payment) good, the
   Jew first and also the Greek. For God shows no partiality. (ESV)
 
   Galatians 6:7-10 - Do not be deceived: God is not mocked, for whatever one sows, that will he also reap. For the
@@ -21478,10 +21504,10 @@ glory. But if a sinful person appeals to God for mercy, in faith then God may ju
 does want to be healed to practice righteousness ('wash me thoroughly from my iniquity'). But we must continue in
 faith:
 
-  Romans 4:4-6 - Now to the one who works (G2038 ergazomenō; is working for payment), his wages are not counted as
-  a gift but as his due. And to the one who does not work (G2038 ergazomenō; is working for payment) but trusts
-  him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing
-  of the one to whom God counts righteousness apart from (G5565 chōris) works (G2041 ergōn): (ESV)
+  Romans 4:4-6 - Now to the one who works ^(G2038 ergazomenō; is working for payment), his wages are not counted
+  as a gift but as his due. And to the one who does not work ^(G2038 ergazomenō; is working for payment) but
+  trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the
+  blessing of the one to whom God counts righteousness apart from ^(G5565 chōris) works ^(G2041 ergōn): (ESV)
 
   Psalms 51:1-4 - Have mercy on me, O God, according to your steadfast love; according to your abundant mercy blot
   out my transgressions. To the choirmaster. A Psalm of David, when Nathan the prophet went to him, after he had
@@ -21565,8 +21591,8 @@ Jesus, if we love Him, if we have faith in Him:
 
   John 16:25-28 - I have said these things to you in figures of speech. The hour is coming when I will no longer
   speak to you in figures of speech but will tell you plainly about the Father. In that day you will ask in my
-  name, and I do not say to you that I will ask the Father on your behalf; for the Father himself loves (G5368
-  philei) you, because you have loved (G5368 pephilēkate) me and have believed that I came from God. I came from
+  name, and I do not say to you that I will ask the Father on your behalf; for the Father himself loves ^(G5368
+  philei) you, because you have loved ^(G5368 pephilēkate) me and have believed that I came from God. I came from
   the Father and have come into the world, and now I am leaving the world and going to the Father.
 
 The person who loves Jesus is the person who loves His word (from the treasuring love of God's word) and keeps His
@@ -21725,8 +21751,8 @@ is counted as righteousness. The type of faith in Jesus Christ that we have beli
 walking by faith in Jesus Christ, our sins are forgiven. Christ's commandments are a law of faith, not works.
 
 Romans 4:5 (Interlinear)
-To the [one] however not (G3361 mē) working (G2038 ergazomenō) believing (G4100 pisteuonti) however on the [One]
-justifying the ungodly is reckoned the faith of him for righteousness
+To the [one] however not ^(G3361 mē) working ^(G2038 ergazomenō) believing ^(G4100 pisteuonti) however on the
+[One] justifying the ungodly is reckoned the faith of him for righteousness
 
 But this faith continues to be correctable by God from His word. If the word of God contradicts a false belief
 which someone has, then the person who has faith in Jesus receives God's word as correction and comes into
@@ -21888,7 +21914,7 @@ gift, though the redemption that is in Christ Jesus:
 Justification and propitiation are received by faith in Jesus Christ (by trusting and obeying Jesus Christ). The
 reason why faith in Jesus Christ is effective for propitiation is because of Jesus Christ's blood:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -21908,7 +21934,7 @@ God's grace):
   might, miracle, miraculous power) came out from him and healed them all. (ESV)
 
   I Corinthians 1:17-18 - For Christ did not send me to baptize, but to preach the gospel, not in cleverness of
-  speech, so that the cross of Christ would not be made void (G2758 kenōthē; be emptied of power. From kenoó: To
+  speech, so that the cross of Christ would not be made void ^(G2758 kenōthē; be emptied of power. From kenoó: To
   empty, to make void, to nullify). For the word of the cross is foolishness to those who are perishing, but to us
   who are being saved it is the power [[strongs:G1411][(G1411 dynamis; [the] power, strength, ability, might,
   miracle, miraculous power)]] of God. (NASB)
@@ -21921,9 +21947,9 @@ God's grace):
 When we are weak, God gives us His strength:
 
   II Corinthians 12:9 - But he said to me, My grace is sufficient for you, for my power (G1411 dynamis; [the]
-  power, strength, ability, might, miracle, miraculous power) is made perfect (G5055 teleitai; is perfected, made
-  complete) in weakness (G769 astheneia; weakness, infirmity, sickness). Therefore I will boast all the more
-  gladly of my weaknesses (G769 astheneia; weakness, infirmity, sickness), so that the power
+  power, strength, ability, might, miracle, miraculous power) is made perfect ^(G5055 teleitai; is perfected, made
+  complete) in weakness ^(G769 astheneia; weakness, infirmity, sickness). Therefore I will boast all the more
+  gladly of my weaknesses ^(G769 astheneia; weakness, infirmity, sickness), so that the power
   [[strongs:G1411][(G1411 dynamis; [the] power, strength, ability, might, miracle, miraculous power)]] of Christ
   may rest upon me. (ESV)
 
@@ -22013,13 +22039,13 @@ love for one-another), God declares us to be walking rightly, and we are freed f
 God is just when He justifies. God is right when He declares someone is walking rightly. When God justifies a
 person, then they have His righteousness:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
-  and are justified (G1344 dikaioumenoi; being justified) by his grace as a gift, through the redemption that is
+  and are justified ^(G1344 dikaioumenoi; being justified) by his grace as a gift, through the redemption that is
   in Christ Jesus, whom God put forward as a propitiation by his blood, to be received by faith. This was to show
   God's righteousness, because in his divine forbearance he had passed over former sins. It was to show his
-  righteousness at the present time, so that he might be just (G1342 dikaion; δίκαιον) and the justifier (G1344
+  righteousness at the present time, so that he might be just ^(G1342 dikaion; δίκαιον) and the justifier ^(G1344
   dikaiounta; justifying) of the one who has faith in Jesus. (ESV)
 
   Psalms 103:17-18 - But the steadfast love of the LORD is from everlasting to everlasting on those who fear him,
@@ -22055,7 +22081,7 @@ G1342 díkaios
 upright, righteous, virtuous, keeping the commands of God
 
   Romans 5:19 - For as by the one man's disobedience the many were made sinners, so by the one man's obedience the
-  many will be made righteous (G1342 dikaioi; righteous). (ESV)
+  many will be made righteous ^(G1342 dikaioi; righteous). (ESV)
 
   Ecclesiastes 12:13 - The end of the matter; all has been heard. Fear God and keep his commandments, for this is
   the whole duty of man. (ESV)
@@ -22076,7 +22102,7 @@ As Christians we endeavour to be justified in Christ as we trust and obey Him:
   that he is Christ's, let him remind himself that just as he is Christ's, so also are we. Let such a person
   understand that what we say by letter when absent, we do when present. Not that we dare to classify or compare
   ourselves with some of those who are commending themselves. But when they measure themselves by one another and
-  compare themselves with one another, they are without understanding. For it is not the one who commends (G4921
+  compare themselves with one another, they are without understanding. For it is not the one who commends ^(G4921
   synistanōn: commending) himself who is approved, but the one whom the Lord commends. (ESV)
 
 G4921 synistáō
@@ -22140,7 +22166,7 @@ the contrary, we uphold the law. (ESV)
 Abraham). So in talking about the faith being distinct from the Mosaic law, it's not taking
 obedience out of the equation because by faith Abraham obeyed. We are to by faith obey Jesus Christ
 directly.
-• Matthew 14:21 - And those who ate were about five thousand men, besides (G5565 chōris) women and
+• Matthew 14:21 - And those who ate were about five thousand men, besides ^(G5565 chōris) women and
 children. (ESV)
 • Specifying the number of men, it's not saying there were only men, but that the count is
 counting only the men.
@@ -22151,24 +22177,24 @@ do naturally come from good faith, and we should certainly strive to trust and o
 increasingly, with less failure. Paul himself said sometimes he doesn't do what he wants to do.
 So if he wants to do what is right, the heart is right, he has the right faith. Intentions
 matter. Heart faith, obedience, hope, love, fear of God matters.
-• Romans 3:28 - For we hold that one is justified by faith apart from (G5565 chōris) works of the
-law. (ESV)
-• James 2:26 - For as the body apart from the spirit is dead, so also faith apart (G5565 chōris)
+• Romans 3:28 - For we hold that one is justified by faith apart from ^(G5565 chōris) works of
+the law. (ESV)
+• James 2:26 - For as the body apart from the spirit is dead, so also faith apart ^(G5565 chōris)
 from works is dead. (ESV)
 • Galatians 3:10 - For as many as are of the works of the Law are under a curse; for it is
 written, “Cursed is everyone who does not abide by all things written in the book of the law,
 to perform them.” (NASB)
 • John 15:5 - I am the vine; you are the branches. Whoever abides in me and I in him, he it is that
-bears much fruit, for apart from (G5565 chōris) me you can do nothing. (ESV)
+bears much fruit, for apart from ^(G5565 chōris) me you can do nothing. (ESV)
 • So we must "abide in Jesus".
-• John 1:3 - All things were made through him, and without (G5565 chōris) him was not any thing made
+• John 1:3 - All things were made through him, and without ^(G5565 chōris) him was not any thing made
 that was made. (ESV)
-• Romans 3:28 - For we hold that one is justified by faith apart from (G5565 chōris) works of the law.
-(ESV)
+• Romans 3:28 - For we hold that one is justified by faith apart from ^(G5565 chōris) works of the
+law. (ESV)
 • The faith (trusting, loving, obedient to, the truth) and the works (successfully carrying out
 intended actions from a desire to please God) are distinct though the faith does try (II Peter
 1:5-10, Luke 13:24-27)
-• Romans 7:9 - I was once alive apart from (G5565 chōris) the law, but when the commandment came, sin
+• Romans 7:9 - I was once alive apart from ^(G5565 chōris) the law, but when the commandment came, sin
 came alive and I died. (ESV)
 • I John 2:1-6 - My little children, I am writing these things to you so that you may not sin. But if
 anyone does sin, we have an advocate with the Father, Jesus Christ the righteous. He is the propitiation
@@ -22351,7 +22377,7 @@ one-another in the truth (II John 1:1-4):
 
   I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
   does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
-  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
@@ -22446,24 +22472,24 @@ Hebrews 11:8 (Interlinear)
 ───────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration      Greek       Translation      Grammar
 ───────────────────────────────────────────────────────────────────────────
-G4102         Pistei           Πίστει         By faith        N-DFS
-G2564         kaloumenos       καλούμενος ,   being called    V-PPM/P-NMS
-G11           Abraam           Ἀβραὰμ         Abraham         N-NMS
-G5219         hypēkousen       ὑπήκουσεν      obeyed          V-AIA-3S
-G1831         exelthein        ἐξελθεῖν       to go out       V-ANA
-G1519         eis              εἰς            into            Prep
-G5117         topon            τόπον          a place         N-AMS
-G3739         hon              ὃν             that            RelPro-AMS
-G3195         ēmellen          ἤμελλεν        he was going    V-IIA-3S
-G2983         lambanein        λαμβάνειν      to receive      V-PNA
-G1519         eis              εἰς            for             Prep
-G2817         klēronomian      κληρονομίαν ,  an inheritance  N-AFS
-G2532         kai              καὶ            and             Conj
-G1831         exēlthen         ἐξῆλθεν ,      went out        V-AIA-3S
-G3361         mē               μὴ             not             Adv
-G1987         epistamenos      ἐπιστάμενος    knowing         V-PPM/P-NMS
-G4226         pou              ποῦ            where           Adv
-G2064         erchetai         ἔρχεται .      he is going     V-PIM/P-3S
+^G4102        Pistei           Πίστει         By faith        N-DFS
+^G2564        kaloumenos       καλούμενος ,   being called    V-PPM/P-NMS
+^G11          Abraam           Ἀβραὰμ         Abraham         N-NMS
+^G5219        hypēkousen       ὑπήκουσεν      obeyed          V-AIA-3S
+^G1831        exelthein        ἐξελθεῖν       to go out       V-ANA
+^G1519        eis              εἰς            into            Prep
+^G5117        topon            τόπον          a place         N-AMS
+^G3739        hon              ὃν             that            RelPro-AMS
+^G3195        ēmellen          ἤμελλεν        he was going    V-IIA-3S
+^G2983        lambanein        λαμβάνειν      to receive      V-PNA
+^G1519        eis              εἰς            for             Prep
+^G2817        klēronomian      κληρονομίαν ,  an inheritance  N-AFS
+^G2532        kai              καὶ            and             Conj
+^G1831        exēlthen         ἐξῆλθεν ,      went out        V-AIA-3S
+^G3361        mē               μὴ             not             Adv
+^G1987        epistamenos      ἐπιστάμενος    knowing         V-PPM/P-NMS
+^G4226        pou              ποῦ            where           Adv
+^G2064        erchetai         ἔρχεται .      he is going     V-PIM/P-3S
 ───────────────────────────────────────────────────────────────────────────
 
   II Corinthians 4:18 - as we look not to the things that are seen but to the things that are unseen. For the
@@ -22487,7 +22513,7 @@ Those in the kingdom of God hold faith in Jesus and serve Jesus:
   I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
   know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
-  him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
+  him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
   (ESV)
 
 And we keep ourselves in the love of God. We continue to keep believing that God has loved us in sending Jesus
@@ -22496,8 +22522,8 @@ demonstrated and commanded:
 
   Jude 1:18-21 - They said to you, In the last time there will be scoffers, following their own ungodly passions.
   It is these who cause divisions, worldly people, devoid of the Spirit. But you, beloved, build yourselves up in
-  your most holy faith; pray in the Holy Spirit; keep yourselves in the love of God (G26 agapē: [the] love) (G2316
-  Theou: of God), waiting for the mercy of our Lord Jesus Christ that leads to eternal life. (ESV)
+  your most holy faith; pray in the Holy Spirit; keep yourselves in the love of God (G26 agapē: [the] love)
+  ^(G2316 Theou: of God), waiting for the mercy of our Lord Jesus Christ that leads to eternal life. (ESV)
 
 Being 'philos with (friends with, allured by, attracted to)', money , self, pleasure, rather than (G3123 mallon:
 rather [Adv]) being allured by God (wanting to be around God) is bad. But we should avoid those who are attracted
@@ -22691,7 +22717,7 @@ a love of sin:
   all faith, so as to remove mountains, but have not love, I am nothing. If I give away all I have, and if I
   deliver up my body to be burned, but have not love, I gain nothing. Love is patient and kind; love does not envy
   or boast; it is not arrogant or rude. It does not insist on its own way; it is not irritable or resentful; it
-  does not rejoice at wrongdoing, but rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with
+  does not rejoice at wrongdoing, but rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with
   silence (endure patiently)) all things, believes all things, hopes all things, endures all things. Love never
   ends. As for prophecies, they will pass away; as for tongues, they will cease; as for knowledge, it will pass
   away. (ESV)
@@ -22702,7 +22728,7 @@ a love of sin:
   must not indulge in sexual immorality as some of them did, and twenty-three thousand fell in a single day. We
   must not put Christ to the test, as some of them did and were destroyed by serpents, nor grumble, as some of
   them did and were destroyed by the Destroyer. Now these things happened to them as an example, but they were
-  written down for our instruction, on whom the end (G5056 telē) of the ages has come. (ESV)
+  written down for our instruction, on whom the end ^(G5056 telē) of the ages has come. (ESV)
 
 The word "telē" in I Cor 10:11 is the plural of "telos" which is used in Romans 10:4. It doesn't mean
 "abolishment". It's more like "culmination", "goal, or "full maturity", or the "final stage", or the "ultimate
@@ -22714,11 +22740,11 @@ reject Him as King, or as Christ, if they don't submit to God's righteousness) t
 not have true faith in God, that they do not do what Abraham did, they do not have the love of God, the love of
 the Truth in them:
 
-  Romans 10:4 - For Christ is the end (G5056 telos) of the law (G3551 nomos) for righteousness (G1343 dikaiosune)
-  to everyone who believes (G4100 pisteuo, trusts). (ESV)
+  Romans 10:4 - For Christ is the end ^(G5056 telos) of the law ^(G3551 nomos) for righteousness ^(G1343
+  dikaiosune) to everyone who believes ^(G4100 pisteuo, trusts). (ESV)
 
 I Timothy 1:5 (Interlinear)
-And the goal (G5056 telos) of [our] instruction is love (G26 agapē) out of a pure heart and a conscience good and
+And the goal ^(G5056 telos) of [our] instruction is love (G26 agapē) out of a pure heart and a conscience good and
 a faith sincere
 
   Galatians 3:22-27 - But the Scripture imprisoned everything under sin, so that the promise by faith in Jesus
@@ -22811,12 +22837,12 @@ pisteuo: actively trusting/believing in Jesus Christ)) through human history.
 Jesus' perfect soul was made an offering for sin:
 
   Isaiah 53:10 - Yet it was the will of the LORD to crush him; he has put him to grief; when his soul makes an
-  offering for sin ({H7760 tā·śîm; You make} {H817 ’ā·šām; an offering for sin} {H5315 nap·šōw,; His soul}), he
+  offering for sin ({H7760 tā·śîm; You make} ^{H817 ’ā·šām; an offering for sin} ^{H5315 nap·šōw,; His soul}), he
   shall see his offspring; he shall prolong his days; the will of the LORD shall prosper in his hand. (ESV)
 
 The faith we must have is still law, but it's not a law of works:
 
-  Romans 3:21-31 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-31 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -22896,7 +22922,7 @@ Truth, and so the other sense of the word "alḗtheia" which is "reality" is use
   last days he has spoken to us by his Son, whom he appointed the heir of all things, through whom also he created
   the world. (ESV)
 
-  Romans 3:21-24 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-24 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, (ESV)
@@ -22908,7 +22934,7 @@ G225 alḗtheia
 (from 227 /alēthḗs, "true to fact") – properly, truth (true to fact), reality. [In ancient Greek culture, 225
 (alḗtheia) was synonymous for "reality" as the opposite of illusion, i.e. fact.]
 
-  John 14:6 - Jesus said to him, I am the way, and the truth (G225 alētheia), and the life. No one comes to the
+  John 14:6 - Jesus said to him, I am the way, and the truth ^(G225 alētheia), and the life. No one comes to the
   Father except through me. (ESV)
 
 Heresy is self-destructive. There is a dangerous heresy that says it's wrong (i.e. it's not relying on faith alone
@@ -23100,7 +23126,7 @@ truth, they want the truth, and that and that would be Jesus.
 The beholding is a continued beholding while we are believing. We must not be those who lose sight of Jesus. We
 must be those who continue to behold Him (John 14:19-21):
 
-  John 6:40 - For this is the will of my Father, that everyone who looks on (G2334 theōrōn; is beholding;
+  John 6:40 - For this is the will of my Father, that everyone who looks on ^(G2334 theōrōn; is beholding;
   V-PPA-NMS) the Son and believes in him should have eternal life, and I will raise him up on the last day. (ESV)
 
   II Corinthians 3:18 - And we all, with unveiled face, beholding the glory of the Lord, are being transformed
@@ -23164,7 +23190,7 @@ We are also tested as Christians, and the type of faith we ought to have is stil
   Psalms 73:1 - Truly God is good to Israel, to those who are pure in heart. (ESV)
 
 I Timothy 1:5 (Interlinear)
-And the goal (G5056 telos) of [our] instruction is love (G26 agapē) out of a pure heart and a conscience good and
+And the goal ^(G5056 telos) of [our] instruction is love (G26 agapē) out of a pure heart and a conscience good and
 a faith sincere
 
   Revelation 2:10 - Do not fear what you are about to suffer. Behold, the devil is about to throw some of you into
@@ -23325,7 +23351,7 @@ Real faith loves the Truth and the love of the truth saves (II Thessalonians 2:1
 love and hope in God are "overlapping". Love believes and hopes. We've got to love the Truth, love Jesus Christ,
 love Jesus' words, love Father God, love Holy Spirit, love the Word of God:
 
-  I Corinthians 13:7 - Love bears all things, believes (G4100 pisteuei; believes) all things, hopes all things,
+  I Corinthians 13:7 - Love bears all things, believes ^(G4100 pisteuei; believes) all things, hopes all things,
   endures all things. (ESV)
 
 Demonic faith trusts in lies (Habakkuk 2:18, Jeremiah 29:31).
@@ -23338,8 +23364,8 @@ eternal condemnation (John 3:14-19).
 Agape love hates evil (Romans 12:9, Psalms 97:10).
 
 Psalms 97:10
-You who love (H157 ’ō·hă·ḇê) Yahweh (H3068 Yah·weh) hate (H8130 śin·’ū) evil (H7451 rā‘) He preserves the souls of
-His saints out of the hand of the wicked He delivers them (Interlinear)
+You who love ^(H157 ’ō·hă·ḇê) Yahweh ^(H3068 Yah·weh) hate ^(H8130 śin·’ū) evil ^(H7451 rā‘) He preserves the
+souls of His saints out of the hand of the wicked He delivers them (Interlinear)
 
 Whoever when they hear Jesus' word, also has faith in God (John 5:24), has eternal life. We have to "love the
 Truth" and from the love of the Truth, a person produces good (Luke 6:45). Real faith "treasures/values/keeps"
@@ -23571,7 +23597,7 @@ received by receiving Jesus.
 But Luke might be saying one of these:
 
 • "Glory to God in the highest, desiring peace in/among men"
-• I Timothy 2:4 - who desires (G2309 thelei) all people to be saved and to come to the knowledge of the
+• I Timothy 2:4 - who desires ^(G2309 thelei) all people to be saved and to come to the knowledge of the
 truth. (ESV)
 • "Glory to God in the highest, and peace in/among men who have good desire."
 
@@ -23613,8 +23639,8 @@ Father God is pleased with those who love Jesus and believe he came from God.
   Luke 2:14 - Glory to God in the highest: and on earth peace to men of good will. (DRA)
 
 Luke 2:14 (Interlinear)
-Glory in [the] highest to God and on (G1909 epi; on) earth (G1093 gēs; earth) peace (G1515 eirēnē; peace) among
-(G1722 en; among) men (G444 anthrōpois; men) with whom He is pleased (G2107 eudokias; Goodwill, kind intention,
+Glory in [the] highest to God and on ^(G1909 epi; on) earth ^(G1093 gēs; earth) peace ^(G1515 eirēnē; peace) among
+^(G1722 en; among) men ^(G444 anthrōpois; men) with whom He is pleased ^(G2107 eudokias; Goodwill, kind intention,
 pleasure, favor, desire, delight, with whom He is pleased)
 
 Luke 2:14 (Interlinear)
@@ -23622,17 +23648,17 @@ Luke 2:14 (Interlinear)
 ───────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek           Translation         Grammar
 ───────────────────────────────────────────────────────────────────────────────
-G1391         Doxa             Δόξα        Glory                    N-NFS
-G1722         en               ἐν          in                       Prep
-G5310         hypsistois       ὑψίστοις    [the] highest            Adj-DNP-S
-G2316         Theō             Θεῷ ,       to God                   N-DMS
-G2532         kai              καὶ         and                      Conj
-G1909         epi              ἐπὶ         on                       Prep
-G1093         gēs              γῆς         earth                    N-GFS
-G1515         eirēnē           εἰρήνη      peace                    N-NFS
-G1722         en               ἐν          among                    Prep
-G444          anthrōpois       ἀνθρώποις   men                      N-DMP
-G2107         eudokias         εὐδοκίας !  with whom He is pleased  N-GFS
+^G1391        Doxa             Δόξα        Glory                    N-NFS
+^G1722        en               ἐν          in                       Prep
+^G5310        hypsistois       ὑψίστοις    [the] highest            Adj-DNP-S
+^G2316        Theō             Θεῷ ,       to God                   N-DMS
+^G2532        kai              καὶ         and                      Conj
+^G1909        epi              ἐπὶ         on                       Prep
+^G1093        gēs              γῆς         earth                    N-GFS
+^G1515        eirēnē           εἰρήνη      peace                    N-NFS
+^G1722        en               ἐν          among                    Prep
+^G444         anthrōpois       ἀνθρώποις   men                      N-DMP
+^G2107        eudokias         εὐδοκίας !  with whom He is pleased  N-GFS
 ───────────────────────────────────────────────────────────────────────────────
 
 N-GFS:
@@ -23644,13 +23670,13 @@ N-GFS:
 
 Another place where eudokias is used is in Phil 2:13.
 
-  Philippians 2:13 - For it is God which worketh in you both to will and to do of his good pleasure (G2107
+  Philippians 2:13 - For it is God which worketh in you both to will and to do of his good pleasure ^(G2107
   eudokias; good desire). (KJV)
 
 A very similar word eudokia is used in Romans 10:1.
 
-  Romans 10:1 - Brothers, my heart's desire (G2107 eudokia; desire; N-NFS) and prayer to God for them is that they
-  may be saved. (ESV)
+  Romans 10:1 - Brothers, my heart's desire ^(G2107 eudokia; desire; N-NFS) and prayer to God for them is that
+  they may be saved. (ESV)
 
 N-NFS:
 
@@ -23666,7 +23692,7 @@ N-NFS:
 "In this way" God "desired" to reveal these things:
 
 Matthew 11:25-26
-Yes Father for in this way (G3779 houtōs; in this way) desired (G2107 eudokia; [good] desired, well-pleasing) it
+Yes Father for in this way ^(G3779 houtōs; in this way) desired (G2107 eudokia; [good] desired, well-pleasing) it
 was before You
 
 Journal <2026-06-23 Tue>
@@ -23909,8 +23935,8 @@ We need to be "walking in love":
   eat, do not destroy the one for whom Christ died. (ESV)
 
 Romans 14:15 (Interlinear)
-If (G1487 ei) for on account of food the brother of you is grieved no longer according to (G2596 kata) love (G26
-agapēn) are you walking (G4043 peripateis) Not with the food of you that one destroy for whom Christ died
+If ^(G1487 ei) for on account of food the brother of you is grieved no longer according to ^(G2596 kata) love
+^(G26 agapēn) are you walking ^(G4043 peripateis) Not with the food of you that one destroy for whom Christ died
 
 And it's absolutely fine to continue doing good works as a Christian (despite the discouragement one might get),
 in fact Jesus purchased us to be zealous for good works. And it's advised to do so as well, if we want to see good
@@ -24132,7 +24158,7 @@ not proceed from faith is sin. We should be obedient, ready for every good deed:
 
 Works is to faith as body is to spirit:
 
-  James 2:26 - For as the body apart from the spirit is dead, so also faith apart (G5565 chōris) from works is
+  James 2:26 - For as the body apart from the spirit is dead, so also faith apart ^(G5565 chōris) from works is
   dead. (ESV)
 
 A person cannot make false witness in faith, nor can they murder or commit adultery or idolatry in faith:
@@ -24178,8 +24204,8 @@ From the good treasure of one's heart they will produce good:
 
 Isaiah 61:3 (Interlinear)
 to appoint to mourners in Zion to give to them beauty instead of ashes the oil of joy instead of mourning a
-garment of praise instead of a spirit of dullness and will be called to them oaks (H352 ’ê·lê) of righteousness
-(H6664 haṣ·ṣe·ḏeq,) the planting (H4302 maṭ·ṭa‘) of YHWH (H3068 Yah·weh) for His being glorified (H6286
+garment of praise instead of a spirit of dullness and will be called to them oaks ^(H352 ’ê·lê) of righteousness
+^(H6664 haṣ·ṣe·ḏeq,) the planting ^(H4302 maṭ·ṭa‘) of YHWH ^(H3068 Yah·weh) for His being glorified ^(H6286
 lə·hiṯ·pā·’êr.)
 
   Psalms 92:12-14 - The righteous flourish like the palm tree and grow like a cedar in Lebanon. They are planted
@@ -24242,7 +24268,7 @@ and if that branch is in Jesus Christ then it will bear good fruit:
   I Corinthians 1:30 - But by His doing you are in Christ Jesus, who became to us wisdom from God, and
   righteousness and sanctification, and redemption, (NASB)
 
-We are asked by Jesus in John 15:4-6 to abide (G3306 meinēte; remain, abide, stay, continue, dwell, endure) in
+We are asked by Jesus in John 15:4-6 to abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in
 Him.
 
 Analogy for abiding in Jesus
@@ -24600,8 +24626,8 @@ and it's the faith that's essential. It's what's going on in the heart that is e
 heart attitude thing, a justified by grace through faith thing. Faith, hope, love and obedience are all heart
 attitudes.
 
-  Romans 10:4-11 - For Christ is the end (G5056 telos) of the law for righteousness to everyone who believes. For
-  Moses writes about the righteousness that is based on the law, that the person who does (G4160 poiēsas; having
+  Romans 10:4-11 - For Christ is the end ^(G5056 telos) of the law for righteousness to everyone who believes. For
+  Moses writes about the righteousness that is based on the law, that the person who does ^(G4160 poiēsas; having
   done / having practiced) the commandments shall live by them. But the righteousness based on faith says, Do not
   say in your heart, Who will ascend into heaven? (that is, to bring Christ down) or Who will descend into the
   abyss? (that is, to bring Christ up from the dead). But what does it say? The word is near you, in your mouth
@@ -24611,7 +24637,7 @@ attitudes.
   who believes in him will not be put to shame. (ESV)
 
 I Timothy 1:5 (Interlinear)
-And the goal (G5056 telos) of [our] instruction is love (G26 agapē) out of a pure heart and a conscience good and
+And the goal ^(G5056 telos) of [our] instruction is love (G26 agapē) out of a pure heart and a conscience good and
 a faith sincere
 
   Matthew 23:26-28 - You blind Pharisee! First clean the inside of the cup and the plate, that the outside also
@@ -24666,7 +24692,7 @@ Believing, trusting, hoping in God with the fear of God. God sees the heart:
   They have stumbled over the stumbling stone, (ESV)
 
 "The one having completed all of these external deeds will live" is probably an accurate way to understand "the
-one who does (G4160 poiēsas; having done) them shall live by them", as if their entire future is dependent on the
+one who does ^(G4160 poiēsas; having done) them shall live by them", as if their entire future is dependent on the
 completion of all of these external tasks.
 
 If God's commandments for us were merely about the external deeds then couldn't you just delegate someone else to
@@ -24686,10 +24712,10 @@ person acted on good will and selfless love but found that despite good intentio
 This is one reason why we don't rely on our deeds. It certainly does not mean we should cease to act from faith,
 love and good intentions:
 
-  Galatians 3:10-13 - For all who rely on works (G2041 ergōn: works, deed, action, task, labor) of the law are
+  Galatians 3:10-13 - For all who rely on works ^(G2041 ergōn: works, deed, action, task, labor) of the law are
   under a curse; for it is written, Cursed be everyone who does not abide by all things written in the Book of the
   Law, and do them. Now it is evident that no one is justified before God by the law, for The righteous shall live
-  by faith. But the law is not of faith, rather The one who does (G4160 poiēsas; having done) them shall live by
+  by faith. But the law is not of faith, rather The one who does ^(G4160 poiēsas; having done) them shall live by
   them. Christ redeemed us from the curse of the law by becoming a curse for us—for it is written, Cursed is
   everyone who is hanged on a tree— (ESV)
 
@@ -24724,21 +24750,21 @@ We need to be doers of the word of God::
 
 Matthew 23:2
 
-saying (G3004 legōn) On (G1909 Epi)
+saying ^(G3004 legōn) On ^(G1909 Epi)
 
-• (G3588 tēs)
+• ^(G3588 tēs)
 
-Moses' (G3475 Mōuseōs) seat (G2515 kathedras) have sat down (G2523 ekathisan) the (G3588 hoi) scribes (G1122
-grammateis) and (G2532 kai) the (G3588 hoi) Pharisees (G5330 Pharisaioi)
+Moses' ^(G3475 Mōuseōs) seat ^(G2515 kathedras) have sat down ^(G2523 ekathisan) the ^(G3588 hoi) scribes ^(G1122
+grammateis) and ^(G2532 kai) the ^(G3588 hoi) Pharisees ^(G5330 Pharisaioi)
 
   Matthew 23:3 - so practice and observe whatever they tell you—but not what they do. For they preach, but do not
   practice. (ESV)
 
 Matthew 23:3
-all things (G3956 panta) therefore (G3767 oun) how many (G3745 hosa) if (G1437 ean) they might tell (G3004
-eipōsin) you (G4771 hymin) keep (G4160 poiēsate) also (G2532 kai) keep (G5083 tēreite) after (G2596 kata) however
-(G1161 de) the (G3588 ta) works (G2041 erga) of them (G846 autōn) not (G3361 mē) do (G4160 poieite) they speak
-(G3004 legousin) indeed (G1063 gar) and (G2532 kai) not (G3756 ou) act (G4160 poiousin)
+all things ^(G3956 panta) therefore ^(G3767 oun) how many ^(G3745 hosa) if ^(G1437 ean) they might tell ^(G3004
+eipōsin) you ^(G4771 hymin) keep ^(G4160 poiēsate) also ^(G2532 kai) keep ^(G5083 tēreite) after ^(G2596 kata)
+however ^(G1161 de) the ^(G3588 ta) works ^(G2041 erga) of them ^(G846 autōn) not ^(G3361 mē) do ^(G4160 poieite)
+they speak ^(G3004 legousin) indeed ^(G1063 gar) and ^(G2532 kai) not ^(G3756 ou) act ^(G4160 poiousin)
 
   Matthew 23:4 - They tie up heavy burdens, hard to bear, and lay them on people's shoulders, but they themselves
   are not willing to move them with their finger. (ESV)
@@ -24823,7 +24849,7 @@ Jesus with a sincere agape love for God and their family in Christ.
   wilderness: Prepare the way of the Lord, make his paths straight. Every valley shall be filled, and every
   mountain and hill shall be made low, and the crooked shall become straight, and the rough places shall become
   level ways, and all flesh shall see the salvation of God. He said therefore to the crowds that came out to be
-  baptized by him, You brood of vipers! Who warned you to flee from (G575 apo; from, away from, of, by) the wrath
+  baptized by him, You brood of vipers! Who warned you to flee from ^(G575 apo; from, away from, of, by) the wrath
   to come? Bear fruits in keeping with repentance. And do not begin to say to yourselves, We have Abraham as our
   father. For I tell you, God is able from these stones to raise up children for Abraham. Even now the axe is laid
   to the root of the trees. Every tree therefore that does not bear good fruit is cut down and thrown into the
@@ -24835,7 +24861,7 @@ Jesus with a sincere agape love for God and their family in Christ.
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
   Acts 1:8 - But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in
@@ -24951,7 +24977,7 @@ Lord, You know that we love You; You know our thoughts and intentions, Know the 
 lives today. If our love has weakened, if our fervour has waned, Turn us, Lord, by Your Spirit, Let us love with
 love unfeigned.
 
-G1963 epinoia
+^G1963 epinoia
 attention of the mind, i.e. (by implication) purpose:–thought.
 
 youtube.com: You Know That We Love You - Pasadena Tabernacle Songsters of The Salvation Army {@ brassbandaudio }
@@ -25191,7 +25217,7 @@ Our hearts and minds can be cleansed through faith and obedience to Jesus thanks
 Jesus' soul was made an offering for sin:
 
   Isaiah 53:10 - Yet it was the will of the LORD to crush him; he has put him to grief; when his soul makes an
-  offering for sin ({H7760 tā·śîm; You make} {H817 ’ā·šām; an offering for sin} {H5315 nap·šōw,; His soul}), he
+  offering for sin ({H7760 tā·śîm; You make} ^{H817 ’ā·šām; an offering for sin} ^{H5315 nap·šōw,; His soul}), he
   shall see his offspring; he shall prolong his days; the will of the LORD shall prosper in his hand. (ESV)
 
 Given Proverbs 16:6 which says that "steadfast love and faithfulness atones for iniquity" and Jesus saying that
@@ -25218,7 +25244,7 @@ Jesus Christ. That propitiation for sin is available to all people to be receive
 There is a righteousness that we can have through faith (imputed righteousness) and there is propitiation for sin
 that we might commit even after coming to faith:
 
-  Romans 3:21-31 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-31 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -25326,8 +25352,8 @@ will of God:
   Matthew 25:30 - And cast the worthless servant into the outer darkness. In that place there will be weeping and
   gnashing of teeth. (ESV)
 
-  Luke 12:47 - And that servant who knew his master's will but did not get ready (G2090 hetoimasas; having
-  prepared) or act (G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
+  Luke 12:47 - And that servant who knew his master's will but did not get ready ^(G2090 hetoimasas; having
+  prepared) or act ^(G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
 
 God is still very much pleased with those who do what is good in the sight of Him, and displeased with the wicked.
 God doesn't delight in the wicked and doesn't have pleasure the death of the wicked (Ezekiel 18:20-24). But God
@@ -25353,13 +25379,13 @@ words and deeds. Jesus' commandments that we must do are in harmony with having 
 God is just when He justifies. God is right when He declares someone is walking rightly. When God justifies a
 person, then they have His righteousness:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
-  and are justified (G1344 dikaioumenoi; being justified) by his grace as a gift, through the redemption that is
+  and are justified ^(G1344 dikaioumenoi; being justified) by his grace as a gift, through the redemption that is
   in Christ Jesus, whom God put forward as a propitiation by his blood, to be received by faith. This was to show
   God's righteousness, because in his divine forbearance he had passed over former sins. It was to show his
-  righteousness at the present time, so that he might be just (G1342 dikaion; δίκαιον) and the justifier (G1344
+  righteousness at the present time, so that he might be just ^(G1342 dikaion; δίκαιον) and the justifier ^(G1344
   dikaiounta; justifying) of the one who has faith in Jesus. (ESV)
 
   Psalms 103:17-18 - But the steadfast love of the LORD is from everlasting to everlasting on those who fear him,
@@ -25519,7 +25545,7 @@ gift, though the redemption that is in Christ Jesus:
 Justification and propitiation are received by faith in Jesus Christ (by trusting and obeying Jesus Christ). The
 reason why faith in Jesus Christ is effective for propitiation is because of Jesus Christ's blood:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -25582,7 +25608,7 @@ the contrary, we uphold the law. (ESV)
 Abraham). So in talking about the faith being distinct from the Mosaic law, it's not taking
 obedience out of the equation because by faith Abraham obeyed. We are to by faith obey Jesus Christ
 directly.
-• Matthew 14:21 - And those who ate were about five thousand men, besides (G5565 chōris) women and
+• Matthew 14:21 - And those who ate were about five thousand men, besides ^(G5565 chōris) women and
 children. (ESV)
 • Specifying the number of men, it's not saying there were only men, but that the count is
 counting only the men.
@@ -25593,24 +25619,24 @@ do naturally come from good faith, and we should certainly strive to trust and o
 increasingly, with less failure. Paul himself said sometimes he doesn't do what he wants to do.
 So if he wants to do what is right, the heart is right, he has the right faith. Intentions
 matter. Heart faith, obedience, hope, love, fear of God matters.
-• Romans 3:28 - For we hold that one is justified by faith apart from (G5565 chōris) works of the
-law. (ESV)
-• James 2:26 - For as the body apart from the spirit is dead, so also faith apart (G5565 chōris)
+• Romans 3:28 - For we hold that one is justified by faith apart from ^(G5565 chōris) works of
+the law. (ESV)
+• James 2:26 - For as the body apart from the spirit is dead, so also faith apart ^(G5565 chōris)
 from works is dead. (ESV)
 • Galatians 3:10 - For as many as are of the works of the Law are under a curse; for it is
 written, “Cursed is everyone who does not abide by all things written in the book of the law,
 to perform them.” (NASB)
 • John 15:5 - I am the vine; you are the branches. Whoever abides in me and I in him, he it is that
-bears much fruit, for apart from (G5565 chōris) me you can do nothing. (ESV)
+bears much fruit, for apart from ^(G5565 chōris) me you can do nothing. (ESV)
 • So we must "abide in Jesus".
-• John 1:3 - All things were made through him, and without (G5565 chōris) him was not any thing made
+• John 1:3 - All things were made through him, and without ^(G5565 chōris) him was not any thing made
 that was made. (ESV)
-• Romans 3:28 - For we hold that one is justified by faith apart from (G5565 chōris) works of the law.
-(ESV)
+• Romans 3:28 - For we hold that one is justified by faith apart from ^(G5565 chōris) works of the
+law. (ESV)
 • The faith (trusting, loving, obedient to, the truth) and the works (successfully carrying out
 intended actions from a desire to please God) are distinct though the faith does try (II Peter
 1:5-10, Luke 13:24-27)
-• Romans 7:9 - I was once alive apart from (G5565 chōris) the law, but when the commandment came, sin
+• Romans 7:9 - I was once alive apart from ^(G5565 chōris) the law, but when the commandment came, sin
 came alive and I died. (ESV)
 • I John 2:1-6 - My little children, I am writing these things to you so that you may not sin. But if
 anyone does sin, we have an advocate with the Father, Jesus Christ the righteous. He is the propitiation
@@ -25696,7 +25722,7 @@ Jesus' body was made an offering for sin:
 Jesus' soul was made an offering for sin:
 
   Isaiah 53:10 - Yet it was the will of the LORD to crush him; he has put him to grief; when his soul makes an
-  offering for sin ({H7760 tā·śîm; You make} {H817 ’ā·šām; an offering for sin} {H5315 nap·šōw,; His soul}), he
+  offering for sin ({H7760 tā·śîm; You make} ^{H817 ’ā·šām; an offering for sin} ^{H5315 nap·šōw,; His soul}), he
   shall see his offspring; he shall prolong his days; the will of the LORD shall prosper in his hand. (ESV)
 
 We must trust in Jesus and not in this world:
@@ -25780,13 +25806,13 @@ Psalms 115:11 (Interlinear)
 ──────────────────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration  Hebrew     Translation                Grammar
 ──────────────────────────────────────────────────────────────────────────────────────────
-H3373         yir·’ê           יראי     You who fear      Adj‑mpc
-H3068         Yah·weh          ､ יהוה   Yahweh            N‑proper‑ms
-H982          biṭ·ḥū           בטחו     trust             V‑Qal‑Imp‑mp
-H3068         Yah·weh;         – ביהוה  in Yahweh         Prep‑b &vert; N‑proper‑ms
-H5828         ‘ez·rām          עזרם     their help        N‑msc &vert; 3mp
-H4043         ū·mā·ḡin·nām     ומגנם    and their shield  Conj‑w &vert; N‑csc &vert; 3mp
-H1931         hū.              . הוא׃   He [is]           Pro‑3ms
+^H3373        yir·’ê           יראי     You who fear      Adj‑mpc
+^H3068        Yah·weh          ､ יהוה   Yahweh            N‑proper‑ms
+^H982         biṭ·ḥū           בטחו     trust             V‑Qal‑Imp‑mp
+^H3068        Yah·weh;         – ביהוה  in Yahweh         Prep‑b &vert; N‑proper‑ms
+^H5828        ‘ez·rām          עזרם     their help        N‑msc &vert; 3mp
+^H4043        ū·mā·ḡin·nām     ומגנם    and their shield  Conj‑w &vert; N‑csc &vert; 3mp
+^H1931        hū.              . הוא׃   He [is]           Pro‑3ms
 ──────────────────────────────────────────────────────────────────────────────────────────
 
   Proverbs 14:26-27 - In the fear of the LORD one has strong confidence, and his children will have a refuge. The
@@ -25801,8 +25827,8 @@ Likewise, geniune love for God involves a hatred of evil:
   the hand of the wicked. (ESV)
 
 Psalms 97:10
-You who love (H157 ’ō·hă·ḇê) Yahweh (H3068 Yah·weh) hate (H8130 śin·’ū) evil (H7451 rā‘) He preserves the souls of
-His saints out of the hand of the wicked He delivers them (Interlinear)
+You who love ^(H157 ’ō·hă·ḇê) Yahweh ^(H3068 Yah·weh) hate ^(H8130 śin·’ū) evil ^(H7451 rā‘) He preserves the
+souls of His saints out of the hand of the wicked He delivers them (Interlinear)
 
   Romans 12:9 - Let love be genuine. Abhor what is evil; hold fast to what is good. (ESV)
 
@@ -25842,8 +25868,8 @@ So we kinda "gravitate" (in a sanctifying way) towards Jesus who we hold faith i
   I Peter 1:8-11 - Though you have not seen him, you love him. Though you do not now see him, you believe in him
   and rejoice with joy that is inexpressible and filled with glory, obtaining the outcome of your faith, the
   salvation of your souls. Concerning this salvation, the prophets who prophesied about the grace that was to be
-  yours searched and inquired carefully, inquiring what person or time (G2540 kairós, appointed time) the Spirit
-  of Christ in them was indicating when he predicted the sufferings of Christ and the subsequent (G3326 meta,
+  yours searched and inquired carefully, inquiring what person or time ^(G2540 kairós, appointed time) the Spirit
+  of Christ in them was indicating when he predicted the sufferings of Christ and the subsequent ^(G3326 meta,
   contingent) glories. (ESV)
 
   Psalms 37:4 - Delight yourself in the LORD, and he will give you the desires of your heart. (ESV)
@@ -25882,7 +25908,7 @@ G5550 xrónos
 time (in general), especially viewed in sequence (a "succession of moments"); time in duration in the
 physical-space world, sovereignly apportioned by God to each person.
 
-In the ESV translation of I Peter 1:11, the word 'subsequent' represents the Greek word 'meta' (G3326 meta,
+In the ESV translation of I Peter 1:11, the word 'subsequent' represents the Greek word 'meta' ^(G3326 meta,
 contingent), but I think that an English translation would better translate 'meta' as "contingent" because that
 opens up to the reader the potential to be understood in a quantitatively chonological timelessness way as
 'kairós' is also chronologically quantitatively neither here nor there. So in the original text, I think the Greek
@@ -26014,15 +26040,15 @@ parables could not understand. The more we believe and understand, the more will
 (Luke 8:18). So we need to hold fast God's word, retain it, and persevere with it and rebuke and refute those who
 contradict it:
 
-  Matthew 13:9-15 - He who has ears, let him hear. Then the disciples came and said to him, Why do you speak to
-  them in parables? And he answered them, To you it has been given to know the secrets of the kingdom of heaven,
-  but to them it has not been given. For to the one who has, more will be given, and he will have an abundance,
-  but from the one who has not, even what he has will be taken away. This is why I speak to them in parables,
-  because seeing they do not see, and hearing they do not hear, nor do they understand. Indeed, in their case the
-  prophecy of Isaiah is fulfilled that says: You will indeed hear but never understand, and you will indeed see
-  but never perceive. For this people's heart has grown dull, and with their ears they can barely hear, and their
-  eyes they have closed, lest they should see with their eyes and hear with their ears and understand with their
-  heart and turn, and I would heal them. (ESV)
+  Matthew 13:9-15 - ^9 He who has ears, let him hear.”/ ^10 Then the disciples came and said to him, “Why do you
+  speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
+  kingdom of heaven, but to them it has not been given. ^12 For to the one who has, more will be given, and he
+  will have an abundance, but from the one who has not, even what he has will be taken away. ^13 This is why I
+  speak to them in parables, because seeing they do not see, and hearing they do not hear, nor do they understand.
+  ^14 Indeed, in their case the prophecy of Isaiah is fulfilled that says: ‘You will indeed hear but never
+  understand, and you will indeed see but never perceive. ^15 For this people's heart has grown dull, and with
+  their ears they can barely hear, and their eyes they have closed, lest they should see with their eyes and hear
+  with their ears and understand with their heart and turn, and I would heal them.’ (ESV)
 
   Titus 1:9-14 - He must hold firm to the trustworthy word as taught, so that he may be able to give instruction
   in sound doctrine and also to rebuke those who contradict it. For there are many who are insubordinate, empty
@@ -26060,12 +26086,12 @@ So we should be walking in obedience to Jesus to be ready for the day of the Lor
   are awake or asleep we might live with him. (ESV)
 
 We're disciplined in advance which means we're given the opportunity to get ready before comes judgement day, and
-what we need on judgement day is a love of the truth in our hearts rather than (G3123 mallon) a love of sin. Jesus
-Christ has come into the world from God in the flesh and He gave us His words of eternal life, and God humbled
-Himself and (Philippians 2:8) was obedient to God even to the point of death on a cross, light has come into the
-world, and people preferred darkness (evil, sin (I Corinthians 10:6-14)), to the light (Jesus (John 8:12)). The
-fruit of light is all that is good and right and true (Ephesians 5:5-12, Proverbs 13:5)). So we need to love and
-receive Jesus Christ and have a heart of love of the truth that produces the fruit of light:
+what we need on judgement day is a love of the truth in our hearts rather than ^(G3123 mallon) a love of sin.
+Jesus Christ has come into the world from God in the flesh and He gave us His words of eternal life, and God
+humbled Himself and (Philippians 2:8) was obedient to God even to the point of death on a cross, light has come
+into the world, and people preferred darkness (evil, sin (I Corinthians 10:6-14)), to the light (Jesus (John
+8:12)). The fruit of light is all that is good and right and true (Ephesians 5:5-12, Proverbs 13:5)). So we need
+to love and receive Jesus Christ and have a heart of love of the truth that produces the fruit of light:
 
   I Corinthians 11:32 - But when we are judged by the Lord, we are disciplined so that we may not be condemned
   along with the world. (ESV)
@@ -26172,7 +26198,7 @@ At the end of the age, the weeds are actually gathered first:
 
   Matthew 13:40-52 - Just as the weeds are gathered and burned with fire, so will it be at the close of the age.
   The Son of Man will send his angels, and they will gather out of his kingdom all causes of sin and all
-  law-breakers (G4160 poiountas 3588 tēn G458 anomian; practicing lawlessness), and throw them into the fiery
+  law-breakers ^(G4160 poiountas 3588 tēn G458 anomian; practicing lawlessness), and throw them into the fiery
   furnace. In that place there will be weeping and gnashing of teeth. Then the righteous will shine like the sun
   in the kingdom of their Father. He who has ears, let him hear. The kingdom of heaven is like treasure hidden in
   a field, which a man found and covered up. Then in his joy he goes and sells all that he has and buys that
@@ -26388,8 +26414,8 @@ to everything else:
   God sent not his Son into the world to condemn the world; but that the world through him might be saved. He that
   believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed
   in the name of the only begotten Son of God. And this is the condemnation, that light is come into the world,
-  and men loved darkness rather than (G3123 mallon, rather/more than, in preference to, instead of) light, because
-  their deeds were evil. (KJV)
+  and men loved darkness rather than ^(G3123 mallon, rather/more than, in preference to, instead of) light,
+  because their deeds were evil. (KJV)
 
   Matthew 10:32-38 - So everyone who acknowledges me before men, I also will acknowledge before my Father who is
   in heaven, but whoever denies me before men, I also will deny before my Father who is in heaven. Do not think
@@ -26413,7 +26439,7 @@ If we love Jesus then we will keep His commandment to have faith in Him:
 
   John 14:1 - Let not your hearts be troubled. Believe in God; believe also in me. (ESV)
 
-Love is (G3173 meizōn; greater/older) than faith (i.e. treasuring the truth). So I think what we need to do is
+Love is ^(G3173 meizōn; greater/older) than faith (i.e. treasuring the truth). So I think what we need to do is
 "with love for the truth have faith in Jesus Christ, the Only Begotten Son of God, and by faith obey Him":
 
   John 14:24 - Whoever does not love me does not keep my words. And the word that you hear is not mine but the
@@ -26421,8 +26447,8 @@ Love is (G3173 meizōn; greater/older) than faith (i.e. treasuring the truth). S
 
   Matthew 11:10-11 - This is he of whom it is written, Behold, I send my messenger before your face, who will
   prepare your way before you. Truly, I say to you, among those born of women there has arisen no one greater
-  (G3173 meizōn; greater/older) than John the Baptist. Yet the one who is least (G3398 mikroteros; the least) in
-  the kingdom of heaven is greater (G3173 meizōn; greater/older) than he. (ESV)
+  ^(G3173 meizōn; greater/older) than John the Baptist. Yet the one who is least ^(G3398 mikroteros; the least) in
+  the kingdom of heaven is greater ^(G3173 meizōn; greater/older) than he. (ESV)
 
   I Corinthians 13:13 - So now faith, hope, and love abide, these three; but the greatest (G3173 meizōn; [the]
   greatest, most preceeding) of these is love. (ESV)
@@ -26444,17 +26470,17 @@ truly has been forgiven by God must love in the truth and someone who does't lov
 forgiven because if they were forgiven they would love. And notice how the woman's faith is linked with the love
 she has:
 
-  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
-  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
-  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
-  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
-  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
-  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
-  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
-  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
-  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, “Simon, I have something to say to you.” And he answered,
+  “Say it, Teacher.” ^41 “A certain moneylender had two debtors. One owed five hundred denarii, and the other
+  fifty. ^42 When they could not pay, he cancelled the debt of both. Now which of them will love him more?” ^43
+  Simon answered, “The one, I suppose, for whom he cancelled the larger debt.” And he said to him, “You have
+  judged rightly.” ^44 Then turning toward the woman he said to Simon, “Do you see this woman? I entered your
+  house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair.
+  ^45 You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint
+  my head with oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are
+  many, are forgiven—for she loved much. But he who is forgiven little, loves little.” ^48 And he said to her,
+  “Your sins are forgiven.” ^49 Then those who were at table with him began to say among themselves, “Who is this,
+  who even forgives sins?” ^50 And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
 
 The person "doing the will of Father God" is the same who "believes" and is the person who is the "doer in
 reality" (John 3:21), not merely by lipservice (Mark 7:6-8, 1 Samuel 16:7) and is the person who regardless of
@@ -26629,8 +26655,8 @@ Holy Spirit has testified of this by Jesus' Resurrection from the dead (Romans 1
   John 5:36 - But the testimony that I have is greater than that of John. For the works that the Father has given
   me to accomplish, the very works that I am doing, bear witness about me that the Father has sent me. (ESV)
 
-  John 3:18 - Whoever believes in him is not condemned (G2919 krinetai: is judged V-PIM/P-3S), but whoever does
-  not believe is condemned already (G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
+  John 3:18 - Whoever believes in him is not condemned ^(G2919 krinetai: is judged V-PIM/P-3S), but whoever does
+  not believe is condemned already ^(G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
   the name of the only Son of God. (ESV)
 
   John 20:30-31 - Now Jesus did many other signs in the presence of the disciples, which are not written in this
@@ -27040,12 +27066,12 @@ both Jehovah:
   Holy Spirit fell on all who heard the word. (ESV)
 
   John 5:21-25 - For as the Father raises the dead and gives them life, so also the Son gives life to whom he
-  will. The Father judges (G2919 krinei: judges) no one, but has given all judgment (G2920 krisin: judgment) to
+  will. The Father judges ^(G2919 krinei: judges) no one, but has given all judgment ^(G2920 krisin: judgment) to
   the Son, that all may honor the Son, just as they honor the Father. Whoever does not honor the Son does not
-  honor the Father who sent him. Truly, truly, I say to you, whoever hears (G191 akouó) my word (G3056 logos) and
-  believes (G4100 pisteuó) him who sent me has eternal life. He does not come (G2064 erchomai) into judgment, but
-  has passed (G3327 metabain) from death to life. Truly, truly, I say to you, an hour is coming, and is now here,
-  when the dead will hear the voice of the Son of God, and those who hear will live. (ESV)
+  honor the Father who sent him. Truly, truly, I say to you, whoever hears ^(G191 akouó) my word ^(G3056 logos)
+  and believes ^(G4100 pisteuó) him who sent me has eternal life. He does not come ^(G2064 erchomai) into
+  judgment, but has passed ^(G3327 metabain) from death to life. Truly, truly, I say to you, an hour is coming,
+  and is now here, when the dead will hear the voice of the Son of God, and those who hear will live. (ESV)
 
 There is a "last day" and we want to have put our faith in Jesus before the last day.
 
@@ -27073,8 +27099,8 @@ So it follows that if someone is trusting in Jesus and His words as they are hea
 not condemned and that is both a present reality and a later reality. God sees our hearts in advance of the last
 day.
 
-  John 3:18 - Whoever believes in him is not condemned (G2919 krinetai: is judged V-PIM/P-3S), but whoever does
-  not believe is condemned already (G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
+  John 3:18 - Whoever believes in him is not condemned ^(G2919 krinetai: is judged V-PIM/P-3S), but whoever does
+  not believe is condemned already ^(G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
   the name of the only Son of God. (ESV)
 
 Polycarp 6:3
@@ -27384,7 +27410,7 @@ We don't want to be "divorced, loosened, broken off, burned". We want to be set 
   slow to fulfill his promise as some count slowness, but is patient toward you, not wishing that any should
   perish, but that all should reach repentance. But the day of the Lord will come like a thief, and then the
   heavens will pass away with a roar, and the heavenly bodies will be burned up and dissolved, and the earth and
-  the works that are done on it will be exposed. Since all these things are thus to be dissolved (G3089 lyomenōn:
+  the works that are done on it will be exposed. Since all these things are thus to be dissolved ^(G3089 lyomenōn:
   To loose, to release, to dissolve, to break, to destroy; 1. to "loosen"; 2. (by usage) to break, destroy, or
   dissolve; 3. (maritally) to divorce), what sort of people ought you to be in lives of holiness and godliness,
   waiting for and hastening the coming of the day of God, because of which the heavens will be set on fire and
@@ -27432,10 +27458,10 @@ To use some computer science lingo, by the end/close of the age, we want to be "
 devil, people who prefer sin to God) who are destroyed by fire.
 
 II Thessalonians 1:9 (Interlinear)
-who (G3748 hoitines) [the] penalty (G1349 dikēn) will suffer (G5099 tisousin) of destruction (G3639 olethron)
-eternal (G166 aiōnion) away from (G575 apo) [the] presence (G4383 prosōpou) of the (G3588 tou) Lord (G2962 Kyriou)
-and (G2532 kai) from (G575 apo) the (G3588 tēs) glory (G1391 doxēs) of the (G3588 tēs) power (G2479 ischyos) of
-him (G846 autou)
+who ^(G3748 hoitines) [the] penalty ^(G1349 dikēn) will suffer ^(G5099 tisousin) of destruction ^(G3639 olethron)
+eternal ^(G166 aiōnion) away from ^(G575 apo) [the] presence ^(G4383 prosōpou) of the ^(G3588 tou) Lord ^(G2962
+Kyriou) and ^(G2532 kai) from ^(G575 apo) the ^(G3588 tēs) glory ^(G1391 doxēs) of the ^(G3588 tēs) power ^(G2479
+ischyos) of him ^(G846 autou)
 
   Psalms 145:20 - The LORD preserves all who love him, but all the wicked he will destroy. (ESV)
 
@@ -27450,13 +27476,13 @@ him (G846 autou)
   must not indulge in sexual immorality as some of them did, and twenty-three thousand fell in a single day. We
   must not put Christ to the test, as some of them did and were destroyed by serpents, nor grumble, as some of
   them did and were destroyed by the Destroyer. Now these things happened to them as an example, but they were
-  written down for our instruction, on whom the end (G5056 telē) of the ages has come. (ESV)
+  written down for our instruction, on whom the end ^(G5056 telē) of the ages has come. (ESV)
 
   II Thessalonians 1:9 (Interlinear)
-  who (G3748 hoitines) [the] penalty (G1349 dikēn) will suffer (G5099 tisousin) of destruction (G3639 olethron)
-  eternal (G166 aiōnion) away from (G575 apo) [the] presence (G4383 prosōpou) of the (G3588 tou) Lord (G2962
-  Kyriou) and (G2532 kai) from (G575 apo) the (G3588 tēs) of the (G3588 tēs) power (G2479 ischyos) of him (G846
-  autou)
+  who ^(G3748 hoitines) [the] penalty ^(G1349 dikēn) will suffer ^(G5099 tisousin) of destruction ^(G3639
+  olethron) eternal ^(G166 aiōnion) away from ^(G575 apo) [the] presence ^(G4383 prosōpou) of the ^(G3588 tou)
+  Lord ^(G2962 Kyriou) and ^(G2532 kai) from ^(G575 apo) the ^(G3588 tēs) of the ^(G3588 tēs) power ^(G2479
+  ischyos) of him ^(G846 autou)
 
 The Lake of Fire is where eternal torment happens (reading from Revelation, it's explicit that the devil and the
 false prophet and the beast referred to experience eternal torment in the Lake of Fire), and it is away (II
@@ -27464,7 +27490,7 @@ Thessalonians 1:9) from the presence of God unlike what this video tried to affi
 from the presence of God" (Psalms 139:8) and so taking Colossians 1:17 to mean God's presence is in the Lake of
 Fire I think is an overstep. When the Son of Man separates the sheep from the goats, the goats are then sent to
 the Lake of Fire (Matthew 25:41). And also, part of why I'm reluctant to take Colossians 1:17 as indicating the
-presence of God in the Lake of Fire is that the Greek root word pertaining to "all" (G3956 panti/pantōn/panta)
+presence of God in the Lake of Fire is that the Greek root word pertaining to "all" ^(G3956 panti/pantōn/panta)
 that is used by Colossians 1:17 is also used to say "agape love believes all" in I Corinthians 13:7 yet the
 Apostle John instructs "do not believe all spirit" (I John 4:1), and so a question for me is, "Is it truly agape
 loving to believe others even when they are lying?" because deep down I believe that it's not true that
@@ -27535,25 +27561,25 @@ the lake of fire.
   and Hades were thrown into the lake of fire. This is the second death, the lake of fire. (ESV)
 
 Matthew 25:41 (Interlinear)
-Then (G5119 tote) will He say (G2046 erei) also (G2532 kai) to those (G3588 tois) on (G1537 ex) [the] left (G2176
-euōnymōn) Depart (G4198 Poreuesthe) from (G575 ap’) Me (G1473 emou) those (G3588 hoi) being cursed (G2672
-katēramenoi) into (G1519 eis) the (G3588 to) fire (G4442 pyr) - (G3588 to) eternal (G166 aiōnion) - (G3588 to)
-having been prepared (G2090 hētoimasmenon) for the (G3588 tō) devil (G1228 diabolō) and (G2532 kai) the (G3588
-tois) angels (G32 angelois) of him (G846 autou)
+Then ^(G5119 tote) will He say ^(G2046 erei) also ^(G2532 kai) to those ^(G3588 tois) on ^(G1537 ex) [the] left
+^(G2176 euōnymōn) Depart ^(G4198 Poreuesthe) from ^(G575 ap’) Me ^(G1473 emou) those ^(G3588 hoi) being cursed
+^(G2672 katēramenoi) into ^(G1519 eis) the ^(G3588 to) fire ^(G4442 pyr) - ^(G3588 to) eternal ^(G166 aiōnion) -
+^(G3588 to) having been prepared ^(G2090 hētoimasmenon) for the ^(G3588 tō) devil ^(G1228 diabolō) and ^(G2532
+kai) the ^(G3588 tois) angels ^(G32 angelois) of him ^(G846 autou)
 
   I Corinthians 13:7 (Interlinear)
 
   ──────────────────────────────────────────────────────────────────
    Strongs Code  Transliteration    Greek     Translation  Grammar
   ──────────────────────────────────────────────────────────────────
-   G3956         panta            πάντα       All things   Adj-ANP
-   G4722         stegei           στέγει ,    it bears     V-PIA-3S
-   G3956         panta            πάντα       all things   Adj-ANP
-   G4100         pisteuei         πιστεύει ,  believes     V-PIA-3S
-   G3956         panta            πάντα       all things   Adj-ANP
-   G1679         elpizei          ἐλπίζει ,   hopes        V-PIA-3S
-   G3956         panta            πάντα       all things   Adj-ANP
-   G5278         hypomenei        ὑπομένει .  endures      V-PIA-3S
+   ^G3956        panta            πάντα       All things   Adj-ANP
+   ^G4722        stegei           στέγει ,    it bears     V-PIA-3S
+   ^G3956        panta            πάντα       all things   Adj-ANP
+   ^G4100        pisteuei         πιστεύει ,  believes     V-PIA-3S
+   ^G3956        panta            πάντα       all things   Adj-ANP
+   ^G1679        elpizei          ἐλπίζει ,   hopes        V-PIA-3S
+   ^G3956        panta            πάντα       all things   Adj-ANP
+   ^G5278        hypomenei        ὑπομένει .  endures      V-PIA-3S
   ──────────────────────────────────────────────────────────────────
 
   Colossians 1:17 (Interlinear)
@@ -27561,41 +27587,42 @@ tois) angels (G32 angelois) of him (G846 autou)
   ───────────────────────────────────────────────────────────────────────
    Strongs Code  Transliteration     Greek       Translation    Grammar
   ───────────────────────────────────────────────────────────────────────
-   G2532         kai              καὶ           And            Conj
-   G846          autos            αὐτός         he             PPro-NM3S
-   G1510         estin            ἐστιν         is             V-PIA-3S
-   G4253         pro              πρὸ           before         Prep
-   G3956         pantōn           πάντων ,      all things     Adj-GNP
-   G2532         kai              καὶ           and            Conj
-   G3588         ta               τὰ            -              Art-NNP
-   G3956         panta            πάντα         all things     Adj-NNP
-   G1722         en               ἐν            in             Prep
-   G846          autō             αὐτῷ          him            PPro-DM3S
-   G4921         synestēken       συνέστηκεν .  hold together  V-RIA-3S
+   ^G2532        kai              καὶ           And            Conj
+   ^G846         autos            αὐτός         he             PPro-NM3S
+   ^G1510        estin            ἐστιν         is             V-PIA-3S
+   ^G4253        pro              πρὸ           before         Prep
+   ^G3956        pantōn           πάντων ,      all things     Adj-GNP
+   ^G2532        kai              καὶ           and            Conj
+   ^G3588        ta               τὰ            -              Art-NNP
+   ^G3956        panta            πάντα         all things     Adj-NNP
+   ^G1722        en               ἐν            in             Prep
+   ^G846         autō             αὐτῷ          him            PPro-DM3S
+   ^G4921        synestēken       συνέστηκεν .  hold together  V-RIA-3S
   ───────────────────────────────────────────────────────────────────────
 
   I John 4:1 (Interlinear)
-  Beloved (G27 Agapētoi) not (G3361 mē) every (G3956 panti) spirit (G4151 pneumati) believe (G4100 pisteuete) but
-  (G235 alla) test (G1381 dokimazete) the (G3588 ta) spirits (G4151 pneumata) whether (G1487 ei) of (G1537 ek) -
-  (G3588 tou) God (G2316 Theou) they are (G1510 estin) because (G3754 hoti) many (G4183 polloi) false prophets
-  (G5578 pseudoprophētai) have gone out (G1831 exelēlythasin) into (G1519 eis) the (G3588 ton) world (G2889
-  kosmon)
+  Beloved ^(G27 Agapētoi) not ^(G3361 mē) every ^(G3956 panti) spirit ^(G4151 pneumati) believe ^(G4100 pisteuete)
+  but ^(G235 alla) test ^(G1381 dokimazete) the ^(G3588 ta) spirits ^(G4151 pneumata) whether ^(G1487 ei) of
+  ^(G1537 ek) - ^(G3588 tou) God ^(G2316 Theou) they are ^(G1510 estin) because ^(G3754 hoti) many ^(G4183 polloi)
+  false prophets ^(G5578 pseudoprophētai) have gone out ^(G1831 exelēlythasin) into ^(G1519 eis) the ^(G3588 ton)
+  world ^(G2889 kosmon)
 
   I John 4:2 (Interlinear)
-  By (G1722 En) this (G3778 toutō) you know (G1097 ginōskete) the (G3588 to) Spirit (G4151 Pneuma) - (G3588 tou)
-  of God (G2316 Theou) Every (G3956 pan) spirit (G4151 pneuma) that (G3739 ho) confesses (G3670 homologei) Jesus
-  (G2424 Iēsoun) Christ (G5547 Christon) in (G1722 en) [the] flesh (G4561 sarki) having come (G2064 elēlythota) of
-  (G1537 ek) - (G3588 tou) God (G2316 Theou) is (G1510 estin)
+  By ^(G1722 En) this ^(G3778 toutō) you know ^(G1097 ginōskete) the ^(G3588 to) Spirit ^(G4151 Pneuma) - ^(G3588
+  tou) of God ^(G2316 Theou) Every ^(G3956 pan) spirit ^(G4151 pneuma) that ^(G3739 ho) confesses ^(G3670
+  homologei) Jesus ^(G2424 Iēsoun) Christ ^(G5547 Christon) in ^(G1722 en) [the] flesh ^(G4561 sarki) having come
+  ^(G2064 elēlythota) of ^(G1537 ek) - ^(G3588 tou) God ^(G2316 Theou) is ^(G1510 estin)
 
   I John 4:3 (Interlinear)
-  and (G2532 kai) any (G3956 pan) spirit (G4151 pneuma) that (G3739 ho) not (G3361 mē) confesses (G3670 homologei)
-  - (G3588 ton) Jesus (G2424 Iēsoun) Christ (G5547 christon) in the (G1722 en) flesh (G4561 sarki) has come (G2064
-  elēlythota) of (G1537 ek) - (G3588 tou) God (G2316 Theou) not (G3756 ouk) is (G1510 estin) and (G2532 kai) this
-  (G3778 touto) is (G1510 estin) that (G3588 to) of the (G3588 tou) antichrist (G500 antichristou) which (G3739
-  ho) you heard (G191 akēkoate) that (G3754 hoti) is coming (G2064 erchetai) and (G2532 kai) now (G3568 nyn) in
-  (G1722 en) the (G3588 tō) world (G2889 kosmō) is (G1510 estin) already (G2235 ēdē)
+  and ^(G2532 kai) any ^(G3956 pan) spirit ^(G4151 pneuma) that ^(G3739 ho) not ^(G3361 mē) confesses ^(G3670
+  homologei) - ^(G3588 ton) Jesus ^(G2424 Iēsoun) Christ ^(G5547 christon) in the ^(G1722 en) flesh ^(G4561 sarki)
+  has come ^(G2064 elēlythota) of ^(G1537 ek) - ^(G3588 tou) God ^(G2316 Theou) not ^(G3756 ouk) is ^(G1510 estin)
+  and ^(G2532 kai) this ^(G3778 touto) is ^(G1510 estin) that ^(G3588 to) of the ^(G3588 tou) antichrist ^(G500
+  antichristou) which ^(G3739 ho) you heard ^(G191 akēkoate) that ^(G3754 hoti) is coming ^(G2064 erchetai) and
+  ^(G2532 kai) now ^(G3568 nyn) in ^(G1722 en) the ^(G3588 tō) world ^(G2889 kosmō) is ^(G1510 estin) already
+  ^(G2235 ēdē)
 
-If someone is rejecting Jesus (G2424 Iesous) Christ (G5547 Christou) (Yeshua Hamashiach) who is the Son of YHWH
+If someone is rejecting Jesus (G2424 Iesous) Christ ^(G5547 Christou) (Yeshua Hamashiach) who is the Son of YHWH
 (Yahweh/Jehovah) God and who has come in the name of YHWH (Yahweh/Jehovah), then they are not abiding in God:
 
   John 15:1-6 - I am the true vine, and my Father is the vinedresser. Every branch of mine that does not bear
@@ -27859,7 +27886,7 @@ Proverbs 16:7, Psalms 115:11):
 The beholding is a continued beholding while we are believing. We must not be those who lose sight of Jesus. We
 must be those who continue to behold Him (John 14:19-21):
 
-  John 6:40 - For this is the will of my Father, that everyone who looks on (G2334 theōrōn; is beholding;
+  John 6:40 - For this is the will of my Father, that everyone who looks on ^(G2334 theōrōn; is beholding;
   V-PPA-NMS) the Son and believes in him should have eternal life, and I will raise him up on the last day. (ESV)
 
   II Corinthians 3:18 - And we all, with unveiled face, beholding the glory of the Lord, are being transformed
@@ -28052,7 +28079,7 @@ Friends of Jesus do as He commands:
 
 When we are called by God, what matters is keeping the commandments of God. I disagree with the added word
 "conversely" which the BSB translation inserts into I Corinthians 7:22 where it does not exist in the Greek. In
-fact, the Greek says "likewise" (G3668 homoiós, likewise, in a similar manner). Whether slaves to men or not,
+fact, the Greek says "likewise" ^(G3668 homoiós, likewise, in a similar manner). Whether slaves to men or not,
 under the Mosaic Law or not, as a new creation (G2537 kainē; new) (G2937 ktisis; creation) in Christ we go on
 keeping God's commandments for us, and that counts for something for all of us (Galatians 3:28), not just some of
 us. We have to continue on abiding in Jesus' commandments. Everyone who is "in Christ" is both a freedman of the
@@ -28065,8 +28092,8 @@ instead. Before we were "free in regard to righteousness" but no longer:
   seek circumcision. For neither circumcision counts for anything nor uncircumcision, but keeping the commandments
   of God. Each one should remain in the condition in which he was called. Were you a slave when called? Do not be
   concerned about it. But if you can gain your freedom, avail yourself of the opportunity. For he who was called
-  in the Lord as a slave is a freedman of the Lord. Likewise (G3668 homoiós, likewise, in a similar manner) he who
-  was free when called is a slave of Christ. You were bought with a price; do not become slaves of men. So,
+  in the Lord as a slave is a freedman of the Lord. Likewise ^(G3668 homoiós, likewise, in a similar manner) he
+  who was free when called is a slave of Christ. You were bought with a price; do not become slaves of men. So,
   brothers, in whatever condition each was called, there let him remain with God. (ESV)
 
   John 8:34-36 - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to sin. The
@@ -28169,8 +28196,8 @@ Yahweh) is shared by the persons of the Godhead. Father, Son and Holy Spirit are
   Ephesians 5:5-8 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (ESV)
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -28214,7 +28241,7 @@ Saying that Jesus Christ is I AM is still not saying that the Son of God is Fath
 God.
 
 biblehub.com: John 8:24 Interlinear
-I said therefore to you that you will die in the sins of you if for not you believe that I am (G1473 egō G1510
+I said therefore to you that you will die in the sins of you if for not you believe that I am (G1473 egō ^G1510
 eimi I AM or I am He) you will die in the sins of you
 
 John 8:24 (Interlinear)
@@ -28222,27 +28249,27 @@ John 8:24 (Interlinear)
 ────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek     Translation   Grammar
 ────────────────────────────────────────────────────────────────────
-G3004         eipon            εἶπον        I said        V-AIA-1S
-G3767         oun              οὖν          therefore     Conj
-G4771         hymin            ὑμῖν         to you        PPro-D2P
-G3754         hoti             ὅτι          that          Conj
-G599          apothaneisthe    ἀποθανεῖσθε  you will die  V-FIM-2P
-G1722         en               ἐν           in            Prep
-G3588         tais             ταῖς         the           Art-DFP
-G266          hamartiais       ἁμαρτίαις    sins          N-DFP
-G4771         hymōn            ὑμῶν ;       of you        PPro-G2P
-G1437         ean              ἐὰν          if            Conj
-G1063         gar              γὰρ          indeed        Conj
-G3361         mē               μὴ           not           Adv
-G4100         pisteusēte       πιστεύσητε   you believe   V-ASA-2P
-G3754         hoti             ὅτι          that          Conj
-G1473         egō              ἐγώ          I             PPro-N1S
-G1510         eimi             εἰμι ,       am [he]       V-PIA-1S
-G599          apothaneisthe    ἀποθανεῖσθε  you will die  V-FIM-2P
-G1722         en               ἐν           in            Prep
-G3588         tais             ταῖς         the           Art-DFP
-G266          hamartiais       ἁμαρτίαις    sins          N-DFP
-G4771         hymōn            ὑμῶν .       of you        PPro-G2P
+^G3004        eipon            εἶπον        I said        V-AIA-1S
+^G3767        oun              οὖν          therefore     Conj
+^G4771        hymin            ὑμῖν         to you        PPro-D2P
+^G3754        hoti             ὅτι          that          Conj
+^G599         apothaneisthe    ἀποθανεῖσθε  you will die  V-FIM-2P
+^G1722        en               ἐν           in            Prep
+^G3588        tais             ταῖς         the           Art-DFP
+^G266         hamartiais       ἁμαρτίαις    sins          N-DFP
+^G4771        hymōn            ὑμῶν ;       of you        PPro-G2P
+^G1437        ean              ἐὰν          if            Conj
+^G1063        gar              γὰρ          indeed        Conj
+^G3361        mē               μὴ           not           Adv
+^G4100        pisteusēte       πιστεύσητε   you believe   V-ASA-2P
+^G3754        hoti             ὅτι          that          Conj
+^G1473        egō              ἐγώ          I             PPro-N1S
+^G1510        eimi             εἰμι ,       am [he]       V-PIA-1S
+^G599         apothaneisthe    ἀποθανεῖσθε  you will die  V-FIM-2P
+^G1722        en               ἐν           in            Prep
+^G3588        tais             ταῖς         the           Art-DFP
+^G266         hamartiais       ἁμαρτίαις    sins          N-DFP
+^G4771        hymōn            ὑμῶν .       of you        PPro-G2P
 ────────────────────────────────────────────────────────────────────
 
 biblehub.com 8-58.htm: John 8:58 Interlinear
@@ -28253,18 +28280,18 @@ John 8:58 (Interlinear)
 ───────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek     Translation   Grammar
 ───────────────────────────────────────────────────────────────────
-G3004         eipen            εἶπεν       Said         V-AIA-3S
-G846          autois           αὐτοῖς      to them      PPro-DM3P
-G2424         Iēsous           Ἰησοῦς ,    Jesus        N-NMS
-G281          Amēn             Ἀμὴν        Truly        Heb
-G281          amēn             ἀμὴν        truly        Heb
-G3004         legō             λέγω        I say        V-PIA-1S
-G4771         hymin            ὑμῖν ,      to you       PPro-D2P
-G4250         prin             πρὶν        Before       Adv
-G11           Abraam           Ἀβραὰμ      Abraham      N-AMS
-G1096         genesthai        γενέσθαι ,  was          V-ANM
-G1473         egō              ἐγὼ         I            PPro-N1S
-G1510         eimi             εἰμί .      am           V-PIA-1S
+^G3004        eipen            εἶπεν       Said         V-AIA-3S
+^G846         autois           αὐτοῖς      to them      PPro-DM3P
+^G2424        Iēsous           Ἰησοῦς ,    Jesus        N-NMS
+^G281         Amēn             Ἀμὴν        Truly        Heb
+^G281         amēn             ἀμὴν        truly        Heb
+^G3004        legō             λέγω        I say        V-PIA-1S
+^G4771        hymin            ὑμῖν ,      to you       PPro-D2P
+^G4250        prin             πρὶν        Before       Adv
+^G11          Abraam           Ἀβραὰμ      Abraham      N-AMS
+^G1096        genesthai        γενέσθαι ,  was          V-ANM
+^G1473        egō              ἐγὼ         I            PPro-N1S
+^G1510        eimi             εἰμί .      am           V-PIA-1S
 ───────────────────────────────────────────────────────────────────
 
   John 4:25-26 - The woman said to him, I know that Messiah is coming (he who is called Christ). When he comes, he
@@ -28839,13 +28866,13 @@ good:
 
 We must abide in Jesus Christ, in Jesus' teachings:
 
-  John 15:4 - Abide (G3306 meinate; Abide) in me, and I in you. As the branch cannot bear fruit by itself, unless
-  it abides (G3306 menē; it abide) in the vine, neither can you, unless you abide (G3306 menēte; you abide) in me.
-  (ESV)
+  John 15:4 - Abide ^(G3306 meinate; Abide) in me, and I in you. As the branch cannot bear fruit by itself, unless
+  it abides ^(G3306 menē; it abide) in the vine, neither can you, unless you abide ^(G3306 menēte; you abide) in
+  me. (ESV)
 
   I John 2:18-19 - Children, it is the last hour, and as you have heard that antichrist is coming, so now many
   antichrists have come. Therefore we know that it is the last hour. They went out from us, but they were not of
-  us; for if they had been of us, they would have continued with us (G3306 memenēkeisan; they would have
+  us; for if they had been of us, they would have continued with us ^(G3306 memenēkeisan; they would have
   remained). But they went out, that it might become plain that they all are not of us. (ESV)
 
 This quote from Samuel Rutherford is interesting, but I disagree with it. But what I do think is that if someone
@@ -29059,10 +29086,10 @@ and the fear of God in His heart Abraham was producing good deeds. That doesn't 
 for"). So the faith that justifies is faith that not only "believes" but "loves". There is an allegiance to the
 object of the belief:
 
-  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works (G2041
+  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works ^(G2041
   ergois; works/deeds); and the Scripture was fulfilled that says, Abraham believed God, and it was counted to him
   as righteousness—and he was called a friend of God. You see that a person is justified by works and not by faith
-  alone (G3440 monon; only). (ESV)
+  alone ^(G3440 monon; only). (ESV)
 
   Psalms 25:14 - The friendship of the LORD is for those who fear him, and he makes known to them his covenant.
   (ESV)
@@ -29604,7 +29631,7 @@ is necessary to be a child of the Most High God:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
   II Corinthians 6:14-18,7:1 - Do not be unequally yoked with unbelievers. For what partnership has righteousness
@@ -29751,7 +29778,7 @@ We must not refuse Jesus. We must accept His instruction and not turn away from 
 
 Hebrews 12:25 (Interlinear)
 Take heed lest you refuse the [One] speaking If for they not escaped on earth having refused the [One] divinely
-instructing [them] much less we - the [One] from [the] heavens ἀποστρεφόμενοι, turning away from (G654
+instructing [them] much less we - the [One] from [the] heavens ἀποστρεφόμενοι, turning away from ^(G654
 apostrephomenoi)
 
   Hebrews 12:22-25 - But you have come to Mount Zion and to the city of the living God, the heavenly Jerusalem,
@@ -30019,8 +30046,8 @@ not only is he himself following Christ, seeking to imitate Christ, but that the
     • I Corinthians 11:1-3 - Be imitators of me, as I am of Christ. Now I commend you because you remember me in
       everything and maintain the traditions even as I delivered them to you. But I want you to understand that
       the head of every man is Christ, the head of a wife is her husband, and the head of Christ is God. (ESV)
-    • I Corinthians 11:1 (Interlinear) - Imitators (G3402 Mimētai) of me (G1473 mou) be (G1096 ginesthe) as (G2531
-      kathōs) I also [am] (G2504 kagō) of Christ (G5547 Christou)
+    • I Corinthians 11:1 (Interlinear) - Imitators ^(G3402 Mimētai) of me ^(G1473 mou) be ^(G1096 ginesthe) as
+      ^(G2531 kathōs) I also [am] ^(G2504 kagō) of Christ ^(G5547 Christou)
 
   Romans 14:4-6 - Who are you to pass judgment on the servant of another? It is before his own master that he
   stands or falls. And he will be upheld, for the Lord is able to make him stand. One person esteems one day as
@@ -30079,15 +30106,15 @@ heart:
   Ephesians 5:5-8 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (ESV)
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
   I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
   know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
-  him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
+  him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
   (ESV)
 
   III John 1:11 - Beloved, do not imitate evil but imitate good. Whoever does good is from God; whoever does evil
@@ -30157,8 +30184,8 @@ to come upon the sons of disobedience:
   Ephesians 5:5-8 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (ESV)
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -30248,13 +30275,13 @@ and obedience to Jesus Christ Himself (rather than to simply the Law of God).
   him. For the Lord disciplines the one he loves, and chastises every son whom he receives. (ESV)
 
 "The one having completed all of these external deeds will live" is probably an accurate way to understand "the
-one who does (G4160 poiēsas; having done) them shall live by them", as if there entire future is dependent on the
+one who does ^(G4160 poiēsas; having done) them shall live by them", as if there entire future is dependent on the
 completion of all of these external tasks. But in doing Christ's law of faith, we should be doing from the heart:
 
-  Galatians 3:10-13 - For all who rely on works (G2041 ergōn: works, deed, action, task, labor) of the law are
+  Galatians 3:10-13 - For all who rely on works ^(G2041 ergōn: works, deed, action, task, labor) of the law are
   under a curse; for it is written, Cursed be everyone who does not abide by all things written in the Book of the
   Law, and do them. Now it is evident that no one is justified before God by the law, for The righteous shall live
-  by faith. But the law is not of faith, rather The one who does (G4160 poiēsas; having done) them shall live by
+  by faith. But the law is not of faith, rather The one who does ^(G4160 poiēsas; having done) them shall live by
   them. Christ redeemed us from the curse of the law by becoming a curse for us—for it is written, Cursed is
   everyone who is hanged on a tree— (ESV)
 
@@ -30419,7 +30446,7 @@ I believe that we have to love the light and hate the darkness:
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
   Matthew 12:28-30 - But if it is by the Spirit of God that I cast out demons, then the kingdom of God has come
@@ -30669,7 +30696,7 @@ Believing in the Lord Jesus Christ in the heart is how to get saved:
   knowledge of sin. (ESV)
 
   Romans 10:4-11 - For Christ is the end of the law for righteousness to everyone who believes. For Moses writes
-  about the righteousness that is based on the law, that the person who does (G4160 poiēsas; having done / having
+  about the righteousness that is based on the law, that the person who does ^(G4160 poiēsas; having done / having
   practiced) the commandments shall live by them. But the righteousness based on faith says, Do not say in your
   heart, Who will ascend into heaven? (that is, to bring Christ down) or Who will descend into the abyss? (that
   is, to bring Christ up from the dead). But what does it say? The word is near you, in your mouth and in your
@@ -30754,10 +30781,11 @@ will be saved/are being saved) if they have that faith in Jesus Christ in their 
 with their mouth. This is how I'm presently interpreting these verses:
 
 Romans 10:6 (Interlinear)
-- (G3588 hē) but (G1161 de) of (G1537 ek) faith (G4102 pisteōs) righteousness (G1343 dikaiosynē) thus (G3779
-houtōs) speaks (G3004 legei) not (G3361 Mē) You should say (G3004 eipēs) in (G1722 en) the (G3588 tē) heart (G2588
-kardia) of you (G4771 sou) Who (G5101 Tis) will ascend (G305 anabēsetai) into (G1519 eis) - (G3588 ton) heaven
-(G3772 ouranon) that (G3778 tout’) is (G1510 estin) Christ (G5547 Christon) to bring down (G2609 katagagein)
+- ^(G3588 hē) but ^(G1161 de) of ^(G1537 ek) faith ^(G4102 pisteōs) righteousness ^(G1343 dikaiosynē) thus ^(G3779
+houtōs) speaks ^(G3004 legei) not ^(G3361 Mē) You should say ^(G3004 eipēs) in ^(G1722 en) the ^(G3588 tē) heart
+^(G2588 kardia) of you ^(G4771 sou) Who ^(G5101 Tis) will ascend ^(G305 anabēsetai) into ^(G1519 eis) - ^(G3588
+ton) heaven ^(G3772 ouranon) that ^(G3778 tout’) is ^(G1510 estin) Christ ^(G5547 Christon) to bring down ^(G2609
+katagagein)
 
   Luke 16:15 - And he said to them, You are those who justify yourselves before men, but God knows your hearts.
   For what is exalted among men is an abomination in the sight of God. (ESV)
@@ -30766,7 +30794,7 @@ kardia) of you (G4771 sou) Who (G5101 Tis) will ascend (G305 anabēsetai) into (
   off. It is not in heaven, that you should say, Who will ascend to heaven for us and bring it to us, that we may
   hear it and do it? Neither is it beyond the sea, that you should say, Who will go over the sea for us and bring
   it to us, that we may hear it and do it? But the word is very near you. It is in your mouth and in your heart,
-  so that you can do it (H6213 la·‘a·śō·ṯōw: that you may do it). (ESV)
+  so that you can do it ^(H6213 la·‘a·śō·ṯōw: that you may do it). (ESV)
 
 Faith is in the heart and confession is speaking the same as God. Justification is given to those who God commends
 as having faith in Jesus Christ and is a "here and now" thing for a "here and now" doing of faith (i.e. in the
@@ -30808,9 +30836,9 @@ person is saved by means of believing in Jesus Christ. The way in which a person
 That's how to read this verse:
 
 Acts 15:11 (Interlinear)
-But (G235 alla) by (G1223 dia) the (G3588 tēs) grace (G5485 charitos) of (G3588 tou) [the] Lord (G2962 Kyriou)
-Jesus (G2424 Iēsou) we believe (G4100 pisteuomen) to be saved (G4982 sōthēnai) in (G2596 kath’) same (G3739 hon)
-manner (G5158 tropon) they also (G2548 kakeinoi)
+But ^(G235 alla) by ^(G1223 dia) the ^(G3588 tēs) grace ^(G5485 charitos) of ^(G3588 tou) [the] Lord ^(G2962
+Kyriou) Jesus ^(G2424 Iēsou) we believe ^(G4100 pisteuomen) to be saved ^(G4982 sōthēnai) in ^(G2596 kath’) same
+^(G3739 hon) manner ^(G5158 tropon) they also ^(G2548 kakeinoi)
 
   Acts 26:16-18 - But rise and stand upon your feet, for I have appeared to you for this purpose, to appoint you
   as a servant and witness to the things in which you have seen me and to those in which I will appear to you,
@@ -30870,7 +30898,7 @@ want to rebel against God's law. Perfect compliance to the law is no longer the 
 seek to not break the law. One of Paul's points here is that the Gentiles did not have the Law given through
 Moses. So the works of the Law that Paul is talking about are the works of the Mosaic Law:
 
-  Romans 3:21-31 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-31 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -30887,9 +30915,9 @@ We can have and should have a faith that loves the truth, loves Jesus, even if w
   I Peter 1:8-11 - Though you have not seen him, you love him. Though you do not now see him, you believe in him
   and rejoice with joy that is inexpressible and filled with glory, obtaining the outcome of your faith, the
   salvation of your souls. Concerning this salvation, the prophets who prophesied about the grace that was to be
-  yours searched and inquired carefully, inquiring what person or time (G2540 kairós) the Spirit of Christ in them
-  was indicating when he predicted the sufferings of Christ and the subsequent (G3326 meta, contingent) glories.
-  (ESV)
+  yours searched and inquired carefully, inquiring what person or time ^(G2540 kairós) the Spirit of Christ in
+  them was indicating when he predicted the sufferings of Christ and the subsequent ^(G3326 meta, contingent)
+  glories. (ESV)
 
 "Kairós" is qualitative and "xrónos" is quantitative:
 
@@ -30901,7 +30929,7 @@ G5550 xrónos
 time (in general), especially viewed in sequence (a "succession of moments"); time in duration in the
 physical-space world, sovereignly apportioned by God to each person.
 
-In the ESV translation of I Peter 1:11, the word 'subsequent' represents the Greek word 'meta' (G3326 meta,
+In the ESV translation of I Peter 1:11, the word 'subsequent' represents the Greek word 'meta' ^(G3326 meta,
 contingent), but I think that an English translation would better translate 'meta' as "contingent" because that
 opens up to the reader the potential to be understood in a quantitatively chonological timelessness way as
 'kairós' is also chronologically quantitatively neither here nor there. So in the original text, I think the Greek
@@ -30942,7 +30970,7 @@ in Him, and to put faith in Him and His blood is obedient to the commandment of 
   we say? That God is unrighteous to inflict wrath on us? (I speak in a human way.) By no means! For then how
   could God judge the world? (ESV)
 
-  Romans 3:21-28 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-28 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it — the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -31298,7 +31326,7 @@ truth but not relying on the success of external actions, but seeking to please 
   I John 3:18-19 - Little children, let us not love in word or talk but in deed and in truth. By this we shall
   know that we are of the truth and reassure our heart before him; (ESV)
 
-  I Thessalonians 3:13 - so that he may establish (G4741 stérizó: To establish, strengthen, fix, set firmly) your
+  I Thessalonians 3:13 - so that he may establish ^(G4741 stérizó: To establish, strengthen, fix, set firmly) your
   hearts blameless in holiness before our God and Father, at the coming of our Lord Jesus with all his saints.
   (ESV)
 
@@ -31352,7 +31380,7 @@ Our relationship with God is based on our purity, not just our forgiveness:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
 Father God is pleased with showing love for people, especially those who the world neglects. Father God is pleased
@@ -31866,7 +31894,7 @@ youtube.com youtube.com: Day 9: Repent New York City | Phillip Blair
 
     • Please watch: youtube.com: John Piper - Help Muslims Understand the Son of God {@ desiringGod }
     • II Corinthians 11:4 - For if someone comes and proclaims another Jesus than the one we proclaimed, or if you
-      receive a different spirit from the one you received, or if you accept a different gospel (G3844 par’,
+      receive a different spirit from the one you received, or if you accept a different gospel ^(G3844 par’,
       contrary to) from the one you accepted, you put up with it readily enough. (ESV)
 
 Acknowledgement
@@ -32163,7 +32191,7 @@ Carrying our cross is resisting sin while remaining faithful to Jesus:
 
 Any suffering we may receive for the sake of remaining faithful to Jesus and His gospel, that is our cross:
 
-  Luke 21:19 - By your endurance you will gain your lives (G5590 psychas: souls). (ESV)
+  Luke 21:19 - By your endurance you will gain your lives ^(G5590 psychas: souls). (ESV)
 
   Matthew 16:26 - For what will it profit a man if he gains the whole world and forfeits his life? Or what shall a
   man give in return for his life (G5590 psychēs: souls)? (ESV)
@@ -32204,16 +32232,16 @@ one-another:
   Galatians 2:20 - I have been crucified with Christ. It is no longer I who live, but Christ who lives in me. And
   the life I now live in the flesh I live by faith in the Son of God, who loved me and gave himself for me. (ESV)
 
-I don't like how Galatians 2:20 has been interpreted with "that (G3588 tē) from the (G3588 tou) Son (G5207 Huiou)"
-as meaning that it's not our faith in Jesus that we need to have as if to place that requirement says a person is
-no longer relying on Jesus' finished work of the cross. And how people use this reasoning to refute needing to
-have faith in Jesus Christ to have eternal life, or even to continue having faith in Jesus Christ to continue
-having eternal life.
+I don't like how Galatians 2:20 has been interpreted with "that ^(G3588 tē) from the ^(G3588 tou) Son ^(G5207
+Huiou)" as meaning that it's not our faith in Jesus that we need to have as if to place that requirement says a
+person is no longer relying on Jesus' finished work of the cross. And how people use this reasoning to refute
+needing to have faith in Jesus Christ to have eternal life, or even to continue having faith in Jesus Christ to
+continue having eternal life.
 
-I actually believe that the phrase "that (G3588 tē) from the (G3588 tou) Son (G5207 Huiou)" is talking about the
-life from the Son of God that we can have through faith in Him, rather than as they put it, "His (Jesus') faith",
-rather than our faith in Him. And I think that using this verse in this way is evil because it contradicts John
-3:16, and also because what is not done in faith is sin and we need to have faith in Jesus Christ in order to
+I actually believe that the phrase "that ^(G3588 tē) from the ^(G3588 tou) Son ^(G5207 Huiou)" is talking about
+the life from the Son of God that we can have through faith in Him, rather than as they put it, "His (Jesus')
+faith", rather than our faith in Him. And I think that using this verse in this way is evil because it contradicts
+John 3:16, and also because what is not done in faith is sin and we need to have faith in Jesus Christ in order to
 live.
 
 Some people use the premise that because Jesus "did all the work" that we do not need to continue having faith to
@@ -32224,8 +32252,8 @@ having a love for God's word, and thus a love of God, is needed for eternal life
 Galatians 2:20 does not contradict John 3:16.
 
   I Timothy 6:20-21 - O Timothy, guard the deposit entrusted to you. Avoid the irreverent babble and
-  contradictions (G477 antitheseis; opposing ideas) of what is falsely called knowledge, for by professing it some
-  have swerved from the faith. Grace be with you. (ESV)
+  contradictions ^(G477 antitheseis; opposing ideas) of what is falsely called knowledge, for by professing it
+  some have swerved from the faith. Grace be with you. (ESV)
 
 I believe that Paul says in Galatians 2:20 that the life he has now is from the Son of God.
 
@@ -32448,17 +32476,17 @@ truly has been forgiven by God must love in the truth and someone who does't lov
 forgiven because if they were forgiven they would love. And notice how the woman's faith is linked with the love
 she has:
 
-  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
-  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
-  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
-  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
-  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
-  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
-  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
-  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
-  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, “Simon, I have something to say to you.” And he answered,
+  “Say it, Teacher.” ^41 “A certain moneylender had two debtors. One owed five hundred denarii, and the other
+  fifty. ^42 When they could not pay, he cancelled the debt of both. Now which of them will love him more?” ^43
+  Simon answered, “The one, I suppose, for whom he cancelled the larger debt.” And he said to him, “You have
+  judged rightly.” ^44 Then turning toward the woman he said to Simon, “Do you see this woman? I entered your
+  house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair.
+  ^45 You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint
+  my head with oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are
+  many, are forgiven—for she loved much. But he who is forgiven little, loves little.” ^48 And he said to her,
+  “Your sins are forgiven.” ^49 Then those who were at table with him began to say among themselves, “Who is this,
+  who even forgives sins?” ^50 And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
 
 Justification is a state of righteousness which we don't commend ourselves for (God commends people for their
 faith), but which is dependent on us having faith in the truth and dependent on us having love for the truth. True
@@ -32496,7 +32524,7 @@ have purified consciences (Hebrews 9:13-15) to serve God:
   I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
   know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
-  him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
+  him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
   (ESV)
 
   I Corinthians 16:22 - If anyone has no love for the Lord, let him be accursed. Our Lord, come! (ESV)
@@ -32691,9 +32719,10 @@ dusted." No, it's not done and dusted for Jesus. It is the whole of the Christia
 newness, this difference that is the Christian life takes place only when we find ourselves bowing down to the
 authority of the Lord Jesus Christ.
 
-Ongoing repentance, I believe, means continuing on in prefering God to sin (we love God (G3123 mallon, rather/more
-than, in preference to, instead of) than evil). And the most core issue we need to confess (G3670 homologeó: i.e.
-speak the same thing as God about) is that Jesus Christ is God's Son (perfectly obedient, monogenes Son).
+Ongoing repentance, I believe, means continuing on in prefering God to sin (we love God ^(G3123 mallon,
+rather/more than, in preference to, instead of) than evil). And the most core issue we need to confess (G3670
+homologeó: i.e. speak the same thing as God about) is that Jesus Christ is God's Son (perfectly obedient,
+monogenes Son).
 
   I John 4:15-16 - Whoever confesses that Jesus is the Son of God, God abides in him, and he in God. So we have
   come to know and to believe the love that God has for us. God is love, and whoever abides in love abides in God,
@@ -33071,9 +33100,9 @@ know Jesus and arrive at rest in Him:
   and rejoice with joy that is inexpressible and filled with glory, obtaining the outcome of your faith, the
   salvation of your souls. (ESV)
 
-  Hebrews 12:1 - Therefore also we such a great having encompassing us a cloud of witnesses weight (G3591 onkon)
-  having laid aside (G659 apothemenoi) every (G3956 panta) and the easily entangling (G2139 euperistaton) sin
-  (G266 hamartian) with endurance should run the lying before us race (Interlinear)
+  Hebrews 12:1 - Therefore also we such a great having encompassing us a cloud of witnesses weight ^(G3591 onkon)
+  having laid aside ^(G659 apothemenoi) every ^(G3956 panta) and the easily entangling ^(G2139 euperistaton) sin
+  ^(G266 hamartian) with endurance should run the lying before us race (Interlinear)
 
 According to Justin Martyr, we need to have come to "know" Jesus, and according to the Apostle John, that means we
 need to have put a stop to willful sin to have arrived at rest in Him. So we find rest at the end of
@@ -33156,8 +33185,8 @@ not only is he himself following Christ, seeking to imitate Christ, but that the
     • I Corinthians 11:1-3 - Be imitators of me, as I am of Christ. Now I commend you because you remember me in
       everything and maintain the traditions even as I delivered them to you. But I want you to understand that
       the head of every man is Christ, the head of a wife is her husband, and the head of Christ is God. (ESV)
-    • I Corinthians 11:1 (Interlinear) - Imitators (G3402 Mimētai) of me (G1473 mou) be (G1096 ginesthe) as (G2531
-      kathōs) I also [am] (G2504 kagō) of Christ (G5547 Christou)
+    • I Corinthians 11:1 (Interlinear) - Imitators ^(G3402 Mimētai) of me ^(G1473 mou) be ^(G1096 ginesthe) as
+      ^(G2531 kathōs) I also [am] ^(G2504 kagō) of Christ ^(G5547 Christou)
 
   Romans 14:4-6 - Who are you to pass judgment on the servant of another? It is before his own master that he
   stands or falls. And he will be upheld, for the Lord is able to make him stand. One person esteems one day as
@@ -33457,7 +33486,7 @@ Christ Son of God, because that is what eternal life is:
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
   John 17:3 - And this is eternal life, that they know you the only true God, and Jesus Christ whom you have sent.
@@ -33489,7 +33518,7 @@ Abraham, not even death can stop these promises from being received:
   God had provided something better for us, that apart from us they should not be made perfect. (ESV)
 
   Revelation of John 3:2-3 - Wake up, and strengthen what remains and is about to die, for I have not found your
-  works complete (G4137 peplērōmena; having been completed) in the sight of my God. So remember what you have
+  works complete ^(G4137 peplērōmena; having been completed) in the sight of my God. So remember what you have
   received and heard; and keep it, and repent. Therefore if you do not wake up, I will come like a thief, and you
   will not know at what hour I will come to you.
 
@@ -33501,10 +33530,10 @@ and the fear of God in His heart Abraham was producing good deeds. That doesn't 
 for"). So the faith that justifies is faith that not only "believes" but "loves". There is an allegiance to the
 object of the belief:
 
-  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works (G2041
+  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works ^(G2041
   ergois; works/deeds); and the Scripture was fulfilled that says, Abraham believed God, and it was counted to him
   as righteousness—and he was called a friend of God. You see that a person is justified by works and not by faith
-  alone (G3440 monon; only). (ESV)
+  alone ^(G3440 monon; only). (ESV)
 
   Psalms 25:14 - The friendship of the LORD is for those who fear him, and he makes known to them his covenant.
   (ESV)
@@ -33654,7 +33683,7 @@ believer receives their resurrection body (the physical death and rebirth of the
   I Corinthians 15:36 - You foolish person! What you sow does not come to life unless it dies. (ESV)
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -33728,7 +33757,7 @@ Corinthians 5:12-13).
 Real faith and genuine agape love and hope in God are "overlapping". Love believes and hopes. We've got to love
 the Truth, love Jesus Christ, love Jesus' words, love Father God, love Holy Spirit, love the Word of God:
 
-  I Corinthians 13:7 - Love bears all things, believes (G4100 pisteuei; believes) all things, hopes all things,
+  I Corinthians 13:7 - Love bears all things, believes ^(G4100 pisteuei; believes) all things, hopes all things,
   endures all things. (ESV)
 
   John 12:25 - Whoever loves his life loses it, and whoever hates his life in this world will keep it for eternal
@@ -33838,7 +33867,7 @@ apparent to them.
 The beholding is a continued beholding while we are believing. We must not be those who lose sight of Jesus. We
 must be those who continue to behold Him (John 14:19-21):
 
-  John 6:40 - For this is the will of my Father, that everyone who looks on (G2334 theōrōn; is beholding;
+  John 6:40 - For this is the will of my Father, that everyone who looks on ^(G2334 theōrōn; is beholding;
   V-PPA-NMS) the Son and believes in him should have eternal life, and I will raise him up on the last day. (ESV)
 
   II Corinthians 3:18 - And we all, with unveiled face, beholding the glory of the Lord, are being transformed
@@ -33997,7 +34026,7 @@ We must love one another the way God has commanded us:
 
 The faith we must have is still law, but it's not a law of works:
 
-  Romans 3:21-31 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-31 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -34051,8 +34080,8 @@ talent, but we should try to have hearts blameless, ready for that day:
   God sent not his Son into the world to condemn the world; but that the world through him might be saved. He that
   believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed
   in the name of the only begotten Son of God. And this is the condemnation, that light is come into the world,
-  and men loved darkness rather than (G3123 mallon, rather/more than, in preference to, instead of) light, because
-  their deeds were evil. (KJV)
+  and men loved darkness rather than ^(G3123 mallon, rather/more than, in preference to, instead of) light,
+  because their deeds were evil. (KJV)
 
   Luke 18:9-14 - He also told this parable to some who trusted in themselves that they were righteous, and treated
   others with contempt: Two men went up into the temple to pray, one a Pharisee and the other a tax collector. The
@@ -34120,7 +34149,7 @@ Carrying our cross is resisting sin while remaining faithful to Jesus:
 
 Any suffering we may receive for the sake of remaining faithful to Jesus and His gospel, that is our cross:
 
-  Luke 21:19 - By your endurance you will gain your lives (G5590 psychas: souls). (ESV)
+  Luke 21:19 - By your endurance you will gain your lives ^(G5590 psychas: souls). (ESV)
 
   Matthew 16:26 - For what will it profit a man if he gains the whole world and forfeits his life? Or what shall a
   man give in return for his life (G5590 psychēs: souls)? (ESV)
@@ -34195,7 +34224,7 @@ Christ, come:
 
 God can see what we're actually thinking and cares about the intentions of our heart, and He wants us to seek Him:
 
-G1963 epinoia
+^G1963 epinoia
 attention of the mind, i.e. (by implication) purpose:–thought.
 
   I Chronicles 28:9 - And you, Solomon my son, know the God of your father and serve him with a whole heart and
@@ -34700,7 +34729,7 @@ Jesus' body was made an offering for sin:
 Jesus' soul was made an offering for sin:
 
   Isaiah 53:10 - Yet it was the will of the LORD to crush him; he has put him to grief; when his soul makes an
-  offering for sin ({H7760 tā·śîm; You make} {H817 ’ā·šām; an offering for sin} {H5315 nap·šōw,; His soul}), he
+  offering for sin ({H7760 tā·śîm; You make} ^{H817 ’ā·šām; an offering for sin} ^{H5315 nap·šōw,; His soul}), he
   shall see his offspring; he shall prolong his days; the will of the LORD shall prosper in his hand. (ESV)
 
 It's not possible to be simultaneously walking in faith and knowing the right thing to do but not doing it. So
@@ -34754,7 +34783,7 @@ deeds will come from a genuine love in the truth from the heart:
   I John 1:7 - But if we walk in the light, as he is in the light, we have fellowship with one another, and the
   blood of Jesus his Son cleanses us from all sin. (ESV)
 
-Having our mind on the flesh (G4561 sarx) is not a spiritual mindedness, and succumbs to ungodly fear, for
+Having our mind on the flesh ^(G4561 sarx) is not a spiritual mindedness, and succumbs to ungodly fear, for
 example, like when Peter denied Jesus (if Peter had more fear of God in that moment, rather than ungodly fear,
 then maybe Peter would have feared God more than getting in trouble with the Romans), or succumbs to lies for
 example, i.e. the flesh doesn't agree with the Truth about God. But we set our minds on the spirit, being
@@ -34902,8 +34931,8 @@ world and to live in the Truth, obeying Him instead of obeying fears that worldl
   condemned sin in the flesh, in order that the righteous requirement of the law might be fulfilled in us, who
   walk not according to the flesh but according to the Spirit. For those who live according to the flesh set their
   minds on the things of the flesh, but those who live according to the Spirit set their minds on the things of
-  the Spirit. To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life and
-  peace. For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to God's
+  the Spirit. To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life and
+  peace. For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to God's
   law; indeed, it cannot. Those who are in the flesh cannot please God. You, however, are not in the flesh but in
   the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of Christ does not
   belong to him. But if Christ is in you, although the body is dead because of sin, the Spirit is life because of
@@ -34928,7 +34957,7 @@ Christ to fulfill the law:
   Romans 13:8 - Owe no one anything, except to love each other, for the one who loves another has fulfilled the
   law. (ESV)
 
-  Galatians 5:14 - For the whole law is fulfilled in one word (G3056 logō): You shall love your neighbor as
+  Galatians 5:14 - For the whole law is fulfilled in one word ^(G3056 logō): You shall love your neighbor as
   yourself. (ESV)
 
   Romans 8:7-11 - For the mind that is set on the flesh is hostile to God, for it does not submit to God's law;
@@ -35294,7 +35323,7 @@ and that God's Holy Spirit is God and is Good and is pure:
 Jesus' perfect soul was made an offering for sin:
 
   Isaiah 53:10 - Yet it was the will of the LORD to crush him; he has put him to grief; when his soul makes an
-  offering for sin ({H7760 tā·śîm; You make} {H817 ’ā·šām; an offering for sin} {H5315 nap·šōw,; His soul}), he
+  offering for sin ({H7760 tā·śîm; You make} ^{H817 ’ā·šām; an offering for sin} ^{H5315 nap·šōw,; His soul}), he
   shall see his offspring; he shall prolong his days; the will of the LORD shall prosper in his hand. (ESV)
 
   Romans 8:11 - If the Spirit of him who raised Jesus from the dead dwells in you, he who raised Christ Jesus from
@@ -35311,7 +35340,7 @@ Turn away from sin (repent from it) and receive the Word of God in your heart, w
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
 We are instructed to repent from (confess and forsake) sin both before (James 1:21-25) and after (Romans 8:13)
@@ -35402,8 +35431,8 @@ We have to love God and hate sin:
   God sent not his Son into the world to condemn the world; but that the world through him might be saved. He that
   believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed
   in the name of the only begotten Son of God. And this is the condemnation, that light is come into the world,
-  and men loved darkness rather than (G3123 mallon, rather/more than, in preference to, instead of) light, because
-  their deeds were evil. (KJV)
+  and men loved darkness rather than ^(G3123 mallon, rather/more than, in preference to, instead of) light,
+  because their deeds were evil. (KJV)
 
   Psalms 145:20 - The LORD preserves all who love him, but all the wicked he will destroy. (ESV)
 
@@ -35452,7 +35481,7 @@ God:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
 youtube.com: America Under Delusion | David Wilkerson {@world_challenge}
@@ -35493,8 +35522,8 @@ reject Him as King, or as Christ, if they don't submit to God's righteousness) t
 not have true faith in God, that they do not do what Abraham did, they do not have the love of God, the love of
 the Truth in them:
 
-  Romans 10:4 - For Christ is the end (G5056 telos) of the law (G3551 nomos) for righteousness (G1343 dikaiosune)
-  to everyone who believes (G4100 pisteuo, trusts). (ESV)
+  Romans 10:4 - For Christ is the end ^(G5056 telos) of the law ^(G3551 nomos) for righteousness ^(G1343
+  dikaiosune) to everyone who believes ^(G4100 pisteuo, trusts). (ESV)
 
   Galatians 3:22-27 - But the Scripture imprisoned everything under sin, so that the promise by faith in Jesus
   Christ might be given to those who believe. Now before faith came, we were held captive under the law,
@@ -35608,7 +35637,7 @@ Obey the Truth means obey Jesus:
   I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
   know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
-  him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
+  him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
   (ESV)
 
 Jesus wants us to love God and we certainly must love Jesus. The person who receives Jesus, as in accepts His
@@ -35697,7 +35726,7 @@ Christ:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
 In sanctification (God's work of cleaning us up), God redeems every part of us, rescues us, purifies us from every
@@ -36015,11 +36044,11 @@ to God:
   Ephesians 5:5-12 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all that is
-  good and right and true), and try to discern what is pleasing to the Lord. Take no part in the unfruitful works
-  of darkness, but instead expose them. For it is shameful even to speak of the things that they do in secret.
-  (ESV)
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all
+  that is good and right and true), and try to discern what is pleasing to the Lord. Take no part in the
+  unfruitful works of darkness, but instead expose them. For it is shameful even to speak of the things that they
+  do in secret. (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -36401,7 +36430,7 @@ There is earthly food and drink and spiritual food and drink:
 The beholding is a continued beholding while we are believing. We must not be those who lose sight of Jesus. We
 must be those who continue to behold Him (John 14:19-21):
 
-  John 6:40 - For this is the will of my Father, that everyone who looks on (G2334 theōrōn; is beholding;
+  John 6:40 - For this is the will of my Father, that everyone who looks on ^(G2334 theōrōn; is beholding;
   V-PPA-NMS) the Son and believes in him should have eternal life, and I will raise him up on the last day. (ESV)
 
   II Corinthians 3:18 - And we all, with unveiled face, beholding the glory of the Lord, are being transformed
@@ -36465,7 +36494,7 @@ He said] have eternal life:
 The beholding is a continued beholding while we are believing. We must not be those who lose sight of Jesus. We
 must be those who continue to behold Him (John 14:19-21):
 
-  John 6:40 - For this is the will of my Father, that everyone who looks on (G2334 theōrōn; is beholding;
+  John 6:40 - For this is the will of my Father, that everyone who looks on ^(G2334 theōrōn; is beholding;
   V-PPA-NMS) the Son and believes in him should have eternal life, and I will raise him up on the last day. (ESV)
 
   II Corinthians 3:18 - And we all, with unveiled face, beholding the glory of the Lord, are being transformed
@@ -37023,7 +37052,7 @@ Our freedom is so that we might live to God:
 
   Psalms 119:45 - And I will walk at liberty, For I seek Your precepts. (NASB)
 
-  Galatians 5:13 - For you were called to freedom (G1657 eleutheria; freedom), brothers. Only do not use your
+  Galatians 5:13 - For you were called to freedom ^(G1657 eleutheria; freedom), brothers. Only do not use your
   freedom as an opportunity for the flesh, but through love serve one another. (ESV)
 
 God is our life. We must love, obey, and hold fast to Him. Faith is not without obedience, but we are to obey
@@ -37310,7 +37339,7 @@ you shall not listen to him. But if he tells you to give for others' sake who ar
 
   II Corinthians 3:14-18 - But their minds were hardened. For to this day, when they read the old covenant, that
   same veil remains unlifted, because only through Christ is it taken away. Yes, to this day whenever Moses is
-  read a veil lies over their hearts. But when one turns to the Lord, the veil is removed. Now the Lord (G2962
+  read a veil lies over their hearts. But when one turns to the Lord, the veil is removed. Now the Lord ^(G2962
   Kyrios; Lord) is the Spirit, and where the Spirit of the Lord (G2962 Kyriou; of [the] Lord [is]) is, there is
   freedom. And we all, with unveiled face, beholding the glory of the Lord (G2962 Kyriou; of [the] Lord), are
   being transformed into the same image from one degree of glory to another. For this comes from the Lord (G2962
@@ -37396,7 +37425,7 @@ love of the truth, not a love of sin:
   all faith, so as to remove mountains, but have not love, I am nothing. If I give away all I have, and if I
   deliver up my body to be burned, but have not love, I gain nothing. Love is patient and kind; love does not envy
   or boast; it is not arrogant or rude. It does not insist on its own way; it is not irritable or resentful; it
-  does not rejoice at wrongdoing, but rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with
+  does not rejoice at wrongdoing, but rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with
   silence (endure patiently)) all things, believes all things, hopes all things, endures all things. Love never
   ends. As for prophecies, they will pass away; as for tongues, they will cease; as for knowledge, it will pass
   away. (ESV)
@@ -37905,7 +37934,7 @@ But if we have faith in the blood of Jesus, in the fear of God seeking mercy, th
   faith that we proclaim); because, if you confess (G3670 homologeó) with your mouth that Jesus is Lord and
   believe in your heart that God raised him from the dead, you will be saved. For with the heart one believes and
   is justified, and with the mouth one confesses and is saved. For the Scripture says, Everyone who believes
-  (G4100 pisteuōn, believing) in him will not be put to shame. For there is no distinction between Jew and Greek;
+  ^(G4100 pisteuōn, believing) in him will not be put to shame. For there is no distinction between Jew and Greek;
   the same Lord is Lord of all, bestowing his riches on all who call on him. For everyone who calls on the name of
   the Lord will be saved. (ESV)
 
@@ -37931,22 +37960,22 @@ John 1:12 (Interlinear)
 ─────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek     Translation   Grammar
 ─────────────────────────────────────────────────────────────────────
-G3745         hosoi            ὅσοι         as many as   RelPro-NMP
-G1161         de               δὲ           however      Conj
-G2983         elabon           ἔλαβον       received     V-AIA-3P
-G846          auton            αὐτόν ,      him          PPro-AM3S
-G1325         edōken           ἔδωκεν       he gave      V-AIA-3S
-G846          autois           αὐτοῖς       to them      PPro-DM3P
-G1849         exousian         ἐξουσίαν ,   authority    N-AFS
-G5043         tekna            τέκνα        children     N-ANP
-G2316         Theou            Θεοῦ         of God       N-GMS
-G1096         genesthai        γενέσθαι ,   to be        V-ANM
-G3588         tois             τοῖς         to those     Art-DMP
-G4100         pisteuousin      πιστεύουσιν  believing    V-PPA-DMP
-G1519         eis              εἰς          on           Prep
-G3588         to               τὸ           the          Art-ANS
-G3686         onoma            ὄνομα        name         N-ANS
-G846          autou            αὐτοῦ ,      of him       PPro-GM3S
+^G3745        hosoi            ὅσοι         as many as   RelPro-NMP
+^G1161        de               δὲ           however      Conj
+^G2983        elabon           ἔλαβον       received     V-AIA-3P
+^G846         auton            αὐτόν ,      him          PPro-AM3S
+^G1325        edōken           ἔδωκεν       he gave      V-AIA-3S
+^G846         autois           αὐτοῖς       to them      PPro-DM3P
+^G1849        exousian         ἐξουσίαν ,   authority    N-AFS
+^G5043        tekna            τέκνα        children     N-ANP
+^G2316        Theou            Θεοῦ         of God       N-GMS
+^G1096        genesthai        γενέσθαι ,   to be        V-ANM
+^G3588        tois             τοῖς         to those     Art-DMP
+^G4100        pisteuousin      πιστεύουσιν  believing    V-PPA-DMP
+^G1519        eis              εἰς          on           Prep
+^G3588        to               τὸ           the          Art-ANS
+^G3686        onoma            ὄνομα        name         N-ANS
+^G846         autou            αὐτοῦ ,      of him       PPro-GM3S
 ─────────────────────────────────────────────────────────────────────
 
   John 13:20 - Truly, truly, I say to you, whoever receives the one I send receives me, and whoever receives me
@@ -38263,9 +38292,9 @@ Jesus has set me free, and there's no condemnation for those who are in Christ, 
 love for Jesus, and live to serve Jesus, and it's very, very important to embrace sanctification, and to put a
 stop to willful sin.
 
-  Hebrews 12:1 - Therefore also we such a great having encompassing us a cloud of witnesses weight (G3591 onkon)
-  having laid aside (G659 apothemenoi) every (G3956 panta) and the easily entangling (G2139 euperistaton) sin
-  (G266 hamartian) with endurance should run the lying before us race (Interlinear)
+  Hebrews 12:1 - Therefore also we such a great having encompassing us a cloud of witnesses weight ^(G3591 onkon)
+  having laid aside ^(G659 apothemenoi) every ^(G3956 panta) and the easily entangling ^(G2139 euperistaton) sin
+  ^(G266 hamartian) with endurance should run the lying before us race (Interlinear)
 
 desiringgod.org: The High Cost of Sexual Sin | Desiring God
 I'm trying to explode the doctrine that the battle for obedience is optional because only faith is necessary for
@@ -38339,7 +38368,7 @@ Agape love not only assents to but rejoices with the truth:
 
   I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
   does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
-  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
@@ -38447,13 +38476,13 @@ children of God:
 
 Forsaking sin is important for salvation:
 
-  Hebrews 12:1 - Therefore also we such a great having encompassing us a cloud of witnesses weight (G3591 onkon)
-  having laid aside (G659 apothemenoi) every (G3956 panta) and the easily entangling (G2139 euperistaton) sin
-  (G266 hamartian) with endurance should run the lying before us race (Interlinear)
+  Hebrews 12:1 - Therefore also we such a great having encompassing us a cloud of witnesses weight ^(G3591 onkon)
+  having laid aside ^(G659 apothemenoi) every ^(G3956 panta) and the easily entangling ^(G2139 euperistaton) sin
+  ^(G266 hamartian) with endurance should run the lying before us race (Interlinear)
 
-  Hebrews 12:1 - Therefore also we such a great having encompassing us a cloud of witnesses weight (G3591 onkon)
-  having laid aside (G659 apothemenoi) every (G3956 panta) and the easily entangling (G2139 euperistaton) sin
-  (G266 hamartian) with endurance should run the lying before us race (Interlinear)
+  Hebrews 12:1 - Therefore also we such a great having encompassing us a cloud of witnesses weight ^(G3591 onkon)
+  having laid aside ^(G659 apothemenoi) every ^(G3956 panta) and the easily entangling ^(G2139 euperistaton) sin
+  ^(G266 hamartian) with endurance should run the lying before us race (Interlinear)
 
   I John 3:24 - Whoever keeps his commandments abides in him, and he in them. And by this we know that he abides
   in us, by the Spirit whom he has given us. (ESV)
@@ -38571,7 +38600,7 @@ the living God and getting cleaned up through sanctification is necessary.
   Ephesians 5:5-7 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them;
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them;
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -38689,8 +38718,8 @@ ourselves. Faith continues. I think it's really important to believe, trust in a
 Abraham's faith was like - it was believing, trusting and obedient:
 
   Romans 3:20-26 - For by works of the law no human being will be justified in his sight, since through the law
-  comes knowledge of sin. But now the righteousness of God has been manifested apart from (G5565 chōris) the law
-  (G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in
+  comes knowledge of sin. But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law
+  ^(G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in
   Jesus Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory
   of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put
   forward as a propitiation by his blood, to be received by faith. This was to show God's righteousness, because
@@ -38761,14 +38790,14 @@ seen. So our duty and normal walk should be doing Christ's commandments such as 
 one another as He commanded:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law of (G1772 ennomos; lawful to, law-abiding to, in the law of) Christ) that I might win those
+  but under the law of ^(G1772 ennomos; lawful to, law-abiding to, in the law of) Christ) that I might win those
   outside the law. (ESV)
 
 The word "ennomos" used in I Cor 9:21 for being "law-abiding" is closely related to the word "onnomō" which is
 used in Acts 19:39:
 
-  Acts 19:39 - But if you want anything beyond this, it shall be settled in the lawful (G1772 ennomō lawful)
-  assembly (G1577 ekklēsia; assembly). (NASB)
+  Acts 19:39 - But if you want anything beyond this, it shall be settled in the lawful ^(G1772 ennomō lawful)
+  assembly ^(G1577 ekklēsia; assembly). (NASB)
 
 i.e. "settled in the legal / assembly / law-abiding assembly / lawful assembly".
 
@@ -38923,7 +38952,7 @@ is necessary to be a child of the Most High God:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
   II Corinthians 6:14-18,7:1 - Do not be unequally yoked with unbelievers. For what partnership has righteousness
@@ -39161,8 +39190,8 @@ Christ. Remember, a person can take a sacrament without discerning (G1252 diakri
 to receive Christ before there were modern creeds/catechisms.
 
   I Corinthians 11:28-32 - Let a person examine himself, then, and so eat of the bread and drink of the cup. For
-  anyone who eats and drinks without discerning (G1252 diakrinōn: discerning) the body eats and drinks judgment on
-  himself. That is why many of you are weak and ill, and some have died. But if we judged ourselves truly, we
+  anyone who eats and drinks without discerning ^(G1252 diakrinōn: discerning) the body eats and drinks judgment
+  on himself. That is why many of you are weak and ill, and some have died. But if we judged ourselves truly, we
   would not be judged. But when we are judged by the Lord, we are disciplined so that we may not be condemned
   along with the world. (ESV)
 
@@ -39645,8 +39674,8 @@ other languages and showing them around the world.
   God sent not his Son into the world to condemn the world; but that the world through him might be saved. He that
   believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed
   in the name of the only begotten Son of God. And this is the condemnation, that light is come into the world,
-  and men loved darkness rather than (G3123 mallon, rather/more than, in preference to, instead of) light, because
-  their deeds were evil. (KJV)
+  and men loved darkness rather than ^(G3123 mallon, rather/more than, in preference to, instead of) light,
+  because their deeds were evil. (KJV)
 
 Jesus is brought into the spotlight. Those who would put their trust in Jesus, believing in Him are not condemned.
 
@@ -40385,13 +40414,13 @@ Jesus. What is not done in faith is sin and sin is lawlessness. Having faith in 
   means! On the contrary, we uphold the law. (ESV)
 
 "The one having completed all of these external deeds will live" is probably an accurate way to understand "the
-one who does (G4160 poiēsas; having done) them shall live by them", as if there entire future is dependent on the
+one who does ^(G4160 poiēsas; having done) them shall live by them", as if there entire future is dependent on the
 completion of all of these external tasks:
 
-  Galatians 3:10-13 - For all who rely on works (G2041 ergōn: works, deed, action, task, labor) of the law are
+  Galatians 3:10-13 - For all who rely on works ^(G2041 ergōn: works, deed, action, task, labor) of the law are
   under a curse; for it is written, Cursed be everyone who does not abide by all things written in the Book of the
   Law, and do them. Now it is evident that no one is justified before God by the law, for The righteous shall live
-  by faith. But the law is not of faith, rather The one who does (G4160 poiēsas; having done) them shall live by
+  by faith. But the law is not of faith, rather The one who does ^(G4160 poiēsas; having done) them shall live by
   them. Christ redeemed us from the curse of the law by becoming a curse for us—for it is written, Cursed is
   everyone who is hanged on a tree— (ESV)
 
@@ -40450,7 +40479,7 @@ Paul in Galatians 3:10-13 is takling about people who "rely" on the "works" of t
   Galatians 3:10-13 - For all who rely on works of the law are under a curse; for it is written, Cursed be
   everyone who does not abide by all things written in the Book of the Law, and do them. Now it is evident that no
   one is justified before God by the law, for The righteous shall live by faith. But the law is not of faith,
-  rather The one who does (G4160 poiēsas; having done) them shall live by them. Christ redeemed us from the curse
+  rather The one who does ^(G4160 poiēsas; having done) them shall live by them. Christ redeemed us from the curse
   of the law by becoming a curse for us—for it is written, Cursed is everyone who is hanged on a tree— (ESV)
 
 Paul here saying that no-one is justified by the works of the law, that is true, but we are justified by the law
@@ -40502,7 +40531,7 @@ Jesus is stronger than anything:
 
 The redemption is a gift that is received through faith in Jesus, faith in His blood:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -40838,7 +40867,7 @@ We must be those who receive God's salvation. So we must love the light and walk
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
   I John 1:7 - But if we walk in the light, as he is in the light, we have fellowship with one another, and the
@@ -41019,7 +41048,7 @@ the light. And so if a person loves to do what is wicked, then they are under th
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
 John 3:19 connects faith with deeds. Evil deeds come from a love of darkness. Luke 6:45 also connects faith with
@@ -41062,7 +41091,7 @@ out (John 14:10-15, Ephesians 2:10). So walking by the spirit is involves having
   the Spirit. (ESV)
 
   Galatians 5:13-17 - For you were called to freedom, brothers. Only do not use your freedom as an opportunity for
-  the flesh, but through love serve one another. For the whole law is fulfilled in one word (G3056 logō): You
+  the flesh, but through love serve one another. For the whole law is fulfilled in one word ^(G3056 logō): You
   shall love your neighbor as yourself. But if you bite and devour one another, watch out that you are not
   consumed by one another. But I say, walk by the Spirit, and you will not gratify the desires of the flesh. For
   the desires of the flesh are against the Spirit, and the desires of the Spirit are against the flesh, for these
@@ -41080,9 +41109,9 @@ Christ Jesus, keeping His words, and applying them, and be set free from committ
   another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this
   we know that he abides in us, by the Spirit whom he has given us. (ESV)
 
-  John 8:31-32 - So Jesus said to the Jews who had believed (G4100 pepisteukotas; having believed) in him, If you
-  abide (G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
-  you will know the truth (G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
+  John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
+  abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
+  you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
   free. (ESV)
 
   John 17:8 - For I have given them the words that you gave me, and they have received them and have come to know
@@ -41352,8 +41381,8 @@ born of woman. A person needs to be born again to enter the Kingdom of God:
 
   Matthew 11:10-11 - This is he of whom it is written, Behold, I send my messenger before your face, who will
   prepare your way before you. Truly, I say to you, among those born of women there has arisen no one greater
-  (G3173 meizōn; greater/older) than John the Baptist. Yet the one who is least (G3398 mikroteros; the least) in
-  the kingdom of heaven is greater (G3173 meizōn; greater/older) than he. (ESV)
+  ^(G3173 meizōn; greater/older) than John the Baptist. Yet the one who is least ^(G3398 mikroteros; the least) in
+  the kingdom of heaven is greater ^(G3173 meizōn; greater/older) than he. (ESV)
 
   Isaiah 40:3-5 - A voice cries: In the wilderness prepare the way of the LORD; make straight in the desert a
   highway for our God. Every valley shall be lifted up, and every mountain and hill be made low; the uneven ground
@@ -41479,7 +41508,7 @@ include John the Baptist.
 
 Also, John the Baptist may have become or been born of the Spirit and so the John the Baptist born of woman
 (Psalms 51:5), of the flesh may have been a prophet but "the John the Baptist who has been born of the Spirit
-(1John 5:18) and in the Kingdom of Heaven" may be greater (G3173 meizōn; greater/older) that the John the Baptist
+(1John 5:18) and in the Kingdom of Heaven" may be greater ^(G3173 meizōn; greater/older) that the John the Baptist
 of the flesh. I wonder if that is a correct interpretation:
 
   John 3:5-7 - Jesus answered, Truly, truly, I say to you, unless one is born of water and the Spirit, he cannot
@@ -41497,8 +41526,8 @@ indicating that the spirit is older:
 
   Matthew 11:10-11 - This is he of whom it is written, Behold, I send my messenger before your face, who will
   prepare your way before you. Truly, I say to you, among those born of women there has arisen no one greater
-  (G3173 meizōn; greater/older) than John the Baptist. Yet the one who is least (G3398 mikroteros; the least) in
-  the kingdom of heaven is greater (G3173 meizōn; greater/older) than he. (ESV)
+  ^(G3173 meizōn; greater/older) than John the Baptist. Yet the one who is least ^(G3398 mikroteros; the least) in
+  the kingdom of heaven is greater ^(G3173 meizōn; greater/older) than he. (ESV)
 
 Having the spirit of Elijah, John the Baptist in that sense was older than his flesh:
 
@@ -41648,10 +41677,10 @@ there are (G1510 eisin) first (G4413 prōtoi) who will be (G1510 esontai) last (
   kingdom of God. And behold, some are last who will be first, and some are first who will be last. (ESV)
 
 Jesus is before all things (John 1:1-2) and is the ultimate servant (Matthew 23:8-11). He is pre-eminent
-(Colossians 1:15-20, John 8:56-58) and is our leader (Luke 22:26-27). The older (G3173 meizōn; greater/older) will
-serve the younger (Romans 9:12):
+(Colossians 1:15-20, John 8:56-58) and is our leader (Luke 22:26-27). The older ^(G3173 meizōn; greater/older)
+will serve the younger (Romans 9:12):
 
-  Romans 9:12 - she was told, The older (G3173 meizōn; greater/older) will serve the younger. (ESV)
+  Romans 9:12 - she was told, The older ^(G3173 meizōn; greater/older) will serve the younger. (ESV)
 
 Jesus was sent by Father God (John 8:42) who assigned Jesus a Kingdom (Luke 22:29). No servant is greater than
 their master, nor messenger than the one who sent him (John 13:12-16).
@@ -42065,8 +42094,8 @@ and come to faith in Jesus) or they will perish:
   Mark 16:16 - Whoever believes and is baptized will be saved, but whoever does not believe will be condemned.
   (ESV)
 
-  John 3:18 - Whoever believes in him is not condemned (G2919 krinetai: is judged V-PIM/P-3S), but whoever does
-  not believe is condemned already (G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
+  John 3:18 - Whoever believes in him is not condemned ^(G2919 krinetai: is judged V-PIM/P-3S), but whoever does
+  not believe is condemned already ^(G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
   the name of the only Son of God. (ESV)
 
   John 12:47-48 - If anyone hears my words and does not keep them, I do not judge him; for I did not come to judge
@@ -42136,7 +42165,7 @@ do His deeds:
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
   John 14:12 - Truly, truly, I say to you, whoever believes in me will also do the works that I do; and greater
@@ -42205,10 +42234,10 @@ doesn't mean that they do not have faith. But we do need to bring holiness to co
 God is revealed from heaven against all ungodliness and unrighteousness of men, who by their unrighteousness
 suppress the truth":
 
-  Romans 4:4-6 - Now to the one who works (G2038 ergazomenō; is working for payment), his wages are not counted as
-  a gift but as his due. And to the one who does not work (G2038 ergazomenō; is working for payment) but trusts
-  him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing
-  of the one to whom God counts righteousness apart from (G5565 chōris) works (G2041 ergōn): (ESV)
+  Romans 4:4-6 - Now to the one who works ^(G2038 ergazomenō; is working for payment), his wages are not counted
+  as a gift but as his due. And to the one who does not work ^(G2038 ergazomenō; is working for payment) but
+  trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the
+  blessing of the one to whom God counts righteousness apart from ^(G5565 chōris) works ^(G2041 ergōn): (ESV)
 
   Romans 1:18-25 - For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of
   men, who by their unrighteousness suppress the truth. For what can be known about God is plain to them, because
@@ -42404,7 +42433,7 @@ God in a complete way involves not simply loving His word but loving His childre
   heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For
   if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you
   greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You
-  therefore must be perfect (G5046 teleioi; complete, mature), as your heavenly Father is perfect. (ESV)
+  therefore must be perfect ^(G5046 teleioi; complete, mature), as your heavenly Father is perfect. (ESV)
 
 Father God's commandment is for us to have faith in Jesus Christ's name and to love one-another as He has
 commanded:
@@ -42414,8 +42443,8 @@ commanded:
 
   John 16:25-28 - I have said these things to you in figures of speech. The hour is coming when I will no longer
   speak to you in figures of speech but will tell you plainly about the Father. In that day you will ask in my
-  name, and I do not say to you that I will ask the Father on your behalf; for the Father himself loves (G5368
-  philei) you, because you have loved (G5368 pephilēkate) me and have believed that I came from God. I came from
+  name, and I do not say to you that I will ask the Father on your behalf; for the Father himself loves ^(G5368
+  philei) you, because you have loved ^(G5368 pephilēkate) me and have believed that I came from God. I came from
   the Father and have come into the world, and now I am leaving the world and going to the Father.
 
 Real faith loves the truth rather than hates the truth and Jesus is the Truth and Father God and Holy Spirit are
@@ -42473,14 +42502,14 @@ seen. So our duty and normal walk should be doing Christ's commandments such as 
 one another as He commanded:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law of (G1772 ennomos; lawful to, law-abiding to, in the law of) Christ) that I might win those
+  but under the law of ^(G1772 ennomos; lawful to, law-abiding to, in the law of) Christ) that I might win those
   outside the law. (ESV)
 
 The word "ennomos" used in I Cor 9:21 for being "law-abiding" is closely related to the word "onnomō" which is
 used in Acts 19:39:
 
-  Acts 19:39 - But if you want anything beyond this, it shall be settled in the lawful (G1772 ennomō lawful)
-  assembly (G1577 ekklēsia; assembly). (NASB)
+  Acts 19:39 - But if you want anything beyond this, it shall be settled in the lawful ^(G1772 ennomō lawful)
+  assembly ^(G1577 ekklēsia; assembly). (NASB)
 
 Jesus Christ is the righteousness that God has revealed who we must love first and foremost as Christians but
 loving Him includes loving His family and serving Him involves serving His family. No Christian can exceed God's
@@ -42992,7 +43021,7 @@ same way that Christ loved us:
 
   Philippians 1:27-30 - Only let your manner of life be worthy of the gospel of Christ, so that whether I come and
   see you or am absent, I may hear of you that you are standing firm in one spirit, with one mind striving side by
-  side (G4866 synathlountes; striving together) for the faith of the gospel, and not frightened in anything by
+  side ^(G4866 synathlountes; striving together) for the faith of the gospel, and not frightened in anything by
   your opponents. This is a clear sign to them of their destruction, but of your salvation, and that from God. For
   it has been granted to you that for the sake of Christ you should not only believe in him but also suffer for
   his sake, engaged in the same conflict that you saw I had and now hear that I still have. (ESV)
@@ -43499,11 +43528,11 @@ A deed is evil if it comes from evil in a person's heart:
   inhabitants of Jerusalem; lest my wrath go forth like fire, and burn with none to quench it, because of the evil
   of your deeds. (ESV)
 
-  Romans 2:6-11 - He will render to each one according to his works (G2041 erga; deeds): to those who by patience
+  Romans 2:6-11 - He will render to each one according to his works ^(G2041 erga; deeds): to those who by patience
   in well-doing seek for glory and honor and immortality, he will give eternal life; but for those who are
   self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and fury. There will be
-  tribulation and distress for every human being who does (G2716 katergazomenou) evil, the Jew first and also the
-  Greek, but glory and honor and peace for everyone who does (G2038 ergazomenō; is working for payment) good, the
+  tribulation and distress for every human being who does ^(G2716 katergazomenou) evil, the Jew first and also the
+  Greek, but glory and honor and peace for everyone who does ^(G2038 ergazomenō; is working for payment) good, the
   Jew first and also the Greek. For God shows no partiality. (ESV)
 
   Luke 6:45 - The good person out of the good treasure of his heart produces good, and the evil person out of his
@@ -43512,10 +43541,10 @@ A deed is evil if it comes from evil in a person's heart:
   Titus 1:15 - To the pure, all things are pure, but to the defiled and unbelieving, nothing is pure; but both
   their minds and their consciences are defiled. (ESV)
 
-  Romans 4:4-6 - Now to the one who works (G2038 ergazomenō; is working for payment), his wages are not counted as
-  a gift but as his due. And to the one who does not work (G2038 ergazomenō; is working for payment) but trusts
-  him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing
-  of the one to whom God counts righteousness apart from (G5565 chōris) works (G2041 ergōn): (ESV)
+  Romans 4:4-6 - Now to the one who works ^(G2038 ergazomenō; is working for payment), his wages are not counted
+  as a gift but as his due. And to the one who does not work ^(G2038 ergazomenō; is working for payment) but
+  trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the
+  blessing of the one to whom God counts righteousness apart from ^(G5565 chōris) works ^(G2041 ergōn): (ESV)
 
 We must put on the new self. After receiving grace, we are instructed to put to death sinful thoughts and
 practices. While holding our faith we are given grace to be transformed to no longer be a worker of evil:
@@ -43595,18 +43624,18 @@ against trusting in God and in Christ Jesus our Lord, God's Son, and is not agai
 The Gospel of Jesus Christ does not contradict itself:
 
   I Timothy 6:20-21 - O Timothy, guard the deposit entrusted to you. Avoid the irreverent babble and
-  contradictions (G477 antitheseis; opposing ideas) of what is falsely called knowledge, for by professing it some
-  have swerved from the faith. Grace be with you. (ESV)
+  contradictions ^(G477 antitheseis; opposing ideas) of what is falsely called knowledge, for by professing it
+  some have swerved from the faith. Grace be with you. (ESV)
 
 We are sanctified by, agree with and speak the truth:
 
   Ephesians 5:5-11 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all that is
-  good and right and true), and try to discern what is pleasing to the Lord. Take no part in the unfruitful works
-  of darkness, but instead expose them. (ESV)
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all
+  that is good and right and true), and try to discern what is pleasing to the Lord. Take no part in the
+  unfruitful works of darkness, but instead expose them. (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -43988,7 +44017,7 @@ to those who share the faith of Abraham in Jesus Christ (those who trust and obe
   Psalms 73:1 - Truly God is good to Israel, to those who are pure in heart. (ESV)
 
 I Timothy 1:5
-And the goal (G5056 telos) of [our] instruction is love (G26 agapē) out of a pure heart and a conscience good and
+And the goal ^(G5056 telos) of [our] instruction is love (G26 agapē) out of a pure heart and a conscience good and
 a faith sincere
 
   Galatians 5:1 - For freedom Christ has set us free; stand firm therefore, and do not submit again to a yoke of
@@ -44162,7 +44191,7 @@ if we separate from the lawless unbelievers and touch no unclean thing, then He 
 and be a Father to us.
 • I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among
 you, and how you turned to God from idols to serve the living and true God, and to wait for his Son
-from heaven, whom he raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by,
+from heaven, whom he raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by,
 away from) the wrath to come. (ESV)
 • I John 3:3 - And everyone who thus hopes in him purifies himself as he is pure. (ESV)
 • I John 3:15 - Everyone who hates his brother is a murderer, and you know that no murderer has
@@ -44463,7 +44492,7 @@ servent of Christ actually involves serving His family (i.e. those born of God):
   Matthew 20:25-28 - But Jesus called them to him and said, You know that the rulers of the Gentiles lord it over
   them, and their great ones exercise authority over them. It shall not be so among you. But whoever would be
   great among you must be your servant, and whoever would be first among you must be your slave, even as the Son
-  of Man came not to be served (G1247 diakonēthēnai: To serve, to minister, to attend to) but to serve (G1247
+  of Man came not to be served ^(G1247 diakonēthēnai: To serve, to minister, to attend to) but to serve ^(G1247
   diakonēsai: To serve, to minister, to attend to), and to give his life as a ransom for many. (ESV)
 
   John 13:12-16 - When he had washed their feet and put on his outer garments and resumed his place, he said to
@@ -44811,7 +44840,7 @@ I commented,
   His words, lest He rebuke you and prove you a liar. (engbsb2020eb)
 
   II Thessalonians 3:10 - For even when we were with you, we would give you this command: If anyone is not willing
-  (G2309 thelei; is willing) to work, let him not eat. (ESV)
+  ^(G2309 thelei; is willing) to work, let him not eat. (ESV)
 
   II Thessalonians 3:10 - For even when we were with you, this we commanded you, that if any would not work,
   neither should he eat. (KJV)
@@ -44858,10 +44887,10 @@ It's evident that in the KJV, the word "would" at the time of writing the KJV is
 "to wish that". Even though the Greek words are different here, the KJV uses the word "would" to mean "to will" /
 "to be willing" and so the intent of the writers of the KJV was probably to convey willingness:
 
-  I Corinthians 4:8 - Now ye are full, now ye are rich, ye have reigned as kings without us: and I would (G3785
+  I Corinthians 4:8 - Now ye are full, now ye are rich, ye have reigned as kings without us: and I would ^(G3785
   ophelon; I wish that) to God ye did reign, that we also might reign with you. (KJV)
 
-  II Thessalonians 3:10 - For even when we were with you, this we commanded you, that if any would (G2309 thelei;
+  II Thessalonians 3:10 - For even when we were with you, this we commanded you, that if any would ^(G2309 thelei;
   is willing) not work, neither should he eat. (KJV)
 
 I refuse to work a job which would be sinful for me to work. It would be wrong to tell a former prostitute to be
@@ -45175,14 +45204,14 @@ not seen. So our duty and normal walk should be doing Christ's commandments such
 love one another as He commanded:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law of (G1772 ennomos; lawful to, law-abiding to, in the law of) Christ) that I might win those
+  but under the law of ^(G1772 ennomos; lawful to, law-abiding to, in the law of) Christ) that I might win those
   outside the law. (ESV)
 
 The word "ennomos" used in I Cor 9:21 for being "law-abiding" is closely related to the word "onnomō" which is
 used in Acts 19:39:
 
-  Acts 19:39 - But if you want anything beyond this, it shall be settled in the lawful (G1772 ennomō lawful)
-  assembly (G1577 ekklēsia; assembly). (NASB)
+  Acts 19:39 - But if you want anything beyond this, it shall be settled in the lawful ^(G1772 ennomō lawful)
+  assembly ^(G1577 ekklēsia; assembly). (NASB)
 
 i.e. "settled in the legal / assembly / law-abiding assembly / lawful assembly".
 
@@ -45352,15 +45381,15 @@ Titus 2:11 (Interlinear)
 ──────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek        Translation      Grammar
 ──────────────────────────────────────────────────────────────────────────
-G2014         Epephanē         Ἐπεφάνη      has appeared        V-AIP-3S
-G1063         gar              γὰρ          indeed              Conj
-G3588         hē               ἡ            the                 Art-NFS
-G5485         charis           χάρις        grace               N-NFS
-G3588         tou              τοῦ          -                   Art-GMS
-G2316         Theou            Θεοῦ ,       of God              N-GMS
-G4992         sōtērios         σωτήριος     bringing salvation  Adj-NFS
-G3956         pasin            πᾶσιν        to all              Adj-DMP
-G444          anthrōpois       ἀνθρώποις ;  men                 N-DMP
+^G2014        Epephanē         Ἐπεφάνη      has appeared        V-AIP-3S
+^G1063        gar              γὰρ          indeed              Conj
+^G3588        hē               ἡ            the                 Art-NFS
+^G5485        charis           χάρις        grace               N-NFS
+^G3588        tou              τοῦ          -                   Art-GMS
+^G2316        Theou            Θεοῦ ,       of God              N-GMS
+^G4992        sōtērios         σωτήριος     bringing salvation  Adj-NFS
+^G3956        pasin            πᾶσιν        to all              Adj-DMP
+^G444         anthrōpois       ἀνθρώποις ;  men                 N-DMP
 ──────────────────────────────────────────────────────────────────────────
 
 Titus 2:12 (Interlinear)
@@ -45368,26 +45397,26 @@ Titus 2:12 (Interlinear)
 ───────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek      Translation     Grammar
 ───────────────────────────────────────────────────────────────────────
-G3811         paideuousa       παιδεύουσα   instructing     V-PPA-NFS
-G1473         hēmas            ἡμᾶς         us              PPro-A1P
-G2443         hina             ἵνα ,        that            Conj
-G720          arnēsamenoi      ἀρνησάμενοι  having denied   V-APM-NMP
-G3588         tēn              τὴν          -               Art-AFS
-G763          asebeian         ἀσέβειαν     ungodliness     N-AFS
-G2532         kai              καὶ          and             Conj
-G3588         tas              τὰς          -               Art-AFP
-G2886         kosmikas         κοσμικὰς     worldly         Adj-AFP
-G1939         epithymias       ἐπιθυμίας ,  passions        N-AFP
-G4996         sōphronōs        σωφρόνως     discreetly      Adv
-G2532         kai              καὶ          and             Conj
-G1346         dikaiōs          δικαίως      righteously     Adv
-G2532         kai              καὶ          and             Conj
-G2153         eusebōs          εὐσεβῶς      piously         Adv
-G2198         zēsōmen          ζήσωμεν      we should live  V-ASA-1P
-G1722         en               ἐν           in              Prep
-G3588         tō               τῷ           the             Art-DMS
-G3568         nyn              νῦν          present         Adv
-G165          aiōni            αἰῶνι ,      age             N-DMS
+^G3811        paideuousa       παιδεύουσα   instructing     V-PPA-NFS
+^G1473        hēmas            ἡμᾶς         us              PPro-A1P
+^G2443        hina             ἵνα ,        that            Conj
+^G720         arnēsamenoi      ἀρνησάμενοι  having denied   V-APM-NMP
+^G3588        tēn              τὴν          -               Art-AFS
+^G763         asebeian         ἀσέβειαν     ungodliness     N-AFS
+^G2532        kai              καὶ          and             Conj
+^G3588        tas              τὰς          -               Art-AFP
+^G2886        kosmikas         κοσμικὰς     worldly         Adj-AFP
+^G1939        epithymias       ἐπιθυμίας ,  passions        N-AFP
+^G4996        sōphronōs        σωφρόνως     discreetly      Adv
+^G2532        kai              καὶ          and             Conj
+^G1346        dikaiōs          δικαίως      righteously     Adv
+^G2532        kai              καὶ          and             Conj
+^G2153        eusebōs          εὐσεβῶς      piously         Adv
+^G2198        zēsōmen          ζήσωμεν      we should live  V-ASA-1P
+^G1722        en               ἐν           in              Prep
+^G3588        tō               τῷ           the             Art-DMS
+^G3568        nyn              νῦν          present         Adv
+^G165         aiōni            αἰῶνι ,      age             N-DMS
 ───────────────────────────────────────────────────────────────────────
 
 Is repentance from sin necessary for salvation? Yes. We renounce the sinful habits and God cleans us up as we obey
@@ -45517,30 +45546,30 @@ John 3:36 (Interlinear)
 ──────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek    Translation   Grammar
 ──────────────────────────────────────────────────────────────────
-G3588         ho               ὁ          the [one]    Art-NMS
-G4100         pisteuōn         πιστεύων   believing    V-PPA-NMS
-G1519         eis              εἰς        on           Prep
-G3588         ton              τὸν        the          Art-AMS
-G5207         Huion            Υἱὸν       Son          N-AMS
-G2192         echei            ἔχει       has          V-PIA-3S
-G2222         zōēn             ζωὴν       life         N-AFS
-G166          aiōnion          αἰώνιον ;  eternal      Adj-AFS
-G3588         ho               ὁ          the [one]    Art-NMS
-G1161         de               δὲ         moreover     Conj
-G544          apeithōn         ἀπειθῶν    not obeying  V-PPA-NMS
-G3588         tō               τῷ         the          Art-DMS
-G5207         Huiō             Υἱῷ ,      Son          N-DMS
-G3756         ouk              οὐκ        not          Adv
-G3708         opsetai          ὄψεται     will see     V-FIM-3S
-G2222         zōēn             ζωήν ,     life         N-AFS
-G235          all’             ἀλλ’       but          Conj
-G3588         hē               ἡ          the          Art-NFS
-G3709         orgē             ὀργὴ       wrath        N-NFS
-G3588         tou              τοῦ        -            Art-GMS
-G2316         Theou            Θεοῦ       of God       N-GMS
-G3306         menei            μένει      abides       V-PIA-3S
-G1909         ep’              ἐπ’        on           Prep
-G846          auton            αὐτόν .    him          PPro-AM3S
+^G3588        ho               ὁ          the [one]    Art-NMS
+^G4100        pisteuōn         πιστεύων   believing    V-PPA-NMS
+^G1519        eis              εἰς        on           Prep
+^G3588        ton              τὸν        the          Art-AMS
+^G5207        Huion            Υἱὸν       Son          N-AMS
+^G2192        echei            ἔχει       has          V-PIA-3S
+^G2222        zōēn             ζωὴν       life         N-AFS
+^G166         aiōnion          αἰώνιον ;  eternal      Adj-AFS
+^G3588        ho               ὁ          the [one]    Art-NMS
+^G1161        de               δὲ         moreover     Conj
+^G544         apeithōn         ἀπειθῶν    not obeying  V-PPA-NMS
+^G3588        tō               τῷ         the          Art-DMS
+^G5207        Huiō             Υἱῷ ,      Son          N-DMS
+^G3756        ouk              οὐκ        not          Adv
+^G3708        opsetai          ὄψεται     will see     V-FIM-3S
+^G2222        zōēn             ζωήν ,     life         N-AFS
+^G235         all’             ἀλλ’       but          Conj
+^G3588        hē               ἡ          the          Art-NFS
+^G3709        orgē             ὀργὴ       wrath        N-NFS
+^G3588        tou              τοῦ        -            Art-GMS
+^G2316        Theou            Θεοῦ       of God       N-GMS
+^G3306        menei            μένει      abides       V-PIA-3S
+^G1909        ep’              ἐπ’        on           Prep
+^G846         auton            αὐτόν .    him          PPro-AM3S
 ──────────────────────────────────────────────────────────────────
 
 The reason Abraham's faith was counted as righteousness is because no distrust made him waver (Abraham faithfully
@@ -45755,8 +45784,8 @@ Servants of Jesus must follow Jesus, not someone or something else:
   flee from idolatry. (ESV)
 
   I Corinthians 11:28-32 - Let a person examine himself, then, and so eat of the bread and drink of the cup. For
-  anyone who eats and drinks without discerning (G1252 diakrinōn: discerning) the body eats and drinks judgment on
-  himself. That is why many of you are weak and ill, and some have died. But if we judged ourselves truly, we
+  anyone who eats and drinks without discerning ^(G1252 diakrinōn: discerning) the body eats and drinks judgment
+  on himself. That is why many of you are weak and ill, and some have died. But if we judged ourselves truly, we
   would not be judged. But when we are judged by the Lord, we are disciplined so that we may not be condemned
   along with the world. (ESV)
 
@@ -45816,7 +45845,7 @@ should be taught right along with the gospel and along with all that the prophet
 Jesus:
 
   II Corinthians 11:4 - For if someone comes and proclaims another Jesus than the one we proclaimed, or if you
-  receive a different spirit from the one you received, or if you accept a different gospel (G3844 par’, contrary
+  receive a different spirit from the one you received, or if you accept a different gospel ^(G3844 par’, contrary
   to) from the one you accepted, you put up with it readily enough. (ESV)
 
   I Thessalonians 2:2-4 - But though we had already suffered and been shamefully treated at Philippi, as you know,
@@ -46196,8 +46225,8 @@ not merely Judas Iscariot:
 
   I Corinthians 16:22 - If anyone has no love for the Lord, let him be accursed. Our Lord, come! (ESV)
 
-  John 3:18 - Whoever believes in him is not condemned (G2919 krinetai: is judged V-PIM/P-3S), but whoever does
-  not believe is condemned already (G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
+  John 3:18 - Whoever believes in him is not condemned ^(G2919 krinetai: is judged V-PIM/P-3S), but whoever does
+  not believe is condemned already ^(G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
   the name of the only Son of God. (ESV)
 
 Such a person who has denied Jesus must repent while there is opportunity:
@@ -46262,8 +46291,8 @@ valuing) light:
 
 Genuine agape loves the light. The Truth of God is light and is good and is not wicked:
 
-  Romans 12:9 - Let love (G26 agapé) be genuine (G505 anupokritos). Abhor what is evil; hold fast to what is good.
-  (ESV)
+  Romans 12:9 - Let love ^(G26 agapé) be genuine ^(G505 anupokritos). Abhor what is evil; hold fast to what is
+  good. (ESV)
 
 I think it's fine to say, "I love Jesus and Jesus loves you" to people, if indeed you do love Jesus and if Jesus
 lives in you and you love that person with agape love. And it's also, in that way, OK to say, "God loves you"
@@ -46425,16 +46454,16 @@ hate us:
   Galatians 2:20 - I have been crucified with Christ. It is no longer I who live, but Christ who lives in me. And
   the life I now live in the flesh I live by faith in the Son of God, who loved me and gave himself for me. (ESV)
 
-I don't like how Galatians 2:20 has been interpreted with "that (G3588 tē) from the (G3588 tou) Son (G5207 Huiou)"
-as meaning that it's not our faith in Jesus that we need to have as if to place that requirement says a person is
-no longer relying on Jesus' finished work of the cross. And how people use this reasoning to refute needing to
-have faith in Jesus Christ to have eternal life, or even to continue having faith in Jesus Christ to continue
-having eternal life.
+I don't like how Galatians 2:20 has been interpreted with "that ^(G3588 tē) from the ^(G3588 tou) Son ^(G5207
+Huiou)" as meaning that it's not our faith in Jesus that we need to have as if to place that requirement says a
+person is no longer relying on Jesus' finished work of the cross. And how people use this reasoning to refute
+needing to have faith in Jesus Christ to have eternal life, or even to continue having faith in Jesus Christ to
+continue having eternal life.
 
-I actually believe that the phrase "that (G3588 tē) from the (G3588 tou) Son (G5207 Huiou)" is talking about the
-life from the Son of God that we can have through faith in Him, rather than as they put it, "His (Jesus') faith",
-rather than our faith in Him. And I think that using this verse in this way is evil because it contradicts John
-3:16, and also because what is not done in faith is sin and we need to have faith in Jesus Christ in order to
+I actually believe that the phrase "that ^(G3588 tē) from the ^(G3588 tou) Son ^(G5207 Huiou)" is talking about
+the life from the Son of God that we can have through faith in Him, rather than as they put it, "His (Jesus')
+faith", rather than our faith in Him. And I think that using this verse in this way is evil because it contradicts
+John 3:16, and also because what is not done in faith is sin and we need to have faith in Jesus Christ in order to
 live.
 
 Some people use the premise that because Jesus "did all the work" that we do not need to continue having faith to
@@ -46445,8 +46474,8 @@ having a love for God's word, and thus a love of God, is needed for eternal life
 Galatians 2:20 does not contradict John 3:16.
 
   I Timothy 6:20-21 - O Timothy, guard the deposit entrusted to you. Avoid the irreverent babble and
-  contradictions (G477 antitheseis; opposing ideas) of what is falsely called knowledge, for by professing it some
-  have swerved from the faith. Grace be with you. (ESV)
+  contradictions ^(G477 antitheseis; opposing ideas) of what is falsely called knowledge, for by professing it
+  some have swerved from the faith. Grace be with you. (ESV)
 
 I believe that Paul says in Galatians 2:20 that the life he has now is from the Son of God.
 
@@ -46583,7 +46612,7 @@ is the whole duty of man. (ESV)
 • I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever
 says I know him but does not keep his commandments is a liar, and the truth is not in him, but whoever
 keeps his word, in him truly the love of God is perfected. By this we may be sure that we are in him:
-whoever says he abides in him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in
+whoever says he abides in him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in
 the same way in which he walked. (ESV)
 • I Peter 2:17 - Honor everyone. Love the brotherhood. Fear God. Honor the emperor. (ESV)
 
@@ -46599,8 +46628,8 @@ The ruler of this world has been judged:
   I Corinthians 11:32 - But when we are judged by the Lord, we are disciplined so that we may not be condemned
   along with the world. (ESV)
 
-  John 3:18 - Whoever believes in him is not condemned (G2919 krinetai: is judged V-PIM/P-3S), but whoever does
-  not believe is condemned already (G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
+  John 3:18 - Whoever believes in him is not condemned ^(G2919 krinetai: is judged V-PIM/P-3S), but whoever does
+  not believe is condemned already ^(G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
   the name of the only Son of God. (ESV)
 
 People who love God would receive Jesus and they wouldn't be idolators and they wouldn't have no agape love for
@@ -46744,7 +46773,7 @@ earthly one:
   Spirit as a guarantee. So we are always of good courage. We know that while we are at home in the body we are
   away from the Lord, for we walk by faith, not by sight. (ESV)
 
-I do not believe in "reincarnation" into the same 'kosmos' (G2889 kosmos: world). At the close of the age the bad
+I do not believe in "reincarnation" into the same 'kosmos' ^(G2889 kosmos: world). At the close of the age the bad
 people get sent to the bad place (Luke 12:5) and the good people go to a distinct 'kosmos' where righteousness
 dwells. I believe that the righteous go to heaven with incorruptible bodies, rather than back to Earth:
 
@@ -47223,9 +47252,9 @@ A new creation lives for Christ:
   II Corinthians 5:14-17 - For the love of Christ controls us, because we have concluded this: that one has died
   for all, therefore all have died; and he died for all, that those who live might no longer live for themselves
   but for him who for their sake died and was raised. From now on, therefore, we regard no one according to the
-  flesh (G4561 sarx). Even though we once regarded Christ according to the flesh (G4561 sarx), we regard him thus
-  no longer. Therefore, if anyone is in Christ, he is a new creation (G2537 kainē; new) (G2937 ktisis; creation).
-  The old has passed away; behold, the new has come.
+  flesh ^(G4561 sarx). Even though we once regarded Christ according to the flesh ^(G4561 sarx), we regard him
+  thus no longer. Therefore, if anyone is in Christ, he is a new creation (G2537 kainē; new) (G2937 ktisis;
+  creation). The old has passed away; behold, the new has come.
 
 Being born-again, my old man died and now my life is hidden with Christ in God, and I'm seated with Him in the
 heavenly places in Christ living to serve Jesus:
@@ -47715,8 +47744,8 @@ Christ. That's the message I'm personally trying to put out there as I try to le
 
   Romans 12:16-21 - Live in harmony with one another (G240 allēlous; one another). Do not be haughty, but
   associate with the lowly. Never be conceited. Repay no one evil for evil, but give thought to do what is
-  honorable in the sight of all. If possible, so far as it depends on you, live peaceably with all (G3956 pantōn;
-  all) (G444 anthrōpōn; men). Beloved, never avenge yourselves, but leave it to the wrath of God, for it is
+  honorable in the sight of all. If possible, so far as it depends on you, live peaceably with all ^(G3956 pantōn;
+  all) ^(G444 anthrōpōn; men). Beloved, never avenge yourselves, but leave it to the wrath of God, for it is
   written, Vengeance is mine, I will repay, says the Lord. To the contrary, if your enemy is hungry, feed him; if
   he is thirsty, give him something to drink; for by so doing you will heap burning coals on his head. Do not be
   overcome by evil, but overcome evil with good. (ESV)
@@ -48144,8 +48173,8 @@ We must live in the spirit the way God does, not for human passions, but for the
   condemned sin in the flesh, ^4 in order that the righteous requirement of the law might be fulfilled in us, who
   walk not according to the flesh but according to the Spirit. ^5 For those who live according to the flesh set
   their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things
-  of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life
-  and peace. ^7 For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  of the Spirit. ^6 To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. ^7 For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to
   God's law; indeed, it cannot. ^8 Those who are in the flesh cannot please God. ^9 You, however, are not in the
   flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of
   Christ does not belong to him. ^10 But if Christ is in you, although the body is dead because of sin, the Spirit
@@ -48317,37 +48346,37 @@ John 5:24 (Interlinear)
 ─────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek     Translation   Grammar
 ─────────────────────────────────────────────────────────────────────
-G281          Amēn             Ἀμὴν ,       Truly        Heb
-G281          amēn             ἀμὴν         truly        Heb
-G3004         legō             λέγω         I say        V-PIA-1S
-G4771         hymin            ὑμῖν         to you       PPro-D2P
-G3754         hoti             ὅτι          that         Conj
-G3588         ho               ὁ            the [one]    Art-NMS
-G3588         ton              τὸν          the          Art-AMS
-G3056         logon            λόγον        word         N-AMS
-G1473         mou              μου          of Me        PPro-G1S
-G191          akouōn           ἀκούων ,     hearing      V-PPA-NMS
-G2532         kai              καὶ          and          Conj
-G4100         pisteuōn         πιστεύων     believing    V-PPA-NMS
-G3588         tō               τῷ           the [One]    Art-DMS
-G3992         pempsanti        πέμψαντί     having sent  V-APA-DMS
-G1473         me               με ,         Me           PPro-A1S
-G2192         echei            ἔχει         he has       V-PIA-3S
-G2222         zōēn             ζωὴν         life         N-AFS
-G166          aiōnion          αἰώνιον      eternal      Adj-AFS
-G2532         kai              καὶ          and          Conj
-G1519         eis              εἰς          into         Prep
-G2920         krisin           κρίσιν       judgment     N-AFS
-G3756         ouk              οὐκ          not          Adv
-G2064         erchetai         ἔρχεται ,    comes        V-PIM/P-3S
-G235          alla             ἀλλὰ         but          Conj
-G3327         metabebēken      μεταβέβηκεν  has passed   V-RIA-3S
-G1537         ek               ἐκ           out of       Prep
-G3588         tou              τοῦ          -            Art-GMS
-G2288         thanatou         θανάτου      death        N-GMS
-G1519         eis              εἰς          into         Prep
-G3588         tēn              τὴν          -            Art-AFS
-G2222         zōēn             ζωήν .       life         N-AFS
+^G281         Amēn             Ἀμὴν ,       Truly        Heb
+^G281         amēn             ἀμὴν         truly        Heb
+^G3004        legō             λέγω         I say        V-PIA-1S
+^G4771        hymin            ὑμῖν         to you       PPro-D2P
+^G3754        hoti             ὅτι          that         Conj
+^G3588        ho               ὁ            the [one]    Art-NMS
+^G3588        ton              τὸν          the          Art-AMS
+^G3056        logon            λόγον        word         N-AMS
+^G1473        mou              μου          of Me        PPro-G1S
+^G191         akouōn           ἀκούων ,     hearing      V-PPA-NMS
+^G2532        kai              καὶ          and          Conj
+^G4100        pisteuōn         πιστεύων     believing    V-PPA-NMS
+^G3588        tō               τῷ           the [One]    Art-DMS
+^G3992        pempsanti        πέμψαντί     having sent  V-APA-DMS
+^G1473        me               με ,         Me           PPro-A1S
+^G2192        echei            ἔχει         he has       V-PIA-3S
+^G2222        zōēn             ζωὴν         life         N-AFS
+^G166         aiōnion          αἰώνιον      eternal      Adj-AFS
+^G2532        kai              καὶ          and          Conj
+^G1519        eis              εἰς          into         Prep
+^G2920        krisin           κρίσιν       judgment     N-AFS
+^G3756        ouk              οὐκ          not          Adv
+^G2064        erchetai         ἔρχεται ,    comes        V-PIM/P-3S
+^G235         alla             ἀλλὰ         but          Conj
+^G3327        metabebēken      μεταβέβηκεν  has passed   V-RIA-3S
+^G1537        ek               ἐκ           out of       Prep
+^G3588        tou              τοῦ          -            Art-GMS
+^G2288        thanatou         θανάτου      death        N-GMS
+^G1519        eis              εἰς          into         Prep
+^G3588        tēn              τὴν          -            Art-AFS
+^G2222        zōēn             ζωήν .       life         N-AFS
 ─────────────────────────────────────────────────────────────────────
 
 I think John 5:24 reads that the one who is trusting the words spoken through Jesus, trusting God, trusting Jesus
@@ -48443,7 +48472,7 @@ Agape love rejoices with the Truth:
   all faith, so as to remove mountains, but have not love, I am nothing. If I give away all I have, and if I
   deliver up my body to be burned, but have not love, I gain nothing. Love is patient and kind; love does not envy
   or boast; it is not arrogant or rude. It does not insist on its own way; it is not irritable or resentful; it
-  does not rejoice at wrongdoing, but rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with
+  does not rejoice at wrongdoing, but rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with
   silence (endure patiently)) all things, believes all things, hopes all things, endures all things. Love never
   ends. As for prophecies, they will pass away; as for tongues, they will cease; as for knowledge, it will pass
   away. (ESV)
@@ -48646,8 +48675,8 @@ not only is he himself following Christ, seeking to imitate Christ, but that the
     • I Corinthians 11:1-3 - Be imitators of me, as I am of Christ. Now I commend you because you remember me in
       everything and maintain the traditions even as I delivered them to you. But I want you to understand that
       the head of every man is Christ, the head of a wife is her husband, and the head of Christ is God. (ESV)
-    • I Corinthians 11:1 (Interlinear) - Imitators (G3402 Mimētai) of me (G1473 mou) be (G1096 ginesthe) as (G2531
-      kathōs) I also [am] (G2504 kagō) of Christ (G5547 Christou)
+    • I Corinthians 11:1 (Interlinear) - Imitators ^(G3402 Mimētai) of me ^(G1473 mou) be ^(G1096 ginesthe) as
+      ^(G2531 kathōs) I also [am] ^(G2504 kagō) of Christ ^(G5547 Christou)
 
   Romans 14:4-6 - Who are you to pass judgment on the servant of another? It is before his own master that he
   stands or falls. And he will be upheld, for the Lord is able to make him stand. One person esteems one day as
@@ -48971,7 +49000,7 @@ Believing in the Lord Jesus Christ in the heart is how to get saved:
   faith that we proclaim); because, if you confess (G3670 homologeó) with your mouth that Jesus is Lord and
   believe in your heart that God raised him from the dead, you will be saved. For with the heart one believes and
   is justified, and with the mouth one confesses and is saved. For the Scripture says, Everyone who believes
-  (G4100 pisteuōn, believing) in him will not be put to shame. For there is no distinction between Jew and Greek;
+  ^(G4100 pisteuōn, believing) in him will not be put to shame. For there is no distinction between Jew and Greek;
   the same Lord is Lord of all, bestowing his riches on all who call on him. For everyone who calls on the name of
   the Lord will be saved. (ESV)
 
@@ -49001,7 +49030,7 @@ sacrifice):
 
   Revelation of John 2:4 - But I have this against you, that you have left your first love. (NASB)
 
-  I Corinthians 13:7 - Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all things,
+  I Corinthians 13:7 - Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all things,
   believes all things, hopes all things, endures all things.
 
   1 Timothy 1:5 - The aim of our charge is love that issues from a pure heart and a good conscience and a sincere
@@ -49412,8 +49441,8 @@ It's important to go on faithful to God after getting born-again:
   Ephesians 5:5-8 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (ESV)
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -49487,9 +49516,9 @@ should mean that a person stops damaging themselves by sinning.
   not touch him. (ESV)
 
 I John 5:17-18 (Interlinear)
-We know (G1492 oidamen) that (G3754 hoti) of (G1537 ek) - (G3588 tou) God (G2316 Theou) we are (G1510 esmen) and
-(G2532 kai) world (G2889 kosmos) whole (G3650 holos) in (G1722 en) the (G3588 tō) evil [one] (G4190 ponērō) lies
-(G2749 keitai)
+We know ^(G1492 oidamen) that ^(G3754 hoti) of ^(G1537 ek) - ^(G3588 tou) God ^(G2316 Theou) we are ^(G1510 esmen)
+and ^(G2532 kai) world ^(G2889 kosmos) whole ^(G3650 holos) in ^(G1722 en) the (G3588 tō) evil [one] ^(G4190
+ponērō) lies ^(G2749 keitai)
 
 Interesting the KJV says the same, at least for the 19th verse:
 
@@ -49716,20 +49745,20 @@ Galatians 6:15 (Interlinear)
 ───────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek       Translation    Grammar
 ───────────────────────────────────────────────────────────────────────
-G3777         oute             οὔτε          Neither         Conj
-G1063         gar              γὰρ           for             Conj
-G4061         peritomē         περιτομή      circumcision    N-NFS
-G5100         ti               τί            anything        IPro-NNS
-G1510         estin            ἐστιν ,       is              V-PIA-3S
-G3777         oute             οὔτε          nor             Conj
-G203          akrobystia       ἀκροβυστία ;  uncircumcision  N-NFS
-G235          alla             ἀλλὰ          instead         Conj
-G2537         kainē            καινὴ         a new           Adj-NFS
-G2937         ktisis           κτίσις .      creation        N-NFS
+^G3777        oute             οὔτε          Neither         Conj
+^G1063        gar              γὰρ           for             Conj
+^G4061        peritomē         περιτομή      circumcision    N-NFS
+^G5100        ti               τί            anything        IPro-NNS
+^G1510        estin            ἐστιν ,       is              V-PIA-3S
+^G3777        oute             οὔτε          nor             Conj
+^G203         akrobystia       ἀκροβυστία ;  uncircumcision  N-NFS
+^G235         alla             ἀλλὰ          instead         Conj
+^G2537        kainē            καινὴ         a new           Adj-NFS
+^G2937        ktisis           κτίσις .      creation        N-NFS
 ───────────────────────────────────────────────────────────────────────
 
-  II Corinthians 5:16-21 - From now on, therefore, we regard no one according to the flesh (G4561 sarx). Even
-  though we once regarded Christ according to the flesh (G4561 sarx), we regard him thus no longer. Therefore, if
+  II Corinthians 5:16-21 - From now on, therefore, we regard no one according to the flesh ^(G4561 sarx). Even
+  though we once regarded Christ according to the flesh ^(G4561 sarx), we regard him thus no longer. Therefore, if
   anyone is in Christ, he is a new creation (G2537 kainē; new) (G2937 ktisis; creation). The old has passed away;
   behold, the new has come. All this is from God, who through Christ reconciled us to himself and gave us the
   ministry of reconciliation; that is, in Christ God was reconciling the world to himself, not counting their
@@ -49894,13 +49923,13 @@ again, but on the day of Pentecost, they received the Holy Spirit. All right? So
   you have chosen; let them save you in the time of your distress. And the people of Israel said to the Lord, We
   have sinned; do to us whatever seems good to you. Only please deliver us this day. (ESV)
 
-  Judges 10:10-15 - Then the sons (H1121 ben) of Israel cried out to the Lord, saying, “We have sinned against
-  You, for indeed, we have forsaken our God (H430 'elohiym) and served the Baals.” The Lord said to the sons
-  (H1121 ben) of Israel, “Did I not deliver you from the Egyptians, the Amorites, the sons (H1121 ben) of Ammon,
+  Judges 10:10-15 - Then the sons ^(H1121 ben) of Israel cried out to the Lord, saying, “We have sinned against
+  You, for indeed, we have forsaken our God ^(H430 'elohiym) and served the Baals.” The Lord said to the sons
+  ^(H1121 ben) of Israel, “Did I not deliver you from the Egyptians, the Amorites, the sons ^(H1121 ben) of Ammon,
   and the Philistines? Also when the Sidonians, the Amalekites and the Maonites oppressed you, you cried out to
-  Me, and I delivered you from their hands. Yet you have forsaken Me and served other gods (H430 'elohiym);
-  therefore I will no longer deliver you. Go and cry out to the gods (H430 'elohiym) which you have chosen; let
-  them deliver you in the time of your distress.” The sons (H1121 ben) of Israel said to the Lord, “We have
+  Me, and I delivered you from their hands. Yet you have forsaken Me and served other gods ^(H430 'elohiym);
+  therefore I will no longer deliver you. Go and cry out to the gods ^(H430 'elohiym) which you have chosen; let
+  them deliver you in the time of your distress.” The sons ^(H1121 ben) of Israel said to the Lord, “We have
   sinned, do to us whatever seems good to You; only please deliver us this day.” (NASB)
 
   Judges 10:16 - And they turn aside the gods of the stranger out of their midst, and serve Jehovah, and His soul
@@ -49979,8 +50008,8 @@ We should be keeping Jesus' commandments to abide in Him and live:
   condemned sin in the flesh, in order that the righteous requirement of the law might be fulfilled in us, who
   walk not according to the flesh but according to the Spirit. For those who live according to the flesh set their
   minds on the things of the flesh, but those who live according to the Spirit set their minds on the things of
-  the Spirit. To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life and
-  peace. For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to God's
+  the Spirit. To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life and
+  peace. For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to God's
   law; indeed, it cannot. Those who are in the flesh cannot please God. You, however, are not in the flesh but in
   the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of Christ does not
   belong to him. But if Christ is in you, although the body is dead because of sin, the Spirit is life because of
@@ -50491,7 +50520,7 @@ suppressing the truth of God, and must agape love the truth, and agape love the 
   Hebrews 10:38 - but my righteous one shall live by faith, and if he shrinks back, my soul has no pleasure in
   him. (ESV)
 
-  Revelation of John 21:8 - But as for the cowardly (G1169 deilós), the faithless, the detestable, as for
+  Revelation of John 21:8 - But as for the cowardly ^(G1169 deilós), the faithless, the detestable, as for
   murderers, the sexually immoral, sorcerers, idolaters, and all liars, their portion will be in the lake that
   burns with fire and sulfur, which is the second death. (ESV)
 
@@ -51143,7 +51172,7 @@ typically happens beforehand, particularly for Gentile Christians when we give o
 
 Both faith and law are dependent on love.
 
-Love is (G3173 meizōn; greater/older) than faith (i.e. the treasuring the truth is greater/most preceeding). So I
+Love is ^(G3173 meizōn; greater/older) than faith (i.e. the treasuring the truth is greater/most preceeding). So I
 think what we need to do is "with love for the truth have faith in Jesus Christ, the Only Begotten Son of God, and
 by faith obey Him":
 
@@ -51152,10 +51181,10 @@ by faith obey Him":
 
   Matthew 11:10-11 - This is he of whom it is written, Behold, I send my messenger before your face, who will
   prepare your way before you. Truly, I say to you, among those born of women there has arisen no one greater
-  (G3173 meizōn; greater/older) than John the Baptist. Yet the one who is least (G3398 mikroteros; the least) in
-  the kingdom of heaven is greater (G3173 meizōn; greater/older) than he. (ESV)
+  ^(G3173 meizōn; greater/older) than John the Baptist. Yet the one who is least ^(G3398 mikroteros; the least) in
+  the kingdom of heaven is greater ^(G3173 meizōn; greater/older) than he. (ESV)
 
-  Romans 9:12 - she was told, The older (G3173 meizōn; greater/older) will serve the younger. (ESV)
+  Romans 9:12 - she was told, The older ^(G3173 meizōn; greater/older) will serve the younger. (ESV)
 
   I Corinthians 13:13 - So now faith, hope, and love abide, these three; but the greatest (G3173 meizōn; [the]
   greatest, most preceeding) of these is love. (ESV)
@@ -51200,11 +51229,11 @@ AMEN John Piper. Thanks.
 
 youtube.com: C. S. Lewis 2024 - Characteristics of the Holy Spirit's personality
 
-  Romans 8:6-9 - To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life and
-  peace. For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to God's
-  law; indeed, it cannot. Those who are in the flesh cannot please God. You, however, are not in the flesh but in
-  the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of Christ does not
-  belong to him. (ESV)
+  Romans 8:6-9 - To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to
+  God's law; indeed, it cannot. Those who are in the flesh cannot please God. You, however, are not in the flesh
+  but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of Christ
+  does not belong to him. (ESV)
 
 3.1.9. My testimony of being born-again of the Spirit
 
@@ -51234,8 +51263,8 @@ And the prophets also had the spirit of Christ in them before the suffering of C
   I Peter 1:8-11 - Though you have not seen him, you love him. Though you do not now see him, you believe in him
   and rejoice with joy that is inexpressible and filled with glory, obtaining the outcome of your faith, the
   salvation of your souls. Concerning this salvation, the prophets who prophesied about the grace that was to be
-  yours searched and inquired carefully, inquiring what person or time (G2540 kairós, appointed time) the Spirit
-  of Christ in them was indicating when he predicted the sufferings of Christ and the subsequent (G3326 meta,
+  yours searched and inquired carefully, inquiring what person or time ^(G2540 kairós, appointed time) the Spirit
+  of Christ in them was indicating when he predicted the sufferings of Christ and the subsequent ^(G3326 meta,
   contingent) glories. (ESV)
 
 I was born-again 'of the Spirit' on 2 April 2022 where I was given a new body, or it was regenerated - a blue
@@ -51884,7 +51913,7 @@ demons:
   a pure virgin to Christ. But I am afraid that as the serpent deceived Eve by his cunning, your thoughts will be
   led astray from a sincere and pure devotion to Christ. For if someone comes and proclaims another Jesus than the
   one we proclaimed, or if you receive a different spirit from the one you received, or if you accept a different
-  gospel (G3844 par’, contrary to) from the one you accepted, you put up with it readily enough. (ESV)
+  gospel ^(G3844 par’, contrary to) from the one you accepted, you put up with it readily enough. (ESV)
 
 Notice how II Cor 11:4 uses the greek word par which seems to translate to "contrary". OK, so if someone is
 speaking the same thing as Jesus and the Apostles, then great. But if they are preaching, say, against "repentance
@@ -52009,12 +52038,12 @@ their faith, and that he may prevent the faithless from believing, it seems to m
 being armed with the invulnerable doctrines of the faith, do battle against him in behalf of the weak.
 
   James 3:14-17 - But if you have bitter jealousy and selfish ambition in your hearts, do not boast and be
-  false to the truth. This is not the wisdom that comes down from above, but is earthly (G1919 epigeios),
-  unspiritual (G5591 psychikē -> psuchikos -> psuche, what is natural, as it relates to physical, tangible
-  life alone apart from God's inworking of faith), demonic (G1141 daimoniōdēs; of the devil / demon-like). For
-  where jealousy and selfish ambition exist, there will be disorder and every vile practice. But the wisdom
-  from above is first pure, then peaceable, gentle, open to reason, full of mercy and good fruits, impartial
-  and sincere. (ESV)
+  false to the truth. This is not the wisdom that comes down from above, but is earthly ^(G1919 epigeios),
+  unspiritual ^(G5591 psychikē -> psuchikos -> psuche, what is natural, as it relates to physical, tangible
+  life alone apart from God's inworking of faith), demonic ^(G1141 daimoniōdēs; of the devil / demon-like).
+  For where jealousy and selfish ambition exist, there will be disorder and every vile practice. But the
+  wisdom from above is first pure, then peaceable, gentle, open to reason, full of mercy and good fruits,
+  impartial and sincere. (ESV)
 
 I believe what Rich Fyke says here. Earth is not where I'm going to be spending eternity.
 
@@ -52240,7 +52269,7 @@ agape loved and treasured Father God:
   thou thus dealt with us? behold, thy father and I have sought thee sorrowing. And he said unto them, How is it
   that ye sought me? wist ye not that I must be about my Father’s business? And they understood not the saying
   which he spake unto them. And he went down with them, and came to Nazareth, and was subject unto them: but his
-  mother kept (G1301 diatéreó) all these sayings in her heart. And Jesus increased in wisdom and stature, and in
+  mother kept ^(G1301 diatéreó) all these sayings in her heart. And Jesus increased in wisdom and stature, and in
   favour with God and man. (KJV)
 
 Jesus as the bread of God demonstrated God's love for us as He gave Himself away for us. But Jesus also gave us
@@ -52440,14 +52469,14 @@ suppressing the truth of God, and must agape love the truth, and agape love the 
   as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all
   the godlessness and wickedness of men who suppress the truth by their wickedness. (engbsb2020eb)
 
-  Revelation of John 21:8 - But as for the cowardly (G1169 deilós), the faithless, the detestable, as for
+  Revelation of John 21:8 - But as for the cowardly ^(G1169 deilós), the faithless, the detestable, as for
   murderers, the sexually immoral, sorcerers, idolaters, and all liars, their portion will be in the lake that
   burns with fire and sulfur, which is the second death. (ESV)
 
-G1169 deilós
+^G1169 deilós
 (an adjective derived from deidō, "fear-driven") – properly, dreadful, describing a person who loses their "moral
-gumption (fortitude)" that is needed to follow the Lord. G1169 deilós is always used negatively in the NT and
-stands in contrast to the positive fear which can be expressed by G5401 phóbos ("fear," see Phil 2:12).
+gumption (fortitude)" that is needed to follow the Lord. ^G1169 deilós is always used negatively in the NT and
+stands in contrast to the positive fear which can be expressed by ^G5401 phóbos ("fear," see Phil 2:12).
 
 True faith is faith which results in us loving those who have faith in Jesus Christ, loving them as we follow
 God's commandments:
@@ -53007,9 +53036,9 @@ saved, but if they disbelieve (i.e. Mark 16:16 also speaks of disbelieving) then
 I think that a person should be saved if they have believed and have been baptised but must continue on in faith
 and not "disbelieve":
 
-  Mark 16:16 (Interlinear) - He who having believed (G4100 pisteusas) and having been baptized (G907 baptistheis)
-  will be saved (G4982 sōthēsetai) the [one] however having disbelieved (G569 apistēsas) will be condemned (G2632
-  katakrithēsetai)
+  Mark 16:16 (Interlinear) - He who having believed ^(G4100 pisteusas) and having been baptized ^(G907
+  baptistheis) will be saved ^(G4982 sōthēsetai) the [one] however having disbelieved ^(G569 apistēsas) will be
+  condemned ^(G2632 katakrithēsetai)
 
   Mark 16:16 - Whoever believes and is baptized will be saved, but whoever does not believe will be condemned.
   (ESV)
@@ -54158,7 +54187,7 @@ If you look upon Jesus Christ and believe in Him, you should have eternal life:
 The beholding is a continued beholding while we are believing. We must not be those who lose sight of Jesus. We
 must be those who continue to behold Him (John 14:19-21):
 
-  John 6:40 - For this is the will of my Father, that everyone who looks on (G2334 theōrōn; is beholding;
+  John 6:40 - For this is the will of my Father, that everyone who looks on ^(G2334 theōrōn; is beholding;
   V-PPA-NMS) the Son and believes in him should have eternal life, and I will raise him up on the last day. (ESV)
 
   II Corinthians 3:18 - And we all, with unveiled face, beholding the glory of the Lord, are being transformed
@@ -54231,7 +54260,7 @@ family in Christ and and put a stop to committing sin:
 The beholding is a continued beholding while we are believing. We must not be those who lose sight of Jesus. We
 must be those who continue to behold Him (John 14:19-21):
 
-  John 6:40 - For this is the will of my Father, that everyone who looks on (G2334 theōrōn; is beholding;
+  John 6:40 - For this is the will of my Father, that everyone who looks on ^(G2334 theōrōn; is beholding;
   V-PPA-NMS) the Son and believes in him should have eternal life, and I will raise him up on the last day. (ESV)
 
   Hebrews 5:7-10 - In the days of his flesh, Jesus offered up prayers and supplications, with loud cries and
@@ -54444,8 +54473,8 @@ not only is he himself following Christ, seeking to imitate Christ, but that the
     • I Corinthians 11:1-3 - Be imitators of me, as I am of Christ. Now I commend you because you remember me in
       everything and maintain the traditions even as I delivered them to you. But I want you to understand that
       the head of every man is Christ, the head of a wife is her husband, and the head of Christ is God. (ESV)
-    • I Corinthians 11:1 (Interlinear) - Imitators (G3402 Mimētai) of me (G1473 mou) be (G1096 ginesthe) as (G2531
-      kathōs) I also [am] (G2504 kagō) of Christ (G5547 Christou)
+    • I Corinthians 11:1 (Interlinear) - Imitators ^(G3402 Mimētai) of me ^(G1473 mou) be ^(G1096 ginesthe) as
+      ^(G2531 kathōs) I also [am] ^(G2504 kagō) of Christ ^(G5547 Christou)
 
   Romans 14:4-6 - Who are you to pass judgment on the servant of another? It is before his own master that he
   stands or falls. And he will be upheld, for the Lord is able to make him stand. One person esteems one day as
@@ -54683,7 +54712,7 @@ Justification comes through through the righteousness of living by faith:
 We are justified by His grace as a free gift through the redemption that is in Christ Jesus, received by [living
 by] faith:
 
-  Romans 3:21-25 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-25 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -54695,7 +54724,7 @@ sin to serving God through serving Jesus:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
 We should give up our idols from the heart:
@@ -54715,7 +54744,7 @@ that is in Christ which we are partakers of:
   Romans 10:10 - For with the heart one believes and is justified, and with the mouth one confesses and is saved.
   (ESV)
 
-  Romans 3:21-24 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-24 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, (ESV)
@@ -55201,9 +55230,9 @@ being the author and finisher of our faith in the one in charge of how long it t
   God, that they may receive forgiveness of sins and a place among those who are sanctified by faith in me. (ESV)
 
 Hebrews 10:10 (Interlinear)
-by (G1722 en) that (G3739 hō) will (G2307 thelēmati) having been sanctified (G37 hēgiasmenoi) we are (G1510 esmen)
-through (G1223 dia) the (G3588 tēs) offering (G4376 prosphoras) of the (G3588 tou) body (G4983 sōmatos) of Jesus
-(G2424 Iēsou) Christ (G5547 Christou) once for all (G2178 ephapax)
+by ^(G1722 en) that ^(G3739 hō) will ^(G2307 thelēmati) having been sanctified ^(G37 hēgiasmenoi) we are ^(G1510
+esmen) through ^(G1223 dia) the ^(G3588 tēs) offering ^(G4376 prosphoras) of the ^(G3588 tou) body ^(G4983
+sōmatos) of Jesus ^(G2424 Iēsou) Christ ^(G5547 Christou) once for all ^(G2178 ephapax)
 
   Hebrews 10:10-17 - And by that will we have been sanctified through the offering of the body of Jesus Christ
   once for all. And every priest stands daily at his service, offering repeatedly the same sacrifices, which can
@@ -55276,7 +55305,7 @@ Jesus helps us to stop practicing sinful things:
   Ephesians 5:5-7 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them;
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them;
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -55300,7 +55329,7 @@ We must turn away from our idols to not receive the wrath of God:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
   Malachi 3:18 - Then once more you shall see the distinction between the righteous and the wicked, between one
@@ -55424,9 +55453,9 @@ Being saved by Him I think involves us becoming obedient, and faithfully obeying
   Ephesians 5:5-10 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all that is
-  good and right and true), and try to discern what is pleasing to the Lord.
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all
+  that is good and right and true), and try to discern what is pleasing to the Lord.
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -55914,7 +55943,7 @@ God's Righteousness is received through faith in Jesus.
   witness that they have a zeal for God, but not according to knowledge. For, being ignorant of the righteousness
   that comes from God, and seeking to establish their own, they did not submit to God's righteousness. For Christ
   is the end of the law for righteousness to everyone who believes. For Moses writes about the righteousness that
-  is based on the law, that the person who does the commandments (G4160 poiēsas, having done) (G846 auta, these
+  is based on the law, that the person who does the commandments ^(G4160 poiēsas, having done) ^(G846 auta, these
   things) shall live by them. (ESV)
 
 The righteousness that is by law requires keeping the entire law.
@@ -55973,7 +56002,7 @@ Paul links actively believing (trusting) in Jesus Himself to trusting in His blo
   faith that we proclaim); because, if you confess (G3670 homologeó) with your mouth that Jesus is Lord and
   believe in your heart that God raised him from the dead, you will be saved. For with the heart one believes and
   is justified, and with the mouth one confesses and is saved. For the Scripture says, Everyone who believes
-  (G4100 pisteuōn, believing) in him will not be put to shame. For there is no distinction between Jew and Greek;
+  ^(G4100 pisteuōn, believing) in him will not be put to shame. For there is no distinction between Jew and Greek;
   the same Lord is Lord of all, bestowing his riches on all who call on him. For everyone who calls on the name of
   the Lord will be saved. (ESV)
 
@@ -55991,20 +56020,20 @@ The redemption is received through faith in Jesus' atoning blood (in His passion
 resurrection):
 
   Romans 3:20-28 - For by works of the law no human being will be justified in his sight, since through the law
-  comes knowledge of sin. But now the righteousness of God has been manifested apart from (G5565 chōris) the law
-  (G3551 nomou), although the Law and the Prophets bear witness to it — the righteousness of God through faith in
+  comes knowledge of sin. But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law
+  ^(G3551 nomou), although the Law and the Prophets bear witness to it — the righteousness of God through faith in
   Jesus Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory
   of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put
-  forward as a propitiation by his blood, to be received by faith [through (G2435 dia) faith (G4102 pisteōs) in
-  His (G846 autou) blood (G129 haimati)]. This was to show God's righteousness, because in his divine forbearance
-  he had passed over former sins. It was to show his righteousness at the present time, so that he might be just
-  and the justifier of the one who has faith in Jesus. Then what becomes of our boasting? It is excluded. By what
-  kind of law? By a law of works? No, but by the law of faith. For we hold that one is justified by faith apart
-  from works of the law. (ESV)
+  forward as a propitiation by his blood, to be received by faith [through ^(G2435 dia) faith ^(G4102 pisteōs) in
+  His ^(G846 autou) blood ^(G129 haimati)]. This was to show God's righteousness, because in his divine
+  forbearance he had passed over former sins. It was to show his righteousness at the present time, so that he
+  might be just and the justifier of the one who has faith in Jesus. Then what becomes of our boasting? It is
+  excluded. By what kind of law? By a law of works? No, but by the law of faith. For we hold that one is justified
+  by faith apart from works of the law. (ESV)
 
-  Romans 3:25 - whom set forth as - God a propitiation through (G2435 dia) faith (G4102 pisteōs) in His (G846
-  autou) blood (G129 haimati) for a showing forth of the righteousness of Him because of the forbearance (G3929
-  parasin, overlooking, passing over) of the having taken place beforehand sins in the forbearance (G463 anoché,
+  Romans 3:25 - whom set forth as - God a propitiation through ^(G2435 dia) faith ^(G4102 pisteōs) in His ^(G846
+  autou) blood ^(G129 haimati) for a showing forth of the righteousness of Him because of the forbearance ^(G3929
+  parasin, overlooking, passing over) of the having taken place beforehand sins in the forbearance ^(G463 anoché,
   patience, tolerance) - of God (Interlinear)
 
  | 3739       4388         3588    2316  2435           1223
@@ -56296,11 +56325,11 @@ Spirit, Spirit of Truth:
 A number from human origin (rather than, say, the golder ratio or pi which come from nature).
 
 Revelation of John 13:18 (Interlinear)
-Here (G5602 Hōde) the (G3588 hē) wisdom (G4678 sophia) is (G1510 estin) the [one] (G3588 ho) having (G2192 echōn)
-understanding (G3563 noun) let him count (G5585 psēphisatō) the (G3588 ton) number (G706 arithmon) of the (G3588
-tou) beast (G2342 thēriou) number (G706 arithmos) indeed (G1063 gar) a man's (G444 anthrōpou) it is (G1510 estin)
-and (G2532 kai) the (G3588 ho) number [is] (G706 arithmos) of it (G846 autou) six hundred (G1812 hexakosioi) sixty
-(G1835 hexēkonta) six (G1803 hex)
+Here ^(G5602 Hōde) the ^(G3588 hē) wisdom ^(G4678 sophia) is ^(G1510 estin) the [one] ^(G3588 ho) having ^(G2192
+echōn) understanding ^(G3563 noun) let him count ^(G5585 psēphisatō) the ^(G3588 ton) number ^(G706 arithmon) of
+the ^(G3588 tou) beast ^(G2342 thēriou) number ^(G706 arithmos) indeed ^(G1063 gar) a man's ^(G444 anthrōpou) it
+is ^(G1510 estin) and ^(G2532 kai) the ^(G3588 ho) number [is] ^(G706 arithmos) of it ^(G846 autou) six hundred
+^(G1812 hexakosioi) sixty ^(G1835 hexēkonta) six ^(G1803 hex)
 
 The beast is a kingdom that arises on the earth, with "metal" teeth and claws. This kingdom "devours the whole
 earth". I'm thinking global robotics/AI stuff.
@@ -56357,9 +56386,9 @@ I'm a Christian and God has called me to live in newness of life, spiritually mi
 neighbour. And the way people have been using this AI stuff is earthly and of the devil.
 
   James 3:14-17 - But if you have bitter jealousy and selfish ambition in your hearts, do not boast and be false
-  to the truth. This is not the wisdom that comes down from above, but is earthly (G1919 epigeios), unspiritual
-  (G5591 psychikē -> psuchikos -> psuche, what is natural, as it relates to physical, tangible life alone apart
-  from God's inworking of faith), demonic (G1141 daimoniōdēs; of the devil / demon-like). For where jealousy and
+  to the truth. This is not the wisdom that comes down from above, but is earthly ^(G1919 epigeios), unspiritual
+  ^(G5591 psychikē -> psuchikos -> psuche, what is natural, as it relates to physical, tangible life alone apart
+  from God's inworking of faith), demonic ^(G1141 daimoniōdēs; of the devil / demon-like). For where jealousy and
   selfish ambition exist, there will be disorder and every vile practice. But the wisdom from above is first pure,
   then peaceable, gentle, open to reason, full of mercy and good fruits, impartial and sincere. (ESV)
 
@@ -56374,8 +56403,8 @@ Among possible eschatological theologies I hold in possibility is this idea of a
 Christ and His saints reigning from heaven. I do look forward to being there (i.e. that being my home). But I also
 understand that God does bring His Kingdom to earth and reigns over it.
 
-  Revelation of John 5:9-10 - And they sang a new song, saying, Worthy (G514 Axios) are you to take the scroll and
-  to open its seals, for you were slain, and by your blood you ransomed people for God from every tribe and
+  Revelation of John 5:9-10 - And they sang a new song, saying, Worthy ^(G514 Axios) are you to take the scroll
+  and to open its seals, for you were slain, and by your blood you ransomed people for God from every tribe and
   language and people and nation, and you have made them a kingdom and priests to our God, and they shall reign on
   the earth. (ESV)
 
@@ -56748,7 +56777,7 @@ We should be storing up treasure in heaving, as servants, keeping Jesus' command
   a pure virgin to Christ. But I am afraid that as the serpent deceived Eve by his cunning, your thoughts will be
   led astray from a sincere and pure devotion to Christ. For if someone comes and proclaims another Jesus than the
   one we proclaimed, or if you receive a different spirit from the one you received, or if you accept a different
-  gospel (G3844 par’, contrary to) from the one you accepted, you put up with it readily enough. (ESV)
+  gospel ^(G3844 par’, contrary to) from the one you accepted, you put up with it readily enough. (ESV)
 
 Notice how II Cor 11:4 uses the greek word par which seems to translate to "contrary". OK, so if someone is
 speaking the same thing as Jesus and the Apostles, then great. But if they are preaching, say, against "repentance
@@ -56947,13 +56976,13 @@ Christ has commanded us, and if a person is doing that then they are in-Christ.
 God is just when He justifies. God is right when He declares someone is walking rightly. When God justifies a
 person, then they have His righteousness:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
-  and are justified (G1344 dikaioumenoi; being justified) by his grace as a gift, through the redemption that is
+  and are justified ^(G1344 dikaioumenoi; being justified) by his grace as a gift, through the redemption that is
   in Christ Jesus, whom God put forward as a propitiation by his blood, to be received by faith. This was to show
   God's righteousness, because in his divine forbearance he had passed over former sins. It was to show his
-  righteousness at the present time, so that he might be just (G1342 dikaion; δίκαιον) and the justifier (G1344
+  righteousness at the present time, so that he might be just ^(G1342 dikaion; δίκαιον) and the justifier ^(G1344
   dikaiounta; justifying) of the one who has faith in Jesus. (ESV)
 
   Psalms 103:17-18 - But the steadfast love of the LORD is from everlasting to everlasting on those who fear him,
@@ -57060,13 +57089,13 @@ God just wants us to take to the plough (Matthew 21:24-32) and not look back:
 God is just when He justifies. God is right when He declares someone is walking rightly. When God justifies a
 person, then they have His righteousness:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
-  and are justified (G1344 dikaioumenoi; being justified) by his grace as a gift, through the redemption that is
+  and are justified ^(G1344 dikaioumenoi; being justified) by his grace as a gift, through the redemption that is
   in Christ Jesus, whom God put forward as a propitiation by his blood, to be received by faith. This was to show
   God's righteousness, because in his divine forbearance he had passed over former sins. It was to show his
-  righteousness at the present time, so that he might be just (G1342 dikaion; δίκαιον) and the justifier (G1344
+  righteousness at the present time, so that he might be just ^(G1342 dikaion; δίκαιον) and the justifier ^(G1344
   dikaiounta; justifying) of the one who has faith in Jesus. (ESV)
 
   Psalms 103:17-18 - But the steadfast love of the LORD is from everlasting to everlasting on those who fear him,
@@ -57238,46 +57267,46 @@ events take place rapidly:
   servant of Him John (Interlinear)
 
   Revelation of John 1:1 (Interlinear)
-  [The] Revelation (G602 Apokalypsis) of Jesus (G2424 Iēsou) Christ (G5547 Christou) which (G3739 hēn) gave (G1325
-  edōken) to him (G846 autō) - (G3588 ho) God (G2316 Theos) to show (G1166 deixai) to the (G3588 tois)
-  bond-servants (G1401 doulois) of him (G846 autou) what things (G3739 ha) it behoves (G1163 dei) to take place
-  (G1096 genesthai) in (G1722 en) quickness (G5034 tachei) and (G2532 kai) he signified [it] (G4591 esēmanen)
-  having sent (G649 aposteilas) through (G1223 dia) the (G3588 tou) angel (G32 angelou) of him (G846 autou) to the
-  (G3588 tō) servant (G1401 doulō) of him (G846 autou) John (G2491 Iōannē)
+  [The] Revelation ^(G602 Apokalypsis) of Jesus ^(G2424 Iēsou) Christ ^(G5547 Christou) which ^(G3739 hēn) gave
+  ^(G1325 edōken) to him ^(G846 autō) - ^(G3588 ho) God ^(G2316 Theos) to show ^(G1166 deixai) to the ^(G3588
+  tois) bond-servants ^(G1401 doulois) of him ^(G846 autou) what things ^(G3739 ha) it behoves ^(G1163 dei) to
+  take place ^(G1096 genesthai) in ^(G1722 en) quickness ^(G5034 tachei) and ^(G2532 kai) he signified [it]
+  ^(G4591 esēmanen) having sent ^(G649 aposteilas) through ^(G1223 dia) the ^(G3588 tou) angel ^(G32 angelou) of
+  him ^(G846 autou) to the ^(G3588 tō) servant ^(G1401 doulō) of him ^(G846 autou) John ^(G2491 Iōannē)
 
   Revelation of John 1:1 (Interlinear)
 
   ──────────────────────────────────────────────────────────────────────────
    Strongs Code  Transliteration    Greek        Translation      Grammar
   ──────────────────────────────────────────────────────────────────────────
-   G602          Apokalypsis      Ἀποκάλυψις  [The] Revelation   N-NFS
-   G2424         Iēsou            Ἰησοῦ       of Jesus           N-GMS
-   G5547         Christou         Χριστοῦ ,   Christ             N-GMS
-   G3739         hēn              ἣν          which              RelPro-AFS
-   G1325         edōken           ἔδωκεν      gave               V-AIA-3S
-   G846          autō             αὐτῷ        to him             PPro-DM3S
-   G3588         ho               ὁ           -                  Art-NMS
-   G2316         Theos            Θεός ,      God                N-NMS
-   G1166         deixai           δεῖξαι      to show            V-ANA
-   G3588         tois             τοῖς        to the             Art-DMP
-   G1401         doulois          δούλοις     bond-servants      N-DMP
-   G846          autou            αὐτοῦ ,     of him             PPro-GM3S
-   G3739         ha               ἃ           what things        RelPro-ANP
-   G1163         dei              δεῖ         it behoves         V-PIA-3S
-   G1096         genesthai        γενέσθαι    to take place      V-ANM
-   G1722         en               ἐν          in                 Prep
-   G5034         tachei           τάχει .     quickness          N-DNS
-   G2532         kai              καὶ         and                Conj
-   G4591         esēmanen         ἐσήμανεν ,  he signified [it]  V-AIA-3S
-   G649          aposteilas       ἀποστείλας  having sent        V-APA-NMS
-   G1223         dia              διὰ         through            Prep
-   G3588         tou              τοῦ         the                Art-GMS
-   G32           angelou          ἀγγέλου     angel              N-GMS
-   G846          autou            αὐτοῦ ,     of him             PPro-GM3S
-   G3588         tō               τῷ          to the             Art-DMS
-   G1401         doulō            δούλῳ       servant            N-DMS
-   G846          autou            αὐτοῦ ,     of him             PPro-GM3S
-   G2491         Iōannē           Ἰωάννῃ* ,   John               N-DMS
+   ^G602         Apokalypsis      Ἀποκάλυψις  [The] Revelation   N-NFS
+   ^G2424        Iēsou            Ἰησοῦ       of Jesus           N-GMS
+   ^G5547        Christou         Χριστοῦ ,   Christ             N-GMS
+   ^G3739        hēn              ἣν          which              RelPro-AFS
+   ^G1325        edōken           ἔδωκεν      gave               V-AIA-3S
+   ^G846         autō             αὐτῷ        to him             PPro-DM3S
+   ^G3588        ho               ὁ           -                  Art-NMS
+   ^G2316        Theos            Θεός ,      God                N-NMS
+   ^G1166        deixai           δεῖξαι      to show            V-ANA
+   ^G3588        tois             τοῖς        to the             Art-DMP
+   ^G1401        doulois          δούλοις     bond-servants      N-DMP
+   ^G846         autou            αὐτοῦ ,     of him             PPro-GM3S
+   ^G3739        ha               ἃ           what things        RelPro-ANP
+   ^G1163        dei              δεῖ         it behoves         V-PIA-3S
+   ^G1096        genesthai        γενέσθαι    to take place      V-ANM
+   ^G1722        en               ἐν          in                 Prep
+   ^G5034        tachei           τάχει .     quickness          N-DNS
+   ^G2532        kai              καὶ         and                Conj
+   ^G4591        esēmanen         ἐσήμανεν ,  he signified [it]  V-AIA-3S
+   ^G649         aposteilas       ἀποστείλας  having sent        V-APA-NMS
+   ^G1223        dia              διὰ         through            Prep
+   ^G3588        tou              τοῦ         the                Art-GMS
+   ^G32          angelou          ἀγγέλου     angel              N-GMS
+   ^G846         autou            αὐτοῦ ,     of him             PPro-GM3S
+   ^G3588        tō               τῷ          to the             Art-DMS
+   ^G1401        doulō            δούλῳ       servant            N-DMS
+   ^G846         autou            αὐτοῦ ,     of him             PPro-GM3S
+   ^G2491        Iōannē           Ἰωάννῃ* ,   John               N-DMS
   ──────────────────────────────────────────────────────────────────────────
 
 Watch
@@ -57374,7 +57403,7 @@ Faith is a "way of life":
 
 3.20.2. How we should act how we're instructed to act while awaiting the Lord's return
 
-  I Peter 4:7-8 - The end (G5056 telos) of all things is at hand; therefore be self-controlled and sober-minded
+  I Peter 4:7-8 - The end ^(G5056 telos) of all things is at hand; therefore be self-controlled and sober-minded
   for the sake of your prayers. Above all, keep loving one another earnestly, since love covers a multitude of
   sins. (ESV)
 
@@ -57467,22 +57496,22 @@ John 1:12 (Interlinear)
 ─────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek     Translation   Grammar
 ─────────────────────────────────────────────────────────────────────
-G3745         hosoi            ὅσοι         as many as   RelPro-NMP
-G1161         de               δὲ           however      Conj
-G2983         elabon           ἔλαβον       received     V-AIA-3P
-G846          auton            αὐτόν ,      him          PPro-AM3S
-G1325         edōken           ἔδωκεν       he gave      V-AIA-3S
-G846          autois           αὐτοῖς       to them      PPro-DM3P
-G1849         exousian         ἐξουσίαν ,   authority    N-AFS
-G5043         tekna            τέκνα        children     N-ANP
-G2316         Theou            Θεοῦ         of God       N-GMS
-G1096         genesthai        γενέσθαι ,   to be        V-ANM
-G3588         tois             τοῖς         to those     Art-DMP
-G4100         pisteuousin      πιστεύουσιν  believing    V-PPA-DMP
-G1519         eis              εἰς          on           Prep
-G3588         to               τὸ           the          Art-ANS
-G3686         onoma            ὄνομα        name         N-ANS
-G846          autou            αὐτοῦ ,      of him       PPro-GM3S
+^G3745        hosoi            ὅσοι         as many as   RelPro-NMP
+^G1161        de               δὲ           however      Conj
+^G2983        elabon           ἔλαβον       received     V-AIA-3P
+^G846         auton            αὐτόν ,      him          PPro-AM3S
+^G1325        edōken           ἔδωκεν       he gave      V-AIA-3S
+^G846         autois           αὐτοῖς       to them      PPro-DM3P
+^G1849        exousian         ἐξουσίαν ,   authority    N-AFS
+^G5043        tekna            τέκνα        children     N-ANP
+^G2316        Theou            Θεοῦ         of God       N-GMS
+^G1096        genesthai        γενέσθαι ,   to be        V-ANM
+^G3588        tois             τοῖς         to those     Art-DMP
+^G4100        pisteuousin      πιστεύουσιν  believing    V-PPA-DMP
+^G1519        eis              εἰς          on           Prep
+^G3588        to               τὸ           the          Art-ANS
+^G3686        onoma            ὄνομα        name         N-ANS
+^G846         autou            αὐτοῦ ,      of him       PPro-GM3S
 ─────────────────────────────────────────────────────────────────────
 
   John 6:40 - For this is the will of my Father, that everyone who looks (2334. theóreó) on the Son and believes
@@ -58602,35 +58631,35 @@ Philippians 2:12 (Interlinear)
 ─────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration      Greek         Translation      Grammar
 ─────────────────────────────────────────────────────────────────────────────
-G5620         Hōste            Ὥστε ,          Therefore        Conj
-G27           agapētoi         ἀγαπητοί        beloved          Adj-VMP
-G1473         mou              μου ,           of me            PPro-G1S
-G2531         kathōs           καθὼς           even as          Adv
-G3842         pantote          πάντοτε         always           Adv
-G5219         hypēkousate      ὑπηκούσατε ,    you have obeyed  V-AIA-2P
-G3361         mē               μὴ              not              Adv
-G5613         hōs              ὡς              as               Adv
-G1722         en               ἐν              in               Prep
-G3588         tē               τῇ              the              Art-DFS
-G3952         parousia         παρουσίᾳ        presence         N-DFS
-G1473         mou              μου             of me            PPro-G1S
-G3440         monon            μόνον ,         only             Adv
-G235          alla             ἀλλὰ            but              Conj
-G3568         nyn              νῦν             now              Adv
-G4183         pollō            πολλῷ           much             Adj-DNS
-G3123         mallon           μᾶλλον          more             Adv
-G1722         en               ἐν              in               Prep
-G3588         tē               τῇ              the              Art-DFS
-G666          apousia          ἀπουσίᾳ         absence          N-DFS
-G1473         mou              μου ,           of me            PPro-G1S
-G3326         meta             μετὰ            with             Prep
-G5401         phobou           φόβου           fear             N-GMS
-G2532         kai              καὶ             and              Conj
-G5156         tromou           τρόμου          trembling        N-GMS
-G3588         tēn              τὴν             -                Art-AFS
-G1438         heautōn          ἑαυτῶν          your own         RefPro-GM3P
-G4991         sōtērian         σωτηρίαν        salvation        N-AFS
-G2716         katergazesthe    κατεργάζεσθε .  work out         V-PMM/P-2P
+^G5620        Hōste            Ὥστε ,          Therefore        Conj
+^G27          agapētoi         ἀγαπητοί        beloved          Adj-VMP
+^G1473        mou              μου ,           of me            PPro-G1S
+^G2531        kathōs           καθὼς           even as          Adv
+^G3842        pantote          πάντοτε         always           Adv
+^G5219        hypēkousate      ὑπηκούσατε ,    you have obeyed  V-AIA-2P
+^G3361        mē               μὴ              not              Adv
+^G5613        hōs              ὡς              as               Adv
+^G1722        en               ἐν              in               Prep
+^G3588        tē               τῇ              the              Art-DFS
+^G3952        parousia         παρουσίᾳ        presence         N-DFS
+^G1473        mou              μου             of me            PPro-G1S
+^G3440        monon            μόνον ,         only             Adv
+^G235         alla             ἀλλὰ            but              Conj
+^G3568        nyn              νῦν             now              Adv
+^G4183        pollō            πολλῷ           much             Adj-DNS
+^G3123        mallon           μᾶλλον          more             Adv
+^G1722        en               ἐν              in               Prep
+^G3588        tē               τῇ              the              Art-DFS
+^G666         apousia          ἀπουσίᾳ         absence          N-DFS
+^G1473        mou              μου ,           of me            PPro-G1S
+^G3326        meta             μετὰ            with             Prep
+^G5401        phobou           φόβου           fear             N-GMS
+^G2532        kai              καὶ             and              Conj
+^G5156        tromou           τρόμου          trembling        N-GMS
+^G3588        tēn              τὴν             -                Art-AFS
+^G1438        heautōn          ἑαυτῶν          your own         RefPro-GM3P
+^G4991        sōtērian         σωτηρίαν        salvation        N-AFS
+^G2716        katergazesthe    κατεργάζεσθε .  work out         V-PMM/P-2P
 ─────────────────────────────────────────────────────────────────────────────
 
 'Work out' (G2716 katergazomai) means here to perform your salvation by work (which has yet still been gifted to
@@ -58981,8 +59010,8 @@ glorious:
 
 In speaking evil of things they don't understand (getting it wrong), they get destroyed:
 
-  Jude 1:10 - But these people blaspheme (G987 blasphēmousin; they speak evil of) all that they do not understand,
-  and they are destroyed by all that they, like unreasoning animals, understand instinctively. (ESV)
+  Jude 1:10 - But these people blaspheme ^(G987 blasphēmousin; they speak evil of) all that they do not
+  understand, and they are destroyed by all that they, like unreasoning animals, understand instinctively. (ESV)
 
 This isn't saying that the devil is glorious. I believe it's saying that even Michael the archangel didn't presume
 to know exactly what the purpose of God was in this situation. It looks like Michael just knew that God knows
@@ -59255,14 +59284,14 @@ not seen. So our duty and normal walk should be doing Christ's commandments such
 love one another as He commanded:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law of (G1772 ennomos; lawful to, law-abiding to, in the law of) Christ) that I might win those
+  but under the law of ^(G1772 ennomos; lawful to, law-abiding to, in the law of) Christ) that I might win those
   outside the law. (ESV)
 
 The word "ennomos" used in I Cor 9:21 for being "law-abiding" is closely related to the word "onnomō" which is
 used in Acts 19:39:
 
-  Acts 19:39 - But if you want anything beyond this, it shall be settled in the lawful (G1772 ennomō lawful)
-  assembly (G1577 ekklēsia; assembly). (NASB)
+  Acts 19:39 - But if you want anything beyond this, it shall be settled in the lawful ^(G1772 ennomō lawful)
+  assembly ^(G1577 ekklēsia; assembly). (NASB)
 
 i.e. "settled in the legal / assembly / law-abiding assembly / lawful assembly".
 
@@ -59848,7 +59877,7 @@ God and our neighbour is our duty:
   I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
   know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
-  him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
+  him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
   (ESV)
 
   Matthew 22:36-40 - Teacher, which is the great commandment in the Law? And he said to him, You shall love the
@@ -59998,7 +60027,7 @@ and love one-another (I John 3:23-24) as commanded (Romans 13:9)
 • John 6:40 - For this is the will of my Father, that everyone who looks on the Son and believes in him
 should have eternal life, and I will raise him up on the last day. (ESV)
 • Continuing to have faith in Jesus:
-• John 6:40 - For this is the will of my Father, that everyone who looks on (G2334 theōrōn; is
+• John 6:40 - For this is the will of my Father, that everyone who looks on ^(G2334 theōrōn; is
 beholding; V-PPA-NMS) the Son and believes in him should have eternal life, and I will raise him up
 on the last day. (ESV)
 • II John 1:9 - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have
@@ -60129,8 +60158,8 @@ do be done in love. (ESV)
 
 The servant who is disobedient to God will receive a 'severe' (Luke 12:47) beating.
 
-  Luke 12:47 - And that servant who knew his master's will but did not get ready (G2090 hetoimasas; having
-  prepared) or act (G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
+  Luke 12:47 - And that servant who knew his master's will but did not get ready ^(G2090 hetoimasas; having
+  prepared) or act ^(G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
 
 Holding faith in Jesus while going through suffering is sanctifying. Obeying Jesus while going through suffering
 is sanctifying. Suffering in and of itself is not sanctifying.
@@ -60658,7 +60687,7 @@ The Spirit is Jehovah. So if we trust His word and obey Him (and we're instructe
 
   II Corinthians 3:14-18 - But their minds were hardened. For to this day, when they read the old covenant, that
   same veil remains unlifted, because only through Christ is it taken away. Yes, to this day whenever Moses is
-  read a veil lies over their hearts. But when one turns to the Lord, the veil is removed. Now the Lord (G2962
+  read a veil lies over their hearts. But when one turns to the Lord, the veil is removed. Now the Lord ^(G2962
   Kyrios; Lord) is the Spirit, and where the Spirit of the Lord (G2962 Kyriou; of [the] Lord [is]) is, there is
   freedom. And we all, with unveiled face, beholding the glory of the Lord (G2962 Kyriou; of [the] Lord), are
   being transformed into the same image from one degree of glory to another. For this comes from the Lord (G2962
@@ -60929,11 +60958,11 @@ Now we must put to death what is earthly in us:
   Ephesians 5:5-12 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all that is
-  good and right and true), and try to discern what is pleasing to the Lord. Take no part in the unfruitful works
-  of darkness, but instead expose them. For it is shameful even to speak of the things that they do in secret.
-  (ESV)
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all
+  that is good and right and true), and try to discern what is pleasing to the Lord. Take no part in the
+  unfruitful works of darkness, but instead expose them. For it is shameful even to speak of the things that they
+  do in secret. (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -61264,7 +61293,7 @@ I think that discussing even man's law is not out of place when when discussing 
   Exodus 20:17 - You shall not covet your neighbor's house; you shall not covet your neighbor's wife, or his male
   servant, or his female servant, or his ox, or his donkey, or anything that is your neighbor's. (ESV)
 
-  Galatians 5:14-16 - For the whole law is fulfilled in one word (G3056 logō): You shall love your neighbor as
+  Galatians 5:14-16 - For the whole law is fulfilled in one word ^(G3056 logō): You shall love your neighbor as
   yourself. But if you bite and devour one another, watch out that you are not consumed by one another. But I say,
   walk by the Spirit, and you will not gratify the desires of the flesh. (ESV)
 
@@ -61628,7 +61657,7 @@ all sin:
 It is clear that following Jesus helps us to not sin, which means that the destructiveness of sin for us is still
 a reality if we are not following Jesus. We get on top of it by following Jesus and walking by His Spirit:
 
-  Galatians 5:14-16 - For the whole law is fulfilled in one word (G3056 logō): You shall love your neighbor as
+  Galatians 5:14-16 - For the whole law is fulfilled in one word ^(G3056 logō): You shall love your neighbor as
   yourself. But if you bite and devour one another, watch out that you are not consumed by one another. But I say,
   walk by the Spirit, and you will not gratify the desires of the flesh. (ESV)
 
@@ -61793,8 +61822,8 @@ We must live in the spirit the way God does, not for human passions, but for the
   condemned sin in the flesh, ^4 in order that the righteous requirement of the law might be fulfilled in us, who
   walk not according to the flesh but according to the Spirit. ^5 For those who live according to the flesh set
   their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things
-  of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life
-  and peace. ^7 For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  of the Spirit. ^6 To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. ^7 For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to
   God's law; indeed, it cannot. ^8 Those who are in the flesh cannot please God. ^9 You, however, are not in the
   flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of
   Christ does not belong to him. ^10 But if Christ is in you, although the body is dead because of sin, the Spirit
@@ -62111,10 +62140,10 @@ obedient faith in the heart of the person.
   you yourselves know how you ought to imitate us, because we were not idle when we were with you, nor did we eat
   anyone's bread without paying for it, but with toil and labor we worked night and day, that we might not be a
   burden to any of you. It was not because we do not have that right, but to give you in ourselves an example to
-  imitate. For even when we were with you, we would give you this command: If anyone is not willing (G2309 thelei;
-  is willing) to work, let him not eat. For we hear that some among you walk in idleness, not busy at work, but
-  busybodies. Now such persons we command and encourage in the Lord Jesus Christ to do their work quietly and to
-  earn their own living. (ESV)
+  imitate. For even when we were with you, we would give you this command: If anyone is not willing ^(G2309
+  thelei; is willing) to work, let him not eat. For we hear that some among you walk in idleness, not busy at
+  work, but busybodies. Now such persons we command and encourage in the Lord Jesus Christ to do their work
+  quietly and to earn their own living. (ESV)
 
 • The mark of the beast seems to be specifically about trading/doing business/buying and selling - as in this
 mark would be required to partake in this system.
@@ -63497,11 +63526,11 @@ the disobedient.
   talk nor crude joking, which are out of place, but instead let there be thanksgiving. For you may be sure of
   this, that everyone who is sexually immoral or impure, or who is covetous (that is, an idolater), has no
   inheritance in the kingdom of Christ and God. Let no one deceive you with empty words, for because of these
-  things the wrath of God comes upon the sons of disobedience. Therefore do not associate (G1096 ginesthe; be)
-  (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness, but now you are light in the Lord.
-  Walk as children of light (for the fruit of light is found in all that is good and right and true), and try to
-  discern what is pleasing to the Lord. Take no part in the unfruitful works of darkness, but instead expose them.
-  (ESV)
+  things the wrath of God comes upon the sons of disobedience. Therefore do not associate ^(G1096 ginesthe; be)
+  ^(G4830 symmetochoi; partakers) wiith them; for at one time you were darkness, but now you are light in the
+  Lord. Walk as children of light (for the fruit of light is found in all that is good and right and true), and
+  try to discern what is pleasing to the Lord. Take no part in the unfruitful works of darkness, but instead
+  expose them. (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -63521,7 +63550,7 @@ the disobedient.
 
 Any suffering we may receive for the sake of remaining faithful to Jesus and His gospel, that is our cross:
 
-  Luke 21:19 - By your endurance you will gain your lives (G5590 psychas: souls). (ESV)
+  Luke 21:19 - By your endurance you will gain your lives ^(G5590 psychas: souls). (ESV)
 
   Matthew 16:26 - For what will it profit a man if he gains the whole world and forfeits his life? Or what shall a
   man give in return for his life (G5590 psychēs: souls)? (ESV)
@@ -63553,7 +63582,7 @@ ourselves do our duty. We should not exalt ourselves. Leave the exalting to God.
   I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
   know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
-  him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
+  him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
   (ESV)
 
   Micah 6:8 - He has told you, O man, what is good; and what does the LORD require of you but to do justice, and
@@ -63570,7 +63599,7 @@ ourselves do our duty. We should not exalt ourselves. Leave the exalting to God.
 Even Paul shows that in obeying Jesus, we walk by the Spirit:
 
   Galatians 5:13-17 - For you were called to freedom, brothers. Only do not use your freedom as an opportunity for
-  the flesh, but through love serve one another. For the whole law is fulfilled in one word (G3056 logō): You
+  the flesh, but through love serve one another. For the whole law is fulfilled in one word ^(G3056 logō): You
   shall love your neighbor as yourself. But if you bite and devour one another, watch out that you are not
   consumed by one another. But I say, walk by the Spirit, and you will not gratify the desires of the flesh. For
   the desires of the flesh are against the Spirit, and the desires of the Spirit are against the flesh, for these
@@ -63588,8 +63617,8 @@ reject Him as King, or as Christ, if they don't submit to God's righteousness) t
 not have true faith in God, that they do not do what Abraham did, they do not have the love of God, the love of
 the Truth in them:
 
-  Romans 10:4 - For Christ is the end (G5056 telos) of the law (G3551 nomos) for righteousness (G1343 dikaiosune)
-  to everyone who believes (G4100 pisteuo, trusts). (ESV)
+  Romans 10:4 - For Christ is the end ^(G5056 telos) of the law ^(G3551 nomos) for righteousness ^(G1343
+  dikaiosune) to everyone who believes ^(G4100 pisteuo, trusts). (ESV)
 
   Galatians 3:22-27 - But the Scripture imprisoned everything under sin, so that the promise by faith in Jesus
   Christ might be given to those who believe. Now before faith came, we were held captive under the law,
@@ -63624,7 +63653,7 @@ the Truth in them:
 
 The faith we must have is still law, but it's not a law of works:
 
-  Romans 3:21-31 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-31 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -63699,7 +63728,7 @@ Paul in Galatians 3:10-13 is takling about people who "rely" on the "works" of t
   Galatians 3:10-13 - For all who rely on works of the law are under a curse; for it is written, Cursed be
   everyone who does not abide by all things written in the Book of the Law, and do them. Now it is evident that no
   one is justified before God by the law, for The righteous shall live by faith. But the law is not of faith,
-  rather The one who does (G4160 poiēsas; having done) them shall live by them. Christ redeemed us from the curse
+  rather The one who does ^(G4160 poiēsas; having done) them shall live by them. Christ redeemed us from the curse
   of the law by becoming a curse for us—for it is written, Cursed is everyone who is hanged on a tree— (ESV)
 
 Paul here saying that no-one is justified by the works of the law, that is true, but we are justified by the law
@@ -64826,8 +64855,8 @@ will of God:
   Matthew 25:30 - And cast the worthless servant into the outer darkness. In that place there will be weeping and
   gnashing of teeth. (ESV)
 
-  Luke 12:47 - And that servant who knew his master's will but did not get ready (G2090 hetoimasas; having
-  prepared) or act (G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
+  Luke 12:47 - And that servant who knew his master's will but did not get ready ^(G2090 hetoimasas; having
+  prepared) or act ^(G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
 
 I'm glad that God has given me a testimony. He gave it to me to protect me from what may be coming and whoever
 else might also use it as evidence. Though I hope and would prefer to be with Jesus and raptured, and not to have
@@ -66413,12 +66442,12 @@ witness; not rendering evil for evil or railing for railing or blow for blow or 
   his resurrection, and may share his sufferings, becoming like him in his death, that by any means possible I may
   attain the resurrection from the dead. (ESV)
 
-  Philippians 3:12 - Not that I have already obtained this or am already perfect, but I press on (G1377 diōkō; I
+  Philippians 3:12 - Not that I have already obtained this or am already perfect, but I press on ^(G1377 diōkō; I
   am pursuing) to make it my own, because Christ Jesus has made me his own. (ESV)
 
 HELPS Word-studies
-(G1377 diṓkō) – properly, aggressively chase, like a hunter pursuing a catch (prize). (G1377 diṓkō) is used
-positively ("earnestly pursue") and negatively ("zealously persecute, hunt down"). In each case, (G1377 diṓkō)
+^(G1377 diṓkō) – properly, aggressively chase, like a hunter pursuing a catch (prize). ^(G1377 diṓkō) is used
+positively ("earnestly pursue") and negatively ("zealously persecute, hunt down"). In each case, ^(G1377 diṓkō)
 means pursue with all haste ("chasing" after), earnestly desiring to overtake (apprehend)
 
   Philippians 3:13 - Brothers, I do not consider that I have made it my own (G2638 kateilēphenai; to have taken
@@ -66436,17 +66465,17 @@ keep Jesus' commandments, turning away from what God hates:
 The demons without a love for the truth, also do not have forgiveness. But those who love Jesus are forgiven by
 Him:
 
-  Luke 7:40-50 - ^40 And Jesus answering said to him, Simon, I have something to say to you. And he answered, Say
-  it, Teacher. ^41 A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. ^42
-  When they could not pay, he cancelled the debt of both. Now which of them will love him more? ^43 Simon
-  answered, The one, I suppose, for whom he cancelled the larger debt. And he said to him, You have judged
-  rightly. ^44 Then turning toward the woman he said to Simon, Do you see this woman? I entered your house; you
-  gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. ^45 You gave
-  me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint my head with
-  oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are many, are
-  forgiven—for she loved much. But he who is forgiven little, loves little. ^48 And he said to her, Your sins are
-  forgiven. ^49 Then those who were at table with him began to say among themselves, Who is this, who even
-  forgives sins? ^50 And he said to the woman, Your faith has saved you; go in peace. (ESV)
+  Luke 7:40-50 - ^40 And Jesus answering said to him, “Simon, I have something to say to you.” And he answered,
+  “Say it, Teacher.” ^41 “A certain moneylender had two debtors. One owed five hundred denarii, and the other
+  fifty. ^42 When they could not pay, he cancelled the debt of both. Now which of them will love him more?” ^43
+  Simon answered, “The one, I suppose, for whom he cancelled the larger debt.” And he said to him, “You have
+  judged rightly.” ^44 Then turning toward the woman he said to Simon, “Do you see this woman? I entered your
+  house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair.
+  ^45 You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint
+  my head with oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are
+  many, are forgiven—for she loved much. But he who is forgiven little, loves little.” ^48 And he said to her,
+  “Your sins are forgiven.” ^49 Then those who were at table with him began to say among themselves, “Who is this,
+  who even forgives sins?” ^50 And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
 
 The demons are still subject to Jesus:
 
@@ -66500,7 +66529,7 @@ Agape love not only assents to but rejoices with the truth:
 
   I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
   does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
-  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
@@ -66816,7 +66845,7 @@ It's faith in Jesus' name that is powerful, and it's with faith in Jesus' name t
 We are granted repentance to life; being a slave to righteousness leading to sanctification and at its end,
 eternal life. We expect to receive salvation as we have faith in Jesus Christ:
 
-  Romans 3:21-25 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-25 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -66997,8 +67026,8 @@ righteously (upright).
 Justified by faith in Jesus apart from any of our works (not because of works done by us in righteousness). If we
 have life, then we have it owing totally to God (and not owning to ourself):
 
-  Titus 3:4-7 - But when the goodness and loving kindness (G5363 philanthrōpia; love of mankind) of God our Savior
-  appeared (G2014 epephanē; appeared), he saved us, not because of works done by us in righteousness, but
+  Titus 3:4-7 - But when the goodness and loving kindness ^(G5363 philanthrōpia; love of mankind) of God our
+  Savior appeared ^(G2014 epephanē; appeared), he saved us, not because of works done by us in righteousness, but
   according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit, whom he poured out on
   us richly through Jesus Christ our Savior, so that being justified by his grace we might become heirs according
   to the hope of eternal life. (ESV)
@@ -67376,7 +67405,7 @@ We're obligated to obey Jesus:
   I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
   know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
-  him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
+  him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
   (ESV)
 
 We still need to submit to God's righteousness. We were all in disobedience so we all need mercy from God. We all
@@ -67406,7 +67435,7 @@ condemned:
   condemned sin in the flesh, in order that the righteous requirement of the law might be fulfilled in us, who
   walk not according to the flesh but according to the Spirit. For those who live according to the flesh set their
   minds on the things of the flesh, but those who live according to the Spirit set their minds on the things of
-  the Spirit. To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life and
+  the Spirit. To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life and
   peace. (ESV)
 
 No-one who is trusting in Jesus is condemned:
@@ -67528,10 +67557,10 @@ Faith in God involves having confidence in God:
 
   Psalms 40:1-4 - I waited patiently for the LORD; he inclined to me and heard my cry. He drew me up from the pit
   of destruction, out of the miry bog, and set my feet upon a rock, making my steps secure. He put a new song in
-  my mouth, a song of praise to our God. Many will see and fear, and put their trust (H982 wə·yiḇ·ṭə·ḥū,; and will
-  trust. From "batach": trust, trusts, trusted, put confidence) in the LORD. Blessed is the man who makes the LORD
-  his trust (H4009 miḇ·ṭa·ḥōw; his trust. From "mibtach": trust, confidence, security, assurance), who does not
-  turn to the proud, to those who go astray after a lie! (ESV)
+  my mouth, a song of praise to our God. Many will see and fear, and put their trust ^(H982 wə·yiḇ·ṭə·ḥū,; and
+  will trust. From "batach": trust, trusts, trusted, put confidence) in the LORD. Blessed is the man who makes the
+  LORD his trust ^(H4009 miḇ·ṭa·ḥōw; his trust. From "mibtach": trust, confidence, security, assurance), who does
+  not turn to the proud, to those who go astray after a lie! (ESV)
 
 An heart of faith looks like:
 
@@ -67936,30 +67965,30 @@ Deuteronomy 28:1 (Interlinear)
 ─────────────────────────────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration  Hebrew         Translation                      Grammar
 ─────────────────────────────────────────────────────────────────────────────────────────────────────
-H1961         wə·hā·yāh,       והיה    And it shall come to pass  Conj‑w ¦ V‑Qal‑ConjPerf‑3ms
-H518          ’im-             אם־     if                         Conj
-H8085         šā·mō·w·a‘       שמוע    listening                  V‑Qal‑InfAbs
-H8085         tiš·ma‘          תשמע    you will listen            V‑Qal‑Imperf‑2ms
-H6963         bə·qō·wl         בקול    to the voice               Prep‑b ¦ N‑msc
-H3068         Yah·weh          יהוה    of YHWH                    N‑proper‑ms
-H430          ’ĕ·lō·he·ḵā,     אלהיך   your God                   N‑mpc ¦ 2ms
-H8104         liš·mōr          לשמר    to observe carefully       Prep‑l ¦ V‑Qal‑Inf
-H6213         la·‘a·śō·wṯ      לעשות   to do                      Prep‑l ¦ V‑Qal‑Inf
-H853          ’eṯ-             את־     -                          DirObjM
-H3605         kāl-             כל־     all                        N‑msc
-H4687         miṣ·wō·ṯāw,      מצותיו  His commandments           N‑fpc ¦ 3ms
-H834          ’a·šer           אשר     that                       Pro‑r
-H595          ’ā·nō·ḵî         אנכי    I                          Pro‑1cs
-H6680         mə·ṣaw·wə·ḵā     מצוך    command you                V‑Piel‑Prtcpl‑msc ¦ 2ms
-H3117         hay·yō·wm;       היום    today                      Art ¦ N‑ms
-H5414         ū·nə·ṯā·nə·ḵā    ונתנך   that will set you          Conj‑w ¦ V‑Qal‑ConjPerf‑3ms ¦ 2ms
-H3068         Yah·weh          יהוה    YHWH                       N‑proper‑ms
-H430          ’ĕ·lō·he·ḵā      אלהיך   your God                   N‑mpc ¦ 2ms
-H5945         ‘el·yō·wn,       עליון   high                       Adj‑ms
-H5921         ‘al              על      above                      Prep
-H3605         kāl-             כל־     all                        N‑msc
-H1471         gō·w·yê          גויי    nations                    N‑mpc
-H776          hā·’ā·reṣ.       הארץ׃   of the earth               Art ¦ N‑fs
+^H1961        wə·hā·yāh,       והיה    And it shall come to pass  Conj‑w ¦ V‑Qal‑ConjPerf‑3ms
+^H518         ’im-             אם־     if                         Conj
+^H8085        šā·mō·w·a‘       שמוע    listening                  V‑Qal‑InfAbs
+^H8085        tiš·ma‘          תשמע    you will listen            V‑Qal‑Imperf‑2ms
+^H6963        bə·qō·wl         בקול    to the voice               Prep‑b ¦ N‑msc
+^H3068        Yah·weh          יהוה    of YHWH                    N‑proper‑ms
+^H430         ’ĕ·lō·he·ḵā,     אלהיך   your God                   N‑mpc ¦ 2ms
+^H8104        liš·mōr          לשמר    to observe carefully       Prep‑l ¦ V‑Qal‑Inf
+^H6213        la·‘a·śō·wṯ      לעשות   to do                      Prep‑l ¦ V‑Qal‑Inf
+^H853         ’eṯ-             את־     -                          DirObjM
+^H3605        kāl-             כל־     all                        N‑msc
+^H4687        miṣ·wō·ṯāw,      מצותיו  His commandments           N‑fpc ¦ 3ms
+^H834         ’a·šer           אשר     that                       Pro‑r
+^H595         ’ā·nō·ḵî         אנכי    I                          Pro‑1cs
+^H6680        mə·ṣaw·wə·ḵā     מצוך    command you                V‑Piel‑Prtcpl‑msc ¦ 2ms
+^H3117        hay·yō·wm;       היום    today                      Art ¦ N‑ms
+^H5414        ū·nə·ṯā·nə·ḵā    ונתנך   that will set you          Conj‑w ¦ V‑Qal‑ConjPerf‑3ms ¦ 2ms
+^H3068        Yah·weh          יהוה    YHWH                       N‑proper‑ms
+^H430         ’ĕ·lō·he·ḵā      אלהיך   your God                   N‑mpc ¦ 2ms
+^H5945        ‘el·yō·wn,       עליון   high                       Adj‑ms
+^H5921        ‘al              על      above                      Prep
+^H3605        kāl-             כל־     all                        N‑msc
+^H1471        gō·w·yê          גויי    nations                    N‑mpc
+^H776         hā·’ā·reṣ.       הארץ׃   of the earth               Art ¦ N‑fs
 ─────────────────────────────────────────────────────────────────────────────────────────────────────
 
 6963. qol
@@ -68553,22 +68582,22 @@ John 7:38 (Interlinear)
 ──────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek    Translation   Grammar
 ──────────────────────────────────────────────────────────────────
-G3588         ho               ὁ          The [one]    Art-NMS
-G4100         pisteuōn         πιστεύων   believing    V-PPA-NMS
-G1519         eis              εἰς        on           Prep
-G1473         eme              ἐμέ ,      me           PPro-A1S
-G2531         kathōs           καθὼς      as           Adv
-G3004         eipen            εἶπεν      has said     V-AIA-3S
-G3588         hē               ἡ          the          Art-NFS
-G1124         graphē           γραφή ,    Scripture    N-NFS
-G4215         potamoi          ποταμοὶ    rivers       N-NMP
-G1537         ek               ἐκ         out of       Prep
-G3588         tēs              τῆς        the          Art-GFS
-G2836         koilias          κοιλίας    belly        N-GFS
-G846          autou            αὐτοῦ      of him       PPro-GM3S
-G4482         rheusousin       ῥεύσουσιν  will flow    V-FIA-3P
-G5204         hydatos          ὕδατος     of water     N-GNS
-G2198         zōntos           ζῶντος .   living       V-PPA-GNS
+^G3588        ho               ὁ          The [one]    Art-NMS
+^G4100        pisteuōn         πιστεύων   believing    V-PPA-NMS
+^G1519        eis              εἰς        on           Prep
+^G1473        eme              ἐμέ ,      me           PPro-A1S
+^G2531        kathōs           καθὼς      as           Adv
+^G3004        eipen            εἶπεν      has said     V-AIA-3S
+^G3588        hē               ἡ          the          Art-NFS
+^G1124        graphē           γραφή ,    Scripture    N-NFS
+^G4215        potamoi          ποταμοὶ    rivers       N-NMP
+^G1537        ek               ἐκ         out of       Prep
+^G3588        tēs              τῆς        the          Art-GFS
+^G2836        koilias          κοιλίας    belly        N-GFS
+^G846         autou            αὐτοῦ      of him       PPro-GM3S
+^G4482        rheusousin       ῥεύσουσιν  will flow    V-FIA-3P
+^G5204        hydatos          ὕδατος     of water     N-GNS
+^G2198        zōntos           ζῶντος .   living       V-PPA-GNS
 ──────────────────────────────────────────────────────────────────
 
 5.9.2. Trusting belief (through grace) leads to continued obedience, which leads to knowledge of the Truth
@@ -68922,10 +68951,10 @@ and the fear of God in His heart Abraham was producing good deeds. That doesn't 
 for"). So the faith that justifies is faith that not only "believes" but "loves". There is an allegiance to the
 object of the belief:
 
-  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works (G2041
+  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works ^(G2041
   ergois; works/deeds); and the Scripture was fulfilled that says, Abraham believed God, and it was counted to him
   as righteousness—and he was called a friend of God. You see that a person is justified by works and not by faith
-  alone (G3440 monon; only). (ESV)
+  alone ^(G3440 monon; only). (ESV)
 
   Psalms 25:14 - The friendship of the LORD is for those who fear him, and he makes known to them his covenant.
   (ESV)
@@ -69635,14 +69664,14 @@ not seen. So our duty and normal walk should be doing Christ's commandments such
 love one another as He commanded:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law of (G1772 ennomos; lawful to, law-abiding to, in the law of) Christ) that I might win those
+  but under the law of ^(G1772 ennomos; lawful to, law-abiding to, in the law of) Christ) that I might win those
   outside the law. (ESV)
 
 The word "ennomos" used in I Cor 9:21 for being "law-abiding" is closely related to the word "onnomō" which is
 used in Acts 19:39:
 
-  Acts 19:39 - But if you want anything beyond this, it shall be settled in the lawful (G1772 ennomō lawful)
-  assembly (G1577 ekklēsia; assembly). (NASB)
+  Acts 19:39 - But if you want anything beyond this, it shall be settled in the lawful ^(G1772 ennomō lawful)
+  assembly ^(G1577 ekklēsia; assembly). (NASB)
 
 i.e. "settled in the legal / assembly / law-abiding assembly / lawful assembly".
 
@@ -69845,9 +69874,9 @@ A new creation lives for Christ:
   II Corinthians 5:14-17 - For the love of Christ controls us, because we have concluded this: that one has died
   for all, therefore all have died; and he died for all, that those who live might no longer live for themselves
   but for him who for their sake died and was raised. From now on, therefore, we regard no one according to the
-  flesh (G4561 sarx). Even though we once regarded Christ according to the flesh (G4561 sarx), we regard him thus
-  no longer. Therefore, if anyone is in Christ, he is a new creation (G2537 kainē; new) (G2937 ktisis; creation).
-  The old has passed away; behold, the new has come.
+  flesh ^(G4561 sarx). Even though we once regarded Christ according to the flesh ^(G4561 sarx), we regard him
+  thus no longer. Therefore, if anyone is in Christ, he is a new creation (G2537 kainē; new) (G2937 ktisis;
+  creation). The old has passed away; behold, the new has come.
 
 Following Jesus Christ is not having a religious spirit, but it's serving God in reality:
 
@@ -70580,7 +70609,7 @@ talking about being a "slave to righteousness" or a "slave to God".
 
 When we are called by God, what matters is keeping the commandments of God. I disagree with the added word
 "conversely" which the BSB translation inserts into I Corinthians 7:22 where it does not exist in the Greek. In
-fact, the Greek says "likewise" (G3668 homoiós, likewise, in a similar manner). Whether slaves to men or not,
+fact, the Greek says "likewise" ^(G3668 homoiós, likewise, in a similar manner). Whether slaves to men or not,
 under the Mosaic Law or not, as a new creation (G2537 kainē; new) (G2937 ktisis; creation) in Christ we go on
 keeping God's commandments for us, and that counts for something for all of us (Galatians 3:28), not just some of
 us. We have to continue on abiding in Jesus' commandments. Everyone who is "in Christ" is both a freedman of the
@@ -70593,8 +70622,8 @@ instead. Before we were "free in regard to righteousness" but no longer:
   seek circumcision. For neither circumcision counts for anything nor uncircumcision, but keeping the commandments
   of God. Each one should remain in the condition in which he was called. Were you a slave when called? Do not be
   concerned about it. But if you can gain your freedom, avail yourself of the opportunity. For he who was called
-  in the Lord as a slave is a freedman of the Lord. Likewise (G3668 homoiós, likewise, in a similar manner) he who
-  was free when called is a slave of Christ. You were bought with a price; do not become slaves of men. So,
+  in the Lord as a slave is a freedman of the Lord. Likewise ^(G3668 homoiós, likewise, in a similar manner) he
+  who was free when called is a slave of Christ. You were bought with a price; do not become slaves of men. So,
   brothers, in whatever condition each was called, there let him remain with God. (ESV)
 
   John 8:34-36 - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to sin. The
@@ -70606,7 +70635,7 @@ The Bible condemns the slave trade:
   I Timothy 1:8-11 - Now we know that the law is good, if one uses it lawfully, understanding this, that the law
   is not laid down for the just but for the lawless and disobedient, for the ungodly and sinners, for the unholy
   and profane, for those who strike their fathers and mothers, for murderers, the sexually immoral, men who
-  practice homosexuality, enslavers (G405 andrapodistés, man-stealers, kidnappers, slave-traders, enslavers),
+  practice homosexuality, enslavers ^(G405 andrapodistés, man-stealers, kidnappers, slave-traders, enslavers),
   liars, perjurers, and whatever else is contrary to sound doctrine, in accordance with the glorious gospel of the
   blessed God with which I have been entrusted. (ESV)
 
@@ -70829,7 +70858,7 @@ We must worship and serve God through Christ:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
   Colossians 3:23-25 - Whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord
@@ -70853,7 +70882,7 @@ enslaved to sin:
 
 Jesus having fulfilled the law, we are called to meet the requirement of the law ourselves:
 
-  Galatians 5:14-16 - For the whole law is fulfilled in one word (G3056 logō): You shall love your neighbor as
+  Galatians 5:14-16 - For the whole law is fulfilled in one word ^(G3056 logō): You shall love your neighbor as
   yourself. But if you bite and devour one another, watch out that you are not consumed by one another. But I say,
   walk by the Spirit, and you will not gratify the desires of the flesh. (ESV)
 
@@ -71070,8 +71099,8 @@ do be done in love. (ESV)
 
 The servant who is disobedient to God will receive a 'severe' (Luke 12:47) beating.
 
-  Luke 12:47 - And that servant who knew his master's will but did not get ready (G2090 hetoimasas; having
-  prepared) or act (G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
+  Luke 12:47 - And that servant who knew his master's will but did not get ready ^(G2090 hetoimasas; having
+  prepared) or act ^(G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
 
 Holding faith in Jesus while going through suffering is sanctifying. Obeying Jesus while going through suffering
 is sanctifying. Suffering in and of itself is not sanctifying.
@@ -71192,14 +71221,14 @@ not seen. So our duty and normal walk should be doing Christ's commandments such
 love one another as He commanded:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law of (G1772 ennomos; lawful to, law-abiding to, in the law of) Christ) that I might win those
+  but under the law of ^(G1772 ennomos; lawful to, law-abiding to, in the law of) Christ) that I might win those
   outside the law. (ESV)
 
 The word "ennomos" used in I Cor 9:21 for being "law-abiding" is closely related to the word "onnomō" which is
 used in Acts 19:39:
 
-  Acts 19:39 - But if you want anything beyond this, it shall be settled in the lawful (G1772 ennomō lawful)
-  assembly (G1577 ekklēsia; assembly). (NASB)
+  Acts 19:39 - But if you want anything beyond this, it shall be settled in the lawful ^(G1772 ennomō lawful)
+  assembly ^(G1577 ekklēsia; assembly). (NASB)
 
 i.e. "settled in the legal / assembly / law-abiding assembly / lawful assembly".
 
@@ -71320,7 +71349,7 @@ Agape love not only assents to but rejoices with the truth:
 
   I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
   does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
-  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
@@ -71853,31 +71882,31 @@ John 3:16 (Interlinear)
 ─────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek      Translation    Grammar
 ─────────────────────────────────────────────────────────────────────
-G3779         Houtōs           Οὕτως       thus           Adv
-G1063         gar              γὰρ         indeed         Conj
-G25           ēgapēsen         ἠγάπησεν    loved          V-AIA-3S
-G3588         ho               ὁ           -              Art-NMS
-G2316         Theos            Θεὸς        God            N-NMS
-G3588         ton              τὸν         the            Art-AMS
-G2889         kosmon           κόσμον ,    world          N-AMS
-G5620         hōste            ὥστε        that           Conj
-G3588         ton              τὸν         the            Art-AMS
-G5207         Huion            Υἱὸν ,      Son            N-AMS
-G3588         ton              τὸν         the            Art-AMS
-G3439         monogenē         μονογενῆ ,  only begotten  Adj-AMS
-G1325         edōken           ἔδωκεν ,    he gave        V-AIA-3S
-G2443         hina             ἵνα         that           Conj
-G3956         pas              πᾶς         everyone       Adj-NMS
-G3588         ho               ὁ           -              Art-NMS
-G4100         pisteuōn         πιστεύων    believing      V-PPA-NMS
-G1519         eis              εἰς         in             Prep
-G846          auton            αὐτὸν ,     him            PPro-AM3S
-G3361         mē               μὴ          not            Adv
-G622          apolētai         ἀπόληται ,  should perish  V-ASM-3S
-G235          all’             ἀλλ’        but            Conj
-G2192         echē             ἔχῃ         might have     V-PSA-3S
-G2222         zōēn             ζωὴν        life           N-AFS
-G166          aiōnion          αἰώνιον .   eternal        Adj-AFS
+^G3779        Houtōs           Οὕτως       thus           Adv
+^G1063        gar              γὰρ         indeed         Conj
+^G25          ēgapēsen         ἠγάπησεν    loved          V-AIA-3S
+^G3588        ho               ὁ           -              Art-NMS
+^G2316        Theos            Θεὸς        God            N-NMS
+^G3588        ton              τὸν         the            Art-AMS
+^G2889        kosmon           κόσμον ,    world          N-AMS
+^G5620        hōste            ὥστε        that           Conj
+^G3588        ton              τὸν         the            Art-AMS
+^G5207        Huion            Υἱὸν ,      Son            N-AMS
+^G3588        ton              τὸν         the            Art-AMS
+^G3439        monogenē         μονογενῆ ,  only begotten  Adj-AMS
+^G1325        edōken           ἔδωκεν ,    he gave        V-AIA-3S
+^G2443        hina             ἵνα         that           Conj
+^G3956        pas              πᾶς         everyone       Adj-NMS
+^G3588        ho               ὁ           -              Art-NMS
+^G4100        pisteuōn         πιστεύων    believing      V-PPA-NMS
+^G1519        eis              εἰς         in             Prep
+^G846         auton            αὐτὸν ,     him            PPro-AM3S
+^G3361        mē               μὴ          not            Adv
+^G622         apolētai         ἀπόληται ,  should perish  V-ASM-3S
+^G235         all’             ἀλλ’        but            Conj
+^G2192        echē             ἔχῃ         might have     V-PSA-3S
+^G2222        zōēn             ζωὴν        life           N-AFS
+^G166         aiōnion          αἰώνιον .   eternal        Adj-AFS
 ─────────────────────────────────────────────────────────────────────
 
 It's faith in the heart which we need; obedience to Jesus Christ and belief in Jesus Christ in the heart, and
@@ -72747,7 +72776,7 @@ Love is:
 
   I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
   does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
-  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
@@ -73130,8 +73159,8 @@ We have to love God and hate sin:
   God sent not his Son into the world to condemn the world; but that the world through him might be saved. He that
   believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed
   in the name of the only begotten Son of God. And this is the condemnation, that light is come into the world,
-  and men loved darkness rather than (G3123 mallon, rather/more than, in preference to, instead of) light, because
-  their deeds were evil. (KJV
+  and men loved darkness rather than ^(G3123 mallon, rather/more than, in preference to, instead of) light,
+  because their deeds were evil. (KJV
 
 These people just sat around watching Jesus but didn't obey Him:
 
@@ -73275,15 +73304,15 @@ Friendship with the world, like idolatry, is demonic and, would prevent a person
 
 Bitter jealousy and selfish ambition is "earthly", "unspiritual", and "demonic":
 
-  James 3:14-17 - But if you have bitter (G4089 pikron) jealousy (G2205 zēlon) and selfish ambition (G2052
+  James 3:14-17 - But if you have bitter ^(G4089 pikron) jealousy ^(G2205 zēlon) and selfish ambition ^(G2052
   eritheian; self-interest) in your hearts, do not boast and be false to the truth. This is not the wisdom that
-  comes down from above, but is earthly (G1919 epigeios), unspiritual (G5591 psychikē -> psuchikos -> psuche, what
-  is natural, as it relates to physical, tangible life alone apart from God's inworking of faith), demonic (G1141
-  daimoniōdēs; of the devil / demon-like). For where jealousy and selfish ambition exist, there will be disorder
-  and every vile practice. But the wisdom from above is first pure, then peaceable, gentle, open to reason, full
-  of mercy and good fruits, impartial and sincere. (ESV)
+  comes down from above, but is earthly ^(G1919 epigeios), unspiritual ^(G5591 psychikē -> psuchikos -> psuche,
+  what is natural, as it relates to physical, tangible life alone apart from God's inworking of faith), demonic
+  ^(G1141 daimoniōdēs; of the devil / demon-like). For where jealousy and selfish ambition exist, there will be
+  disorder and every vile practice. But the wisdom from above is first pure, then peaceable, gentle, open to
+  reason, full of mercy and good fruits, impartial and sincere. (ESV)
 
-  Philippians 2:3 - Do nothing from rivalry or conceit (G2052 eritheian;
+  Philippians 2:3 - Do nothing from rivalry or conceit ^(G2052 eritheian;
   self-interest/rivalry/conceit/selfish-ambition/strife/bitter-conflict), but in humility count others more
   significant than yourselves. (ESV)
 
@@ -73586,7 +73615,7 @@ We should be sanctified by the Truth, as we trust in God, trust in Jesus, trust 
 We're not being justified by our works - we've already been redeemed, and we are justified by faith in Jesus, but
 we are also sanctified by faith in Jesus Christ. God is the one who justifies:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -74118,7 +74147,7 @@ When I read Jeremiah 17:9 or Romans 3:3-20, I only think of it as "falling short
 believe people can do good and evil. But without the atonement we can't be made perfect. This is the way I believe
 that Paul the Apostle also viewed it:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -74523,10 +74552,10 @@ The development of the concept of the papacy we think is directly a tied to this
 the Holy Spirit that naturally follows the invention of the Filioquay doctrine. And it culminated in 1870 with the
 so-called dogma of "Papal infallibility".
 
-  John 15:26 - But when the Helper comes (G2064 elthē; to come or go), whom I will send to (G3992 pempsō;
-  dispatch) you from (G3844 para; from beside) the Father, the Spirit of truth, who proceeds (G1607 ekporeuetai;
-  go forth, go out, issues from, proceed (out of)) from (G3844 para; from beside) the Father, he will bear witness
-  about me. (ESV)
+  John 15:26 - But when the Helper comes ^(G2064 elthē; to come or go), whom I will send to ^(G3992 pempsō;
+  dispatch) you from ^(G3844 para; from beside) the Father, the Spirit of truth, who proceeds ^(G1607 ekporeuetai;
+  go forth, go out, issues from, proceed (out of)) from ^(G3844 para; from beside) the Father, he will bear
+  witness about me. (ESV)
 
 youtube.com: Why Orthodox Say This Protestant Doctrine Is Heresy {@ BlessGodStudios } @time: 9 min 2 sec
 We do believe that […] while the father is the unique origin of the Holy Spirit, the Holy Spirit proceeds from the
@@ -75621,7 +75650,7 @@ the full law perfectly including perfectly fulfilled in works to avoid being cur
   Galatians 3:10-13 - For all who rely on works of the law are under a curse; for it is written, Cursed be
   everyone who does not abide by all things written in the Book of the Law, and do them. Now it is evident that no
   one is justified before God by the law, for The righteous shall live by faith. But the law is not of faith,
-  rather The one who does (G4160 poiēsas; having done) them shall live by them. Christ redeemed us from the curse
+  rather The one who does ^(G4160 poiēsas; having done) them shall live by them. Christ redeemed us from the curse
   of the law by becoming a curse for us—for it is written, Cursed is everyone who is hanged on a tree— (ESV)
 
 Those who keep God's commandments and and the righteousness of faith / the testimony of Jesus will be called great
@@ -75717,21 +75746,21 @@ Matthew 7:23 (Interlinear)
 ─────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek      Translation      Grammar
 ─────────────────────────────────────────────────────────────────────────
-G2532         kai              καὶ          And             Conj
-G5119         tote             τότε         then            Adv
-G3670         homologēsō       ὁμολογήσω    I will declare  V-FIA-1S
-G846          autois           αὐτοῖς ,     to them         PPro-DM3P
-G3754         hoti             ὅτι          -               Conj
-G3763         Oudepote         Οὐδέποτε     Never           Adv
-G1097         egnōn            ἔγνων        knew I          V-AIA-1S
-G4771         hymas            ὑμᾶς ;       you             PPro-A2P
-G672          apochōreite      ἀποχωρεῖτε   depart you      V-PMA-2P
-G575          ap’              ἀπ’          from            Prep
-G1473         emou             ἐμοῦ ,       me              PPro-G1S
-G3588         hoi              οἱ           those           Art-VMP
-G2038         ergazomenoi      ἐργαζόμενοι  working         V-PPM/P-VMP
-G3588         tēn              τὴν          -               Art-AFS
-G458          anomian          ἀνομίαν .    lawlessness     N-AFS
+^G2532        kai              καὶ          And             Conj
+^G5119        tote             τότε         then            Adv
+^G3670        homologēsō       ὁμολογήσω    I will declare  V-FIA-1S
+^G846         autois           αὐτοῖς ,     to them         PPro-DM3P
+^G3754        hoti             ὅτι          -               Conj
+^G3763        Oudepote         Οὐδέποτε     Never           Adv
+^G1097        egnōn            ἔγνων        knew I          V-AIA-1S
+^G4771        hymas            ὑμᾶς ;       you             PPro-A2P
+^G672         apochōreite      ἀποχωρεῖτε   depart you      V-PMA-2P
+^G575         ap’              ἀπ’          from            Prep
+^G1473        emou             ἐμοῦ ,       me              PPro-G1S
+^G3588        hoi              οἱ           those           Art-VMP
+^G2038        ergazomenoi      ἐργαζόμενοι  working         V-PPM/P-VMP
+^G3588        tēn              τὴν          -               Art-AFS
+^G458         anomian          ἀνομίαν .    lawlessness     N-AFS
 ─────────────────────────────────────────────────────────────────────────
 
 We must be doers of Jesus' word:
@@ -76453,24 +76482,24 @@ John 11:25 (Interlinear)
 ────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek     Translation    Grammar
 ────────────────────────────────────────────────────────────────────
-G2036         Eipen            Εἶπεν      Said           V-AIA-3S
-G846          autē             αὐτῇ       to her         PPro-DF3S
-G3588         ho               ὁ          -              Art-NMS
-G2424         Iēsous           Ἰησοῦς ,   Jesus          N-NMS
-G1473         Egō              Ἐγώ        I              PPro-N1S
-G1510         eimi             εἰμι       am             V-PIA-1S
-G3588         hē               ἡ          the            Art-NFS
-G386          anastasis        ἀνάστασις  resurrection   N-NFS
-G2532         kai              καὶ        and            Conj
-G3588         hē               ἡ          the            Art-NFS
-G2222         zōē              ζωή ;      life           N-NFS
-G3588         ho               ὁ          the [one]      Art-NMS
-G4100         pisteuōn         πιστεύων   believing      V-PPA-NMS
-G1519         eis              εἰς        in             Prep
-G1473         eme              ἐμὲ ,      Me             PPro-A1S
-G2579         kan              κἂν        even if        Adv
-G599          apothanē         ἀποθάνῃ ,  he should die  V-ASA-3S
-G2198         zēsetai          ζήσεται ;  he will live   V-FIM-3S
+^G2036        Eipen            Εἶπεν      Said           V-AIA-3S
+^G846         autē             αὐτῇ       to her         PPro-DF3S
+^G3588        ho               ὁ          -              Art-NMS
+^G2424        Iēsous           Ἰησοῦς ,   Jesus          N-NMS
+^G1473        Egō              Ἐγώ        I              PPro-N1S
+^G1510        eimi             εἰμι       am             V-PIA-1S
+^G3588        hē               ἡ          the            Art-NFS
+^G386         anastasis        ἀνάστασις  resurrection   N-NFS
+^G2532        kai              καὶ        and            Conj
+^G3588        hē               ἡ          the            Art-NFS
+^G2222        zōē              ζωή ;      life           N-NFS
+^G3588        ho               ὁ          the [one]      Art-NMS
+^G4100        pisteuōn         πιστεύων   believing      V-PPA-NMS
+^G1519        eis              εἰς        in             Prep
+^G1473        eme              ἐμὲ ,      Me             PPro-A1S
+^G2579        kan              κἂν        even if        Adv
+^G599         apothanē         ἀποθάνῃ ,  he should die  V-ASA-3S
+^G2198        zēsetai          ζήσεται ;  he will live   V-FIM-3S
 ────────────────────────────────────────────────────────────────────
 
 John 11:26:
@@ -76480,22 +76509,22 @@ John 11:26 (Interlinear)
 ──────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek    Translation   Grammar
 ──────────────────────────────────────────────────────────────────
-G2532         kai              καὶ        and          Conj
-G3956         pas              πᾶς        everyone     Adj-NMS
-G3588         ho               ὁ          -            Art-NMS
-G2198         zōn              ζῶν        living       V-PPA-NMS
-G2532         kai              καὶ        and          Conj
-G4100         pisteuōn         πιστεύων   believing    V-PPA-NMS
-G1519         eis              εἰς        in           Prep
-G1473         eme              ἐμὲ ,      Me           PPro-A1S
-G3756         ou               οὐ         never        Adv
-G3361         mē               μὴ         not          Adv
-G599          apothanē         ἀποθάνῃ ,  shall die    V-ASA-3S
-G1519         eis              εἰς        to           Prep
-G3588         ton              τὸν        the          Art-AMS
-G165          aiōna            αἰῶνα .    age          N-AMS
-G4100         pisteueis        πιστεύεις  Believe you  V-PIA-2S
-G3778         touto            τοῦτο ?    this         DPro-ANS
+^G2532        kai              καὶ        and          Conj
+^G3956        pas              πᾶς        everyone     Adj-NMS
+^G3588        ho               ὁ          -            Art-NMS
+^G2198        zōn              ζῶν        living       V-PPA-NMS
+^G2532        kai              καὶ        and          Conj
+^G4100        pisteuōn         πιστεύων   believing    V-PPA-NMS
+^G1519        eis              εἰς        in           Prep
+^G1473        eme              ἐμὲ ,      Me           PPro-A1S
+^G3756        ou               οὐ         never        Adv
+^G3361        mē               μὴ         not          Adv
+^G599         apothanē         ἀποθάνῃ ,  shall die    V-ASA-3S
+^G1519        eis              εἰς        to           Prep
+^G3588        ton              τὸν        the          Art-AMS
+^G165         aiōna            αἰῶνα .    age          N-AMS
+^G4100        pisteueis        πιστεύεις  Believe you  V-PIA-2S
+^G3778        touto            τοῦτο ?    this         DPro-ANS
 ──────────────────────────────────────────────────────────────────
 
 6.1.6. The Way, the Truth and the Life
@@ -76880,7 +76909,7 @@ Our freedom is for serving one another, and if we are not abiding by Christ's la
 the law, then we can't say we are being led by the Spirit:
 
   Galatians 5:13-16 - For you were called to freedom, brothers. Only do not use your freedom as an opportunity for
-  the flesh, but through love serve one another. For the whole law is fulfilled in one word (G3056 logō): You
+  the flesh, but through love serve one another. For the whole law is fulfilled in one word ^(G3056 logō): You
   shall love your neighbor as yourself. But if you bite and devour one another, watch out that you are not
   consumed by one another. But I say, walk by the Spirit, and you will not gratify the desires of the flesh. (ESV)
 
@@ -76977,7 +77006,7 @@ The person who rejects Jesus is condemned already in an immediate sense:
   condemned already, because he has not believed in the name of the only Son of God. And this is the judgment:
   the light has come into the world, and people loved the darkness rather than the light because their deeds
   were evil. For everyone who does wicked things hates the light and does not come to the light, lest his
-  deeds should be exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it
+  deeds should be exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it
   may be clearly seen that his deeds have been carried out in God. (ESV)
 
   John 3:17-21 - For God did not send his Son into the world to condemn the world, but in order that the world
@@ -76985,7 +77014,7 @@ The person who rejects Jesus is condemned already in an immediate sense:
   condemned already, because he has not believed in the name of the only Son of God. And this is the judgment:
   the light has come into the world, and people loved the darkness rather than the light because their deeds
   were evil. For everyone who does wicked things hates the light and does not come to the light, lest his
-  deeds should be exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it
+  deeds should be exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it
   may be clearly seen that his deeds have been carried out in God. (ESV)
 
 An unbelieving person is not only already condemned but is also storing up wrath for themself for the day of
@@ -77380,7 +77409,7 @@ etc.
   Ephesians 5:5-7 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them;
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them;
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -77632,7 +77661,7 @@ Jesus Christ. That propitiation for sin is available to all people to be receive
 There is a righteousness that we can have through faith (imputed righteousness) and there is propitiation for sin
 that we might commit even after coming to faith:
 
-  Romans 3:21-31 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-31 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -77785,7 +77814,7 @@ gift, though the redemption that is in Christ Jesus:
 Justification and propitiation are received by faith in Jesus Christ (by trusting and obeying Jesus Christ). The
 reason why faith in Jesus Christ is effective for propitiation is because of Jesus Christ's blood:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -77848,7 +77877,7 @@ the contrary, we uphold the law. (ESV)
 Abraham). So in talking about the faith being distinct from the Mosaic law, it's not taking
 obedience out of the equation because by faith Abraham obeyed. We are to by faith obey Jesus Christ
 directly.
-• Matthew 14:21 - And those who ate were about five thousand men, besides (G5565 chōris) women and
+• Matthew 14:21 - And those who ate were about five thousand men, besides ^(G5565 chōris) women and
 children. (ESV)
 • Specifying the number of men, it's not saying there were only men, but that the count is
 counting only the men.
@@ -77859,24 +77888,24 @@ do naturally come from good faith, and we should certainly strive to trust and o
 increasingly, with less failure. Paul himself said sometimes he doesn't do what he wants to do.
 So if he wants to do what is right, the heart is right, he has the right faith. Intentions
 matter. Heart faith, obedience, hope, love, fear of God matters.
-• Romans 3:28 - For we hold that one is justified by faith apart from (G5565 chōris) works of the
-law. (ESV)
-• James 2:26 - For as the body apart from the spirit is dead, so also faith apart (G5565 chōris)
+• Romans 3:28 - For we hold that one is justified by faith apart from ^(G5565 chōris) works of
+the law. (ESV)
+• James 2:26 - For as the body apart from the spirit is dead, so also faith apart ^(G5565 chōris)
 from works is dead. (ESV)
 • Galatians 3:10 - For as many as are of the works of the Law are under a curse; for it is
 written, “Cursed is everyone who does not abide by all things written in the book of the law,
 to perform them.” (NASB)
 • John 15:5 - I am the vine; you are the branches. Whoever abides in me and I in him, he it is that
-bears much fruit, for apart from (G5565 chōris) me you can do nothing. (ESV)
+bears much fruit, for apart from ^(G5565 chōris) me you can do nothing. (ESV)
 • So we must "abide in Jesus".
-• John 1:3 - All things were made through him, and without (G5565 chōris) him was not any thing made
+• John 1:3 - All things were made through him, and without ^(G5565 chōris) him was not any thing made
 that was made. (ESV)
-• Romans 3:28 - For we hold that one is justified by faith apart from (G5565 chōris) works of the law.
-(ESV)
+• Romans 3:28 - For we hold that one is justified by faith apart from ^(G5565 chōris) works of the
+law. (ESV)
 • The faith (trusting, loving, obedient to, the truth) and the works (successfully carrying out
 intended actions from a desire to please God) are distinct though the faith does try (II Peter
 1:5-10, Luke 13:24-27)
-• Romans 7:9 - I was once alive apart from (G5565 chōris) the law, but when the commandment came, sin
+• Romans 7:9 - I was once alive apart from ^(G5565 chōris) the law, but when the commandment came, sin
 came alive and I died. (ESV)
 • I John 2:1-6 - My little children, I am writing these things to you so that you may not sin. But if
 anyone does sin, we have an advocate with the Father, Jesus Christ the righteous. He is the propitiation
@@ -78226,7 +78255,7 @@ much he will spare us nothing to to get out of us what he hates, namely sin.
   Ephesians 5:5-7 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them;
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them;
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -78530,19 +78559,19 @@ II Corinthians 5:17 (Interlinear)
 ───────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek       Translation     Grammar
 ───────────────────────────────────────────────────────────────────────
-G5620         hōste            ὥστε        Therefore         Conj
-G1487         ei               εἴ          if                Conj
-G5100         tis              τις         anyone            IPro-NMS
-G1722         en               ἐν          [is] in           Prep
-G5547         Christō          Χριστῷ ,    Christ            N-DMS
-G2537         kainē            καινὴ       [he is] a new     Adj-NFS
-G2937         ktisis           κτίσις .    creation          N-NFS
-G3588         ta               τὰ          the               Art-NNP
-G744          archaia          ἀρχαῖα      old things        Adj-NNP
-G3928         parēlthen        παρῆλθεν ;  have passed away  V-AIA-3S
-G3708         idou             ἰδοὺ ,      Behold            V-AMA-2S
-G1096         gegonen          γέγονεν     has emerged       V-RIA-3S
-G2537         kaina            καινά .     [the] new         Adj-NNP
+^G5620        hōste            ὥστε        Therefore         Conj
+^G1487        ei               εἴ          if                Conj
+^G5100        tis              τις         anyone            IPro-NMS
+^G1722        en               ἐν          [is] in           Prep
+^G5547        Christō          Χριστῷ ,    Christ            N-DMS
+^G2537        kainē            καινὴ       [he is] a new     Adj-NFS
+^G2937        ktisis           κτίσις .    creation          N-NFS
+^G3588        ta               τὰ          the               Art-NNP
+^G744         archaia          ἀρχαῖα      old things        Adj-NNP
+^G3928        parēlthen        παρῆλθεν ;  have passed away  V-AIA-3S
+^G3708        idou             ἰδοὺ ,      Behold            V-AMA-2S
+^G1096        gegonen          γέγονεν     has emerged       V-RIA-3S
+^G2537        kaina            καινά .     [the] new         Adj-NNP
 ───────────────────────────────────────────────────────────────────────
 
 Our sins were paid for by Jesus' death. Jesus rose from the dead:
@@ -79362,7 +79391,7 @@ greater or lesser degree.
   Ephesians 5:5-7 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them;
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them;
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -79433,7 +79462,7 @@ Within Christ there is peace:
 
 We follow Jesus and obey His commandments:
 
-  Galatians 5:14 - For the whole law is fulfilled in one word (G3056 logō): You shall love your neighbor as
+  Galatians 5:14 - For the whole law is fulfilled in one word ^(G3056 logō): You shall love your neighbor as
   yourself. (ESV)
 
   Galatians 6:2 - Bear one another's burdens, and so fulfill the law of Christ. (ESV)
@@ -80137,8 +80166,8 @@ There is certainly wrath to come for those who reject Jesus Christ:
   Ephesians 5:5-8 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (ESV)
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -80270,7 +80299,7 @@ lawful to save life. It's overarchingly lawful to do good. If we endeavour to ke
 is how we should keep them; the way Jesus did and described:
 
   Galatians 5:13-14 - For you were called to freedom, brothers. Only do not use your freedom as an opportunity for
-  the flesh, but through love serve one another. For the whole law is fulfilled in one word (G3056 logō): You
+  the flesh, but through love serve one another. For the whole law is fulfilled in one word ^(G3056 logō): You
   shall love your neighbor as yourself. (ESV)
 
 It's lawful to love:
@@ -80334,7 +80363,7 @@ basis of our justification but we seek to not break the law. One of Paul's point
 not have the Law given through Moses. So the works of the Law that Paul is talking about are the works of the
 Mosaic Law:
 
-  Romans 3:21-31 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-31 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -81117,7 +81146,7 @@ them songs that are about the Lord, praising God. Something that is pure.
   I Timothy 1:8-11 - Now we know that the law is good, if one uses it lawfully, understanding this, that the law
   is not laid down for the just but for the lawless and disobedient, for the ungodly and sinners, for the unholy
   and profane, for those who strike their fathers and mothers, for murderers, the sexually immoral, men who
-  practice homosexuality, enslavers (G405 andrapodistés, man-stealers, kidnappers, slave-traders, enslavers),
+  practice homosexuality, enslavers ^(G405 andrapodistés, man-stealers, kidnappers, slave-traders, enslavers),
   liars, perjurers, and whatever else is contrary to sound doctrine, in accordance with the glorious gospel of the
   blessed God with which I have been entrusted. (ESV)
 
@@ -81956,8 +81985,8 @@ side, disobedient action flows from unbelief/faithlessness:
 Acting in accordance with faithlessness is sinful behaviour:
 
   I Timothy 1:13 - even though I was formerly a blasphemer and a persecutor and a violent aggressor. Yet I was
-  shown mercy because I acted (G4160 poieo) ignorantly (G50 agnoeo) in unbelief (G570 apaistia i.e. faithlessness,
-  disobedience); (NASB)
+  shown mercy because I acted (G4160 poieo) ignorantly (G50 agnoeo) in unbelief ^(G570 apaistia i.e.
+  faithlessness, disobedience); (NASB)
 
  | :  570  apaistia  ap-is-tee'-ah
  |
@@ -81974,7 +82003,7 @@ The wrath of God comes upon the sons of disobedience:
   Ephesians 5:5-7 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them;
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them;
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -82065,7 +82094,7 @@ Jesus, and it's the heart that matters most, because all the work may be burned 
 it's not the work that saves, it's faith, but I believe that faith necessitates love/obedience to Jesus, as one of
 His sheep.
 
-  Romans 3:21-25 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-25 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -82722,26 +82751,26 @@ Mark 7:19 (Interlinear)
 ───────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration      Greek      Translation   Grammar
 ───────────────────────────────────────────────────────────────────────
-G3754         hoti             ὅτι            because      Conj
-G3756         ouk              οὐκ            not          Adv
-G1531         eisporeuetai     εἰσπορεύεται   it enters    V-PIM/P-3S
-G846          autou            αὐτοῦ          of him       PPro-GM3S
-G1519         eis              εἰς            into         Prep
-G3588         tēn              τὴν            the          Art-AFS
-G2588         kardian          καρδίαν ,      heart        N-AFS
-G235          all’             ἀλλ’           but          Conj
-G1519         eis              εἰς            into         Prep
-G3588         tēn              τὴν            the          Art-AFS
-G2836         koilian          κοιλίαν ,      belly        N-AFS
-G2532         kai              καὶ            and          Conj
-G1519         eis              εἰς            into         Prep
-G3588         ton              τὸν            the          Art-AMS
-G856          aphedrōna        ἀφεδρῶνα       draught      N-AMS
-G1607         ekporeuetai      ἐκπορεύεται .  goes out     V-PIM/P-3S
-G2511         katharizōn       καθαρίζων      purifying    V-PPA-NMS
-G3956         panta            πάντα          all          Adj-ANP
-G3588         ta               τὰ             the          Art-ANP
-G1033         brōmata          βρώματα .      food         N-ANP
+^G3754        hoti             ὅτι            because      Conj
+^G3756        ouk              οὐκ            not          Adv
+^G1531        eisporeuetai     εἰσπορεύεται   it enters    V-PIM/P-3S
+^G846         autou            αὐτοῦ          of him       PPro-GM3S
+^G1519        eis              εἰς            into         Prep
+^G3588        tēn              τὴν            the          Art-AFS
+^G2588        kardian          καρδίαν ,      heart        N-AFS
+^G235         all’             ἀλλ’           but          Conj
+^G1519        eis              εἰς            into         Prep
+^G3588        tēn              τὴν            the          Art-AFS
+^G2836        koilian          κοιλίαν ,      belly        N-AFS
+^G2532        kai              καὶ            and          Conj
+^G1519        eis              εἰς            into         Prep
+^G3588        ton              τὸν            the          Art-AMS
+^G856         aphedrōna        ἀφεδρῶνα       draught      N-AMS
+^G1607        ekporeuetai      ἐκπορεύεται .  goes out     V-PIM/P-3S
+^G2511        katharizōn       καθαρίζων      purifying    V-PPA-NMS
+^G3956        panta            πάντα          all          Adj-ANP
+^G3588        ta               τὰ             the          Art-ANP
+^G1033        brōmata          βρώματα .      food         N-ANP
 ───────────────────────────────────────────────────────────────────────
 
 Evil things coming from the heart of man defile the man. So with good thoughts proceeding from a pure heart, that
@@ -82972,7 +83001,7 @@ if we separate from the lawless unbelievers and touch no unclean thing, then He 
 and be a Father to us.
 • I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among
 you, and how you turned to God from idols to serve the living and true God, and to wait for his Son
-from heaven, whom he raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by,
+from heaven, whom he raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by,
 away from) the wrath to come. (ESV)
 • I John 3:3 - And everyone who thus hopes in him purifies himself as he is pure. (ESV)
 • I John 3:15 - Everyone who hates his brother is a murderer, and you know that no murderer has
@@ -83016,7 +83045,7 @@ Walk obedient to the truth:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
   Colossians 3:5-6 - Put to death therefore what is earthly in you: sexual immorality, impurity, passion, evil
@@ -83111,8 +83140,8 @@ We must live in the spirit the way God does, not for human passions, but for the
   flesh and for sin, he condemned sin in the flesh, ^4 in order that the righteous requirement of the law
   might be fulfilled in us, who walk not according to the flesh but according to the Spirit. ^5 For those who
   live according to the flesh set their minds on the things of the flesh, but those who live according to the
-  Spirit set their minds on the things of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death,
-  but to set the mind on the Spirit is life and peace. ^7 For the mind that is set on the flesh (G4561 sarx)
+  Spirit set their minds on the things of the Spirit. ^6 To set the mind on the flesh ^(G4561 sarx) is death,
+  but to set the mind on the Spirit is life and peace. ^7 For the mind that is set on the flesh ^(G4561 sarx)
   is hostile to God, for it does not submit to God's law; indeed, it cannot. ^8 Those who are in the flesh
   cannot please God. ^9 You, however, are not in the flesh but in the Spirit, if in fact the Spirit of God
   dwells in you. Anyone who does not have the Spirit of Christ does not belong to him. ^10 But if Christ is in
@@ -83256,7 +83285,7 @@ John 3:18 Interlinear: he who is believing in him is not judged, but he who is n
 already, because he hath not believed in the name of the only begotten Son of God.
 
   John 3:18 - He who believes (G4100 pisteuo) in Him is not judged; he who does not believe (G4100 pisteuo) has
-  been judged (G2919 krino) already (G2235 ede), because he has not believed (G4100 pisteuo) in the name of the
+  been judged ^(G2919 krino) already ^(G2235 ede), because he has not believed (G4100 pisteuo) in the name of the
   only begotten Son of God. (NASB)
 
 Firstly, obedient children are children who hear the word of God, believe and love God, and we should be holy in
@@ -83504,7 +83533,7 @@ Doing the will of God from the heart means obedience, and integrity and seeking 
   Ephesians 5:5-7 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them;
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them;
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -83830,7 +83859,7 @@ believe the truth, believe/trust Jesus and Jesus' words:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
   Matthew 9:13 - Go and learn what this means, I desire mercy, and not sacrifice. For I came not to call the
@@ -85012,8 +85041,8 @@ righteously (upright).
 Justified by faith in Jesus apart from any of our works (not because of works done by us in righteousness). If we
 have life, then we have it owing totally to God (and not owning to ourself):
 
-  Titus 3:4-7 - But when the goodness and loving kindness (G5363 philanthrōpia; love of mankind) of God our Savior
-  appeared (G2014 epephanē; appeared), he saved us, not because of works done by us in righteousness, but
+  Titus 3:4-7 - But when the goodness and loving kindness ^(G5363 philanthrōpia; love of mankind) of God our
+  Savior appeared ^(G2014 epephanē; appeared), he saved us, not because of works done by us in righteousness, but
   according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit, whom he poured out on
   us richly through Jesus Christ our Savior, so that being justified by his grace we might become heirs according
   to the hope of eternal life. (ESV)
@@ -85246,8 +85275,8 @@ God wants us to love Him genuinely and that involves a hatred of evil:
   Romans 12:9 - Let love be genuine. Abhor what is evil; hold fast to what is good. (ESV)
 
 Psalms 97:10
-You who love (H157 ’ō·hă·ḇê) Yahweh (H3068 Yah·weh) hate (H8130 śin·’ū) evil (H7451 rā‘) He preserves the souls of
-His saints out of the hand of the wicked He delivers them (Interlinear)
+You who love ^(H157 ’ō·hă·ḇê) Yahweh ^(H3068 Yah·weh) hate ^(H8130 śin·’ū) evil ^(H7451 rā‘) He preserves the
+souls of His saints out of the hand of the wicked He delivers them (Interlinear)
 
 We need the correct desires. The desires of the flesh are against the desires of the Spirit:
 
@@ -85697,13 +85726,13 @@ Good                                                     Evil
 Faith working righteousness (John 3:21, John 4:34, Galatians 6:7-10, John      Love for evil working lawlessness
 6:27)                                                                          (John 3:20, Romans 6:22-23; i.e.
 the wages of sin)
-Faith without working (G2038 ergazomenō; working) (Romans 4:5, Romans
+Faith without working ^(G2038 ergazomenō; working) (Romans 4:5, Romans
 6:22-23; i.e. the free gift). We all must receive this (Romans 11:29-33,
 Proverbs 12:3), even the one who works has to have received this (i.e. have
 ceased trusting in themselves that they are in themselves righteous apart
-from (G5565 chōris) Jesus Christ and to have refrained from working in order
+from ^(G5565 chōris) Jesus Christ and to have refrained from working in order
 to received the gift), because we must not be establishing a righteousness of   
-our own which is apart from (G5565 chōris) Christ (Romans 10:3-11, John
+our own which is apart from ^(G5565 chōris) Christ (Romans 10:3-11, John
 15:1-6). So there must be a point at which God affirms that we have
 recognised our own deeds have been evil, and we need His mercy, and we need
 forgiveness and atonement for the sin incurred due to our history of evil
@@ -85711,9 +85740,9 @@ deeds, and had faith in Jesus Christ while resting/abstaining from working so
 as to not commit sin.
 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-The cessation of working/deeding (G2038 ergazomenō; working) in Romans 4:5 is a differnet type of working to the
-work (G2038 ergazesthai) in II Thessalonians 3:10 because in Romans 4:5 it is a cessation of working to stop doing
-bad works, and into a state of rest that is recognising one's ungodliness, and history of ungodly deeds, but
+The cessation of working/deeding ^(G2038 ergazomenō; working) in Romans 4:5 is a differnet type of working to the
+work ^(G2038 ergazesthai) in II Thessalonians 3:10 because in Romans 4:5 it is a cessation of working to stop
+doing bad works, and into a state of rest that is recognising one's ungodliness, and history of ungodly deeds, but
 having faith in Jesus, and that is relying on the righteousness of God in Christ Jesus alone. But having received
 this forgiveness does not mean at all mean a permanent cessation of working or doing deeds for wages (John
 4:32-34). Ongoing deeds, even in obedience are both guaranteed (John 14:12), even though it is God working in us,
@@ -85726,8 +85755,8 @@ necessary for eternal life (Galatians 6:7-10, John 8:34-35,36,42,51, Mark 10:17-
   works than these will he do, because I am going to the Father. (ESV)
 
 II Thessalonians 3:10 (Interlinear)
-Even for when we were with you this we were commanding you that if anyone not (G3756 ou) is willing (G2309 thelei)
-to work (G2038 ergazesthai) neither let him eat
+Even for when we were with you this we were commanding you that if anyone not ^(G3756 ou) is willing ^(G2309
+thelei) to work ^(G2038 ergazesthai) neither let him eat
 
 Being cleansed from sin involves a cessation of committing sin (I Peter 4:1-3, Ephesians 5:1-21, I John 1:7). To
 decide, "I will not steal" is to decide to "not work lawlessness".
@@ -85757,8 +85786,8 @@ actuality, while still holding faith, so doing so obediently, not resting, say, 
   talk nor crude joking, which are out of place, but instead let there be thanksgiving. For you may be sure of
   this, that everyone who is sexually immoral or impure, or who is covetous (that is, an idolater), has no
   inheritance in the kingdom of Christ and God. Let no one deceive you with empty words, for because of these
-  things the wrath of God comes upon the sons of disobedience. Therefore do not associate (G1096 ginesthe; be)
-  (G4830 symmetochoi; partakers) with them; for at one time you were darkness, but now you are light in the Lord.
+  things the wrath of God comes upon the sons of disobedience. Therefore do not associate ^(G1096 ginesthe; be)
+  ^(G4830 symmetochoi; partakers) with them; for at one time you were darkness, but now you are light in the Lord.
   Walk as children of light (for the fruit of light is found in all that is good and right and true), and try to
   discern what is pleasing to the Lord. Take no part in the unfruitful works of darkness, but instead expose them.
   For it is shameful even to speak of the things that they do in secret. But when anything is exposed by the
@@ -85805,8 +85834,8 @@ We are instructed to not grow weary of doing good:
 
 The servant who is disobedient to God will receive a 'severe' (Luke 12:47) beating.
 
-  Luke 12:47 - And that servant who knew his master's will but did not get ready (G2090 hetoimasas; having
-  prepared) or act (G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
+  Luke 12:47 - And that servant who knew his master's will but did not get ready ^(G2090 hetoimasas; having
+  prepared) or act ^(G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
 
 A person can't enter God's rest by sinning, disobeying or doubting (Hebrews 3:14-19, Hebrews 4:1-11).
 
@@ -85853,10 +85882,10 @@ Himself rested from His works of creation, but this rest is received while havin
 than committing sin:
 
 Hebrews 4:10 (Interlinear)
-the [one] (G3588 ho) indeed (G1063 gar) having entered (G1525 eiselthōn) into (G1519 eis) the (G3588 tēn) rest
-(G2663 katapausin) of him (G846 autou) also (G2532 kai) he (G846 autos) rested (G2664 katepausen) from (G575 apo)
-the (G3588 tōn) works (G2041 ergōn) of him (G846 autou) as (G5618 hōsper) from (G575 apo) [his] (G3588 tōn) own
-(G2398 idiōn) - (G3588 ho) God [did] (G2316 Theos)
+the [one] ^(G3588 ho) indeed ^(G1063 gar) having entered ^(G1525 eiselthōn) into ^(G1519 eis) the ^(G3588 tēn)
+rest ^(G2663 katapausin) of him ^(G846 autou) also ^(G2532 kai) he ^(G846 autos) rested ^(G2664 katepausen) from
+^(G575 apo) the ^(G3588 tōn) works ^(G2041 ergōn) of him ^(G846 autou) as ^(G5618 hōsper) from ^(G575 apo) [his]
+^(G3588 tōn) own ^(G2398 idiōn) - ^(G3588 ho) God [did] ^(G2316 Theos)
 
 There is absolutely nothing wrong with keeping up good works as we are sowing to the Spirit towards reaping
 eternal life. In other words, sowing to the Spirit to reap eternal life is not against meanwhile endeavouring to
@@ -85984,10 +86013,10 @@ mission. I… I cannot.
   Romans 14:23 - But whoever has doubts is condemned if he eats, because the eating is not from faith. For
   whatever does not proceed from faith is sin. (ESV)
 
-  Romans 4:4-6 - Now to the one who works (G2038 ergazomenō; is working for payment), his wages are not counted as
-  a gift but as his due. And to the one who does not work (G2038 ergazomenō; is working for payment) but trusts
-  him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing
-  of the one to whom God counts righteousness apart from (G5565 chōris) works (G2041 ergōn): (ESV)
+  Romans 4:4-6 - Now to the one who works ^(G2038 ergazomenō; is working for payment), his wages are not counted
+  as a gift but as his due. And to the one who does not work ^(G2038 ergazomenō; is working for payment) but
+  trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the
+  blessing of the one to whom God counts righteousness apart from ^(G5565 chōris) works ^(G2041 ergōn): (ESV)
 
   John 9:4 - We must work the works of him who sent me while it is day; night is coming, when no one can work.
   (ESV)
@@ -86030,10 +86059,10 @@ being wrought in God? (John 3:21)" Faith in lies is like doubting the truth (II 
 It is possible to have faith without working:
 
 Romans 4:5 (Interlinear)
-To the [one] (G3588 tō) however (G1161 de) not (G3361 mē) working (G2038 ergazomenō) believing (G4100 pisteuonti)
-however (G1161 de) on (G1909 epi) the [One] (G3588 ton) justifying (G1344 dikaiounta) the (G3588 ton) ungodly
-(G765 asebē) is reckoned (G3049 logizetai) the (G3588 hē) faith (G4102 pistis) of him (G846 autou) for (G1519 eis)
-righteousness (G1343 dikaiosynēn)
+To the [one] ^(G3588 tō) however ^(G1161 de) not ^(G3361 mē) working ^(G2038 ergazomenō) believing ^(G4100
+pisteuonti) however ^(G1161 de) on ^(G1909 epi) the [One] ^(G3588 ton) justifying ^(G1344 dikaiounta) the ^(G3588
+ton) ungodly ^(G765 asebē) is reckoned ^(G3049 logizetai) the ^(G3588 hē) faith ^(G4102 pistis) of him ^(G846
+autou) for ^(G1519 eis) righteousness ^(G1343 dikaiosynēn)
 
 But it is also totally justified to continue doing good if you have the faith to proceed:
 
@@ -86063,11 +86092,11 @@ in faith in God who justifies ungodly people, ceases from working altogether (wh
 committing sin), that that person's faith is counted as righteousness. Now I do not think that that means that the
 person will forever remain without good deeds because Jesus promises deeds (John 14:12):
 
-  Romans 2:6-11 - He will render to each one according to his works (G2041 erga; deeds): to those who by patience
+  Romans 2:6-11 - He will render to each one according to his works ^(G2041 erga; deeds): to those who by patience
   in well-doing seek for glory and honor and immortality, he will give eternal life; but for those who are
   self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and fury. There will be
-  tribulation and distress for every human being who does (G2716 katergazomenou) evil, the Jew first and also the
-  Greek, but glory and honor and peace for everyone who does (G2038 ergazomenō; is working for payment) good, the
+  tribulation and distress for every human being who does ^(G2716 katergazomenou) evil, the Jew first and also the
+  Greek, but glory and honor and peace for everyone who does ^(G2038 ergazomenō; is working for payment) good, the
   Jew first and also the Greek. For God shows no partiality. (ESV)
 
   Romans 4:4-6 - Now to the one who works (G2038 ergazomenō; is working for payment), his wages are not counted as
@@ -86105,13 +86134,13 @@ There is no difference between the obedience that went into producing a deed and
 produce a deed. The obedience in the heart is the same for both. There is no difference between the faith went
 into producing a deed and the faith that is ready to produce a deed. The faith in the heart is the same for both.
 
-A person's faith is counted apart from (G5565 chōris) their works. A person also has works, but it's the "faith
+A person's faith is counted apart from ^(G5565 chōris) their works. A person also has works, but it's the "faith
 component which is counted".
 
 But it is possible to have faith while not working, and that is resting.
 
 It is certainly possible also to be justified by deeds. But God counts the faith/obedience/fear of God in the
-heart. And so this justification by deeds is really justification by the faith apart (G5565 chōris) from the
+heart. And so this justification by deeds is really justification by the faith apart ^(G5565 chōris) from the
 deeds:
 
   James 2:25 - And in the same way was not also Rahab the prostitute justified by works when she received the
@@ -86148,13 +86177,13 @@ Jesus Christ, God's Son was the perfect man with regard even to the whole Law, t
   uncircumcision counts for anything, but only faith working through love. (ESV)
 
 "The one having completed all of these external deeds will live" is probably an accurate way to understand "the
-one who does (G4160 poiēsas; having done) them shall live by them", as if there entire future is dependent on the
+one who does ^(G4160 poiēsas; having done) them shall live by them", as if there entire future is dependent on the
 completion of all of these external tasks:
 
-  Galatians 3:10-13 - For all who rely on works (G2041 ergōn: works, deed, action, task, labor) of the law are
+  Galatians 3:10-13 - For all who rely on works ^(G2041 ergōn: works, deed, action, task, labor) of the law are
   under a curse; for it is written, Cursed be everyone who does not abide by all things written in the Book of the
   Law, and do them. Now it is evident that no one is justified before God by the law, for The righteous shall live
-  by faith. But the law is not of faith, rather The one who does (G4160 poiēsas; having done) them shall live by
+  by faith. But the law is not of faith, rather The one who does ^(G4160 poiēsas; having done) them shall live by
   them. Christ redeemed us from the curse of the law by becoming a curse for us—for it is written, Cursed is
   everyone who is hanged on a tree— (ESV)
 
@@ -86180,10 +86209,10 @@ And good works are works that have been wrought in God (i.e. they are God's work
   John 6:28-29 - Then they said to him, What must we do, to be doing the works of God? Jesus answered them, This
   is the work of God, that you believe (G4100 pisteuo) in him whom he has sent. (ESV)
 
-  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works (G2041
+  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works ^(G2041
   ergois; works/deeds); and the Scripture was fulfilled that says, Abraham believed God, and it was counted to him
   as righteousness—and he was called a friend of God. You see that a person is justified by works and not by faith
-  alone (G3440 monon; only). (ESV)
+  alone ^(G3440 monon; only). (ESV)
 
   Luke 6:45 - The good person out of the good treasure of his heart produces good, and the evil person out of his
   evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
@@ -86228,17 +86257,17 @@ saving faith is. This is important because we must abide in Jesus Christ's teach
 Christ and His words are so vital to remain in agreement with. The faith is needed first and good resting or good
 deeds are produced while holding good faith. From faith in Jesus and His words we do what He says:
 
-  Romans 10:3-11 - For, being ignorant of the righteousness that comes from God, and seeking to establish their
-  own, they did not submit to God's righteousness. For Christ is the end (G5056 telos) of the law for
-  righteousness to everyone who believes. For Moses writes about the righteousness that is based on the law, that
-  the person who does (G4160 poiēsas; having done / having practiced) the commandments shall live by them. But the
-  righteousness based on faith says, Do not say in your heart, Who will ascend into heaven? (that is, to bring
-  Christ down) or Who will descend into the abyss? (that is, to bring Christ up from the dead). But what does it
-  say? The word is near you, in your mouth and in your heart (that is, the word of faith that we proclaim);
-  because, if you confess (G3670 homologēsēs; from homologeó: To confess, to acknowledge, to agree) with your
-  mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. For
-  with the heart one believes and is justified, and with the mouth one confesses and is saved. For the Scripture
-  says, Everyone who believes in him will not be put to shame. (ESV)
+  Romans 10:3-11 - ^3 For, being ignorant of the righteousness that comes from God, and seeking to establish their
+  own, they did not submit to God's righteousness. ^4 For Christ is the end ^(G5056 telos) of the law for
+  righteousness to everyone who believes. ^5 For Moses writes about the righteousness that is based on the law,
+  that the person who does ^(G4160 poiēsas; having done / having practiced) the commandments shall live by them.
+  ^6 But the righteousness based on faith says, “Do not say in your heart, ‘Who will ascend into heaven?’” (that
+  is, to bring Christ down) ^7 or “‘Who will descend into the abyss?’” (that is, to bring Christ up from the
+  dead). ^8 But what does it say? “The word is near you, in your mouth and in your heart” (that is, the word of
+  faith that we proclaim); ^9 because, if you confess ^(G3670 homologēsēs; from homologeó: To confess, to
+  acknowledge, to agree) with your mouth that Jesus is Lord and believe in your heart that God raised him from the
+  dead, you will be saved. ^10 For with the heart one believes and is justified, and with the mouth one confesses
+  and is saved. ^11 For the Scripture says, “Everyone who believes in him will not be put to shame.” (ESV)
 
   II John 1:9 - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have God.
   Whoever abides in the teaching has both the Father and the Son. (ESV)
@@ -86302,11 +86331,11 @@ the successful carrying out of external actions in the world):
   the circumcised by faith and the uncircumcised through faith. Do we then overthrow the law by this faith? By no
   means! On the contrary, we uphold the law. (ESV)
 
-The faith which a person is justified by is counted distinctly from (G5565 chōris) any corresponding external
+The faith which a person is justified by is counted distinctly from ^(G5565 chōris) any corresponding external
 actions and distinctly from any corresponding law of works (Galatians 3:12). The Old Covenant Law was pursued by
 some as though it was based on works and that is the problem:
 
-  Galatians 3:12 - But the law is not of faith, rather The one who does (G4160 poiēsas; having done) them shall
+  Galatians 3:12 - But the law is not of faith, rather The one who does ^(G4160 poiēsas; having done) them shall
   live by them. (ESV)
 
   Romans 9:30-32 - What shall we say, then? That Gentiles who did not pursue righteousness have attained it, that
@@ -86320,15 +86349,15 @@ faith), and very clearly not implying that a person does not seek to keep some l
 action or law:
 
   Romans 3:20-25 - For by works of the law no human being will be justified in his sight, since through the law
-  comes knowledge of sin. But now the righteousness of God has been manifested apart from (G5565 chōris) the law
-  (G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in
+  comes knowledge of sin. But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law
+  ^(G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in
   Jesus Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory
   of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put
   forward as a propitiation by his blood, to be received by faith. This was to show God's righteousness, because
   in his divine forbearance he had passed over former sins. (ESV)
 
-Faith 'alone' (G3440 monon; only) which the Apostle James speaks of (James 2:22-24), is not precisely the same
-thing as faith 'apart from' (G5565 chōris) works which the Apostle Paul speaks of (Romans 4:5).
+Faith 'alone' ^(G3440 monon; only) which the Apostle James speaks of (James 2:22-24), is not precisely the same
+thing as faith 'apart from' ^(G5565 chōris) works which the Apostle Paul speaks of (Romans 4:5).
 
 The Apostle Paul speaks of faith while "not working" (doing deeds), and so faith while "resting" (for example, in
 faith keeping the Sabbath command to rest).
@@ -86340,10 +86369,10 @@ So therefore, faith while resting from working is not alone because God still wo
 Romans 4:5 and say this "faith without working" is faith that's alone without works.
 
 To make things confusing, people often talk about how a person is justified by "faith alone" while referring to
-Paul's writings. But Paul doesn't talk about faith alone (G3440 monon; only). Rather, Paul talks about faith
-"apart from" (G5565 chōris) works.
+Paul's writings. But Paul doesn't talk about faith alone ^(G3440 monon; only). Rather, Paul talks about faith
+"apart from" ^(G5565 chōris) works.
 
-Faith "apart from" (G5565 chōris) works is what is in the heart counted distinctly from any corresponding works
+Faith "apart from" ^(G5565 chōris) works is what is in the heart counted distinctly from any corresponding works
 (for example, faith working through love producing good deeds while abiding in Jesus Christ), or faith "apart
 from" works would be while having "ceased" working (Romans 4:5, Romans 6:22-23; i.e. the free gift), and God still
 working (John 6:28-29). This latter state of not working, yet having faith, is important for justification, I
@@ -86366,11 +86395,11 @@ to be.
 There is also "love for evil working lawlessness" (John 3:20, Romans 6:22-23; i.e. the wages of sin), which a
 person must cease doing.
 
-But a third state to be in is 'faith without working' (G2038 ergazomenō; working) (Romans 4:5, Romans 6:22-23;
+But a third state to be in is 'faith without working' ^(G2038 ergazomenō; working) (Romans 4:5, Romans 6:22-23;
 i.e. the free gift). We all must receive this (Romans 11:29-33, Proverbs 12:3), even the one who works has to have
-received this (i.e. have ceased trusting in themselves that they are in themselves righteous apart from (G5565
+received this (i.e. have ceased trusting in themselves that they are in themselves righteous apart from ^(G5565
 chōris) Jesus Christ and to have refrained from working in order to received the gift), because we must not be
-establishing a righteousness of our own which is apart from (G5565 chōris) Christ (Romans 10:3-11, John 15:1-6).
+establishing a righteousness of our own which is apart from ^(G5565 chōris) Christ (Romans 10:3-11, John 15:1-6).
 So there must be a point at which God affirms that we have recognised our own deeds have been evil, and we need
 His mercy, and we need forgiveness and atonement for the sin incurred due to our history of evil deeds, and had
 faith in Jesus Christ while resting/abstaining from working so as to not commit sin.
@@ -86727,10 +86756,10 @@ and the fear of God in His heart Abraham was producing good deeds. That doesn't 
 for"). So the faith that justifies is faith that not only "believes" but "loves". There is an allegiance to the
 object of the belief:
 
-  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works (G2041
+  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works ^(G2041
   ergois; works/deeds); and the Scripture was fulfilled that says, Abraham believed God, and it was counted to him
   as righteousness—and he was called a friend of God. You see that a person is justified by works and not by faith
-  alone (G3440 monon; only). (ESV)
+  alone ^(G3440 monon; only). (ESV)
 
   Psalms 25:14 - The friendship of the LORD is for those who fear him, and he makes known to them his covenant.
   (ESV)
@@ -87204,11 +87233,11 @@ See even the Apostle Paul from my perspective has entertained the idea that a pe
 but that they cannot boast before God, and I would say because they were saved by their work because they were
 obedient to God and out of that obedient heart, they did what God had instructed them to do to be saved:
 
-  James 2:24 - You see that a person is justified by works and not by faith alone (G3440 monon; only). (ESV)
+  James 2:24 - You see that a person is justified by works and not by faith alone ^(G3440 monon; only). (ESV)
 
 Justification and redemption are a total gift:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -87496,7 +87525,7 @@ See even the Apostle Paul from my perspective has entertained the idea that a pe
 but that they cannot boast before God, and I would say because they were saved by their work because they were
 obedient to God and out of that obedient heart, they did what God had instructed them to do to be saved:
 
-  James 2:24 - You see that a person is justified by works and not by faith alone (G3440 monon; only). (ESV)
+  James 2:24 - You see that a person is justified by works and not by faith alone ^(G3440 monon; only). (ESV)
 
 Also, Jesus' own work on the cross is sufficient work for us to be justified by faith alone without our own work,
 but that does not mean we should not 'work'/walk for God through obedience which is characteristic of faith, even
@@ -88005,14 +88034,14 @@ Romans 3:28 (Interlinear)
 ─────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek       Translation     Grammar
 ─────────────────────────────────────────────────────────────────────────
-G3049         logizometha      λογιζόμεθα   We reckon        V-PIM/P-1P
-G1063         gar              γὰρ          therefore        Conj
-G1344         dikaiousthai     δικαιοῦσθαι  to be justified  V-PNM/P
-G4102         pistei           πίστει       by faith         N-DFS
-G444          anthrōpon        ἄνθρωπον ,   a man            N-AMS
-G5565         chōris           χωρὶς        apart from       Prep
-G2041         ergōn            ἔργων        works            N-GNP
-G3551         nomou            νόμου .      of the Law       N-GMS
+^G3049        logizometha      λογιζόμεθα   We reckon        V-PIM/P-1P
+^G1063        gar              γὰρ          therefore        Conj
+^G1344        dikaiousthai     δικαιοῦσθαι  to be justified  V-PNM/P
+^G4102        pistei           πίστει       by faith         N-DFS
+^G444         anthrōpon        ἄνθρωπον ,   a man            N-AMS
+^G5565        chōris           χωρὶς        apart from       Prep
+^G2041        ergōn            ἔργων        works            N-GNP
+^G3551        nomou            νόμου .      of the Law       N-GMS
 ─────────────────────────────────────────────────────────────────────────
 
 +END_SRC
@@ -88187,15 +88216,15 @@ Hebrews 5:8 (Interlinear)
 ────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek      Translation      Grammar
 ────────────────────────────────────────────────────────────────────────
-G2539         kaiper           καίπερ     though            Conj
-G1510         ōn               ὢν         being             V-PPA-NMS
-G5207         Huios            Υἱός ,     a son             N-NMS
-G3129         emathen          ἔμαθεν     he learned        V-AIA-3S
-G575          aph’             ἀφ’        from              Prep
-G3739         hōn              ὧν         the things which  RelPro-GNP
-G3958         epathen          ἔπαθεν ,   he suffered       V-AIA-3S
-G3588         tēn              τὴν        -                 Art-AFS
-G5218         hypakoēn         ὑπακοήν ,  obedience         N-AFS
+^G2539        kaiper           καίπερ     though            Conj
+^G1510        ōn               ὢν         being             V-PPA-NMS
+^G5207        Huios            Υἱός ,     a son             N-NMS
+^G3129        emathen          ἔμαθεν     he learned        V-AIA-3S
+^G575         aph’             ἀφ’        from              Prep
+^G3739        hōn              ὧν         the things which  RelPro-GNP
+^G3958        epathen          ἔπαθεν ,   he suffered       V-AIA-3S
+^G3588        tēn              τὴν        -                 Art-AFS
+^G5218        hypakoēn         ὑπακοήν ,  obedience         N-AFS
 ────────────────────────────────────────────────────────────────────────
 
   Hebrews 5:7-10 - In the days of his flesh, Jesus offered up prayers and supplications, with loud cries and
@@ -88226,8 +88255,8 @@ sinning. Be repentant, be spiritually minded, be trying to do the will of God, b
   respect to this they are surprised when you do not join them in the same flood of debauchery, and they malign
   you; but they will give account to him who is ready to judge the living and the dead. (ESV)
 
-  II Corinthians 5:16 - From now on, therefore, we regard no one according to the flesh (G4561 sarx). Even though
-  we once regarded Christ according to the flesh (G4561 sarx), we regard him thus no longer. (ESV)
+  II Corinthians 5:16 - From now on, therefore, we regard no one according to the flesh ^(G4561 sarx). Even though
+  we once regarded Christ according to the flesh ^(G4561 sarx), we regard him thus no longer. (ESV)
 
 17.1. Walking in trusting faith in Jesus
 
@@ -88652,7 +88681,7 @@ There is a way of doing the law that is by faith:
 
 I'm sure that James would be referring to what Paul refers to in Romans 4:11-12:
 
-  James 2:24 - You see that a person is justified by works and not by faith alone (G3440 monon; only). (ESV)
+  James 2:24 - You see that a person is justified by works and not by faith alone ^(G3440 monon; only). (ESV)
 
   Romans 9:30-32 - What shall we say, then? That Gentiles who did not pursue righteousness have attained it, that
   is, a righteousness that is by faith; but that Israel who pursued a law that would lead to righteousness did not
@@ -88726,7 +88755,7 @@ faith in Jesus:
 
 God justifies the person who has faith in Jesus:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -88990,10 +89019,10 @@ and the fear of God in His heart Abraham was producing good deeds. That doesn't 
 for"). So the faith that justifies is faith that not only "believes" but "loves". There is an allegiance to the
 object of the belief:
 
-  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works (G2041
+  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works ^(G2041
   ergois; works/deeds); and the Scripture was fulfilled that says, Abraham believed God, and it was counted to him
   as righteousness—and he was called a friend of God. You see that a person is justified by works and not by faith
-  alone (G3440 monon; only). (ESV)
+  alone ^(G3440 monon; only). (ESV)
 
   Psalms 25:14 - The friendship of the LORD is for those who fear him, and he makes known to them his covenant.
   (ESV)
@@ -89289,7 +89318,7 @@ all our conduct if we call on the LORD God who judges impartially according to e
   I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
   know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
-  him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
+  him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
   (ESV)
 
 Talk
@@ -89423,7 +89452,7 @@ Good                                                     Evil
 Faith working righteousness (John 3:21, John 4:34, Galatians 6:7-10,     Love for evil working lawlessness (John
 John 6:27)                                                               3:20, Romans 6:22-23; i.e. the wages of
 sin)
-Faith without working (G2038 ergazomenō; working) (Romans 4:5, Romans
+Faith without working ^(G2038 ergazomenō; working) (Romans 4:5, Romans
 6:22-23; i.e. the free gift). We all must receive this (Romans
 11:29-33), even the worker, because we must not be establishing a         
 righteousness of our own apart from Christ (Romans 10:3-11, John
@@ -89442,9 +89471,9 @@ Even to have faith without working (i.e. to be obediently resting), God has work
   graves, O My people. And I have given My Spirit in you, and ye have lived, And I have caused you to rest on your
   land, And ye have known that I Jehovah, I have spoken, and I have done it , An affirmation of Jehovah.' (YLT)
 
-The cessation of working/deeding (G2038 ergazomenō; working) in Romans 4:5 is a differnet type of working to the
-work (G2038 ergazesthai) in II Thessalonians 3:10 because in Romans 4:5 it is a cessation of working to stop doing
-bad works.
+The cessation of working/deeding ^(G2038 ergazomenō; working) in Romans 4:5 is a differnet type of working to the
+work ^(G2038 ergazesthai) in II Thessalonians 3:10 because in Romans 4:5 it is a cessation of working to stop
+doing bad works.
 
 There are good wages for working righteousness in Christ:
 
@@ -89504,21 +89533,21 @@ Romans 10:16 (Interlinear)
 ────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek     Translation   Grammar
 ────────────────────────────────────────────────────────────────────
-G235          All’             Ἀλλ’         But           Conj
-G3756         ou               οὐ           not           Adv
-G3956         pantes           πάντες       all           Adj-NMP
-G5219         hypēkousan       ὑπήκουσαν    obeyed        V-AIA-3P
-G3588         tō               τῷ           the           Art-DNS
-G2098         euangeliō        εὐαγγελίῳ .  gospel        N-DNS
-G2268         Ēsaias           Ἠσαΐας*      Isaiah        N-NMS
-G1063         gar              γὰρ          indeed        Conj
-G3004         legei            λέγει ,      says          V-PIA-3S
-G2962         Kyrie            Κύριε ,      Lord          N-VMS
-G5101         tis              τίς          who           IPro-NMS
-G4100         episteusen       ἐπίστευσεν   has believed  V-AIA-3S
-G3588         tē               τῇ           the           Art-DFS
-G189          akoē             ἀκοῇ         report        N-DFS
-G1473         hēmōn            ἡμῶν ?       of us         PPro-G1P
+^G235         All’             Ἀλλ’         But           Conj
+^G3756        ou               οὐ           not           Adv
+^G3956        pantes           πάντες       all           Adj-NMP
+^G5219        hypēkousan       ὑπήκουσαν    obeyed        V-AIA-3P
+^G3588        tō               τῷ           the           Art-DNS
+^G2098        euangeliō        εὐαγγελίῳ .  gospel        N-DNS
+^G2268        Ēsaias           Ἠσαΐας*      Isaiah        N-NMS
+^G1063        gar              γὰρ          indeed        Conj
+^G3004        legei            λέγει ,      says          V-PIA-3S
+^G2962        Kyrie            Κύριε ,      Lord          N-VMS
+^G5101        tis              τίς          who           IPro-NMS
+^G4100        episteusen       ἐπίστευσεν   has believed  V-AIA-3S
+^G3588        tē               τῇ           the           Art-DFS
+^G189         akoē             ἀκοῇ         report        N-DFS
+^G1473        hēmōn            ἡμῶν ?       of us         PPro-G1P
 ────────────────────────────────────────────────────────────────────
 
 Hebrews 4:2 (Interlinear)
@@ -89526,26 +89555,26 @@ Hebrews 4:2 (Interlinear)
 ────────────────────────────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration         Greek                   Translation                Grammar
 ────────────────────────────────────────────────────────────────────────────────────────────────────
-G2532         kai               καὶ                and                                 Conj
-G1063         gar               γάρ                indeed                              Conj
-G1510         esmen             ἐσμεν              we are [those]                      V-PIA-1P
-G2097         euēngelismenoi    εὐηγγελισμένοι     having had gospel preached [to us]  V-RPM/P-NMP
-G2509         kathaper          καθάπερ            just as                             Adv
-G2548         kakeinoi          κἀκεῖνοι ;         they [did]                          DPro-NMP
-G235          all’              ἀλλ’               but                                 Conj
-G3756         ouk               οὐκ                not                                 Adv
-G5623         ōphelēsen         ὠφέλησεν           did profit                          V-AIA-3S
-G3588         ho                ὁ                  the                                 Art-NMS
-G3056         logos             λόγος              message                             N-NMS
-G3588         tēs               τῆς                of [their]                          Art-GFS
-G189          akoēs             ἀκοῆς              hearing                             N-GFS
-G1565         ekeinous          ἐκείνους ,         them                                DPro-AMP
-G3361         mē                μὴ                 not                                 Adv
-G4786         synkekerasmenous  συγκεκερασμένους*  having been united with             V-RPM/P-AMP
-G3588         tē                τῇ                 the                                 Art-DFS
-G4102         pistei            πίστει             faith                               N-DFS
-G3588         tois              τοῖς               of those                            Art-DMP
-G191          akousasin         ἀκούσασιν .        having heard                        V-APA-DMP
+^G2532        kai               καὶ                and                                 Conj
+^G1063        gar               γάρ                indeed                              Conj
+^G1510        esmen             ἐσμεν              we are [those]                      V-PIA-1P
+^G2097        euēngelismenoi    εὐηγγελισμένοι     having had gospel preached [to us]  V-RPM/P-NMP
+^G2509        kathaper          καθάπερ            just as                             Adv
+^G2548        kakeinoi          κἀκεῖνοι ;         they [did]                          DPro-NMP
+^G235         all’              ἀλλ’               but                                 Conj
+^G3756        ouk               οὐκ                not                                 Adv
+^G5623        ōphelēsen         ὠφέλησεν           did profit                          V-AIA-3S
+^G3588        ho                ὁ                  the                                 Art-NMS
+^G3056        logos             λόγος              message                             N-NMS
+^G3588        tēs               τῆς                of [their]                          Art-GFS
+^G189         akoēs             ἀκοῆς              hearing                             N-GFS
+^G1565        ekeinous          ἐκείνους ,         them                                DPro-AMP
+^G3361        mē                μὴ                 not                                 Adv
+^G4786        synkekerasmenous  συγκεκερασμένους*  having been united with             V-RPM/P-AMP
+^G3588        tē                τῇ                 the                                 Art-DFS
+^G4102        pistei            πίστει             faith                               N-DFS
+^G3588        tois              τοῖς               of those                            Art-DMP
+^G191         akousasin         ἀκούσασιν .        having heard                        V-APA-DMP
 ────────────────────────────────────────────────────────────────────────────────────────────────────
 
 So we have to believe on Him (who He is), and call on Him to save us - and this is an act of obedience to His
@@ -89978,23 +90007,23 @@ Matthew 27:3 (Interlinear)
 ─────────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration      Greek            Translation        Grammar
 ─────────────────────────────────────────────────────────────────────────────────
-G5119         Tote             Τότε            Then                   Adv
-G3708         idōn             ἰδὼν            having seen            V-APA-NMS
-G2455         Ioudas           Ἰούδας          Judas                  N-NMS
-G3588         ho               ὁ               the [one]              Art-NMS
-G3860         paradidous       παραδιδοὺς*     having delivered up    V-PPA-NMS
-G846          auton            αὐτὸν           him                    PPro-AM3S
-G3754         hoti             ὅτι             that                   Conj
-G2632         katekrithē       κατεκρίθη ,     he was condemned       V-AIP-3S
-G3338         metamelētheis    μεταμεληθεὶς ,  having regretted [it]  V-APP-NMS
-G4762         estrepsen        ἔστρεψεν        returned               V-AIA-3S
-G3588         ta               τὰ              the                    Art-ANP
-G5144         triakonta        τριάκοντα       thirty                 Adj-ANP
-G694          argyria          ἀργύρια         pieces of silver       N-ANP
-G3588         tois             τοῖς            to the                 Art-DMP
-G749          archiereusin     ἀρχιερεῦσιν     chief priests          N-DMP
-G2532         kai              καὶ             and                    Conj
-G4245         presbyterois     πρεσβυτέροις ,  elders                 Adj-DMP
+^G5119        Tote             Τότε            Then                   Adv
+^G3708        idōn             ἰδὼν            having seen            V-APA-NMS
+^G2455        Ioudas           Ἰούδας          Judas                  N-NMS
+^G3588        ho               ὁ               the [one]              Art-NMS
+^G3860        paradidous       παραδιδοὺς*     having delivered up    V-PPA-NMS
+^G846         auton            αὐτὸν           him                    PPro-AM3S
+^G3754        hoti             ὅτι             that                   Conj
+^G2632        katekrithē       κατεκρίθη ,     he was condemned       V-AIP-3S
+^G3338        metamelētheis    μεταμεληθεὶς ,  having regretted [it]  V-APP-NMS
+^G4762        estrepsen        ἔστρεψεν        returned               V-AIA-3S
+^G3588        ta               τὰ              the                    Art-ANP
+^G5144        triakonta        τριάκοντα       thirty                 Adj-ANP
+^G694         argyria          ἀργύρια         pieces of silver       N-ANP
+^G3588        tois             τοῖς            to the                 Art-DMP
+^G749         archiereusin     ἀρχιερεῦσιν     chief priests          N-DMP
+^G2532        kai              καὶ             and                    Conj
+^G4245        presbyterois     πρεσβυτέροις ,  elders                 Adj-DMP
 ─────────────────────────────────────────────────────────────────────────────────
 
 We serve our earthly masters/lords sincerely.
@@ -90274,7 +90303,7 @@ are hardened against the gospel, the Israel of the flesh who are under the Law o
   heart's desire and prayer to God for them is that they may be saved. I bear them witness that they have a zeal
   for God, but not according to knowledge. For, being ignorant of the righteousness that comes from God, and
   seeking to establish their own, they did not submit to God's righteousness. For Christ is the end of the law for
-  righteousness to everyone who believes (G4100 pisteuonti; believing). (ESV)
+  righteousness to everyone who believes ^(G4100 pisteuonti; believing). (ESV)
 
   Romans 11:21-29 - For if God did not spare the natural branches, neither will he spare you. Note then the
   kindness and the severity of God: severity toward those who have fallen, but God's kindness to you, provided you
@@ -91120,7 +91149,7 @@ story should be taken to see how Good God is, but also taken as a warning agains
 
 17.7.10. Justification and redemption are a total gift
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -91240,7 +91269,7 @@ faith.
 
 Justification and redemption are a total gift:
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -91276,7 +91305,7 @@ in Hebrews 11) is really to say justified by obedience, but obedience is just a 
 faith and any work done in obedience is nothing to boast about because it is God who gives us instruction to obey:
 
   James 2:24 - You see that a person is justified (G1344 dikaioo) by works (G2041 ergon) and not by faith alone
-  (G3440 monon; only). (ESV)
+  ^(G3440 monon; only). (ESV)
 
  | :  1344  dikaioo  dik-ah-yo'-o
  |
@@ -91491,8 +91520,8 @@ We set our minds on the things of the spirit and this helps us to please God wit
   requirement of the law might be fulfilled in us, who walk not according to the flesh but according to the
   Spirit. For those who live according to the flesh set their minds on the things of the flesh, but those who
   live according to the Spirit set their minds on the things of the Spirit. To set the mind on the flesh
-  (G4561 sarx) is death, but to set the mind on the Spirit is life and peace. For the mind that is set on the
-  flesh (G4561 sarx) is hostile to God, for it does not submit to God's law; indeed, it cannot. Those who are
+  ^(G4561 sarx) is death, but to set the mind on the Spirit is life and peace. For the mind that is set on the
+  flesh ^(G4561 sarx) is hostile to God, for it does not submit to God's law; indeed, it cannot. Those who are
   in the flesh cannot please God. You, however, are not in the flesh but in the Spirit, if in fact the Spirit
   of God dwells in you. Anyone who does not have the Spirit of Christ does not belong to him. But if Christ is
   in you, although the body is dead because of sin, the Spirit is life because of righteousness. (ESV)
@@ -91830,7 +91859,7 @@ hupotassó: To subject, to subordinate, to submit, to be under obedience. From h
 reflexively, to obey – be under obedience (obedient), put under, subdue unto, (be, make) subject (to, unto), be
 (put) in subjection (to, under), submit self unto.
 
-  Romans 8:7 - For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  Romans 8:7 - For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to
   God's law; indeed, it cannot. (ESV)
 
 Keep moving forwards in trust and faithfulness and obedience and fight the good fight of faith. Take every thought
@@ -92481,8 +92510,8 @@ parasite feeding on your soul, so yeah. God bless you. Hallelujah.
   I Corinthians 2:14 - The natural person does not accept the things of the Spirit of God, for they are folly to
   him, and he is not able to understand them because they are spiritually discerned. (ESV)
 
-  II Corinthians 5:16 - From now on, therefore, we regard no one according to the flesh (G4561 sarx). Even though
-  we once regarded Christ according to the flesh (G4561 sarx), we regard him thus no longer. (ESV)
+  II Corinthians 5:16 - From now on, therefore, we regard no one according to the flesh ^(G4561 sarx). Even though
+  we once regarded Christ according to the flesh ^(G4561 sarx), we regard him thus no longer. (ESV)
 
   James 2:26 - For as the body apart from the spirit is dead, so also faith apart from works is dead. (ESV)
 
@@ -92905,7 +92934,7 @@ sacrifice):
 
 There is a relation here:
 
-  I Corinthians 13:7 - Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all things,
+  I Corinthians 13:7 - Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all things,
   believes all things, hopes all things, endures all things.
 
   1 Timothy 1:5 - The aim of our charge is love that issues from a pure heart and a good conscience and a sincere
@@ -93026,7 +93055,7 @@ Doing the will of Father God:
 • led by the Spirit, obeying Jesus' words
 • being led by the Spirit and obeying Jesus' words are in alignment and do not contradict
 • I Timothy 6:20-21 - O Timothy, guard the deposit entrusted to you. Avoid the irreverent babble
-and contradictions (G477 antitheseis; opposing ideas) of what is falsely called knowledge, for
+and contradictions ^(G477 antitheseis; opposing ideas) of what is falsely called knowledge, for
 by professing it some have swerved from the faith. Grace be with you. (ESV)
 • slaves to righteousness leading to sanctification
 • at its end, eternal life
@@ -93080,7 +93109,7 @@ Agape love not only assents to but rejoices with the truth:
 
   I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
   does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
-  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
@@ -93101,23 +93130,23 @@ II Thessalonians 2:14 (Interlinear)
 ─────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek       Translation     Grammar
 ─────────────────────────────────────────────────────────────────────────
-G1519         eis              εἰς          to               Prep
-G3739         ho               ὃ            this             RelPro-ANS
-G2532         kai              καὶ          also             Conj
-G2564         ekalesen         ἐκάλεσεν     he called        V-AIA-3S
-G4771         hymas            ὑμᾶς ,       you              PPro-A2P
-G1223         dia              διὰ          through          Prep
-G3588         tou              τοῦ          the              Art-GNS
-G2098         euangeliou       εὐαγγελίου   gospel           N-GNS
-G1473         hēmōn            ἡμῶν ,       of us            PPro-G1P
-G1519         eis              εἰς          to               Prep
-G4047         peripoiēsin      περιποίησιν  [the] obtaining  N-AFS
-G1391         doxēs            δόξης        of [the] glory   N-GFS
-G3588         tou              τοῦ          of the           Art-GMS
-G2962         Kyriou           Κυρίου       Lord             N-GMS
-G1473         hēmōn            ἡμῶν ,       of us            PPro-G1P
-G2424         Iēsou            Ἰησοῦ        Jesus            N-GMS
-G5547         Christou         Χριστοῦ .    Christ           N-GMS
+^G1519        eis              εἰς          to               Prep
+^G3739        ho               ὃ            this             RelPro-ANS
+^G2532        kai              καὶ          also             Conj
+^G2564        ekalesen         ἐκάλεσεν     he called        V-AIA-3S
+^G4771        hymas            ὑμᾶς ,       you              PPro-A2P
+^G1223        dia              διὰ          through          Prep
+^G3588        tou              τοῦ          the              Art-GNS
+^G2098        euangeliou       εὐαγγελίου   gospel           N-GNS
+^G1473        hēmōn            ἡμῶν ,       of us            PPro-G1P
+^G1519        eis              εἰς          to               Prep
+^G4047        peripoiēsin      περιποίησιν  [the] obtaining  N-AFS
+^G1391        doxēs            δόξης        of [the] glory   N-GFS
+^G3588        tou              τοῦ          of the           Art-GMS
+^G2962        Kyriou           Κυρίου       Lord             N-GMS
+^G1473        hēmōn            ἡμῶν ,       of us            PPro-G1P
+^G2424        Iēsou            Ἰησοῦ        Jesus            N-GMS
+^G5547        Christou         Χριστοῦ .    Christ           N-GMS
 ─────────────────────────────────────────────────────────────────────────
 
 We seek the glory of our Lord Jesus Christ, not our own glory. We should aim not to speak on our own authority,
@@ -93673,8 +93702,8 @@ Faith is how we receive the propitiation by His blood. God justifies the one who
 Jesus. The law of faith is what we keep:
 
   Romans 3:20-27 - For by works of the law no human being will be justified in his sight, since through the law
-  comes knowledge of sin. But now the righteousness of God has been manifested apart from (G5565 chōris) the law
-  (G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in
+  comes knowledge of sin. But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law
+  ^(G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in
   Jesus Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory
   of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put
   forward as a propitiation by his blood, to be received by faith. This was to show God's righteousness, because
@@ -93691,8 +93720,8 @@ The mind set on the spirit submits to the law:
 
   Romans 8:5-7 - For those who live according to the flesh set their minds on the things of the flesh, but those
   who live according to the Spirit set their minds on the things of the Spirit. To set the mind on the flesh
-  (G4561 sarx) is death, but to set the mind on the Spirit is life and peace. For the mind that is set on the
-  flesh (G4561 sarx) is hostile to God, for it does not submit to God's law; indeed, it cannot.
+  ^(G4561 sarx) is death, but to set the mind on the Spirit is life and peace. For the mind that is set on the
+  flesh ^(G4561 sarx) is hostile to God, for it does not submit to God's law; indeed, it cannot.
 
 See, Jesus actually taught people to practice, but without hypocrisy:
 
@@ -94074,7 +94103,7 @@ Jesus Christ is our Lord and Teacher - that means we believe and obey Him:
 The true gospel teaches people to obey Jesus:
 
   Galatians 5:13-14 - For you were called to freedom, brothers. Only do not use your freedom as an opportunity for
-  the flesh, but through love serve one another. For the whole law is fulfilled in one word (G3056 logō): You
+  the flesh, but through love serve one another. For the whole law is fulfilled in one word ^(G3056 logō): You
   shall love your neighbor as yourself. (ESV)
 
 John Piper explains how he understands it that the justifying faith produces love. This is interesting. I don't
@@ -94383,9 +94412,9 @@ through Him who loved us:
   Ephesians 5:5-10 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all that is
-  good and right and true), and try to discern what is pleasing to the Lord.
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all
+  that is good and right and true), and try to discern what is pleasing to the Lord.
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -94473,7 +94502,7 @@ Eve listened to another voice and Eve transgressed and Adam transgressed and the
 desire:
 
   Genesis 3:4-5 - And the serpent said unto the woman, Ye shall not surely die: For God doth know that in the day
-  ye eat thereof, then your eyes shall be opened, and ye shall be as gods (H430 elohim), knowing good and evil.
+  ye eat thereof, then your eyes shall be opened, and ye shall be as gods ^(H430 elohim), knowing good and evil.
   (KJV)
 
   I Timothy 2:14 - And it was not Adam who was deceived, but the woman being deceived, fell into transgression.
@@ -94557,8 +94586,8 @@ deeds of the body":
   condemned sin in the flesh, in order that the righteous requirement of the law might be fulfilled in us, who
   walk not according to the flesh but according to the Spirit. For those who live according to the flesh set their
   minds on the things of the flesh, but those who live according to the Spirit set their minds on the things of
-  the Spirit. To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life and
-  peace. For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to God's
+  the Spirit. To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life and
+  peace. For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to God's
   law; indeed, it cannot. Those who are in the flesh cannot please God. You, however, are not in the flesh but in
   the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of Christ does not
   belong to him. But if Christ is in you, although the body is dead because of sin, the Spirit is life because of
@@ -95347,7 +95376,7 @@ We need the Spirit of Christ to be in us. God gives the spirit to those who obey
 
 As children needing adoption we were enslaved by the elementary principles of the world, fearful people, without
 God (Ephesians 2:11-13), and then we came to know God / be known by God and we then face a battle with the flesh.
-Having our mind on the flesh (G4561 sarx) is not a spiritual mindedness, and succumbs to ungodly fear, for
+Having our mind on the flesh ^(G4561 sarx) is not a spiritual mindedness, and succumbs to ungodly fear, for
 example, like when Peter denied Jesus, or succumbs to lies for example, i.e. the flesh doesn't agree with the
 Truth about God. But we set our minds on the spirit, being spiritually minded and we are able to fulfill the
 requirement of the law as we do so. In fact, if we start calling on God as our Father, then we have an obligation
@@ -95395,8 +95424,8 @@ to think and act like children of God, and God will chastise us.
   condemned sin in the flesh, ^4 in order that the righteous requirement of the law might be fulfilled in us, who
   walk not according to the flesh but according to the Spirit. ^5 For those who live according to the flesh set
   their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things
-  of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life
-  and peace. ^7 For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  of the Spirit. ^6 To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. ^7 For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to
   God's law; indeed, it cannot. ^8 Those who are in the flesh cannot please God. ^9 You, however, are not in the
   flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of
   Christ does not belong to him. ^10 But if Christ is in you, although the body is dead because of sin, the Spirit
@@ -95500,9 +95529,9 @@ doing the will of God!
   Ephesians 5:5-10 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all that is
-  good and right and true), and try to discern what is pleasing to the Lord. (ESV)
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all
+  that is good and right and true), and try to discern what is pleasing to the Lord. (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -96055,7 +96084,7 @@ then they're less able to help their neighbour or support themself and their fam
   all faith, so as to remove mountains, but have not love, I am nothing. If I give away all I have, and if I
   deliver up my body to be burned, but have not love, I gain nothing. Love is patient and kind; love does not envy
   or boast; it is not arrogant or rude. It does not insist on its own way; it is not irritable or resentful; it
-  does not rejoice at wrongdoing, but rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with
+  does not rejoice at wrongdoing, but rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with
   silence (endure patiently)) all things, believes all things, hopes all things, endures all things. Love never
   ends. As for prophecies, they will pass away; as for tongues, they will cease; as for knowledge, it will pass
   away. (ESV)
@@ -96757,8 +96786,8 @@ commandments, for this is the whole duty of man. (ESV)
 • I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments.
 Whoever says I know him but does not keep his commandments is a liar, and the truth is not in him,
 but whoever keeps his word, in him truly the love of God is perfected. By this we may be sure that
-we are in him: whoever says he abides in him ought to (G3784 opheilei; ought to, obligated to, has a
-duty to) walk in the same way in which he walked. (ESV)
+we are in him: whoever says he abides in him ought to ^(G3784 opheilei; ought to, obligated to, has
+a duty to) walk in the same way in which he walked. (ESV)
 • Refutation: Matthew 22:36-40 - Teacher, which is the great commandment in the Law? And he said to him,
 You shall love the Lord your God with all your heart and with all your soul and with all your mind. This
 is the great and first commandment. And a second is like it: You shall love your neighbor as yourself. On
@@ -96932,7 +96961,7 @@ There is also the wrath which is to come:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
   Malachi 4:4-6 - Remember the law of my servant Moses, the statutes and rules that I commanded him at Horeb for
@@ -97262,7 +97291,7 @@ We have freedom from needing perfect law-keeping as a means of justification (i.
 But we do need to prefer Jesus:
 
   Galatians 5:13-14 - For you were called to freedom, brothers. Only do not use your freedom as an opportunity for
-  the flesh, but through love serve one another. For the whole law is fulfilled in one word (G3056 logō): You
+  the flesh, but through love serve one another. For the whole law is fulfilled in one word ^(G3056 logō): You
   shall love your neighbor as yourself. (ESV)
 
   Galatians 5:18 - But if you are led by the Spirit, you are not under the law.
@@ -97300,7 +97329,7 @@ biblebrodown.com: Faith Produces Love
 
 Faith which fulfills the law:
 
-  Galatians 5:14-16 - For the whole law is fulfilled in one word (G3056 logō): You shall love your neighbor as
+  Galatians 5:14-16 - For the whole law is fulfilled in one word ^(G3056 logō): You shall love your neighbor as
   yourself. But if you bite and devour one another, watch out that you are not consumed by one another. But I say,
   walk by the Spirit, and you will not gratify the desires of the flesh. (ESV)
 
@@ -97477,7 +97506,7 @@ brethren:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
 The law-fulfilling love we produce as a result of justifying faith means we are not under the Mosaic law as our
@@ -97524,7 +97553,7 @@ forgiveness, etc., we can be justified by our faith in Jesus. As we go on living
 faith in Jesus, and no longer want to rebel against God's law. Perfect compliance to the law is no longer the
 basis of our justification but we seek to not break the law:
 
-  Romans 3:21-31 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-31 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -97749,12 +97778,12 @@ Law of the Spirit: We must set our minds on the things of the Spirit:
 
   Romans 8:5-6 - For those who live according to the flesh set their minds on the things of the flesh, but those
   who live according to the Spirit set their minds on the things of the Spirit. To set the mind on the flesh
-  (G4561 sarx) is death, but to set the mind on the Spirit is life and peace. (ESV)
+  ^(G4561 sarx) is death, but to set the mind on the Spirit is life and peace. (ESV)
 
 We focus on the things of the Spirit, instead of the Torah, and we will naturally comply with God's precepts, his
 law, etc.:
 
-  Romans 8:7 - For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  Romans 8:7 - For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to
   God's law; indeed, it cannot. (ESV)
 
 We are in the Spirit now, not the flesh, and we have Christ in us, and we are not our own, by belong to Christ:
@@ -97765,8 +97794,8 @@ We are in the Spirit now, not the flesh, and we have Christ in us, and we are no
 
   I Corinthians 3:23 - and you are Christ's, and Christ is God's. (ESV)
 
-  II Corinthians 5:16 - From now on, therefore, we regard no one according to the flesh (G4561 sarx). Even though
-  we once regarded Christ according to the flesh (G4561 sarx), we regard him thus no longer. (ESV)
+  II Corinthians 5:16 - From now on, therefore, we regard no one according to the flesh ^(G4561 sarx). Even though
+  we once regarded Christ according to the flesh ^(G4561 sarx), we regard him thus no longer. (ESV)
 
 Christ is alive in us. The body is dead because of sin:
 
@@ -97808,16 +97837,16 @@ We need to receive the Spirit of God:
 
 We can still have the righteousness based on faith:
 
-  Romans 10:4 - For Christ is the end of the law for righteousness to everyone who believes (G4100 pisteuonti;
+  Romans 10:4 - For Christ is the end of the law for righteousness to everyone who believes ^(G4100 pisteuonti;
   believing). (ESV)
 
 Instead of thinking we must make the Torah our way of life, we simply make Jesus our Lord and Saviour:
 
   Romans 10:5-9 - For Moses writes about the righteousness that is based on the law, that the person who does
-  (G4160 poiēsas; having done / having practiced) the commandments shall live by them. But the righteousness based
-  on faith says, Do not say in your heart, Who will ascend into heaven? (that is, to bring Christ down) or Who
-  will descend into the abyss? (that is, to bring Christ up from the dead). But what does it say? The word is near
-  you, in your mouth and in your heart (that is, the word of faith that we proclaim); because, if you confess
+  ^(G4160 poiēsas; having done / having practiced) the commandments shall live by them. But the righteousness
+  based on faith says, Do not say in your heart, Who will ascend into heaven? (that is, to bring Christ down) or
+  Who will descend into the abyss? (that is, to bring Christ up from the dead). But what does it say? The word is
+  near you, in your mouth and in your heart (that is, the word of faith that we proclaim); because, if you confess
   (G3670 homologēsēs, acknowledge, agree) with your mouth that Jesus is Lord and believe in your heart that God
   raised him from the dead, you will be saved. (ESV)
 
@@ -98056,7 +98085,7 @@ There's nothing wrong with doing what the law requires (God can see):
 So there is the righteousness that is of 'continuing to do/comply with' the Mosaic law. But the Mosaic law doesn't
 save. But Jesus does save:
 
-  Galatians 3:12 - But the law is not of faith, rather The one who does (G4160 poiēsas; having done) them shall
+  Galatians 3:12 - But the law is not of faith, rather The one who does ^(G4160 poiēsas; having done) them shall
   live by them. (ESV)
 
 And there is the righteousness that is of 'holding faith' with God; This is still possible while doing the law:
@@ -98571,7 +98600,7 @@ Keep in mind that God commanded us to listen to Jesus, and Jesus' commandments c
 person is keeping Jesus' commandments, they are also keeping the requirement of God's commandments, but there are
 many commandments of God, even in the Torah.
 
-  Galatians 5:14 - For the whole law is fulfilled in one word (G3056 logō): You shall love your neighbor as
+  Galatians 5:14 - For the whole law is fulfilled in one word ^(G3056 logō): You shall love your neighbor as
   yourself.
 
 AMEN!! Loving your neighbour as yourself involves forgiving your neighbour, and not bearing a grudge.
@@ -98650,7 +98679,7 @@ teach others to annul even the smallest commandment, and as we are led by the Sp
 we are not under the law, nor under its curse, and we are not seeking to be justified by the law, and if we are
 being obedient servants of Jesus then we naturally submit to / comply with God's law.
 
-  Romans 8:7 - For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  Romans 8:7 - For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to
   God's law; indeed, it cannot. (ESV)
 
 When someone uses the law to judge, comply if they are right, but do not act like the hypocrites.
@@ -98674,8 +98703,8 @@ the mind set on the Spirit is not hostile to God.
   Deuteronomy 4:13 - And he declared to you his covenant, which he commanded you to perform, that is, the Ten
   Commandments, and he wrote them on two tablets of stone.
 
-  Romans 10:5 - For Moses writes about the righteousness that is based on the law, that the person who does (G4160
-  poiēsas; having done / having practiced) the commandments shall live by them.
+  Romans 10:5 - For Moses writes about the righteousness that is based on the law, that the person who does
+  ^(G4160 poiēsas; having done / having practiced) the commandments shall live by them.
 
   Romans 13:9 - The commandments, You shall not commit adultery, You shall not murder, You shall not steal, You
   shall not covet, and any other commandment, are summed up in this word: You shall love your neighbor as
@@ -99021,24 +99050,24 @@ Malachi 3:16 (Interlinear)
 ───────────────────────────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration  Hebrew        Translation                     Grammar
 ───────────────────────────────────────────────────────────────────────────────────────────────────
-H227          ’āz              אז      Then                     Adv
-H1696         niḏ·bə·rū        נדברו   spoke                    V‑Nifal‑Perf‑3cp
-H3372         yir·’ê           יראי    those who fear           Adj‑mpc
-H3068         Yah·weh          יהוה    YHWH                     N‑proper‑ms
-H376          ’îš              איש     each man                 N‑ms
-H854          ’eṯ-             את־     with                     Prep
-H7453         rê·‘ê·hū;        רעהו    his neighbor             N‑msc ¦ 3ms
-H7181         way·yaq·šêḇ      ויקשב   and listened             Conj‑w ¦ V‑Hifil‑ConsecImperf‑3ms
-H3068         Yah·weh          יהוה    YHWH                     N‑proper‑ms
-H8085         way·yiš·mā‘,     וישמע   and heard                Conj‑w ¦ V‑Qal‑ConsecImperf‑3ms
-H3789         way·yik·kā·ṯêḇ   ויכתב   and was written          Conj‑w ¦ V‑Nifal‑ConsecImperf‑3ms
-H5612         sê·per           ספר     a book                   N‑msc
-H2146         zik·kā·rō·wn     זכרון   of remembrance           N‑ms
-H6440         lə·pā·nāw        לפניו   before Him               Prep‑l ¦ N‑cpc ¦ 3ms
-H3372         lə·yir·’ê        ליראי   for those fearing        Prep‑l ¦ Adj‑mpc
-H3068         Yah·weh,         יהוה    YHWH                     N‑proper‑ms
-H2803         ū·lə·ḥō·šə·ḇê    ולחשבי  and for those esteeming  Conj‑w, Prep‑l ¦ V‑Qal‑Prtcpl‑mpc
-H8034         šə·mōw.          שמו׃    His name                 N‑msc ¦ 3ms
+^H227         ’āz              אז      Then                     Adv
+^H1696        niḏ·bə·rū        נדברו   spoke                    V‑Nifal‑Perf‑3cp
+^H3372        yir·’ê           יראי    those who fear           Adj‑mpc
+^H3068        Yah·weh          יהוה    YHWH                     N‑proper‑ms
+^H376         ’îš              איש     each man                 N‑ms
+^H854         ’eṯ-             את־     with                     Prep
+^H7453        rê·‘ê·hū;        רעהו    his neighbor             N‑msc ¦ 3ms
+^H7181        way·yaq·šêḇ      ויקשב   and listened             Conj‑w ¦ V‑Hifil‑ConsecImperf‑3ms
+^H3068        Yah·weh          יהוה    YHWH                     N‑proper‑ms
+^H8085        way·yiš·mā‘,     וישמע   and heard                Conj‑w ¦ V‑Qal‑ConsecImperf‑3ms
+^H3789        way·yik·kā·ṯêḇ   ויכתב   and was written          Conj‑w ¦ V‑Nifal‑ConsecImperf‑3ms
+^H5612        sê·per           ספר     a book                   N‑msc
+^H2146        zik·kā·rō·wn     זכרון   of remembrance           N‑ms
+^H6440        lə·pā·nāw        לפניו   before Him               Prep‑l ¦ N‑cpc ¦ 3ms
+^H3372        lə·yir·’ê        ליראי   for those fearing        Prep‑l ¦ Adj‑mpc
+^H3068        Yah·weh,         יהוה    YHWH                     N‑proper‑ms
+^H2803        ū·lə·ḥō·šə·ḇê    ולחשבי  and for those esteeming  Conj‑w, Prep‑l ¦ V‑Qal‑Prtcpl‑mpc
+^H8034        šə·mōw.          שמו׃    His name                 N‑msc ¦ 3ms
 ───────────────────────────────────────────────────────────────────────────────────────────────────
 
 ὄνομα ónoma, on'-om-ah
@@ -99565,7 +99594,7 @@ Agape love not only assents to but rejoices with the truth:
 
   I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
   does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
-  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
@@ -99782,7 +99811,7 @@ first through sending His Son to be the propitiation for our sins. Obedience lea
   Therefore whoever wishes to be a friend of the world makes himself an enemy of God. Or do you suppose it is to
   no purpose that the Scripture says, He yearns jealously over the spirit that he has made to dwell in us? (ESV)
 
-  Matthew 5:3 - Blessed are the poor (G4434 ptōchoi; beggarly) in spirit, for theirs is the kingdom of heaven.
+  Matthew 5:3 - Blessed are the poor ^(G4434 ptōchoi; beggarly) in spirit, for theirs is the kingdom of heaven.
 
   Acts 10:34-35: So Peter opened his mouth and said: Truly I understand that God shows no partiality, but in every
   nation anyone who fears him and does what is right is acceptable to him.
@@ -100006,7 +100035,7 @@ Agape love not only assents to but rejoices with the truth:
 
   I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
   does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
-  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they
   will pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
@@ -100156,9 +100185,9 @@ Mercy is available:
 
 Those who fear God inherit the Kingdom.
 
-  Matthew 5:3 - Blessed are the poor (G4434 ptōchoi; beggarly) in spirit, for theirs is the kingdom of heaven.
+  Matthew 5:3 - Blessed are the poor ^(G4434 ptōchoi; beggarly) in spirit, for theirs is the kingdom of heaven.
 
-Condition: Those who are poor (G4434 ptōchoi; beggarly) in spirit
+Condition: Those who are poor ^(G4434 ptōchoi; beggarly) in spirit
 Promise: They will inherit the kingdom of Heaven
 
   Isaiah 66:2 - All these things my hand has made, and so all these things came to be, declares the LORD. But this
@@ -100992,14 +101021,14 @@ Christ, Word of God) and Holy Spririt, and His words:
   John 14:12 - Truly, truly, I say to you, whoever believes in me will also do the works that I do; and greater
   works than these will he do, because I am going to the Father. (ESV)
 
-  John 12:44-50 - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me.
-  And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me
-  may not remain in darkness. If anyone hears my words and does not keep them, I do not judge (G2919 krinō: do
-  judge) him; for I did not come to judge the world but to save the world. The one who rejects me and does not
-  receive my words has a judge; the word that I have spoken will judge him on the last day. For I have not spoken
-  on my own authority, but the Father who sent me has himself given me a commandment—what to say and what to
-  speak. And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me.
-  (ESV)
+  John 12:44-50 - ^44 And Jesus cried out and said, “Whoever believes in me, believes not in me but in him who
+  sent me. ^45 And whoever sees me sees him who sent me. ^46 I have come into the world as light, so that whoever
+  believes in me may not remain in darkness. ^47 If anyone hears my words and does not keep them, I do not judge
+  ^(G2919 krinō: do judge) him; for I did not come to judge the world but to save the world. ^48 The one who
+  rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last
+  day. ^49 For I have not spoken on my own authority, but the Father who sent me has himself given me a
+  commandment—what to say and what to speak. ^50 And I know that his commandment is eternal life. What I say,
+  therefore, I say as the Father has told me.” (ESV)
 
 Endurance is important:
 
@@ -101056,7 +101085,7 @@ Repentance is important:
   and a leather belt around his waist, and his food was locusts and wild honey. Then Jerusalem and all Judea and
   all the region about the Jordan were going out to him, and they were baptized by him in the river Jordan,
   confessing their sins. But when he saw many of the Pharisees and Sadducees coming for baptism, he said to them,
-  You brood of vipers! Who warned you to flee from (G575 apo; from, away from, of, by) the wrath to come? Bear
+  You brood of vipers! Who warned you to flee from ^(G575 apo; from, away from, of, by) the wrath to come? Bear
   fruit in keeping with repentance. And do not presume to say to yourselves, We have Abraham as our father, for I
   tell you, God is able from these stones to raise up children for Abraham.
 
@@ -101796,7 +101825,7 @@ We now live for the will of God:
 
 AMEN!!
 
-  Galatians 5:14 - For the whole law is fulfilled in one word (G3056 logō): You shall love your neighbor as
+  Galatians 5:14 - For the whole law is fulfilled in one word ^(G3056 logō): You shall love your neighbor as
   yourself.
 
 AMEN!! Loving your neighbour as yourself involves forgiving your neighbour, and not bearing a grudge.
@@ -101859,8 +101888,8 @@ youtube.com: When You Become Chosen You Will Find Yourself Alone
 
   Romans 10:3-5 - For, being ignorant of the righteousness that comes from God, and seeking to establish their
   own, they did not submit to God's righteousness. For Christ is the end of the law for righteousness to everyone
-  who believes. For Moses writes about the righteousness that is based on the law, that the person who does (G4160
-  poiēsas; having done / having practiced) the commandments shall live by them.
+  who believes. For Moses writes about the righteousness that is based on the law, that the person who does
+  ^(G4160 poiēsas; having done / having practiced) the commandments shall live by them.
 
 Following Christ's law is how to love. Trusting in Jesus is having faith in Him.
 
@@ -102493,10 +102522,10 @@ and the fear of God in His heart Abraham was producing good deeds. That doesn't 
 for"). So the faith that justifies is faith that not only "believes" but "loves". There is an allegiance to the
 object of the belief:
 
-  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works (G2041
+  James 2:22-24 - You see that faith was active along with his works, and faith was completed by his works ^(G2041
   ergois; works/deeds); and the Scripture was fulfilled that says, Abraham believed God, and it was counted to him
   as righteousness—and he was called a friend of God. You see that a person is justified by works and not by faith
-  alone (G3440 monon; only). (ESV)
+  alone ^(G3440 monon; only). (ESV)
 
   Psalms 25:14 - The friendship of the LORD is for those who fear him, and he makes known to them his covenant.
   (ESV)
@@ -103133,8 +103162,8 @@ his own authority, empowered by Father God. Jesus lays down His life that He may
   us all our trespasses, by canceling the record of debt that stood against us with its legal demands. This he set
   aside, nailing it to the cross. (ESV)
 
-  Romans 10:4-11 - For Christ is the end (G5056 telos) of the law for righteousness to everyone who believes. For
-  Moses writes about the righteousness that is based on the law, that the person who does (G4160 poiēsas; having
+  Romans 10:4-11 - For Christ is the end ^(G5056 telos) of the law for righteousness to everyone who believes. For
+  Moses writes about the righteousness that is based on the law, that the person who does ^(G4160 poiēsas; having
   done / having practiced) the commandments shall live by them. But the righteousness based on faith says, Do not
   say in your heart, Who will ascend into heaven? (that is, to bring Christ down) or Who will descend into the
   abyss? (that is, to bring Christ up from the dead). But what does it say? The word is near you, in your mouth
@@ -104176,27 +104205,27 @@ I Corinthians 14:22 (Interlinear)
 ──────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration      Greek      Translation   Grammar
 ──────────────────────────────────────────────────────────────────────
-G5620         hōste            ὥστε           So then      Conj
-G3588         hai              αἱ             -            Art-NFP
-G1100         glōssai          γλῶσσαι        tongues      N-NFP
-G1519         eis              εἰς            for          Prep
-G4592         sēmeion          σημεῖόν        a sign       N-ANS
-G1510         eisin            εἰσιν ,        are          V-PIA-3P
-G3756         ou               οὐ             not          Adv
-G3588         tois             τοῖς           to those     Art-DMP
-G4100         pisteuousin      πιστεύουσιν ,  believing    V-PPA-DMP
-G235          alla             ἀλλὰ           but          Conj
-G3588         tois             τοῖς           to the       Art-DMP
-G571          apistois         ἀπίστοις ;     unbelievers  Adj-DMP
-G3588         hē               ἡ              those who    Art-NFS
-G1161         de               δὲ             moreover     Conj
-G4394         prophēteia       προφητεία ,    prophecy     N-NFS
-G3756         ou               οὐ             not          Adv
-G3588         tois             τοῖς           to the       Art-DMP
-G571          apistois         ἀπίστοις ,     unbelievers  Adj-DMP
-G235          alla             ἀλλὰ           but          Conj
-G3588         tois             τοῖς           to those     Art-DMP
-G4100         pisteuousin      πιστεύουσιν .  believing    V-PPA-DMP
+^G5620        hōste            ὥστε           So then      Conj
+^G3588        hai              αἱ             -            Art-NFP
+^G1100        glōssai          γλῶσσαι        tongues      N-NFP
+^G1519        eis              εἰς            for          Prep
+^G4592        sēmeion          σημεῖόν        a sign       N-ANS
+^G1510        eisin            εἰσιν ,        are          V-PIA-3P
+^G3756        ou               οὐ             not          Adv
+^G3588        tois             τοῖς           to those     Art-DMP
+^G4100        pisteuousin      πιστεύουσιν ,  believing    V-PPA-DMP
+^G235         alla             ἀλλὰ           but          Conj
+^G3588        tois             τοῖς           to the       Art-DMP
+^G571         apistois         ἀπίστοις ;     unbelievers  Adj-DMP
+^G3588        hē               ἡ              those who    Art-NFS
+^G1161        de               δὲ             moreover     Conj
+^G4394        prophēteia       προφητεία ,    prophecy     N-NFS
+^G3756        ou               οὐ             not          Adv
+^G3588        tois             τοῖς           to the       Art-DMP
+^G571         apistois         ἀπίστοις ,     unbelievers  Adj-DMP
+^G235         alla             ἀλλὰ           but          Conj
+^G3588        tois             τοῖς           to those     Art-DMP
+^G4100        pisteuousin      πιστεύουσιν .  believing    V-PPA-DMP
 ──────────────────────────────────────────────────────────────────────
 
 4592 sēmeíon
@@ -105611,9 +105640,9 @@ no God.
   John 14:9 - Jesus said to him, Have I been with you so long, and you still do not know me, Philip? Whoever has
   seen me has seen the Father. How can you say, Show us the Father? (ESV)
 
-  Hebrews 1:3 - And He is the radiance of His glory and the exact representation of His nature (G5287 hupostasis),
-  and upholds all things by the word of His power. When He had made purification of sins, He sat down at the right
-  hand of the Majesty on high,
+  Hebrews 1:3 - And He is the radiance of His glory and the exact representation of His nature ^(G5287
+  hupostasis), and upholds all things by the word of His power. When He had made purification of sins, He sat down
+  at the right hand of the Majesty on high,
 
   John 12:44-46 - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me.
   And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me
@@ -105646,7 +105675,7 @@ The peace Jesus brings is peace in Christ:
   one new man in place of the two, so making peace, and might reconcile us both to God in one body through the
   cross, thereby killing the hostility. (ESV)
 
-  Romans 8:6 - To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life and
+  Romans 8:6 - To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life and
   peace. (ESV)
 
   I Peter 5:14 - Greet one another with the kiss of love. Peace to all of you who are in Christ. (ESV)
@@ -105871,8 +105900,8 @@ sin:
   Galatians 3:12 - But the law is not of faith, rather The one who does them shall live by (zēsetai en) them.
   (ESV)
 
-  Romans 10:5 - For Moses writes about the righteousness that is based on the law, that the person who does (G4160
-  poiēsas; having done / having practiced) the commandments shall live by them. (ESV)
+  Romans 10:5 - For Moses writes about the righteousness that is based on the law, that the person who does
+  ^(G4160 poiēsas; having done / having practiced) the commandments shall live by them. (ESV)
 
   Leviticus 18:5 - You shall therefore keep my statutes and my rules; if a person does them, he shall live by
   them: I am the LORD. (ESV)
@@ -105990,7 +106019,7 @@ Making Jesus Christ our Master does not mean we say the law is evil, and we stil
 the measure we observe without it condemning us, bearing one another's burdens, behaving in accordance with sound
 doctrine while holding our faith in Jesus:
 
-  Galatians 3:12 - But the law is not of faith, rather The one who does (G4160 poiēsas; having done) them shall
+  Galatians 3:12 - But the law is not of faith, rather The one who does ^(G4160 poiēsas; having done) them shall
   live by them. (ESV)
 
 Where Galatians 3:12 says that the law is not of faith, it is talking about the Mosaic law, not Christ's law. When
@@ -106306,7 +106335,7 @@ in Jesus, trusting, believing and obeying Him.
   Matthew 5:10 - Blessed are those who are persecuted for righteousness' sake, for theirs is the kingdom of
   heaven. (ESV)
 
-  Matthew 5:3-9 - Blessed are the poor (G4434 ptōchoi; beggarly) in spirit, for theirs is the kingdom of heaven.
+  Matthew 5:3-9 - Blessed are the poor ^(G4434 ptōchoi; beggarly) in spirit, for theirs is the kingdom of heaven.
 
   Matthew 19:23-26 - And Jesus said to his disciples, Truly, I say to you, only with difficulty will a rich person
   enter the kingdom of heaven. Again I tell you, it is easier for a camel to go through the eye of a needle than
@@ -106499,30 +106528,30 @@ James 2:5 (Interlinear)
 ──────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek     Translation    Grammar
 ──────────────────────────────────────────────────────────────────────
-G191          Akousate         Ἀκούσατε ,   Listen        V-AMA-2P
-G80           adelphoi         ἀδελφοί      brothers      N-VMP
-G1473         mou              μου          my            PPro-G1S
-G27           agapētoi         ἀγαπητοί :   beloved       Adj-VMP
-G3756         ouch             οὐχ          not           Adv
-G3588         ho               ὁ            -             Art-NMS
-G2316         Theos            Θεὸς         God           N-NMS
-G1586         exelexato        ἐξελέξατο    has chosen    V-AIM-3S
-G3588         tous             τοὺς         the           Art-AMP
-G4434         ptōchous         πτωχοὺς      poor          Adj-AMP
-G3588         tō               τῷ           of            Art-DMS
-G2889         kosmō            κόσμῳ ,      this world    N-DMS
-G4145         plousious        πλουσίους    [to be] rich  Adj-AMP
-G1722         en               ἐν           in            Prep
-G4102         pistei           πίστει ,     faith         N-DFS
-G2532         kai              καὶ          and           Conj
-G2818         klēronomous      κληρονόμους  heirs         N-AMP
-G3588         tēs              τῆς          of the        Art-GFS
-G932          basileias        βασιλείας    kingdom       N-GFS
-G3739         hēs              ἧς           that          RelPro-GFS
-G1861         epēngeilato      ἐπηγγείλατο  he promised   V-AIM-3S
-G3588         tois             τοῖς         to those      Art-DMP
-G25           agapōsin         ἀγαπῶσιν     loving        V-PPA-DMP
-G846          auton            αὐτόν ?      him           PPro-AM3S
+^G191         Akousate         Ἀκούσατε ,   Listen        V-AMA-2P
+^G80          adelphoi         ἀδελφοί      brothers      N-VMP
+^G1473        mou              μου          my            PPro-G1S
+^G27          agapētoi         ἀγαπητοί :   beloved       Adj-VMP
+^G3756        ouch             οὐχ          not           Adv
+^G3588        ho               ὁ            -             Art-NMS
+^G2316        Theos            Θεὸς         God           N-NMS
+^G1586        exelexato        ἐξελέξατο    has chosen    V-AIM-3S
+^G3588        tous             τοὺς         the           Art-AMP
+^G4434        ptōchous         πτωχοὺς      poor          Adj-AMP
+^G3588        tō               τῷ           of            Art-DMS
+^G2889        kosmō            κόσμῳ ,      this world    N-DMS
+^G4145        plousious        πλουσίους    [to be] rich  Adj-AMP
+^G1722        en               ἐν           in            Prep
+^G4102        pistei           πίστει ,     faith         N-DFS
+^G2532        kai              καὶ          and           Conj
+^G2818        klēronomous      κληρονόμους  heirs         N-AMP
+^G3588        tēs              τῆς          of the        Art-GFS
+^G932         basileias        βασιλείας    kingdom       N-GFS
+^G3739        hēs              ἧς           that          RelPro-GFS
+^G1861        epēngeilato      ἐπηγγείλατο  he promised   V-AIM-3S
+^G3588        tois             τοῖς         to those      Art-DMP
+^G25          agapōsin         ἀγαπῶσιν     loving        V-PPA-DMP
+^G846         auton            αὐτόν ?      him           PPro-AM3S
 ──────────────────────────────────────────────────────────────────────
 
 40.3. Jesus explains how we can go about seeking the Kingdom of God and His righteousness - this is obedience (the
@@ -106687,7 +106716,7 @@ But because Jesus chose us out of the world, then the world hates us:
   thou thus dealt with us? behold, thy father and I have sought thee sorrowing. And he said unto them, How is it
   that ye sought me? wist ye not that I must be about my Father’s business? And they understood not the saying
   which he spake unto them. And he went down with them, and came to Nazareth, and was subject unto them: but his
-  mother kept (G1301 diatéreó) all these sayings in her heart. And Jesus increased in wisdom and stature, and in
+  mother kept ^(G1301 diatéreó) all these sayings in her heart. And Jesus increased in wisdom and stature, and in
   favour with God and man. (KJV)
 
 We should not render evil for evil. We should do good to all but especially towards our family in Christ. One's
@@ -108988,9 +109017,9 @@ of Jesus Christ and drinking of His blood. It's not just merely discrete event w
 the Lord's supper, but should, like faith, be happening continuously:
 
 John 6:56 (Interlinear)
-the [one] (G3588 ho) eating (G5176 trōgōn) of me (G1473 mou) the (G3588 tēn) flesh (G4561 sarka) and (G2532 kai)
-drinking (G4095 pinōn) of me (G1473 mou) the (G3588 to) blood (G129 haima) in (G1722 en) me (G1473 emoi) abides
-(G3306 menei) and I (G2504 kagō) in (G1722 en) him (G846 autō)
+the [one] ^(G3588 ho) eating ^(G5176 trōgōn) of me ^(G1473 mou) the ^(G3588 tēn) flesh ^(G4561 sarka) and ^(G2532
+kai) drinking ^(G4095 pinōn) of me ^(G1473 mou) the ^(G3588 to) blood ^(G129 haima) in ^(G1722 en) me ^(G1473
+emoi) abides ^(G3306 menei) and I ^(G2504 kagō) in ^(G1722 en) him ^(G846 autō)
 
 Being joined to the Lord, a person eats of His flesh and drinks of His blood. And in eating of His flesh and
 drinking of His blood, a person abides in Him:
@@ -109614,8 +109643,8 @@ Those in the Kingdom of Jesus Christ are priests:
 
 And Jesus is with us in Spirit:
 
-  II Corinthians 5:16 - From now on, therefore, we regard no one according to the flesh (G4561 sarx). Even though
-  we once regarded Christ according to the flesh (G4561 sarx), we regard him thus no longer. (ESV)
+  II Corinthians 5:16 - From now on, therefore, we regard no one according to the flesh ^(G4561 sarx). Even though
+  we once regarded Christ according to the flesh ^(G4561 sarx), we regard him thus no longer. (ESV)
 
   Matthew 18:20 - For where two or three are gathered in my name, there am I among them. (ESV)
 
@@ -109896,15 +109925,15 @@ Walking in the light is walking righteously, in love and holiness and truth:
   talk nor crude joking, which are out of place, but instead let there be thanksgiving. For you may be sure of
   this, that everyone who is sexually immoral or impure, or who is covetous (that is, an idolater), has no
   inheritance in the kingdom of Christ and God. Let no one deceive you with empty words, for because of these
-  things the wrath of God comes upon the sons of disobedience. Therefore do not associate (G1096 ginesthe; be)
-  (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness, but now you are light in the Lord.
-  Walk as children of light (for the fruit of light is found in all that is good and right and true), and try to
-  discern what is pleasing to the Lord. Take no part in the unfruitful works of darkness, but instead expose them.
-  For it is shameful even to speak of the things that they do in secret. But when anything is exposed by the
-  light, it becomes visible, for anything that becomes visible is light. Therefore it says, Awake, O sleeper, and
-  arise from the dead, and Christ will shine on you. Look carefully then how you walk, not as unwise but as wise,
-  making the best use of the time, because the days are evil. Therefore do not be foolish, but understand what the
-  will of the Lord is. (ESV)
+  things the wrath of God comes upon the sons of disobedience. Therefore do not associate ^(G1096 ginesthe; be)
+  ^(G4830 symmetochoi; partakers) wiith them; for at one time you were darkness, but now you are light in the
+  Lord. Walk as children of light (for the fruit of light is found in all that is good and right and true), and
+  try to discern what is pleasing to the Lord. Take no part in the unfruitful works of darkness, but instead
+  expose them. For it is shameful even to speak of the things that they do in secret. But when anything is exposed
+  by the light, it becomes visible, for anything that becomes visible is light. Therefore it says, Awake, O
+  sleeper, and arise from the dead, and Christ will shine on you. Look carefully then how you walk, not as unwise
+  but as wise, making the best use of the time, because the days are evil. Therefore do not be foolish, but
+  understand what the will of the Lord is. (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -110825,7 +110854,7 @@ for mercy, asking God to have mercy on us because Jesus died for our sins and th
 those who have faith in His blood. And God is just when He grants us mercy for a good conscience. But God is both
 just and the justifier.
 
-  Romans 3:21-31 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-31 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -111324,7 +111353,7 @@ Jesus delivers us from the present evil age, that we may seek to please God as s
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
   I Corinthians 10:14-31 - Therefore, my beloved, flee from idolatry. I speak as to sensible people; judge for
@@ -111410,11 +111439,11 @@ astray, away from the true God.
   for it is the number of a man, and his number is 666. (ESV)
 
 Revelation of John 13:18 (Interlinear)
-Here (G5602 Hōde) the (G3588 hē) wisdom (G4678 sophia) is (G1510 estin) the [one] (G3588 ho) having (G2192 echōn)
-understanding (G3563 noun) let him count (G5585 psēphisatō) the (G3588 ton) number (G706 arithmon) of the (G3588
-tou) beast (G2342 thēriou) number (G706 arithmos) indeed (G1063 gar) a man's (G444 anthrōpou) it is (G1510 estin)
-and (G2532 kai) the (G3588 ho) number [is] (G706 arithmos) of it (G846 autou) six hundred (G1812 hexakosioi) sixty
-(G1835 hexēkonta) six (G1803 hex)
+Here ^(G5602 Hōde) the ^(G3588 hē) wisdom ^(G4678 sophia) is ^(G1510 estin) the [one] ^(G3588 ho) having ^(G2192
+echōn) understanding ^(G3563 noun) let him count ^(G5585 psēphisatō) the ^(G3588 ton) number ^(G706 arithmon) of
+the ^(G3588 tou) beast ^(G2342 thēriou) number ^(G706 arithmos) indeed ^(G1063 gar) a man's ^(G444 anthrōpou) it
+is ^(G1510 estin) and ^(G2532 kai) the ^(G3588 ho) number [is] ^(G706 arithmos) of it ^(G846 autou) six hundred
+^(G1812 hexakosioi) sixty ^(G1835 hexēkonta) six ^(G1803 hex)
 
 48.2.1. Idolatry
 
@@ -111495,17 +111524,17 @@ Genesis 5:2 (Interlinear)
 ─────────────────────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration  Hebrew      Translation                 Grammar
 ─────────────────────────────────────────────────────────────────────────────────────────────
-H2145         zā·ḵār           זכר      Male               N‑ms
-H5347         ū·nə·qê·ḇāh      ונקבה    and female         Conj‑w ¦ N‑fs
-H1254         bə·rā·’ām;       בראם     He created them    V‑Qal‑Perf‑3ms ¦ 3mp
-H1288         way·ḇā·reḵ       ויברך    and He blessed     Conj‑w ¦ V‑Piel‑ConsecImperf‑3ms
-H853          ’ō·ṯām,          אתם      them               DirObjM ¦ 3mp
-H7121         way·yiq·rā       ויקרא    and called         Conj‑w ¦ V‑Qal‑ConsecImperf‑3ms
-H853          ’eṯ-             את־      -                  DirObjM
-H8034         šə·mām           שמם      their name         N‑msc ¦ 3mp
-H120          ’ā·ḏām,          אדם      Man                N‑ms
-H3117         bə·yō·wm         ביום     in the day         Prep‑b ¦ N‑msc
-H1254         hib·bā·rə·’ām.   הבראם׃ס  they were created  V‑Nifal‑Inf ¦ 3mp
+^H2145        zā·ḵār           זכר      Male               N‑ms
+^H5347        ū·nə·qê·ḇāh      ונקבה    and female         Conj‑w ¦ N‑fs
+^H1254        bə·rā·’ām;       בראם     He created them    V‑Qal‑Perf‑3ms ¦ 3mp
+^H1288        way·ḇā·reḵ       ויברך    and He blessed     Conj‑w ¦ V‑Piel‑ConsecImperf‑3ms
+^H853         ’ō·ṯām,          אתם      them               DirObjM ¦ 3mp
+^H7121        way·yiq·rā       ויקרא    and called         Conj‑w ¦ V‑Qal‑ConsecImperf‑3ms
+^H853         ’eṯ-             את־      -                  DirObjM
+^H8034        šə·mām           שמם      their name         N‑msc ¦ 3mp
+^H120         ’ā·ḏām,          אדם      Man                N‑ms
+^H3117        bə·yō·wm         ביום     in the day         Prep‑b ¦ N‑msc
+^H1254        hib·bā·rə·’ām.   הבראם׃ס  they were created  V‑Nifal‑Inf ¦ 3mp
 ─────────────────────────────────────────────────────────────────────────────────────────────
 
 youtube.com: The BEST Explanation of the Trinity You Will EVER Hear | @shamounian {@ChristOverAll-1} @time: 3 min
@@ -111910,9 +111939,9 @@ A Psalm of David:
   is in the house of Jehovah, For a length of days! (YLT)
 
 Psalms 23:6 (Interlinear)
-Surely (H389 ’aḵ) goodness (H2896 ṭō·wḇ) and mercy (H2617 wā·ḥe·seḏ) will pursue me (H7291 yir·də·pū·nî) all
-(H3605 kāl-) the days (H3117 yə·mê) of my life (H2416 ḥay·yāy;) and I will dwell (H3427 wə·šaḇ·tî) in the house
-(H1004 bə·ḇêṯ-) of YHWH (H3068 Yah·weh) for the length (H753 lə·’ō·reḵ) of days (H3117 yā·mîm.)
+Surely ^(H389 ’aḵ) goodness ^(H2896 ṭō·wḇ) and mercy ^(H2617 wā·ḥe·seḏ) will pursue me ^(H7291 yir·də·pū·nî) all
+^(H3605 kāl-) the days ^(H3117 yə·mê) of my life ^(H2416 ḥay·yāy;) and I will dwell ^(H3427 wə·šaḇ·tî) in the
+house ^(H1004 bə·ḇêṯ-) of YHWH ^(H3068 Yah·weh) for the length ^(H753 lə·’ō·reḵ) of days ^(H3117 yā·mîm.)
 
 50.1. The voice of Truth
 
@@ -112397,7 +112426,7 @@ Being led by the spirit involves following Christ's law. To be married to the ri
 not sin. Yes, yielding the fruit of the Spirit, but also necessarily walking by the Spirit:
 
   Galatians 5:13-16 - For you were called to freedom, brothers. Only do not use your freedom as an opportunity for
-  the flesh, but through love serve one another. For the whole law is fulfilled in one word (G3056 logō): You
+  the flesh, but through love serve one another. For the whole law is fulfilled in one word ^(G3056 logō): You
   shall love your neighbor as yourself. But if you bite and devour one another, watch out that you are not
   consumed by one another. But I say, walk by the Spirit, and you will not gratify the desires of the flesh. (ESV)
 
@@ -113796,8 +113825,8 @@ valuing) light:
 
 Genuine agape loves the light. The Truth of God is light and is good and is not wicked:
 
-  Romans 12:9 - Let love (G26 agapé) be genuine (G505 anupokritos). Abhor what is evil; hold fast to what is good.
-  (ESV)
+  Romans 12:9 - Let love ^(G26 agapé) be genuine ^(G505 anupokritos). Abhor what is evil; hold fast to what is
+  good. (ESV)
 
 In order to be faithful to God, you will start acting unpredictably to others who are still in darkness. Firstly,
 as happened to me, you may tell someone about Jesus for the first time. Also, you will be led amongst people in
@@ -113930,7 +113959,7 @@ spiritually that you do in bed with someone physically.
   a pure virgin to Christ. But I am afraid that as the serpent deceived Eve by his cunning, your thoughts will be
   led astray from a sincere and pure devotion to Christ. For if someone comes and proclaims another Jesus than the
   one we proclaimed, or if you receive a different spirit from the one you received, or if you accept a different
-  gospel (G3844 par’, contrary to) from the one you accepted, you put up with it readily enough. (ESV)
+  gospel ^(G3844 par’, contrary to) from the one you accepted, you put up with it readily enough. (ESV)
 
 Notice how II Cor 11:4 uses the greek word par which seems to translate to "contrary". OK, so if someone is
 speaking the same thing as Jesus and the Apostles, then great. But if they are preaching, say, against "repentance
@@ -114101,9 +114130,9 @@ Even our bodies will be imperishable:
 
 51.8.4. Jesus is incorruptible
 
-  Hebrews 1:3 - And He is the radiance of His glory and the exact representation of His nature (G5287 hupostasis),
-  and upholds all things by the word of His power. When He had made purification of sins, He sat down at the right
-  hand of the Majesty on high,
+  Hebrews 1:3 - And He is the radiance of His glory and the exact representation of His nature ^(G5287
+  hupostasis), and upholds all things by the word of His power. When He had made purification of sins, He sat down
+  at the right hand of the Majesty on high,
 
   Matthew 24:35 - Heaven and earth will pass away, but my words will not pass away.
 
@@ -115138,7 +115167,7 @@ Revelation of John 16:11), God's soul hates them because they're wicked in rejec
 loving bearing with them has been resisted even to the point of the day of judgement. God bears with the evil but
 there is day appointed where He will judge the world in righteousness through Jesus Christ:
 
-  Psalms 11:5 - The LORD tests the righteous, but his soul hates the wicked and the one who loves violence (H2555
+  Psalms 11:5 - The LORD tests the righteous, but his soul hates the wicked and the one who loves violence ^(H2555
   ḥā·mās; violence, cruelty, injustice). (ESV)
 
   Mark 8:34-38 - And he called to him the crowd with his disciples and said to them, If anyone would come after
@@ -115811,9 +115840,9 @@ have to really get our mind away from the flesh and onto the Spirit for multiple
   Romans 13:14 - But put on the Lord Jesus Christ, and make no provision for the flesh, to gratify its desires.
   (ESV)
 
-  Romans 8:6-7 - To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life and
-  peace. For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to God's
-  law; indeed, it cannot. (ESV)
+  Romans 8:6-7 - To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to
+  God's law; indeed, it cannot. (ESV)
 
 I guess where a person is positioned may have a lot to do also with what laws person disagrees with and teaches
 others to disagree with, or conversely practices and teaches others to comply with, and noone who practices sexual
@@ -116188,17 +116217,17 @@ Genesis 5:2 (Interlinear)
 ─────────────────────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration  Hebrew      Translation                 Grammar
 ─────────────────────────────────────────────────────────────────────────────────────────────
-H2145         zā·ḵār           זכר      Male               N‑ms
-H5347         ū·nə·qê·ḇāh      ונקבה    and female         Conj‑w ¦ N‑fs
-H1254         bə·rā·’ām;       בראם     He created them    V‑Qal‑Perf‑3ms ¦ 3mp
-H1288         way·ḇā·reḵ       ויברך    and He blessed     Conj‑w ¦ V‑Piel‑ConsecImperf‑3ms
-H853          ’ō·ṯām,          אתם      them               DirObjM ¦ 3mp
-H7121         way·yiq·rā       ויקרא    and called         Conj‑w ¦ V‑Qal‑ConsecImperf‑3ms
-H853          ’eṯ-             את־      -                  DirObjM
-H8034         šə·mām           שמם      their name         N‑msc ¦ 3mp
-H120          ’ā·ḏām,          אדם      Man                N‑ms
-H3117         bə·yō·wm         ביום     in the day         Prep‑b ¦ N‑msc
-H1254         hib·bā·rə·’ām.   הבראם׃ס  they were created  V‑Nifal‑Inf ¦ 3mp
+^H2145        zā·ḵār           זכר      Male               N‑ms
+^H5347        ū·nə·qê·ḇāh      ונקבה    and female         Conj‑w ¦ N‑fs
+^H1254        bə·rā·’ām;       בראם     He created them    V‑Qal‑Perf‑3ms ¦ 3mp
+^H1288        way·ḇā·reḵ       ויברך    and He blessed     Conj‑w ¦ V‑Piel‑ConsecImperf‑3ms
+^H853         ’ō·ṯām,          אתם      them               DirObjM ¦ 3mp
+^H7121        way·yiq·rā       ויקרא    and called         Conj‑w ¦ V‑Qal‑ConsecImperf‑3ms
+^H853         ’eṯ-             את־      -                  DirObjM
+^H8034        šə·mām           שמם      their name         N‑msc ¦ 3mp
+^H120         ’ā·ḏām,          אדם      Man                N‑ms
+^H3117        bə·yō·wm         ביום     in the day         Prep‑b ¦ N‑msc
+^H1254        hib·bā·rə·’ām.   הבראם׃ס  they were created  V‑Nifal‑Inf ¦ 3mp
 ─────────────────────────────────────────────────────────────────────────────────────────────
 
 That is certainly true for two people (1 male and one female) who have been joined together by God. God joins man
@@ -116677,7 +116706,7 @@ We should keep away from any brother who is walking in idleness and not in accor
   2 Thessalonians 3:8-10 - nor did we eat anyone's bread without paying for it, but with toil and labor we worked
   night and day, that we might not be a burden to any of you. It was not because we do not have that right, but to
   give you in ourselves an example to imitate. For even when we were with you, we would give you this command: If
-  anyone is not willing (G2309 thelei; is willing) to work, let him not eat. (ESV)
+  anyone is not willing ^(G2309 thelei; is willing) to work, let him not eat. (ESV)
 
   I Thessalonians 5:12-14 - We ask you, brothers, to respect those who labor among you and are over you in the
   Lord and admonish you, and to esteem them very highly in love because of their work. Be at peace among
@@ -117048,8 +117077,8 @@ valuing) light:
 
 Genuine agape loves the light. The Truth of God is light and is good and is not wicked:
 
-  Romans 12:9 - Let love (G26 agapé) be genuine (G505 anupokritos). Abhor what is evil; hold fast to what is good.
-  (ESV)
+  Romans 12:9 - Let love ^(G26 agapé) be genuine ^(G505 anupokritos). Abhor what is evil; hold fast to what is
+  good. (ESV)
 
 Thus so (Houtōs) (in this way) did God love (G25 agapaó - value,treasure) the world, that He gave His
 Only-Begotten (G3439. monogenēs - unique,only begotten) Son that (G2443 hina - in order that) everyone who is
@@ -117167,7 +117196,7 @@ is the whole duty of man. (ESV)
 • I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever
 says I know him but does not keep his commandments is a liar, and the truth is not in him, but whoever
 keeps his word, in him truly the love of God is perfected. By this we may be sure that we are in him:
-whoever says he abides in him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in
+whoever says he abides in him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in
 the same way in which he walked. (ESV)
 • I Peter 2:17 - Honor everyone. Love the brotherhood. Fear God. Honor the emperor. (ESV)
 
@@ -117186,8 +117215,8 @@ The ruler of this world has been judged:
   I Corinthians 11:32 - But when we are judged by the Lord, we are disciplined so that we may not be condemned
   along with the world. (ESV)
 
-  John 3:18 - Whoever believes in him is not condemned (G2919 krinetai: is judged V-PIM/P-3S), but whoever does
-  not believe is condemned already (G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
+  John 3:18 - Whoever believes in him is not condemned ^(G2919 krinetai: is judged V-PIM/P-3S), but whoever does
+  not believe is condemned already ^(G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
   the name of the only Son of God. (ESV)
 
 People who love God would receive Jesus and they wouldn't be idolators and they wouldn't have no agape love for
@@ -117798,8 +117827,8 @@ ourselves. Faith continues. I think it's really important to believe, trust in a
 Abraham's faith was like - it was believing, trusting and obedient:
 
   Romans 3:20-26 - For by works of the law no human being will be justified in his sight, since through the law
-  comes knowledge of sin. But now the righteousness of God has been manifested apart from (G5565 chōris) the law
-  (G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in
+  comes knowledge of sin. But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law
+  ^(G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in
   Jesus Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory
   of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put
   forward as a propitiation by his blood, to be received by faith. This was to show God's righteousness, because
@@ -117895,9 +117924,9 @@ God's name was in the angel:
 "Having believed" is just the starting point, but needs to continue, and all of that believing is obedient to
 God's commandment (I John 3:23, John 14:1, II Peter 2:20-22, John 12:49-50):
 
-  John 8:31-32 - So Jesus said to the Jews who had believed (G4100 pepisteukotas; having believed) in him, If you
-  abide (G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
-  you will know the truth (G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
+  John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
+  abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
+  you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
   free. (ESV)
 
   Romans 10:14-21 - But how are they to call on him in whom they have not believed? And how are they to believe in
@@ -118069,11 +118098,11 @@ I think that Matt 1 shows that Mary was not perpetually a virgin because the wor
 refrained from having sex with his wife Mary up until the birth of Jesus:
 
   Matthew 1:24-25 - When Joseph woke from sleep, he did as the angel of the Lord commanded him: he took his wife,
-  but knew her not until (G2193 heōs; until) she had given birth to a son. And he called his name Jesus. (ESV)
+  but knew her not until ^(G2193 heōs; until) she had given birth to a son. And he called his name Jesus. (ESV)
 
 I think that the most obvious interpretation of Matt 13:53-57 would not exclude these "brothers" and "sisters"
 from being biologically descended from Mary, Jesus' mother, and contributing to my reasoning is that the word
-"household" (G3614 oikia; household) is used. Also, the people questioning seemed to be exercising fleshly
+"household" ^(G3614 oikia; household) is used. Also, the people questioning seemed to be exercising fleshly
 thinking (And they took offense at him), so probably were also thinking "brothers and sisters of natural birth
 from Mary":
 
@@ -118082,7 +118111,7 @@ from Mary":
   wisdom and these mighty works? Is not this the carpenter's son? Is not his mother called Mary? And are not his
   brothers James and Joseph and Simon and Judas? And are not all his sisters with us? Where then did this man get
   all these things? And they took offense at him. But Jesus said to them, A prophet is not without honor except in
-  his hometown and in his own household (G3614 oikia; household). (ESV)
+  his hometown and in his own household ^(G3614 oikia; household). (ESV)
 
 So when Jesus refers to his mother, brothers and sisters here, it's different, because Jesus is talking about
 spiritual family:
@@ -118685,7 +118714,7 @@ we need to be those who "get back up" and continue on in faith:
 Before and after getting born-again of the Spirit, we have to go on walking by faith:
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -119501,7 +119530,7 @@ Heaven and earth have not passed away yet and neither has the Law:
 Being led by the spirit involves following Christ's law:
 
   Galatians 5:13-16 - For you were called to freedom, brothers. Only do not use your freedom as an opportunity for
-  the flesh, but through love serve one another. For the whole law is fulfilled in one word (G3056 logō): You
+  the flesh, but through love serve one another. For the whole law is fulfilled in one word ^(G3056 logō): You
   shall love your neighbor as yourself. But if you bite and devour one another, watch out that you are not
   consumed by one another. But I say, walk by the Spirit, and you will not gratify the desires of the flesh. (ESV)
 
@@ -120086,9 +120115,9 @@ keeping the full law perfectly including perfectly fulfilled in works to avoid b
   Galatians 3:10-13 - For all who rely on works of the law are under a curse; for it is written, Cursed be
   everyone who does not abide by all things written in the Book of the Law, and do them. Now it is evident
   that no one is justified before God by the law, for The righteous shall live by faith. But the law is not of
-  faith, rather The one who does (G4160 poiēsas; having done) them shall live by them. Christ redeemed us from
-  the curse of the law by becoming a curse for us—for it is written, Cursed is everyone who is hanged on a
-  tree— (ESV)
+  faith, rather The one who does ^(G4160 poiēsas; having done) them shall live by them. Christ redeemed us
+  from the curse of the law by becoming a curse for us—for it is written, Cursed is everyone who is hanged on
+  a tree— (ESV)
 
 Those who keep God's commandments and and the righteousness of faith / the testimony of Jesus will be called
 great in the kingdom:
@@ -120103,9 +120132,9 @@ keeping the full law perfectly including perfectly fulfilled in works to avoid b
   Galatians 3:10-13 - For all who rely on works of the law are under a curse; for it is written, Cursed be
   everyone who does not abide by all things written in the Book of the Law, and do them. Now it is evident
   that no one is justified before God by the law, for The righteous shall live by faith. But the law is not of
-  faith, rather The one who does (G4160 poiēsas; having done) them shall live by them. Christ redeemed us from
-  the curse of the law by becoming a curse for us—for it is written, Cursed is everyone who is hanged on a
-  tree— (ESV)
+  faith, rather The one who does ^(G4160 poiēsas; having done) them shall live by them. Christ redeemed us
+  from the curse of the law by becoming a curse for us—for it is written, Cursed is everyone who is hanged on
+  a tree— (ESV)
 
 It is humility to keep God's commandments by faith (and not works), accountable to God who sees in secret.
 
@@ -120427,15 +120456,15 @@ Walking in the light is walking righteously, in love and holiness and truth:
   talk nor crude joking, which are out of place, but instead let there be thanksgiving. For you may be sure of
   this, that everyone who is sexually immoral or impure, or who is covetous (that is, an idolater), has no
   inheritance in the kingdom of Christ and God. Let no one deceive you with empty words, for because of these
-  things the wrath of God comes upon the sons of disobedience. Therefore do not associate (G1096 ginesthe; be)
-  (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness, but now you are light in the Lord.
-  Walk as children of light (for the fruit of light is found in all that is good and right and true), and try to
-  discern what is pleasing to the Lord. Take no part in the unfruitful works of darkness, but instead expose them.
-  For it is shameful even to speak of the things that they do in secret. But when anything is exposed by the
-  light, it becomes visible, for anything that becomes visible is light. Therefore it says, Awake, O sleeper, and
-  arise from the dead, and Christ will shine on you. Look carefully then how you walk, not as unwise but as wise,
-  making the best use of the time, because the days are evil. Therefore do not be foolish, but understand what the
-  will of the Lord is. (ESV)
+  things the wrath of God comes upon the sons of disobedience. Therefore do not associate ^(G1096 ginesthe; be)
+  ^(G4830 symmetochoi; partakers) wiith them; for at one time you were darkness, but now you are light in the
+  Lord. Walk as children of light (for the fruit of light is found in all that is good and right and true), and
+  try to discern what is pleasing to the Lord. Take no part in the unfruitful works of darkness, but instead
+  expose them. For it is shameful even to speak of the things that they do in secret. But when anything is exposed
+  by the light, it becomes visible, for anything that becomes visible is light. Therefore it says, Awake, O
+  sleeper, and arise from the dead, and Christ will shine on you. Look carefully then how you walk, not as unwise
+  but as wise, making the best use of the time, because the days are evil. Therefore do not be foolish, but
+  understand what the will of the Lord is. (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -121136,8 +121165,8 @@ reject Him as King, or as Christ, if they don't submit to God's righteousness) t
 not have true faith in God, that they do not do what Abraham did, they do not have the love of God, the love of
 the Truth in them:
 
-  Romans 10:4 - For Christ is the end (G5056 telos) of the law (G3551 nomos) for righteousness (G1343 dikaiosune)
-  to everyone who believes (G4100 pisteuo, trusts). (ESV)
+  Romans 10:4 - For Christ is the end ^(G5056 telos) of the law ^(G3551 nomos) for righteousness ^(G1343
+  dikaiosune) to everyone who believes ^(G4100 pisteuo, trusts). (ESV)
 
   Galatians 3:22-27 - But the Scripture imprisoned everything under sin, so that the promise by faith in Jesus
   Christ might be given to those who believe. Now before faith came, we were held captive under the law,
@@ -121172,7 +121201,7 @@ the Truth in them:
 
 The faith we must have is still law, but it's not a law of works:
 
-  Romans 3:21-31 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-31 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -121223,9 +121252,9 @@ A new creation lives for Christ:
   II Corinthians 5:14-17 - For the love of Christ controls us, because we have concluded this: that one has died
   for all, therefore all have died; and he died for all, that those who live might no longer live for themselves
   but for him who for their sake died and was raised. From now on, therefore, we regard no one according to the
-  flesh (G4561 sarx). Even though we once regarded Christ according to the flesh (G4561 sarx), we regard him thus
-  no longer. Therefore, if anyone is in Christ, he is a new creation (G2537 kainē; new) (G2937 ktisis; creation).
-  The old has passed away; behold, the new has come.
+  flesh ^(G4561 sarx). Even though we once regarded Christ according to the flesh ^(G4561 sarx), we regard him
+  thus no longer. Therefore, if anyone is in Christ, he is a new creation (G2537 kainē; new) (G2937 ktisis;
+  creation). The old has passed away; behold, the new has come.
 
 People who are now in Christ are a new creation (G2537 kainē; new) (G2937 ktisis; creation), and we should be
 transitioning into the new. That might take some shaking off of old things, and involves being sanctified by
@@ -121236,19 +121265,19 @@ II Corinthians 5:17 (Interlinear)
 ───────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek       Translation     Grammar
 ───────────────────────────────────────────────────────────────────────
-G5620         hōste            ὥστε        Therefore         Conj
-G1487         ei               εἴ          if                Conj
-G5100         tis              τις         anyone            IPro-NMS
-G1722         en               ἐν          [is] in           Prep
-G5547         Christō          Χριστῷ ,    Christ            N-DMS
-G2537         kainē            καινὴ       [he is] a new     Adj-NFS
-G2937         ktisis           κτίσις .    creation          N-NFS
-G3588         ta               τὰ          the               Art-NNP
-G744          archaia          ἀρχαῖα      old things        Adj-NNP
-G3928         parēlthen        παρῆλθεν ;  have passed away  V-AIA-3S
-G3708         idou             ἰδοὺ ,      Behold            V-AMA-2S
-G1096         gegonen          γέγονεν     has emerged       V-RIA-3S
-G2537         kaina            καινά .     [the] new         Adj-NNP
+^G5620        hōste            ὥστε        Therefore         Conj
+^G1487        ei               εἴ          if                Conj
+^G5100        tis              τις         anyone            IPro-NMS
+^G1722        en               ἐν          [is] in           Prep
+^G5547        Christō          Χριστῷ ,    Christ            N-DMS
+^G2537        kainē            καινὴ       [he is] a new     Adj-NFS
+^G2937        ktisis           κτίσις .    creation          N-NFS
+^G3588        ta               τὰ          the               Art-NNP
+^G744         archaia          ἀρχαῖα      old things        Adj-NNP
+^G3928        parēlthen        παρῆλθεν ;  have passed away  V-AIA-3S
+^G3708        idou             ἰδοὺ ,      Behold            V-AMA-2S
+^G1096        gegonen          γέγονεν     has emerged       V-RIA-3S
+^G2537        kaina            καινά .     [the] new         Adj-NNP
 ───────────────────────────────────────────────────────────────────────
 
   Matthew 20:27-28 - and whoever would be first among you must be your slave, even as the Son of Man came not to
@@ -121320,7 +121349,7 @@ walks in the footsteps of the faith that Abraham had before he was circumcised.
   the wilderness: Prepare the way of the Lord, make his paths straight. Every valley shall be filled, and every
   mountain and hill shall be made low, and the crooked shall become straight, and the rough places shall become
   level ways, and all flesh shall see the salvation of God. He said therefore to the crowds that came out to be
-  baptized by him, You brood of vipers! Who warned you to flee from (G575 apo; from, away from, of, by) the wrath
+  baptized by him, You brood of vipers! Who warned you to flee from ^(G575 apo; from, away from, of, by) the wrath
   to come? Bear fruits in keeping with repentance. And do not begin to say to yourselves, We have Abraham as our
   father. For I tell you, God is able from these stones to raise up children for Abraham.
 
@@ -121713,7 +121742,7 @@ God gives the Spirit to help keep the commandments. The gospel is in part about 
 actually speaking part of the gospel in the way the man on the cross next to Jesus also spoke part of the full
 gospel message. They deserve the punishment but Jesus has done no wrong.
 
-  Galatians 5:14-16 - For the whole law is fulfilled in one word (G3056 logō): You shall love your neighbor as
+  Galatians 5:14-16 - For the whole law is fulfilled in one word ^(G3056 logō): You shall love your neighbor as
   yourself. But if you bite and devour one another, watch out that you are not consumed by one another. But I say,
   walk by the Spirit, and you will not gratify the desires of the flesh. (ESV)
 
@@ -122111,8 +122140,8 @@ please God.
   likeness of sinful flesh and for sin, he condemned sin in the flesh, in order that the righteous requirement of
   the law might be fulfilled in us, who walk not according to the flesh but according to the Spirit. For those who
   live according to the flesh set their minds on the things of the flesh, but those who live according to the
-  Spirit set their minds on the things of the Spirit. To set the mind on the flesh (G4561 sarx) is death, but to
-  set the mind on the Spirit is life and peace. For the mind that is set on the flesh (G4561 sarx) is hostile to
+  Spirit set their minds on the things of the Spirit. To set the mind on the flesh ^(G4561 sarx) is death, but to
+  set the mind on the Spirit is life and peace. For the mind that is set on the flesh ^(G4561 sarx) is hostile to
   God, for it does not submit to God's law; indeed, it cannot. Those who are in the flesh cannot please God. (ESV)
 
   Hebrews 11:6 - And without faith it is impossible to please him, for whoever would draw near to God must believe
@@ -122376,8 +122405,8 @@ He Himself for is the peace of us - having made - both one and the barrier of th
 hostility
 
 Ephesians 2:15 (Interlinear)
-in the flesh of Him (G846 autou) , the law - of commandments in ordinances having annulled (G2673 katargēsas) so
-that the two He might create in Himself (G848 hautō) into one new man making peace
+in the flesh of Him ^(G846 autou) , the law - of commandments in ordinances having annulled ^(G2673 katargēsas) so
+that the two He might create in Himself ^(G848 hautō) into one new man making peace
 
 By faith we obey Christ first and foremost to be justified and to arrive at the knowledge of Christ and of God -
 we obey Jesus to arrive at knowing God:
@@ -122500,9 +122529,9 @@ We can have and should have a faith that loves the truth, loves Jesus, even if w
   I Peter 1:8-11 - Though you have not seen him, you love him. Though you do not now see him, you believe in him
   and rejoice with joy that is inexpressible and filled with glory, obtaining the outcome of your faith, the
   salvation of your souls. Concerning this salvation, the prophets who prophesied about the grace that was to be
-  yours searched and inquired carefully, inquiring what person or time (G2540 kairós) the Spirit of Christ in them
-  was indicating when he predicted the sufferings of Christ and the subsequent (G3326 meta, contingent) glories.
-  (ESV)
+  yours searched and inquired carefully, inquiring what person or time ^(G2540 kairós) the Spirit of Christ in
+  them was indicating when he predicted the sufferings of Christ and the subsequent ^(G3326 meta, contingent)
+  glories. (ESV)
 
 "Kairós" is qualitative and "xrónos" is quantitative:
 
@@ -122514,7 +122543,7 @@ G5550 xrónos
 time (in general), especially viewed in sequence (a "succession of moments"); time in duration in the
 physical-space world, sovereignly apportioned by God to each person.
 
-In the ESV translation of I Peter 1:11, the word 'subsequent' represents the Greek word 'meta' (G3326 meta,
+In the ESV translation of I Peter 1:11, the word 'subsequent' represents the Greek word 'meta' ^(G3326 meta,
 contingent), but I think that an English translation would better translate 'meta' as "contingent" because that
 opens up to the reader the potential to be understood in a quantitatively chonological timelessness way as
 'kairós' is also chronologically quantitatively neither here nor there. So in the original text, I think the Greek
@@ -123211,10 +123240,10 @@ Son of God will come to them and make our home with them:
 
 55.11.1. The kingdom of heaven belongs to people who are poor (G4434 ptōchoi; beggarly) in spirit
 
-  Matthew 5:3 - Blessed are the poor (G4434 ptōchoi; beggarly) in spirit, for theirs is the kingdom of heaven.
+  Matthew 5:3 - Blessed are the poor ^(G4434 ptōchoi; beggarly) in spirit, for theirs is the kingdom of heaven.
   (ESV)
 
-Condition: Those who are poor (G4434 ptōchoi; beggarly) in spirit
+Condition: Those who are poor ^(G4434 ptōchoi; beggarly) in spirit
 Promise: They will inherit the kingdom of Heaven
 
 youtube.com: Why The Kingdom of Heaven Is Only For THESE People In Matthew 5:1-10 | Jason Camacho
@@ -124845,9 +124874,9 @@ weakened by the flesh, could not do. By sending his own Son in the likeness of s
 condemned sin in the flesh, in order that the righteous requirement of the law might be fulfilled in us, who
 walk not according to the flesh but according to the Spirit. For those who live according to the flesh set
 their minds on the things of the flesh, but those who live according to the Spirit set their minds on the
-things of the Spirit. To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is
-life and peace. For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit
-to God's law; indeed, it cannot. (ESV)
+things of the Spirit. To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit
+is life and peace. For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not
+submit to God's law; indeed, it cannot. (ESV)
 
 "ringing a bell … like, there's no condemnation in Christ Jesus."
 
@@ -125041,7 +125070,7 @@ unfaithful/disobedient so-called Christian:
   from the LORD. (ESV)
 
   Revelation of John 2:2 - I know your works, your toil and your patient endurance, and how you cannot bear
-  (G941 bastazó , to bear, carry, endure, support) with those who are evil, but have tested those who call
+  ^(G941 bastazó , to bear, carry, endure, support) with those who are evil, but have tested those who call
   themselves apostles and are not, and found them to be false. (ESV)
 
 All of us have a duty to keep God's commandments for us, (notably Christ's commandments). The strong [of
@@ -125144,8 +125173,8 @@ confess (G3670 homologeó) sin and repent:
   sin, he condemned sin in the flesh, in order that the righteous requirement of the law might be fulfilled in
   us, who walk not according to the flesh but according to the Spirit. For those who live according to the
   flesh set their minds on the things of the flesh, but those who live according to the Spirit set their minds
-  on the things of the Spirit. To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the
-  Spirit is life and peace. For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does
+  on the things of the Spirit. To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the
+  Spirit is life and peace. For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does
   not submit to God's law; indeed, it cannot. (ESV)
 
   Romans 7:14-25 - For we know that the law is spiritual, but I am of the flesh, sold under sin. I do not
@@ -125766,22 +125795,22 @@ Matthew 6:14 (Interlinear)
 ─────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek     Translation    Grammar
 ─────────────────────────────────────────────────────────────────────
-G1437         Ean              Ἐὰν          if            Conj
-G1063         gar              γὰρ          indeed        Conj
-G863          aphēte           ἀφῆτε        you forgive   V-ASA-2P
-G3588         tois             τοῖς         -             Art-DMP
-G444          anthrōpois       ἀνθρώποις    men           N-DMP
-G3588         ta               τὰ           the           Art-ANP
-G3900         paraptōmata      παραπτώματα  trespasses    N-ANP
-G846          autōn            αὐτῶν ,      of them       PPro-GM3P
-G863          aphēsei          ἀφήσει       will forgive  V-FIA-3S
-G2532         kai              καὶ          also          Conj
-G4771         hymin            ὑμῖν         you           PPro-D2P
-G3588         ho               ὁ            the           Art-NMS
-G3962         Patēr            Πατὴρ        Father        N-NMS
-G4771         hymōn            ὑμῶν         of you        PPro-G2P
-G3588         ho               ὁ            -             Art-NMS
-G3770         ouranios         οὐράνιος .   heavenly      Adj-NMS
+^G1437        Ean              Ἐὰν          if            Conj
+^G1063        gar              γὰρ          indeed        Conj
+^G863         aphēte           ἀφῆτε        you forgive   V-ASA-2P
+^G3588        tois             τοῖς         -             Art-DMP
+^G444         anthrōpois       ἀνθρώποις    men           N-DMP
+^G3588        ta               τὰ           the           Art-ANP
+^G3900        paraptōmata      παραπτώματα  trespasses    N-ANP
+^G846         autōn            αὐτῶν ,      of them       PPro-GM3P
+^G863         aphēsei          ἀφήσει       will forgive  V-FIA-3S
+^G2532        kai              καὶ          also          Conj
+^G4771        hymin            ὑμῖν         you           PPro-D2P
+^G3588        ho               ὁ            the           Art-NMS
+^G3962        Patēr            Πατὴρ        Father        N-NMS
+^G4771        hymōn            ὑμῶν         of you        PPro-G2P
+^G3588        ho               ὁ            -             Art-NMS
+^G3770        ouranios         οὐράνιος .   heavenly      Adj-NMS
 ─────────────────────────────────────────────────────────────────────
 
 See how that after receiving the Holy Spirit it's very important that we forgive others for their sake too:
@@ -127088,7 +127117,7 @@ Saying that Jesus Christ is I AM is still not saying that the Son of God is Fath
 God.
 
 biblehub.com: John 8:24 Interlinear
-I said therefore to you that you will die in the sins of you if for not you believe that I am (G1473 egō G1510
+I said therefore to you that you will die in the sins of you if for not you believe that I am (G1473 egō ^G1510
 eimi I AM or I am He) you will die in the sins of you
 
 John 8:24 (Interlinear)
@@ -127096,32 +127125,32 @@ John 8:24 (Interlinear)
 ────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration     Greek     Translation   Grammar
 ────────────────────────────────────────────────────────────────────
-G3004         eipon            εἶπον        I said        V-AIA-1S
-G3767         oun              οὖν          therefore     Conj
-G4771         hymin            ὑμῖν         to you        PPro-D2P
-G3754         hoti             ὅτι          that          Conj
-G599          apothaneisthe    ἀποθανεῖσθε  you will die  V-FIM-2P
-G1722         en               ἐν           in            Prep
-G3588         tais             ταῖς         the           Art-DFP
-G266          hamartiais       ἁμαρτίαις    sins          N-DFP
-G4771         hymōn            ὑμῶν ;       of you        PPro-G2P
-G1437         ean              ἐὰν          if            Conj
-G1063         gar              γὰρ          indeed        Conj
-G3361         mē               μὴ           not           Adv
-G4100         pisteusēte       πιστεύσητε   you believe   V-ASA-2P
-G3754         hoti             ὅτι          that          Conj
-G1473         egō              ἐγώ          I             PPro-N1S
-G1510         eimi             εἰμι ,       am [he]       V-PIA-1S
-G599          apothaneisthe    ἀποθανεῖσθε  you will die  V-FIM-2P
-G1722         en               ἐν           in            Prep
-G3588         tais             ταῖς         the           Art-DFP
-G266          hamartiais       ἁμαρτίαις    sins          N-DFP
-G4771         hymōn            ὑμῶν .       of you        PPro-G2P
+^G3004        eipon            εἶπον        I said        V-AIA-1S
+^G3767        oun              οὖν          therefore     Conj
+^G4771        hymin            ὑμῖν         to you        PPro-D2P
+^G3754        hoti             ὅτι          that          Conj
+^G599         apothaneisthe    ἀποθανεῖσθε  you will die  V-FIM-2P
+^G1722        en               ἐν           in            Prep
+^G3588        tais             ταῖς         the           Art-DFP
+^G266         hamartiais       ἁμαρτίαις    sins          N-DFP
+^G4771        hymōn            ὑμῶν ;       of you        PPro-G2P
+^G1437        ean              ἐὰν          if            Conj
+^G1063        gar              γὰρ          indeed        Conj
+^G3361        mē               μὴ           not           Adv
+^G4100        pisteusēte       πιστεύσητε   you believe   V-ASA-2P
+^G3754        hoti             ὅτι          that          Conj
+^G1473        egō              ἐγώ          I             PPro-N1S
+^G1510        eimi             εἰμι ,       am [he]       V-PIA-1S
+^G599         apothaneisthe    ἀποθανεῖσθε  you will die  V-FIM-2P
+^G1722        en               ἐν           in            Prep
+^G3588        tais             ταῖς         the           Art-DFP
+^G266         hamartiais       ἁμαρτίαις    sins          N-DFP
+^G4771        hymōn            ὑμῶν .       of you        PPro-G2P
 ────────────────────────────────────────────────────────────────────
 
 We are not to be led astray by false christs:
 
-  Mark 13:6 - Many will come in the name of Me saying - I am [He] (G1473 egō G1510 eimi I AM or I am He) and many
+  Mark 13:6 - Many will come in the name of Me saying - I am [He] (G1473 egō ^G1510 eimi I AM or I am He) and many
   they will mislead (Interlinear)
 
 Mark 13:6 (Interlinear)
@@ -127129,19 +127158,19 @@ Mark 13:6 (Interlinear)
 ────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration      Greek         Translation      Grammar
 ────────────────────────────────────────────────────────────────────────────
-G4183         polloi           πολλοὶ         many               Adj-NMP
-G2064         eleusontai       ἐλεύσονται     will come          V-FIM-3P
-G1909         epi              ἐπὶ            in                 Prep
-G3588         tō               τῷ             the                Art-DNS
-G3686         onomati          ὀνόματί        name               N-DNS
-G1473         mou              μου ,          of me              PPro-G1S
-G3004         legontes         λέγοντες ,     saying             V-PPA-NMP
-G3754         hoti             ὅτι            -                  Conj
-G1473         Egō              Ἐγώ            I                  PPro-N1S
-G1510         eimi             εἰμι ,         am [he]            V-PIA-1S
-G2532         kai              καὶ            and                Conj
-G4183         pollous          πολλοὺς        many               Adj-AMP
-G4105         planēsousin      πλανήσουσιν .  they will mislead  V-FIA-3P
+^G4183        polloi           πολλοὶ         many               Adj-NMP
+^G2064        eleusontai       ἐλεύσονται     will come          V-FIM-3P
+^G1909        epi              ἐπὶ            in                 Prep
+^G3588        tō               τῷ             the                Art-DNS
+^G3686        onomati          ὀνόματί        name               N-DNS
+^G1473        mou              μου ,          of me              PPro-G1S
+^G3004        legontes         λέγοντες ,     saying             V-PPA-NMP
+^G3754        hoti             ὅτι            -                  Conj
+^G1473        Egō              Ἐγώ            I                  PPro-N1S
+^G1510        eimi             εἰμι ,         am [he]            V-PIA-1S
+^G2532        kai              καὶ            and                Conj
+^G4183        pollous          πολλοὺς        many               Adj-AMP
+^G4105        planēsousin      πλανήσουσιν .  they will mislead  V-FIA-3P
 ────────────────────────────────────────────────────────────────────────────
 
 62.1.63.
@@ -128334,20 +128363,20 @@ immorality and other sin
   I Timothy 2:10 - but rather by means of good works (G2041 ergon), as is proper for women making a claim to
   godliness.
 
-  I Timothy 3:16 - By common confession, great is the mystery (G3466 musterion) of godliness (G2150 eusebeia): He
-  who (G3739 hos) was revealed in the flesh (G4561 sarx), Was vindicated in the Spirit (G4151 pneuma), Seen by
+  I Timothy 3:16 - By common confession, great is the mystery ^(G3466 musterion) of godliness ^(G2150 eusebeia):
+  He who (G3739 hos) was revealed in the flesh (G4561 sarx), Was vindicated in the Spirit (G4151 pneuma), Seen by
   angels, Proclaimed among the nations, Believed on in the world (G2889 kosmos), Taken up in glory (G1391 doxa).
 
   I Timothy 4:7-8 - But have nothing to do with worldly fables fit only for old women. On the other hand,
-  discipline yourself for the purpose of godliness (G2150 eusebeia); for bodily discipline is only of little
-  profit, but godliness (G2150 eusebeia) is profitable for all (G3956 pas) things (G3956 pas), since it holds
-  promise for the present life (G2222 zoe) and also for the life to come.
+  discipline yourself for the purpose of godliness ^(G2150 eusebeia); for bodily discipline is only of little
+  profit, but godliness ^(G2150 eusebeia) is profitable for all ^(G3956 pas) things ^(G3956 pas), since it holds
+  promise for the present life ^(G2222 zoe) and also for the life to come.
 
   I Timothy 6:3-6 - If anyone teaches a different doctrine and does not agree with the sound words of our Lord
   Jesus Christ and the teaching that accords with godliness, he is puffed up with conceit and understands nothing.
   He has an unhealthy craving for controversy and for quarrels about words, which produce envy, dissension,
   slander, evil suspicions, and constant friction among people who are depraved in mind and deprived of the truth,
-  imagining that godliness is a means of gain. But godliness (G2150 eusebeia) actually is a means of great gain
+  imagining that godliness is a means of gain. But godliness ^(G2150 eusebeia) actually is a means of great gain
   when accompanied by contentment.
 
   I Timothy 6:10-11 - For the love of money is a root of all kinds of evils. It is through this craving that some
@@ -128356,12 +128385,12 @@ immorality and other sin
 
   II Timothy 2:16 - But avoid worldly and empty chatter, for it will lead to further ungodliness,
 
-  II Timothy 3:5 - holding to a form of godliness (G2150 eusebeia), although they have denied its power (G1411
+  II Timothy 3:5 - holding to a form of godliness ^(G2150 eusebeia), although they have denied its power ^(G1411
   dunamis); Avoid such men as these.
 
-  Titus 1:1 - Paul, a bond-servant (G1401 doulos) of God (G2316 theos) and an apostle of Jesus (G2424 Iesous)
-  Christ (G5547 Christos), for the faith (G4102 pistis) of those chosen of God (G2316 theos) and the knowledge
-  (G1922 epignosis) of the truth (G225 aletheia) which is according to godliness (G2150 eusebeia),
+  Titus 1:1 - Paul, a bond-servant ^(G1401 doulos) of God ^(G2316 theos) and an apostle of Jesus (G2424 Iesous)
+  Christ (G5547 Christos), for the faith (G4102 pistis) of those chosen of God ^(G2316 theos) and the knowledge
+  ^(G1922 epignosis) of the truth ^(G225 aletheia) which is according to godliness ^(G2150 eusebeia),
 
   Titus 2:11-14 - For the grace of God has appeared, bringing salvation for all people, training us to renounce
   ungodliness and worldly passions, and to live self-controlled, upright, and godly lives in the present age,
@@ -128371,9 +128400,9 @@ immorality and other sin
 
 Jesus has granted us what we need to live a godly life:
 
-  II Peter 1:3 - seeing that His divine power (G1411 dunamis) has granted to us everything (G3956 pas) pertaining
-  to life (G2222 zoe) and godliness (G2150 eusebeia), through the true (G1922 epignosis) knowledge (G1922
-  epignosis) of Him who called us by His own glory (G1391 doxa) and excellence.
+  II Peter 1:3 - seeing that His divine power ^(G1411 dunamis) has granted to us everything ^(G3956 pas)
+  pertaining to life ^(G2222 zoe) and godliness ^(G2150 eusebeia), through the true ^(G1922 epignosis) knowledge
+  ^(G1922 epignosis) of Him who called us by His own glory ^(G1391 doxa) and excellence.
 
   II Peter 1:5-7 - For this very reason, make every effort to supplement your faith with virtue, and virtue with
   knowledge, and knowledge with self-control, and self-control with steadfastness, and steadfastness with
@@ -129071,7 +129100,7 @@ John the Baptist taught repentance and love for one's neighbour before receiving
   the wilderness: Prepare the way of the Lord, make his paths straight. Every valley shall be filled, and every
   mountain and hill shall be made low, and the crooked shall become straight, and the rough places shall become
   level ways, and all flesh shall see the salvation of God. He said therefore to the crowds that came out to be
-  baptized by him, You brood of vipers! Who warned you to flee from (G575 apo; from, away from, of, by) the wrath
+  baptized by him, You brood of vipers! Who warned you to flee from ^(G575 apo; from, away from, of, by) the wrath
   to come? Bear fruits in keeping with repentance. And do not begin to say to yourselves, We have Abraham as our
   father. For I tell you, God is able from these stones to raise up children for Abraham.
 
@@ -129603,24 +129632,24 @@ Amos 5:8 (Interlinear)
 ────────────────────────────────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration  Hebrew        Translation                        Grammar
 ────────────────────────────────────────────────────────────────────────────────────────────────────────
-H6213         ‘ō·śêh           עשה     The One making            V‑Qal‑Prtcpl‑msc
-H3598         ḵî·māh           כימה    the Pleiades              N‑fs
-H3685         ū·ḵə·sîl,        וכסיל   and Orion                 Conj‑w ¦ N‑ms
-H2015         wə·hō·pêḵ        והפך    and the One turning       Conj‑w ¦ V‑Qal‑Prtcpl‑ms
-H1242         lab·bō·qer       לבקר    into the morning          Prep‑l, Art ¦ N‑ms
-H6757         ṣal·mā·weṯ,      צלמות   the shadow of death       N‑ms
-H3117         wə·yō·wm         ויום    the day                   Conj‑w ¦ N‑ms
-H3915         lay·lāh          לילה    as night                  N‑ms
-H2821         heḥ·šîḵ;         החשיך   and making dark           V‑Hifil‑Perf‑3ms
-H7121         haq·qō·w·rê      הקורא   the One calling           Art ¦ V‑Qal‑Prtcpl‑ms
-H4325         lə·mê-           למי־    to the waters             Prep‑l ¦ N‑mpc
-H3220         hay·yām,         הים     of the sea                Art ¦ N‑ms
-H8210         way·yiš·pə·ḵêm   וישפכם  and [who] pours them out  Conj‑w ¦ V‑Qal‑ConsecImperf‑3ms ¦ 3mp
-H5921         ‘al-             על־     over                      Prep
-H6440         pə·nê            פני     the face                  N‑cpc
-H776          hā·’ā·reṣ        הארץ    of the earth              Art ¦ N‑fs
-H3068         Yah·weh          יהוה    YHWH                      N‑proper‑ms
-H8034         šə·mōw.          שמו׃ס   [is] His name             N‑msc ¦ 3ms
+^H6213        ‘ō·śêh           עשה     The One making            V‑Qal‑Prtcpl‑msc
+^H3598        ḵî·māh           כימה    the Pleiades              N‑fs
+^H3685        ū·ḵə·sîl,        וכסיל   and Orion                 Conj‑w ¦ N‑ms
+^H2015        wə·hō·pêḵ        והפך    and the One turning       Conj‑w ¦ V‑Qal‑Prtcpl‑ms
+^H1242        lab·bō·qer       לבקר    into the morning          Prep‑l, Art ¦ N‑ms
+^H6757        ṣal·mā·weṯ,      צלמות   the shadow of death       N‑ms
+^H3117        wə·yō·wm         ויום    the day                   Conj‑w ¦ N‑ms
+^H3915        lay·lāh          לילה    as night                  N‑ms
+^H2821        heḥ·šîḵ;         החשיך   and making dark           V‑Hifil‑Perf‑3ms
+^H7121        haq·qō·w·rê      הקורא   the One calling           Art ¦ V‑Qal‑Prtcpl‑ms
+^H4325        lə·mê-           למי־    to the waters             Prep‑l ¦ N‑mpc
+^H3220        hay·yām,         הים     of the sea                Art ¦ N‑ms
+^H8210        way·yiš·pə·ḵêm   וישפכם  and [who] pours them out  Conj‑w ¦ V‑Qal‑ConsecImperf‑3ms ¦ 3mp
+^H5921        ‘al-             על־     over                      Prep
+^H6440        pə·nê            פני     the face                  N‑cpc
+^H776         hā·’ā·reṣ        הארץ    of the earth              Art ¦ N‑fs
+^H3068        Yah·weh          יהוה    YHWH                      N‑proper‑ms
+^H8034        šə·mōw.          שמו׃ס   [is] His name             N‑msc ¦ 3ms
 ────────────────────────────────────────────────────────────────────────────────────────────────────────
 
   II Chronicles 15:3-4 - For a long time Israel was without the true God, and without a teaching priest and
@@ -129812,8 +129841,8 @@ empower us to do His will (*Hebrews 13:20-21), and to make pleasing spiritual sa
 How to get there?
 
 • Have faith in Jesus Christ Himself to receive the propitiation by His blood
-• Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law
-(G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through
+• Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law
+^(G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through
 faith in Jesus Christ for all who believe. For there is no distinction: for all have sinned and fall
 short of the glory of God, and are justified by his grace as a gift, through the redemption that is in
 Christ Jesus, whom God put forward as a propitiation by his blood, to be received by faith. This was to
@@ -130013,73 +130042,73 @@ One.
 See
 https://biblehub.com/greek/aute_n_846.htm
 
-  Matthew 1:25 - but knew her (G846 autēn; her) not until she had given birth to a son. And he called his name
+  Matthew 1:25 - but knew her ^(G846 autēn; her) not until she had given birth to a son. And he called his name
   Jesus. (ESV)
 
   Matthew 5:28 - But I say to you that everyone who looks at a woman with lustful intent has (G1937 epithymēsai;
-  to lust after G846 autēn; her) already committed adultery with her in his heart. (ESV)
+  to lust after ^G846 autēn; her) already committed adultery with her in his heart. (ESV)
 
-G846 auton
+^G846 auton
 autos: he, she, it, they, them, himself, herself, itself, themselves, same
 
-G846 autos
+^G846 autos
 he, she, it, they, them, himself, herself, itself, themselves, same
 
-G1565 ekeinos
+^G1565 ekeinos
 That, That One, He, She, It
 
-G3594 hodēgēsei
+^G3594 hodēgēsei
 He (gender neutral) will guide
 
-G1438 heautou
+^G1438 heautou
 himself, herself, itself, themselves
 
 The word ekeinos is also used to refer to God, but God is Father.
 
   John 8:42 - Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he (G1565 ekeinos) sent me. (ESV)
+  came not of my own accord, but he ^(G1565 ekeinos) sent me. (ESV)
 
 The gender-neutral word "auton" is also used here when referring to Jesus Christ but Jesus Christ is the Son of
 God:
 
-  Matthew 4:5 - Then the devil took him (G846 auton; Him) to the holy city and set him on the pinnacle of the
+  Matthew 4:5 - Then the devil took him ^(G846 auton; Him) to the holy city and set him on the pinnacle of the
   temple (ESV)
 
-  John 14:26 - But the Helper, the Holy Spirit, whom the Father will send in my name, he (G1565 ekeinos) will
+  John 14:26 - But the Helper, the Holy Spirit, whom the Father will send in my name, he ^(G1565 ekeinos) will
   teach you all things and bring to your remembrance all that I have said to you.
 
   John 15:26 - But when the Helper comes, whom I will send to you from the Father, the Spirit of truth, who
-  proceeds from the Father, he (G1565 ekeinos) will bear witness about me. (ESV)
+  proceeds from the Father, he ^(G1565 ekeinos) will bear witness about me. (ESV)
 
   John 16:7-8 - Nevertheless, I tell you the truth: it is to your advantage that I go away, for if I do not go
-  away, the Helper will not come to you. But if I go, I will send him (G846 auton) to you. And when he comes, he
-  (G1565 ekeinos; That, That One, He, She, It) will convict the world concerning sin and righteousness and
+  away, the Helper will not come to you. But if I go, I will send him ^(G846 auton) to you. And when he comes, he
+  ^(G1565 ekeinos; That, That One, He, She, It) will convict the world concerning sin and righteousness and
   judgment: (ESV)
 
-  John 16:13-15 - When the (G1565 ekeinos) Spirit of truth comes, he will guide (G3594 hodēgēsei; [He] will guide)
-  you into all the truth, for he will not speak (G3756 ou G1063 gar G2980 lalēsei; [He] not will speak) on his own
-  authority, but whatever he hears (G191 akousei; [He] may hear) he will speak (G2980 lalēsei; [He] will speak),
-  and he will declare (G312 anangelei; [He] will declare) to you the things that are to come. He (G1565 ekeinos)
-  will glorify me, for he will take what is mine (G2983 lēmpsetai; [He] will take) and declare it to you. All that
-  the Father has is mine; therefore I said that he will take (G2983 lambanei; [He] will take) what is mine and
-  declare it to you. (ESV)
+  John 16:13-15 - When the ^(G1565 ekeinos) Spirit of truth comes, he will guide (G3594 hodēgēsei; [He] will
+  guide) you into all the truth, for he will not speak (G3756 ou ^G1063 gar ^G2980 lalēsei; [He] not will speak)
+  on his own authority, but whatever he hears (G191 akousei; [He] may hear) he will speak (G2980 lalēsei; [He]
+  will speak), and he will declare (G312 anangelei; [He] will declare) to you the things that are to come. He
+  ^(G1565 ekeinos) will glorify me, for he will take what is mine (G2983 lēmpsetai; [He] will take) and declare it
+  to you. All that the Father has is mine; therefore I said that he will take (G2983 lambanei; [He] will take)
+  what is mine and declare it to you. (ESV)
 
 The word "He" is used when referring to Holy Spirit here in the English. Although Holy Spirit is clearly a Person,
 Holy Spirit's gender isn't (to my knowledge) expressly specified in this passage in the Greek:
 
 John 16:13-15 (Interlinear)
-13. When (G3752 hotan) however (G1161 de) shall come (G2064 elthē) He (G1565 ekeinos) the (G3588 to) Spirit (G4151
-Pneuma) - (G3588 tēs) of truth (G225 alētheias) He will guide (G3594 hodēgēsei) you (G4771 hymas) into (G1722 en)
-the (G3588 tē) truth (G225 alētheia) all (G3956 pasē) not (G3756 ou) for (G1063 gar) He will speak (G2980 lalēsei)
-from (G575 aph’) Himself (G1438 heautou; himself, herself, itself, themselves) but (G235 all’) whatever (G3745
-hosa) He may hear (G191 akousei) He will speak (G2980 lalēsei) and (G2532 kai) the things (G3588 ta) coming (G2064
-erchomena) He will declare (G312 anangelei) to you (G4771 hymin). 14. He (G1565 ekeinos) Me (G1473 eme) will
-glorify (G1392 doxasei) for (G3754 hoti) from (G1537 ek) that which [is] (G3588 tou) Mine (G1699 emou) He will
-take (G2983 lēmpsetai) and (G2532 kai) will disclose (G312 anangelei) to you (G4771 hymin). 15. All things (G3956
-panta) whatever (G3745 hosa) has (G2192 echei) the (G3588 ho) Father (G3962 Patēr) Mine (G1699 ema) are (G1510
-estin) because of (G1223 dia) this (G3778 touto) I said (G2036 eipon) that (G3754 hoti) from (G1537 ek) that which
-[is] (G3588 tou) Mine (G1699 emou) He will take (G2983 lambanei) and (G2532 kai) will disclose (G312 anangelei) to
-you (G4771 hymin)
+13. When ^(G3752 hotan) however ^(G1161 de) shall come ^(G2064 elthē) He ^(G1565 ekeinos) the ^(G3588 to) Spirit
+^(G4151 Pneuma) - ^(G3588 tēs) of truth ^(G225 alētheias) He will guide ^(G3594 hodēgēsei) you ^(G4771 hymas) into
+^(G1722 en) the ^(G3588 tē) truth ^(G225 alētheia) all ^(G3956 pasē) not ^(G3756 ou) for ^(G1063 gar) He will
+speak ^(G2980 lalēsei) from ^(G575 aph’) Himself ^(G1438 heautou; himself, herself, itself, themselves) but ^(G235
+all’) whatever ^(G3745 hosa) He may hear ^(G191 akousei) He will speak ^(G2980 lalēsei) and ^(G2532 kai) the
+things ^(G3588 ta) coming ^(G2064 erchomena) He will declare ^(G312 anangelei) to you ^(G4771 hymin). 14. He
+^(G1565 ekeinos) Me ^(G1473 eme) will glorify ^(G1392 doxasei) for ^(G3754 hoti) from ^(G1537 ek) that which [is]
+^(G3588 tou) Mine ^(G1699 emou) He will take ^(G2983 lēmpsetai) and ^(G2532 kai) will disclose ^(G312 anangelei)
+to you ^(G4771 hymin). 15. All things ^(G3956 panta) whatever ^(G3745 hosa) has ^(G2192 echei) the ^(G3588 ho)
+Father ^(G3962 Patēr) Mine ^(G1699 ema) are ^(G1510 estin) because of ^(G1223 dia) this ^(G3778 touto) I said
+^(G2036 eipon) that ^(G3754 hoti) from ^(G1537 ek) that which [is] ^(G3588 tou) Mine ^(G1699 emou) He will take
+^(G2983 lambanei) and ^(G2532 kai) will disclose ^(G312 anangelei) to you ^(G4771 hymin)
 
 The relationship between God and the church has been described as like a marriage between husband and wife.
 
@@ -130206,73 +130235,73 @@ One.
 See
 https://biblehub.com/greek/aute_n_846.htm
 
-  Matthew 1:25 - but knew her (G846 autēn; her) not until she had given birth to a son. And he called his name
+  Matthew 1:25 - but knew her ^(G846 autēn; her) not until she had given birth to a son. And he called his name
   Jesus. (ESV)
 
   Matthew 5:28 - But I say to you that everyone who looks at a woman with lustful intent has (G1937 epithymēsai;
-  to lust after G846 autēn; her) already committed adultery with her in his heart. (ESV)
+  to lust after ^G846 autēn; her) already committed adultery with her in his heart. (ESV)
 
-G846 auton
+^G846 auton
 autos: he, she, it, they, them, himself, herself, itself, themselves, same
 
-G846 autos
+^G846 autos
 he, she, it, they, them, himself, herself, itself, themselves, same
 
-G1565 ekeinos
+^G1565 ekeinos
 That, That One, He, She, It
 
-G3594 hodēgēsei
+^G3594 hodēgēsei
 He (gender neutral) will guide
 
-G1438 heautou
+^G1438 heautou
 himself, herself, itself, themselves
 
 The word ekeinos is also used to refer to God, but God is Father.
 
   John 8:42 - Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I
-  came not of my own accord, but he (G1565 ekeinos) sent me. (ESV)
+  came not of my own accord, but he ^(G1565 ekeinos) sent me. (ESV)
 
 The gender-neutral word "auton" is also used here when referring to Jesus Christ but Jesus Christ is the Son of
 God:
 
-  Matthew 4:5 - Then the devil took him (G846 auton; Him) to the holy city and set him on the pinnacle of the
+  Matthew 4:5 - Then the devil took him ^(G846 auton; Him) to the holy city and set him on the pinnacle of the
   temple (ESV)
 
-  John 14:26 - But the Helper, the Holy Spirit, whom the Father will send in my name, he (G1565 ekeinos) will
+  John 14:26 - But the Helper, the Holy Spirit, whom the Father will send in my name, he ^(G1565 ekeinos) will
   teach you all things and bring to your remembrance all that I have said to you.
 
   John 15:26 - But when the Helper comes, whom I will send to you from the Father, the Spirit of truth, who
-  proceeds from the Father, he (G1565 ekeinos) will bear witness about me. (ESV)
+  proceeds from the Father, he ^(G1565 ekeinos) will bear witness about me. (ESV)
 
   John 16:7-8 - Nevertheless, I tell you the truth: it is to your advantage that I go away, for if I do not go
-  away, the Helper will not come to you. But if I go, I will send him (G846 auton) to you. And when he comes, he
-  (G1565 ekeinos; That, That One, He, She, It) will convict the world concerning sin and righteousness and
+  away, the Helper will not come to you. But if I go, I will send him ^(G846 auton) to you. And when he comes, he
+  ^(G1565 ekeinos; That, That One, He, She, It) will convict the world concerning sin and righteousness and
   judgment: (ESV)
 
-  John 16:13-15 - When the (G1565 ekeinos) Spirit of truth comes, he will guide (G3594 hodēgēsei; [He] will guide)
-  you into all the truth, for he will not speak (G3756 ou G1063 gar G2980 lalēsei; [He] not will speak) on his own
-  authority, but whatever he hears (G191 akousei; [He] may hear) he will speak (G2980 lalēsei; [He] will speak),
-  and he will declare (G312 anangelei; [He] will declare) to you the things that are to come. He (G1565 ekeinos)
-  will glorify me, for he will take what is mine (G2983 lēmpsetai; [He] will take) and declare it to you. All that
-  the Father has is mine; therefore I said that he will take (G2983 lambanei; [He] will take) what is mine and
-  declare it to you. (ESV)
+  John 16:13-15 - When the ^(G1565 ekeinos) Spirit of truth comes, he will guide (G3594 hodēgēsei; [He] will
+  guide) you into all the truth, for he will not speak (G3756 ou ^G1063 gar ^G2980 lalēsei; [He] not will speak)
+  on his own authority, but whatever he hears (G191 akousei; [He] may hear) he will speak (G2980 lalēsei; [He]
+  will speak), and he will declare (G312 anangelei; [He] will declare) to you the things that are to come. He
+  ^(G1565 ekeinos) will glorify me, for he will take what is mine (G2983 lēmpsetai; [He] will take) and declare it
+  to you. All that the Father has is mine; therefore I said that he will take (G2983 lambanei; [He] will take)
+  what is mine and declare it to you. (ESV)
 
 The word "He" is used when referring to Holy Spirit here in the English. Although Holy Spirit is clearly a Person,
 Holy Spirit's gender isn't (to my knowledge) expressly specified in this passage in the Greek:
 
 John 16:13-15 (Interlinear)
-13. When (G3752 hotan) however (G1161 de) shall come (G2064 elthē) He (G1565 ekeinos) the (G3588 to) Spirit (G4151
-Pneuma) - (G3588 tēs) of truth (G225 alētheias) He will guide (G3594 hodēgēsei) you (G4771 hymas) into (G1722 en)
-the (G3588 tē) truth (G225 alētheia) all (G3956 pasē) not (G3756 ou) for (G1063 gar) He will speak (G2980 lalēsei)
-from (G575 aph’) Himself (G1438 heautou; himself, herself, itself, themselves) but (G235 all’) whatever (G3745
-hosa) He may hear (G191 akousei) He will speak (G2980 lalēsei) and (G2532 kai) the things (G3588 ta) coming (G2064
-erchomena) He will declare (G312 anangelei) to you (G4771 hymin). 14. He (G1565 ekeinos) Me (G1473 eme) will
-glorify (G1392 doxasei) for (G3754 hoti) from (G1537 ek) that which [is] (G3588 tou) Mine (G1699 emou) He will
-take (G2983 lēmpsetai) and (G2532 kai) will disclose (G312 anangelei) to you (G4771 hymin). 15. All things (G3956
-panta) whatever (G3745 hosa) has (G2192 echei) the (G3588 ho) Father (G3962 Patēr) Mine (G1699 ema) are (G1510
-estin) because of (G1223 dia) this (G3778 touto) I said (G2036 eipon) that (G3754 hoti) from (G1537 ek) that which
-[is] (G3588 tou) Mine (G1699 emou) He will take (G2983 lambanei) and (G2532 kai) will disclose (G312 anangelei) to
-you (G4771 hymin)
+13. When ^(G3752 hotan) however ^(G1161 de) shall come ^(G2064 elthē) He ^(G1565 ekeinos) the ^(G3588 to) Spirit
+^(G4151 Pneuma) - ^(G3588 tēs) of truth ^(G225 alētheias) He will guide ^(G3594 hodēgēsei) you ^(G4771 hymas) into
+^(G1722 en) the ^(G3588 tē) truth ^(G225 alētheia) all ^(G3956 pasē) not ^(G3756 ou) for ^(G1063 gar) He will
+speak ^(G2980 lalēsei) from ^(G575 aph’) Himself ^(G1438 heautou; himself, herself, itself, themselves) but ^(G235
+all’) whatever ^(G3745 hosa) He may hear ^(G191 akousei) He will speak ^(G2980 lalēsei) and ^(G2532 kai) the
+things ^(G3588 ta) coming ^(G2064 erchomena) He will declare ^(G312 anangelei) to you ^(G4771 hymin). 14. He
+^(G1565 ekeinos) Me ^(G1473 eme) will glorify ^(G1392 doxasei) for ^(G3754 hoti) from ^(G1537 ek) that which [is]
+^(G3588 tou) Mine ^(G1699 emou) He will take ^(G2983 lēmpsetai) and ^(G2532 kai) will disclose ^(G312 anangelei)
+to you ^(G4771 hymin). 15. All things ^(G3956 panta) whatever ^(G3745 hosa) has ^(G2192 echei) the ^(G3588 ho)
+Father ^(G3962 Patēr) Mine ^(G1699 ema) are ^(G1510 estin) because of ^(G1223 dia) this ^(G3778 touto) I said
+^(G2036 eipon) that ^(G3754 hoti) from ^(G1537 ek) that which [is] ^(G3588 tou) Mine ^(G1699 emou) He will take
+^(G2983 lambanei) and ^(G2532 kai) will disclose ^(G312 anangelei) to you ^(G4771 hymin)
 
 The relationship between God and the church has been described as like a marriage between husband and wife.
 
@@ -130552,7 +130581,7 @@ is the whole duty of man. (ESV)
 • I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever
 says I know him but does not keep his commandments is a liar, and the truth is not in him, but whoever
 keeps his word, in him truly the love of God is perfected. By this we may be sure that we are in him:
-whoever says he abides in him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in
+whoever says he abides in him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in
 the same way in which he walked. (ESV)
 • I Peter 2:17 - Honor everyone. Love the brotherhood. Fear God. Honor the emperor. (ESV)
 
@@ -131220,11 +131249,11 @@ We want to walk in a way that is pleasing to God:
   Ephesians 5:5-12 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all that is
-  good and right and true), and try to discern what is pleasing to the Lord. Take no part in the unfruitful works
-  of darkness, but instead expose them. For it is shameful even to speak of the things that they do in secret.
-  (ESV)
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (for the fruit of light is found in all
+  that is good and right and true), and try to discern what is pleasing to the Lord. Take no part in the
+  unfruitful works of darkness, but instead expose them. For it is shameful even to speak of the things that they
+  do in secret. (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
@@ -131253,7 +131282,7 @@ Putting on the Lord Jesus Christ certainly involves putting on love:
 Being light in the Lord Jesus, and everything being plainly exposed, we should put a stop to the deeds of
 darkness. Salvation is nearer to us now than when we first believed:
 
-  Ephesians 5:7-17 - Therefore do not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them;
+  Ephesians 5:7-17 - Therefore do not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them;
   for at one time you were darkness, but now you are light in the Lord. Walk as children of light (for the fruit
   of light is found in all that is good and right and true), and try to discern what is pleasing to the Lord. Take
   no part in the unfruitful works of darkness, but instead expose them. For it is shameful even to speak of the
@@ -131408,8 +131437,8 @@ how Jesus forgave the thief on the cross. Not by being above the Law, but by bea
 This is the Good News!!
 
   Romans 3:20-26,31 - For by works of the law no human being will be justified in his sight, since through the law
-  comes knowledge of sin. But now the righteousness of God has been manifested apart from (G5565 chōris) the law
-  (G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in
+  comes knowledge of sin. But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law
+  ^(G3551 nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in
   Jesus Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory
   of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put
   forward as a propitiation by his blood, to be received by faith. This was to show God's righteousness, because
@@ -131550,8 +131579,8 @@ Live in the spirit the way God does:
   condemned sin in the flesh, ^4 in order that the righteous requirement of the law might be fulfilled in us, who
   walk not according to the flesh but according to the Spirit. ^5 For those who live according to the flesh set
   their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things
-  of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life
-  and peace. ^7 For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  of the Spirit. ^6 To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. ^7 For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to
   God's law; indeed, it cannot. ^8 Those who are in the flesh cannot please God. ^9 You, however, are not in the
   flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of
   Christ does not belong to him. ^10 But if Christ is in you, although the body is dead because of sin, the Spirit
@@ -132102,7 +132131,7 @@ Jesus Christ. All the glory belongs to Father God:
   strength that God supplies—in order that in everything God may be glorified through Jesus Christ. To him belong
   glory and dominion forever and ever. Amen. (ESV)
 
-  John 5:41 - I do not receive glory from people (G444 anthrōpōn; men). (ESV)
+  John 5:41 - I do not receive glory from people ^(G444 anthrōpōn; men). (ESV)
 
   John 5:44 - How can you believe, when you receive glory from one another and do not seek the glory that comes
   from the only God? (ESV)
@@ -132162,11 +132191,11 @@ The glory we seek must come from Father God rather from anyone else:
   ─────────────────────────────────────────────────────────────────
    Strongs Code  Transliteration    Greek    Translation  Grammar
   ─────────────────────────────────────────────────────────────────
-   G1391         Doxan            Δόξαν      Glory        N-AFS
-   G3844         para             παρὰ       from         Prep
-   G444          anthrōpōn        ἀνθρώπων   men          N-GMP
-   G3756         ou               οὐ         not          Adv
-   G2983         lambanō          λαμβάνω ;  I take       V-PIA-1S
+   ^G1391        Doxan            Δόξαν      Glory        N-AFS
+   ^G3844        para             παρὰ       from         Prep
+   ^G444         anthrōpōn        ἀνθρώπων   men          N-GMP
+   ^G3756        ou               οὐ         not          Adv
+   ^G2983        lambanō          λαμβάνω ;  I take       V-PIA-1S
   ─────────────────────────────────────────────────────────────────
 
   John 5:44 - How can you believe, when you receive glory from one another and do not seek the glory that comes
@@ -132177,24 +132206,24 @@ The glory we seek must come from Father God rather from anyone else:
   ────────────────────────────────────────────────────────────────────────────────────
    Strongs Code  Transliteration     Greek            Translation           Grammar
   ────────────────────────────────────────────────────────────────────────────────────
-   G3777         oute             οὔτε         nor                        Conj
-   G2212         zētountes        ζητοῦντες    seeking                    V-PPA-NMP
-   G1537         ex               ἐξ           from                       Prep
-   G444          anthrōpōn        ἀνθρώπων     men                        N-GMP
-   G1391         doxan            δόξαν ,      glory                      N-AFS
-   G3777         oute             οὔτε         nor                        Conj
-   G575          aph’             ἀφ’          from                       Prep
-   G4771         hymōn            ὑμῶν ,       you                        PPro-G2P
-   G3777         oute             οὔτε         nor                        Conj
-   G575          ap’              ἀπ’          from                       Prep
-   G243          allōn            ἄλλων ,      others                     Adj-GMP
-   G1410         dynamenoi        δυνάμενοι    [though] having authority  V-PPM/P-NMP
-   G1722         en               ἐν           in [it]                    Prep
-   G922          barei            βάρει        burden                     N-DNS
-   G1510         einai            εἶναι ,      to be                      V-PNA
-   G5613         hōs              ὡς           as                         Adv
-   G5547         Christou         Χριστοῦ      Christ's                   N-GMS
-   G652          apostoloi        ἀπόστολοι .  apostles                   N-NMP
+   ^G3777        oute             οὔτε         nor                        Conj
+   ^G2212        zētountes        ζητοῦντες    seeking                    V-PPA-NMP
+   ^G1537        ex               ἐξ           from                       Prep
+   ^G444         anthrōpōn        ἀνθρώπων     men                        N-GMP
+   ^G1391        doxan            δόξαν ,      glory                      N-AFS
+   ^G3777        oute             οὔτε         nor                        Conj
+   ^G575         aph’             ἀφ’          from                       Prep
+   ^G4771        hymōn            ὑμῶν ,       you                        PPro-G2P
+   ^G3777        oute             οὔτε         nor                        Conj
+   ^G575         ap’              ἀπ’          from                       Prep
+   ^G243         allōn            ἄλλων ,      others                     Adj-GMP
+   ^G1410        dynamenoi        δυνάμενοι    [though] having authority  V-PPM/P-NMP
+   ^G1722        en               ἐν           in [it]                    Prep
+   ^G922         barei            βάρει        burden                     N-DNS
+   ^G1510        einai            εἶναι ,      to be                      V-PNA
+   ^G5613        hōs              ὡς           as                         Adv
+   ^G5547        Christou         Χριστοῦ      Christ's                   N-GMS
+   ^G652         apostoloi        ἀπόστολοι .  apostles                   N-NMP
   ────────────────────────────────────────────────────────────────────────────────────
 
 Glory which comes from Father God to Jesus' disciples comes also through Jesus Christ the Son of God from Father
@@ -132743,7 +132772,7 @@ Jesus. Also, that means deepening my relationship with Jesus.
 
 72.2. I was quite unable to go against the trajectory of the world
 
-  Romans 8:7 - For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  Romans 8:7 - For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to
   God's law; indeed, it cannot. (ESV)
 
 72.3. In a very real sense I was helpless
@@ -132801,7 +132830,7 @@ Love is:
 
   I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
   does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
-  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
@@ -133052,12 +133081,12 @@ witness; not rendering evil for evil or railing for railing or blow for blow or 
   his resurrection, and may share his sufferings, becoming like him in his death, that by any means possible I may
   attain the resurrection from the dead. (ESV)
 
-  Philippians 3:12 - Not that I have already obtained this or am already perfect, but I press on (G1377 diōkō; I
+  Philippians 3:12 - Not that I have already obtained this or am already perfect, but I press on ^(G1377 diōkō; I
   am pursuing) to make it my own, because Christ Jesus has made me his own. (ESV)
 
 HELPS Word-studies
-(G1377 diṓkō) – properly, aggressively chase, like a hunter pursuing a catch (prize). (G1377 diṓkō) is used
-positively ("earnestly pursue") and negatively ("zealously persecute, hunt down"). In each case, (G1377 diṓkō)
+^(G1377 diṓkō) – properly, aggressively chase, like a hunter pursuing a catch (prize). ^(G1377 diṓkō) is used
+positively ("earnestly pursue") and negatively ("zealously persecute, hunt down"). In each case, ^(G1377 diṓkō)
 means pursue with all haste ("chasing" after), earnestly desiring to overtake (apprehend)
 
   Philippians 3:13 - Brothers, I do not consider that I have made it my own (G2638 kateilēphenai; to have taken
@@ -133343,7 +133372,7 @@ love because otherwise I would not have been even a tiny bit resentful:
 
   I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
   does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
-  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
@@ -133634,9 +133663,9 @@ learning to do that better:
   II Corinthians 5:14-17 - For the love of Christ controls us, because we have concluded this: that one has died
   for all, therefore all have died; and he died for all, that those who live might no longer live for themselves
   but for him who for their sake died and was raised. From now on, therefore, we regard no one according to the
-  flesh (G4561 sarx). Even though we once regarded Christ according to the flesh (G4561 sarx), we regard him thus
-  no longer. Therefore, if anyone is in Christ, he is a new creation (G2537 kainē; new) (G2937 ktisis; creation).
-  The old has passed away; behold, the new has come. (ESV)
+  flesh ^(G4561 sarx). Even though we once regarded Christ according to the flesh ^(G4561 sarx), we regard him
+  thus no longer. Therefore, if anyone is in Christ, he is a new creation (G2537 kainē; new) (G2937 ktisis;
+  creation). The old has passed away; behold, the new has come. (ESV)
 
 72.7.1. Court
 
@@ -133923,7 +133952,7 @@ In my situation I obviously needed to hold faith in Jesus:
   Romans 3:19-22 - Now we know that whatever the law says it speaks to those who are under the law, so that every
   mouth may be stopped, and the whole world may be held accountable to God. For by works of the law no human being
   will be justified in his sight, since through the law comes knowledge of sin. But now the righteousness of God
-  has been manifested apart from (G5565 chōris) the law (G3551 nomou), although the Law and the Prophets bear
+  has been manifested apart from ^(G5565 chōris) the law ^(G3551 nomou), although the Law and the Prophets bear
   witness to it— the righteousness of God through faith in Jesus Christ for all who believe. For there is no
   distinction: (ESV)
 
@@ -134033,7 +134062,7 @@ I actually don't think it was a delusion though. I actually think it's the truth
 
   I Corinthians 13:4-8 - Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It
   does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but
-  rejoices with the truth. Love bears (G4722 stegei; it bears; to cover with silence (endure patiently)) all
+  rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
@@ -134296,24 +134325,24 @@ I John 5:12 (Interlinear)
 ───────────────────────────────────────────────────────────────
 Strongs Code  Transliteration  Greek   Translation   Grammar
 ───────────────────────────────────────────────────────────────
-G3588         ho               ὁ       the [one]    Art-NMS
-G2192         echōn            ἔχων    having       V-PPA-NMS
-G3588         ton              τὸν     the          Art-AMS
-G5207         Huion            Υἱὸν ,  Son          N-AMS
-G2192         echei            ἔχει    has          V-PIA-3S
-G3588         tēn              τὴν     -            Art-AFS
-G2222         zōēn             ζωήν :  life         N-AFS
-G3588         ho               ὁ       the [one]    Art-NMS
-G3361         mē               μὴ      not          Adv
-G2192         echōn            ἔχων    having       V-PPA-NMS
-G3588         ton              τὸν     the          Art-AMS
-G5207         Huion            Υἱὸν    Son          N-AMS
-G3588         tou              τοῦ     -            Art-GMS
-G2316         Theou            Θεοῦ ,  of God       N-GMS
-G3588         tēn              τὴν     -            Art-AFS
-G2222         zōēn             ζωὴν    life         N-AFS
-G3756         ouk              οὐκ     not          Adv
-G2192         echei            ἔχει .  has          V-PIA-3S
+^G3588        ho               ὁ       the [one]    Art-NMS
+^G2192        echōn            ἔχων    having       V-PPA-NMS
+^G3588        ton              τὸν     the          Art-AMS
+^G5207        Huion            Υἱὸν ,  Son          N-AMS
+^G2192        echei            ἔχει    has          V-PIA-3S
+^G3588        tēn              τὴν     -            Art-AFS
+^G2222        zōēn             ζωήν :  life         N-AFS
+^G3588        ho               ὁ       the [one]    Art-NMS
+^G3361        mē               μὴ      not          Adv
+^G2192        echōn            ἔχων    having       V-PPA-NMS
+^G3588        ton              τὸν     the          Art-AMS
+^G5207        Huion            Υἱὸν    Son          N-AMS
+^G3588        tou              τοῦ     -            Art-GMS
+^G2316        Theou            Θεοῦ ,  of God       N-GMS
+^G3588        tēn              τὴν     -            Art-AFS
+^G2222        zōēn             ζωὴν    life         N-AFS
+^G3756        ouk              οὐκ     not          Adv
+^G2192        echei            ἔχει .  has          V-PIA-3S
 ───────────────────────────────────────────────────────────────
 
 Being born of the Spirit unpredictable:
@@ -134534,9 +134563,9 @@ I am a new creation (G2537 kainē; new) (G2937 ktisis; creation):
   II Corinthians 5:14-17 - For the love of Christ controls us, because we have concluded this: that one has died
   for all, therefore all have died; and he died for all, that those who live might no longer live for themselves
   but for him who for their sake died and was raised. From now on, therefore, we regard no one according to the
-  flesh (G4561 sarx). Even though we once regarded Christ according to the flesh (G4561 sarx), we regard him thus
-  no longer. Therefore, if anyone is in Christ, he is a new creation (G2537 kainē; new) (G2937 ktisis; creation).
-  The old has passed away; behold, the new has come.
+  flesh ^(G4561 sarx). Even though we once regarded Christ according to the flesh ^(G4561 sarx), we regard him
+  thus no longer. Therefore, if anyone is in Christ, he is a new creation (G2537 kainē; new) (G2937 ktisis;
+  creation). The old has passed away; behold, the new has come.
 
 Being a new creation (G2537 kainē; new) (G2937 ktisis; creation) is a new start where we are repenting from sin,
 and putting on holiness, and walking according to the spirit fulfilling the requirement of the law:
@@ -135092,7 +135121,7 @@ with God with regard to His commands and promises and maintaining faithfulness w
 
 We are justified through holding faith in Jesus:
 
-  Romans 3:21-28 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-28 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -135431,8 +135460,8 @@ We must live in the spirit the way God does, not for human passions, but for the
   condemned sin in the flesh, ^4 in order that the righteous requirement of the law might be fulfilled in us, who
   walk not according to the flesh but according to the Spirit. ^5 For those who live according to the flesh set
   their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things
-  of the Spirit. ^6 To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life
-  and peace. ^7 For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to
+  of the Spirit. ^6 To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life
+  and peace. ^7 For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to
   God's law; indeed, it cannot. ^8 Those who are in the flesh cannot please God. ^9 You, however, are not in the
   flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of
   Christ does not belong to him. ^10 But if Christ is in you, although the body is dead because of sin, the Spirit
@@ -135977,7 +136006,7 @@ all sin:
 It is clear that following Jesus helps us to not sin, which means that the destructiveness of sin for us is still
 a reality if we are not following Jesus. We get on top of it by following Jesus and walking by His Spirit:
 
-  Galatians 5:14-16 - For the whole law is fulfilled in one word (G3056 logō): You shall love your neighbor as
+  Galatians 5:14-16 - For the whole law is fulfilled in one word ^(G3056 logō): You shall love your neighbor as
   yourself. But if you bite and devour one another, watch out that you are not consumed by one another. But I say,
   walk by the Spirit, and you will not gratify the desires of the flesh. (ESV)
 
@@ -137285,7 +137314,7 @@ to avoid the wrath of God:
   wilderness: Prepare the way of the Lord, make his paths straight. Every valley shall be filled, and every
   mountain and hill shall be made low, and the crooked shall become straight, and the rough places shall become
   level ways, and all flesh shall see the salvation of God. He said therefore to the crowds that came out to be
-  baptized by him, You brood of vipers! Who warned you to flee from (G575 apo; from, away from, of, by) the wrath
+  baptized by him, You brood of vipers! Who warned you to flee from ^(G575 apo; from, away from, of, by) the wrath
   to come? Bear fruits in keeping with repentance. And do not begin to say to yourselves, We have Abraham as our
   father. For I tell you, God is able from these stones to raise up children for Abraham. Even now the axe is laid
   to the root of the trees. Every tree therefore that does not bear good fruit is cut down and thrown into the
@@ -137361,8 +137390,8 @@ confess (G3670 homologeó) sin and repent:
   condemned sin in the flesh, in order that the righteous requirement of the law might be fulfilled in us, who
   walk not according to the flesh but according to the Spirit. For those who live according to the flesh set their
   minds on the things of the flesh, but those who live according to the Spirit set their minds on the things of
-  the Spirit. To set the mind on the flesh (G4561 sarx) is death, but to set the mind on the Spirit is life and
-  peace. For the mind that is set on the flesh (G4561 sarx) is hostile to God, for it does not submit to God's
+  the Spirit. To set the mind on the flesh ^(G4561 sarx) is death, but to set the mind on the Spirit is life and
+  peace. For the mind that is set on the flesh ^(G4561 sarx) is hostile to God, for it does not submit to God's
   law; indeed, it cannot. (ESV)
 
   Romans 7:14-25 - For we know that the law is spiritual, but I am of the flesh, sold under sin. I do not
@@ -137947,39 +137976,39 @@ Revelation of John 1:5 (Interlinear)
 ────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek     Translation    Grammar
 ────────────────────────────────────────────────────────────────────
-G2532         kai              καὶ         and           Conj
-G575          apo              ἀπὸ         from          Prep
-G2424         Iēsou            Ἰησοῦ       Jesus         N-GMS
-G5547         Christou         Χριστοῦ ,   Christ        N-GMS
-G3588         ho               ὁ           the           Art-NMS
-G3144         martys           μάρτυς      witness       N-NMS
-G3588         ho               ὁ           -             Art-NMS
-G4103         pistos           πιστός ,    faithful      Adj-NMS
-G3588         ho               ὁ           the           Art-NMS
-G4416         prōtotokos       πρωτότοκος  firstborn     Adj-NMS
-G3588         tōn              τῶν         of the        Art-GMP
-G3498         nekrōn           νεκρῶν .    dead          Adj-GMP
-G2532         kai              καὶ         and           Conj
-G3588         ho               ὁ           the           Art-NMS
-G758          archōn           ἄρχων       ruler         N-NMS
-G3588         tōn              τῶν         of the        Art-GMP
-G935          basileōn         βασιλέων    kings         N-GMP
-G3588         tēs              τῆς         of the        Art-GFS
-G1093         gēs              γῆς .       earth         N-GFS
-G3588         Tō               Τῷ          to the [One]  Art-DMS
-G25           agapōnti         ἀγαπῶντι    loving        V-PPA-DMS
-G1473         hēmas            ἡμᾶς ,      us            PPro-A1P
-G2532         kai              καὶ         and           Conj
-G3089         lysanti          λύσαντι     releasing     V-APA-DMS
-G1473         hēmas            ἡμᾶς        us            PPro-A1P
-G1537         ek               ἐκ          from          Prep
-G3588         tōn              τῶν         the           Art-GFP
-G266          hamartiōn        ἁμαρτιῶν    sins          N-GFP
-G1473         hēmōn            ἡμῶν ,      of us         PPro-G1P
-G1722         en               ἐν          through       Prep
-G3588         tō               τῷ          the           Art-DNS
-G129          haimati          αἵματι      blood         N-DNS
-G846          autou            αὐτοῦ ,     of him        PPro-GM3S
+^G2532        kai              καὶ         and           Conj
+^G575         apo              ἀπὸ         from          Prep
+^G2424        Iēsou            Ἰησοῦ       Jesus         N-GMS
+^G5547        Christou         Χριστοῦ ,   Christ        N-GMS
+^G3588        ho               ὁ           the           Art-NMS
+^G3144        martys           μάρτυς      witness       N-NMS
+^G3588        ho               ὁ           -             Art-NMS
+^G4103        pistos           πιστός ,    faithful      Adj-NMS
+^G3588        ho               ὁ           the           Art-NMS
+^G4416        prōtotokos       πρωτότοκος  firstborn     Adj-NMS
+^G3588        tōn              τῶν         of the        Art-GMP
+^G3498        nekrōn           νεκρῶν .    dead          Adj-GMP
+^G2532        kai              καὶ         and           Conj
+^G3588        ho               ὁ           the           Art-NMS
+^G758         archōn           ἄρχων       ruler         N-NMS
+^G3588        tōn              τῶν         of the        Art-GMP
+^G935         basileōn         βασιλέων    kings         N-GMP
+^G3588        tēs              τῆς         of the        Art-GFS
+^G1093        gēs              γῆς .       earth         N-GFS
+^G3588        Tō               Τῷ          to the [One]  Art-DMS
+^G25          agapōnti         ἀγαπῶντι    loving        V-PPA-DMS
+^G1473        hēmas            ἡμᾶς ,      us            PPro-A1P
+^G2532        kai              καὶ         and           Conj
+^G3089        lysanti          λύσαντι     releasing     V-APA-DMS
+^G1473        hēmas            ἡμᾶς        us            PPro-A1P
+^G1537        ek               ἐκ          from          Prep
+^G3588        tōn              τῶν         the           Art-GFP
+^G266         hamartiōn        ἁμαρτιῶν    sins          N-GFP
+^G1473        hēmōn            ἡμῶν ,      of us         PPro-G1P
+^G1722        en               ἐν          through       Prep
+^G3588        tō               τῷ          the           Art-DNS
+^G129         haimati          αἵματι      blood         N-DNS
+^G846         autou            αὐτοῦ ,     of him        PPro-GM3S
 ────────────────────────────────────────────────────────────────────
 
   I Peter 2:9 - But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession,
@@ -137994,31 +138023,31 @@ I Peter 2:9 (Interlinear)
 ─────────────────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration      Greek         Translation       Grammar
 ─────────────────────────────────────────────────────────────────────────────
-G4771         hymeis           ὑμεῖς          you                 PPro-N2P
-G1161         de               δὲ             however             Conj
-G1085         genos            γένος          [are] a race        N-NNS
-G1588         eklekton         ἐκλεκτόν ,     chosen              Adj-NNS
-G934          basileion        βασίλειον      a royal             Adj-NNS
-G2406         hierateuma       ἱεράτευμα ,    priesthood          N-NNS
-G1484         ethnos           ἔθνος          a nation            N-NNS
-G40           hagion           ἅγιον ,        holy                Adj-NNS
-G2992         laos             λαὸς           a people            N-NMS
-G1519         eis              εἰς            for [His]           Prep
-G4047         peripoiēsin      περιποίησιν ,  possession          N-AFS
-G3704         hopōs            ὅπως           that                Conj
-G3588         tas              τὰς            the                 Art-AFP
-G703          aretas           ἀρετὰς         excellencies        N-AFP
-G1804         exangeilēte      ἐξαγγείλητε ,  you might proclaim  V-ASA-2P
-G3588         tou              τοῦ            of the [One]        Art-GMS
-G1537         ek               ἐκ             out of              Prep
-G4655         skotous          σκότους        darkness            N-GNS
-G4771         hymas            ὑμᾶς           you                 PPro-A2P
-G2564         kalesantos       καλέσαντος ,   having called       V-APA-GMS
-G1519         eis              εἰς            to                  Prep
-G3588         to               τὸ             the                 Art-ANS
-G2298         thaumaston       θαυμαστὸν      marvelous           Adj-ANS
-G846          autou            αὐτοῦ          of him              PPro-GM3S
-G5457         phōs             φῶς ;          light               N-ANS
+^G4771        hymeis           ὑμεῖς          you                 PPro-N2P
+^G1161        de               δὲ             however             Conj
+^G1085        genos            γένος          [are] a race        N-NNS
+^G1588        eklekton         ἐκλεκτόν ,     chosen              Adj-NNS
+^G934         basileion        βασίλειον      a royal             Adj-NNS
+^G2406        hierateuma       ἱεράτευμα ,    priesthood          N-NNS
+^G1484        ethnos           ἔθνος          a nation            N-NNS
+^G40          hagion           ἅγιον ,        holy                Adj-NNS
+^G2992        laos             λαὸς           a people            N-NMS
+^G1519        eis              εἰς            for [His]           Prep
+^G4047        peripoiēsin      περιποίησιν ,  possession          N-AFS
+^G3704        hopōs            ὅπως           that                Conj
+^G3588        tas              τὰς            the                 Art-AFP
+^G703         aretas           ἀρετὰς         excellencies        N-AFP
+^G1804        exangeilēte      ἐξαγγείλητε ,  you might proclaim  V-ASA-2P
+^G3588        tou              τοῦ            of the [One]        Art-GMS
+^G1537        ek               ἐκ             out of              Prep
+^G4655        skotous          σκότους        darkness            N-GNS
+^G4771        hymas            ὑμᾶς           you                 PPro-A2P
+^G2564        kalesantos       καλέσαντος ,   having called       V-APA-GMS
+^G1519        eis              εἰς            to                  Prep
+^G3588        to               τὸ             the                 Art-ANS
+^G2298        thaumaston       θαυμαστὸν      marvelous           Adj-ANS
+^G846         autou            αὐτοῦ          of him              PPro-GM3S
+^G5457        phōs             φῶς ;          light               N-ANS
 ─────────────────────────────────────────────────────────────────────────────
 
 youtube.com: Pope Leo XIV {@EWTNcatholictv}
@@ -138118,8 +138147,8 @@ not only is he himself following Christ, seeking to imitate Christ, but that the
     • I Corinthians 11:1-3 - Be imitators of me, as I am of Christ. Now I commend you because you remember me in
       everything and maintain the traditions even as I delivered them to you. But I want you to understand that
       the head of every man is Christ, the head of a wife is her husband, and the head of Christ is God. (ESV)
-    • I Corinthians 11:1 (Interlinear) - Imitators (G3402 Mimētai) of me (G1473 mou) be (G1096 ginesthe) as (G2531
-      kathōs) I also [am] (G2504 kagō) of Christ (G5547 Christou)
+    • I Corinthians 11:1 (Interlinear) - Imitators ^(G3402 Mimētai) of me ^(G1473 mou) be ^(G1096 ginesthe) as
+      ^(G2531 kathōs) I also [am] ^(G2504 kagō) of Christ ^(G5547 Christou)
 
   Romans 14:4-6 - Who are you to pass judgment on the servant of another? It is before his own master that he
   stands or falls. And he will be upheld, for the Lord is able to make him stand. One person esteems one day as
@@ -138405,8 +138434,8 @@ which is a free gift through faith in Christ based on His work alone has the ult
 foundation for any other righteousness of a believer, such as persecution for the cross of Christ, and if all
 other righteousness fails, there is still no condemnation.
 
-  Romans 10:4 - For Christ is the end (G5056 telos) of the law (G3551 nomos) for righteousness (G1343 dikaiosune)
-  to everyone who believes (G4100 pisteuo, trusts). (ESV)
+  Romans 10:4 - For Christ is the end ^(G5056 telos) of the law ^(G3551 nomos) for righteousness ^(G1343
+  dikaiosune) to everyone who believes ^(G4100 pisteuo, trusts). (ESV)
 
   Romans 10:11-15 - For the Scripture says, Everyone who believes in him will not be put to shame. For there is no
   distinction between Jew and Greek; the same Lord is Lord of all, bestowing his riches on all who call on him.
@@ -138503,7 +138532,7 @@ sin to serving God through serving Jesus:
 
   I Thessalonians 1:9-10 - For they themselves report concerning us the kind of reception we had among you, and
   how you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he
-  raised from the dead, Jesus who delivers us from (G1537 ek; from, out of, by, away from) the wrath to come.
+  raised from the dead, Jesus who delivers us from ^(G1537 ek; from, out of, by, away from) the wrath to come.
   (ESV)
 
 We must keep ourselves in the love of God. We must not deny Jesus Christ by word or works:
@@ -139881,7 +139910,7 @@ I just pray for my old friends, those who were my friends before God put a new s
 
   II Corinthians 3:14-18 - But their minds were hardened. For to this day, when they read the old covenant, that
   same veil remains unlifted, because only through Christ is it taken away. Yes, to this day whenever Moses is
-  read a veil lies over their hearts. But when one turns to the Lord, the veil is removed. Now the Lord (G2962
+  read a veil lies over their hearts. But when one turns to the Lord, the veil is removed. Now the Lord ^(G2962
   Kyrios; Lord) is the Spirit, and where the Spirit of the Lord (G2962 Kyriou; of [the] Lord [is]) is, there is
   freedom. And we all, with unveiled face, beholding the glory of the Lord (G2962 Kyriou; of [the] Lord), are
   being transformed into the same image from one degree of glory to another. For this comes from the Lord (G2962
@@ -140074,7 +140103,7 @@ truth but not relying on the success of external actions, but seeking to please 
   I John 3:18-19 - Little children, let us not love in word or talk but in deed and in truth. By this we shall
   know that we are of the truth and reassure our heart before him; (ESV)
 
-  I Thessalonians 3:13 - so that he may establish (G4741 stérizó: To establish, strengthen, fix, set firmly) your
+  I Thessalonians 3:13 - so that he may establish ^(G4741 stérizó: To establish, strengthen, fix, set firmly) your
   hearts blameless in holiness before our God and Father, at the coming of our Lord Jesus with all his saints.
   (ESV)
 
@@ -140153,8 +140182,8 @@ He said that hate is a sin.
 
 I quoted 2 verses:
 
-  Psalms 139:21 - Do I not hate (H6962 quwt, loathe) those who hate (H8130 sane, To hate, detest, be hostile to)
-  you, O LORD? And do I not loathe (H6962 quwt, loathe) those who rise up against you? (ESV)
+  Psalms 139:21 - Do I not hate ^(H6962 quwt, loathe) those who hate ^(H8130 sane, To hate, detest, be hostile to)
+  you, O LORD? And do I not loathe ^(H6962 quwt, loathe) those who rise up against you? (ESV)
 
 In Psalms 139:21, there are two words which are translated into the English word "hate" but they are different
 words with different meanings. Proverbs 8:13 shows that it's a good thing to hate evil. As Psalms 139:21 shows,
@@ -140162,8 +140191,8 @@ David loathed people who hate God but in the Greek it doesn't say that he hated 
 people hated God because a different word was used. Sadly, the English translation here confuses this by using the
 same word in place of two different words.
 
-  Proverbs 8:13 - The fear of the LORD is hatred (H8130 sane, To hate, detest, be hostile to) of evil. Pride and
-  arrogance and the way of evil and perverted speech I hate (H8130 sane, To hate, detest, be hostile to). (ESV)
+  Proverbs 8:13 - The fear of the LORD is hatred ^(H8130 sane, To hate, detest, be hostile to) of evil. Pride and
+  arrogance and the way of evil and perverted speech I hate ^(H8130 sane, To hate, detest, be hostile to). (ESV)
 
 I had specifically said, "The fear of God is the hatred of sin." I think that's a good paraphrase.
 
@@ -140300,7 +140329,7 @@ I think it might be OK that he said, "I can't stand my opponent" if it were mean
 by his opponent if he is disgusted at them because they're evil, if they are evil. But being disgusted at our
 enemies shouldn't stop us from loving our enemies and doing good to them.
 
-  Revelation of John 2:2 - I know your works, your toil and your patient endurance, and how you cannot bear (G941
+  Revelation of John 2:2 - I know your works, your toil and your patient endurance, and how you cannot bear ^(G941
   bastazó , to bear, carry, endure, support) with those who are evil, but have tested those who call themselves
   apostles and are not, and found them to be false. (ESV)
 
@@ -140391,19 +140420,19 @@ that such people who celebrate, love and defend sin come to repentance, come to 
 
 I think it's disappointing what Trump said on TV, but it was said with some ambiguity.
 
-  Psalms 139:21 - Do I not hate (H6962 quwt, loathe) those who hate (H8130 sane, To hate, detest, be hostile to)
-  you, O LORD? And do I not loathe (H6962 quwt, loathe) those who rise up against you? (ESV)
+  Psalms 139:21 - Do I not hate ^(H6962 quwt, loathe) those who hate ^(H8130 sane, To hate, detest, be hostile to)
+  you, O LORD? And do I not loathe ^(H6962 quwt, loathe) those who rise up against you? (ESV)
 
 David goes on to say that he hates his enemies, actually hates them. Jesus calls us to love our enemies, though:
 
-  Psalms 139:22-24 - I hate them (G8130 śə·nê·ṯîm, שנאתים, I hate them) with complete hatred; I count them my
+  Psalms 139:22-24 - I hate them ^(G8130 śə·nê·ṯîm, שנאתים, I hate them) with complete hatred; I count them my
   enemies. Search me, O God, and know my heart! Try me and know my thoughts! And see if there be any grievous way
   in me, and lead me in the way everlasting! (ESV)
 
   Luke 6:27-28 - But I say to you who hear, Love your enemies, do good to those who hate you, bless those who
   curse you, pray for those who abuse you. (ESV)
 
-  Matthew 5:43-45 - You have heard that it was said, You shall love your neighbor and hate (G3404 misēseis) your
+  Matthew 5:43-45 - You have heard that it was said, You shall love your neighbor and hate ^(G3404 misēseis) your
   enemy. But I say to you, Love your enemies and pray for those who persecute you, so that you may be sons of your
   Father who is in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and
   on the unjust. (ESV)
@@ -140414,8 +140443,8 @@ David loathed people who hate God but in the Greek it doesn't say that he hated 
 people hated God because a different word was used. Sadly, the English translation here confuses this by using the
 same word in place of two different words.
 
-  Proverbs 8:13 - The fear of the LORD is hatred (H8130 sane, To hate, detest, be hostile to) of evil. Pride and
-  arrogance and the way of evil and perverted speech I hate (H8130 sane, To hate, detest, be hostile to). (ESV)
+  Proverbs 8:13 - The fear of the LORD is hatred ^(H8130 sane, To hate, detest, be hostile to) of evil. Pride and
+  arrogance and the way of evil and perverted speech I hate ^(H8130 sane, To hate, detest, be hostile to). (ESV)
 
 78.4.20. Journal <2025-10-29 Wed>
 
@@ -140533,8 +140562,8 @@ not only is he himself following Christ, seeking to imitate Christ, but that the
     • I Corinthians 11:1-3 - Be imitators of me, as I am of Christ. Now I commend you because you remember me in
       everything and maintain the traditions even as I delivered them to you. But I want you to understand that
       the head of every man is Christ, the head of a wife is her husband, and the head of Christ is God. (ESV)
-    • I Corinthians 11:1 (Interlinear) - Imitators (G3402 Mimētai) of me (G1473 mou) be (G1096 ginesthe) as (G2531
-      kathōs) I also [am] (G2504 kagō) of Christ (G5547 Christou)
+    • I Corinthians 11:1 (Interlinear) - Imitators ^(G3402 Mimētai) of me ^(G1473 mou) be ^(G1096 ginesthe) as
+      ^(G2531 kathōs) I also [am] ^(G2504 kagō) of Christ ^(G5547 Christou)
 
   Romans 14:4-6 - Who are you to pass judgment on the servant of another? It is before his own master that he
   stands or falls. And he will be upheld, for the Lord is able to make him stand. One person esteems one day as
@@ -140649,8 +140678,8 @@ wrong:
   Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his
   commandment is eternal life. What I say, therefore, I say as the Father has told me. (ESV)
 
-I don't know what Jesus had in mind then He spoke the words 'You (G4771 Hymeis) say (G3004 legete) that (G3754
-hoti) I (G1473 egō) am (G1510 eimi)', according to the writer of Luke, and I don't know Biblical Hebrew. But I
+I don't know what Jesus had in mind then He spoke the words 'You ^(G4771 Hymeis) say ^(G3004 legete) that ^(G3754
+hoti) I ^(G1473 egō) am ^(G1510 eimi)', according to the writer of Luke, and I don't know Biblical Hebrew. But I
 find it amazing that through even the testimony of others, and through the testimony of Father God, and through
 the prophets, and through the works, and through everything that He did, so many people came to believe that He is
 God's Only Begotten Son but I do believe the Scripture and I believe the testimony of the Apostles. I trust that
@@ -141517,7 +141546,7 @@ Commandments:
   purifies himself as he is pure. Everyone who makes a practice of sinning also practices lawlessness; sin is
   lawlessness. (ESV)
 
-Now to bring up John 11. This says whoever is "believing…" (G4100 pisteuōn, is believing, is trusting). So a
+Now to bring up John 11. This says whoever is "believing…" ^(G4100 pisteuōn, is believing, is trusting). So a
 person has to have died while trusting in Jesus Christ (see in John 11) and then continue going on trusting in
 Jesus Christ, continuing to trust Jesus Christ, in order to "by no means" die. So we must be abiding presently in
 Jesus Christ's commandments. We must be trusting before and after and during this "death" that we die.
@@ -141589,8 +141618,8 @@ neighbour-loving) faith in Jesus Christ shall by no means die. AMEN!! And if som
 verbiage, then they are probably satan trying to get me to endorse some kind of "lawless, antinomian, Marcionic
 faith".
 
-  John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes (G4100 pisteuōn, is
-  believing, is trusting) in me, though he die, yet shall he live, and everyone who lives and believes (G4100
+  John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes ^(G4100 pisteuōn, is
+  believing, is trusting) in me, though he die, yet shall he live, and everyone who lives and believes ^(G4100
   pisteuōn, is believing, is trusting) in me shall never (or "by no means" (G3756 οὐ) (G3361 μή)) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
@@ -141652,8 +141681,8 @@ So much for an overly simplified "once saved always saved" because the way some 
   God sent not his Son into the world to condemn the world; but that the world through him might be saved. He that
   believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed
   in the name of the only begotten Son of God. And this is the condemnation, that light is come into the world,
-  and men loved darkness rather than (G3123 mallon, rather/more than, in preference to, instead of) light, because
-  their deeds were evil. (KJV)
+  and men loved darkness rather than ^(G3123 mallon, rather/more than, in preference to, instead of) light,
+  because their deeds were evil. (KJV)
 
   Mark 16:16 - Whoever believes and is baptized will be saved, but whoever does not believe will be condemned.
   (ESV)
@@ -142382,7 +142411,7 @@ quenched.
   with one eye than with two eyes to be thrown into hell, where their worm does not die and the fire is not
   quenched (G4570 sbennytai: To quench, to extinguish, to put out). (ESV)
 
-I do not believe in "reincarnation" into the same 'kosmos' (G2889 kosmos: world). At the close of the age the bad
+I do not believe in "reincarnation" into the same 'kosmos' ^(G2889 kosmos: world). At the close of the age the bad
 people get sent to the bad place (Luke 12:5) and the good people go to a distinct 'kosmos' where righteousness
 dwells:
 
@@ -142509,7 +142538,7 @@ take away:
 
 78.4.36. Journal <2025-11-23 Sun>
 
-I do not believe in "reincarnation" into the same 'kosmos' (G2889 kosmos: world). At the close of the age the bad
+I do not believe in "reincarnation" into the same 'kosmos' ^(G2889 kosmos: world). At the close of the age the bad
 people get sent to the bad place (Luke 12:5) and the good people go to a distinct 'kosmos' where righteousness
 dwells. I believe that the righteousness go to heaven with incorruptible bodies, rather than back to Earth:
 
@@ -142629,7 +142658,7 @@ We should still love like the good Samaritan, but recognise that despite our bes
 short of the glory of God, and need God's grace so are justified by our faith in Jesus Christ, not works, but in
 faith we obey Jesus and in faith we love God and our neighbour and hope in God:
 
-  Romans 3:21-24 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-24 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, (ESV)
@@ -143933,8 +143962,8 @@ we know there exists spiritual forces of wickedness in the heavenly places:
   evil one. (ESV)
 
 I John 5:19 (Interlinear)
-We know that of God we are and the world (G2889 kosmos) whole (G3650 holos) in (G1722 en) the (G3588 tō) evil/evil
-[one] (G4190 ponērō) lies (G2749 keitai; laid, appointed, set, standing, destined)
+We know that of God we are and the world ^(G2889 kosmos) whole ^(G3650 holos) in ^(G1722 en) the ^(G3588 tō)
+evil/evil [one] ^(G4190 ponērō) lies ^(G2749 keitai; laid, appointed, set, standing, destined)
 
   Acts 26:18 - to open their eyes, so that they may turn from darkness to light and from the power of Satan to
   God, that they may receive forgiveness of sins and a place among those who are sanctified by faith in me. (ESV)
@@ -143949,8 +143978,8 @@ heavenly places:
 
   John 12:44-48 - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me.
   And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me
-  may not remain in darkness. If anyone hears my words and does not keep them, I do not judge (G2919 krinō: do
-  judge) him; for I did not come to judge the world (G2919 krinō: I might judge) but to save the world. The one
+  may not remain in darkness. If anyone hears my words and does not keep them, I do not judge ^(G2919 krinō: do
+  judge) him; for I did not come to judge the world ^(G2919 krinō: I might judge) but to save the world. The one
   who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last
   day. (ESV)
 
@@ -144093,8 +144122,8 @@ God wants us to love Him genuinely and that involves a hatred of evil:
   Romans 12:9 - Let love be genuine. Abhor what is evil; hold fast to what is good. (ESV)
 
 Psalms 97:10
-You who love (H157 ’ō·hă·ḇê) Yahweh (H3068 Yah·weh) hate (H8130 śin·’ū) evil (H7451 rā‘) He preserves the souls of
-His saints out of the hand of the wicked He delivers them (Interlinear)
+You who love ^(H157 ’ō·hă·ḇê) Yahweh ^(H3068 Yah·weh) hate ^(H8130 śin·’ū) evil ^(H7451 rā‘) He preserves the
+souls of His saints out of the hand of the wicked He delivers them (Interlinear)
 
 We need the correct desires. The desires of the flesh are against the desires of the Spirit:
 
@@ -144121,7 +144150,7 @@ You who fear Yahweh trust in Yahweh their help and their shield He [is] (Interli
 
 See how we must be "doers the word" in reality:
 
-  Luke 6:47-49 - Everyone who comes to me and hears my words and does (G4160 poiōn; doing) them, I will show you
+  Luke 6:47-49 - Everyone who comes to me and hears my words and does ^(G4160 poiōn; doing) them, I will show you
   what he is like: he is like a man building a house, who dug deep and laid the foundation on the rock. And when a
   flood arose, the stream broke against that house and could not shake it, because it had been well built. But the
   one who hears and does not do them is like a man who built a house on the ground without a foundation. When the
@@ -144140,9 +144169,9 @@ we should be doing as Jesus instructed (i.e. having faith in Him with love for o
   I John 2:5 - Whoever, however, keeps His word truly (in reality), in him the love of God has been perfected. By
   this we know that in Him we are. (Interlinear)
 
-  John 3:21 - The [one] however practicing (G4160 poiōn; doing) the truth (G225 alētheian) comes (G2064 erchetai)
-  to the Light (G5457 phōs) that may be manifest (G5319 phanerōthē) his works (G2041 erga) that in God (G2316
-  Theō) have been (G1510 estin) done (G2038 eirgasmena) (Interlinear)
+  John 3:21 - The [one] however practicing ^(G4160 poiōn; doing) the truth ^(G225 alētheian) comes ^(G2064
+  erchetai) to the Light ^(G5457 phōs) that may be manifest ^(G5319 phanerōthē) his works ^(G2041 erga) that in
+  God ^(G2316 Theō) have been ^(G1510 estin) done ^(G2038 eirgasmena) (Interlinear)
 
 I pray for old friends I have known since before I was born-again. I get pictures of them in my mind in dreams
 quite frequently - almost on a daily basis, even if the dreams to not seem "true". Even if the dreams seems often
@@ -144245,7 +144274,7 @@ all things became new, and so those people from my previous life have died along
   but for him who for their sake died and was raised. (ESV)
 
   John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
-  yet shall he live, and everyone who lives and believes in me shall never (G3756 οὐ) (G3361 μή) die. Do you
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
 
@@ -145337,7 +145366,7 @@ I believe that we have to love the light and hate the darkness:
   already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has
   come into the world, and people loved the darkness rather than the light because their deeds were evil. For
   everyone who does wicked things hates the light and does not come to the light, lest his deeds should be
-  exposed. But whoever does (G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
+  exposed. But whoever does ^(G4160 poiōn; doing) what is true comes to the light, so that it may be clearly seen
   that his deeds have been carried out in God. (ESV)
 
 We should continue prefering God and resisting and rejecting sin and run the race:
@@ -146142,15 +146171,15 @@ down, God has seen me through my affliction:
   Ephesians 5:5-8 - For you may be sure of this, that everyone who is sexually immoral or impure, or who is
   covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God. Let no one deceive you
   with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Therefore do
-  not associate (G1096 ginesthe; be) (G4830 symmetochoi; partakers) wiith them; for at one time you were darkness,
-  but now you are light in the Lord. Walk as children of light (ESV)
+  not associate ^(G1096 ginesthe; be) ^(G4830 symmetochoi; partakers) wiith them; for at one time you were
+  darkness, but now you are light in the Lord. Walk as children of light (ESV)
 
   Ephesians 5:7 - Be not ye therefore partakers with them. (KJV)
 
   I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
   know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
-  him ought to (G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
+  him ought to ^(G3784 opheilei; ought to, obligated to, has a duty to) walk in the same way in which he walked.
   (ESV)
 
   III John 1:11 - Beloved, do not imitate evil but imitate good. Whoever does good is from God; whoever does evil
@@ -146187,7 +146216,7 @@ today that going flatting with somoeone of unknown or ambivalent belief/disbelie
 isn't in itself "unequal yoking", though does seem to be obviously from my perspective not a clean severance from
 whatever has been trying to pressure me "into the flesh".
 
-The word (G2086 heterozygéō) that is translated into "unequally yoked" would be better translated as "yoking two
+The word ^(G2086 heterozygéō) that is translated into "unequally yoked" would be better translated as "yoking two
 different types together", rather than "sharing equal load" which is what I had thought it meant this morning.
 
 blueletterbible.org: G2086 - heterozygeo - Thayer's Greek Lexicon { KJV }
@@ -146502,10 +146531,10 @@ Here is a confession of my faith:
 
   I John 4:1-3 - Beloved, do not believe every spirit, but test the spirits to see whether they are from God, for
   many false prophets have gone out into the world. By this you know the Spirit of God: every spirit that
-  confesses (G3670 homologeó, confesses, acknowledges, agrees) that Jesus Christ has come in the (G1722 en; in
-  [the form of]) flesh is from God, and every spirit that does not confess (G3670 homologeó, confess, acknowledge,
-  agree with) Jesus is not from God. This is the spirit of the antichrist, which you heard was coming and now is
-  in the world already. (ESV)
+  confesses ^(G3670 homologeó, confesses, acknowledges, agrees) that Jesus Christ has come in the (G1722 en; in
+  [the form of]) flesh is from God, and every spirit that does not confess ^(G3670 homologeó, confess,
+  acknowledge, agree with) Jesus is not from God. This is the spirit of the antichrist, which you heard was coming
+  and now is in the world already. (ESV)
 
 Jesus, the Son of God, is Yahweh and is the Word of God who has come into the world as flesh.
 
@@ -146520,7 +146549,7 @@ to the one who keeps His commandments.
   neither sees him nor knows him. You know him, for he dwells with you and will be in you. I will not leave you as
   orphans; I will come to you. (ESV)
 
-  John 15:26 - But when the Comforter (G3875 Paraklētos; Advocate, Helper, Comforter, Counselor, Intercessor) is
+  John 15:26 - But when the Comforter ^(G3875 Paraklētos; Advocate, Helper, Comforter, Counselor, Intercessor) is
   come, whom I will send unto you from the Father, even the Spirit of truth, which proceedeth from the Father, he
   shall testify of me: (KJV)
 
@@ -146630,7 +146659,7 @@ faith in Jesus' promise.
   neither sees him nor knows him. You know him, for he dwells with you and will be in you. I will not leave you as
   orphans; I will come to you. (ESV)
 
-  John 15:26 - But when the Comforter (G3875 Paraklētos; Advocate, Helper, Comforter, Counselor, Intercessor) is
+  John 15:26 - But when the Comforter ^(G3875 Paraklētos; Advocate, Helper, Comforter, Counselor, Intercessor) is
   come, whom I will send unto you from the Father, even the Spirit of truth, which proceedeth from the Father, he
   shall testify of me: (KJV)
 
@@ -147064,7 +147093,7 @@ through them to produce the deeds of Jesus, as in walk like Jesus walked (John 1
   that he is Christ's, let him remind himself that just as he is Christ's, so also are we. Let such a person
   understand that what we say by letter when absent, we do when present. Not that we dare to classify or compare
   ourselves with some of those who are commending themselves. But when they measure themselves by one another and
-  compare themselves with one another, they are without understanding. For it is not the one who commends (G4921
+  compare themselves with one another, they are without understanding. For it is not the one who commends ^(G4921
   synistanōn: commending) himself who is approved, but the one whom the Lord commends. (ESV)
 
   John 5:31 - “If I alone testify about Myself, My testimony is not true. (NASB)
@@ -147139,7 +147168,7 @@ faith in Him. God has loved us first:
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
   him ought to walk in the same way in which he walked. (ESV)
 
-  John 14:6 - Jesus said to him, I am the way, and the truth (G225 alētheia), and the life. No one comes to the
+  John 14:6 - Jesus said to him, I am the way, and the truth ^(G225 alētheia), and the life. No one comes to the
   Father except through me. (ESV)
 
   I John 4:9-10 - In this the love of God was made manifest among us, that God sent his only Son into the world,
@@ -147287,8 +147316,8 @@ others (warning people of coming judgement) but leaving that judgement to God. T
 from the saints, though when God does judge:
 
 Psalms 97:10
-You who love (H157 ’ō·hă·ḇê) Yahweh (H3068 Yah·weh) hate (H8130 śin·’ū) evil (H7451 rā‘) He preserves the souls of
-His saints out of the hand of the wicked He delivers them (Interlinear)
+You who love ^(H157 ’ō·hă·ḇê) Yahweh ^(H3068 Yah·weh) hate ^(H8130 śin·’ū) evil ^(H7451 rā‘) He preserves the
+souls of His saints out of the hand of the wicked He delivers them (Interlinear)
 
   Hebrews 10:37-39 - For, Yet a little while, and the coming one will come and will not delay; but my righteous
   one shall live by faith, and if he shrinks back, my soul has no pleasure in him. But we are not of those who
@@ -147296,8 +147325,8 @@ His saints out of the hand of the wicked He delivers them (Interlinear)
 
   John 12:44-48 - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me.
   And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me
-  may not remain in darkness. If anyone hears my words and does not keep them, I do not judge (G2919 krinō: do
-  judge) him; for I did not come to judge the world (G2919 krinō: I might judge) but to save the world. The one
+  may not remain in darkness. If anyone hears my words and does not keep them, I do not judge ^(G2919 krinō: do
+  judge) him; for I did not come to judge the world ^(G2919 krinō: I might judge) but to save the world. The one
   who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last
   day. (ESV)
 
@@ -147499,7 +147528,7 @@ Journal <2026-09-01 Tue 08:41>
 I hope and pray that God cleans me up, delivers me from the evil, silences the demons and speaks to me clearly as
 a direct word with the testimony of Jesus Christ.
 
-  John 15:26 - But when the Comforter (G3875 Paraklētos; Advocate, Helper, Comforter, Counselor, Intercessor) is
+  John 15:26 - But when the Comforter ^(G3875 Paraklētos; Advocate, Helper, Comforter, Counselor, Intercessor) is
   come, whom I will send unto you from the Father, even the Spirit of truth, which proceedeth from the Father, he
   shall testify of me: (KJV)
 
@@ -148033,17 +148062,17 @@ Jesus clearly does not have the love of God in them:
   succeed in reaching that law. Why? Because they did not pursue it by faith, but as if it were based on works.
   They have stumbled over the stumbling stone, (ESV)
 
-  Romans 10:3-11 - For, being ignorant of the righteousness that comes from God, and seeking to establish their
-  own, they did not submit to God's righteousness. For Christ is the end (G5056 telos) of the law for
-  righteousness to everyone who believes. For Moses writes about the righteousness that is based on the law, that
-  the person who does (G4160 poiēsas; having done / having practiced) the commandments shall live by them. But the
-  righteousness based on faith says, Do not say in your heart, Who will ascend into heaven? (that is, to bring
-  Christ down) or Who will descend into the abyss? (that is, to bring Christ up from the dead). But what does it
-  say? The word is near you, in your mouth and in your heart (that is, the word of faith that we proclaim);
-  because, if you confess (G3670 homologēsēs; from homologeó: To confess, to acknowledge, to agree) with your
-  mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. For
-  with the heart one believes and is justified, and with the mouth one confesses and is saved. For the Scripture
-  says, Everyone who believes in him will not be put to shame. (ESV)
+  Romans 10:3-11 - ^3 For, being ignorant of the righteousness that comes from God, and seeking to establish their
+  own, they did not submit to God's righteousness. ^4 For Christ is the end ^(G5056 telos) of the law for
+  righteousness to everyone who believes. ^5 For Moses writes about the righteousness that is based on the law,
+  that the person who does ^(G4160 poiēsas; having done / having practiced) the commandments shall live by them.
+  ^6 But the righteousness based on faith says, “Do not say in your heart, ‘Who will ascend into heaven?’” (that
+  is, to bring Christ down) ^7 or “‘Who will descend into the abyss?’” (that is, to bring Christ up from the
+  dead). ^8 But what does it say? “The word is near you, in your mouth and in your heart” (that is, the word of
+  faith that we proclaim); ^9 because, if you confess ^(G3670 homologēsēs; from homologeó: To confess, to
+  acknowledge, to agree) with your mouth that Jesus is Lord and believe in your heart that God raised him from the
+  dead, you will be saved. ^10 For with the heart one believes and is justified, and with the mouth one confesses
+  and is saved. ^11 For the Scripture says, “Everyone who believes in him will not be put to shame.” (ESV)
 
   John 5:42-43 - But I know that you do not have the love of God within you. I have come in my Father's name, and
   you do not receive me. If another comes in his own name, you will receive him. (ESV)
@@ -148065,7 +148094,7 @@ But if someone is believing in Jesus Christ love for the truth then they are not
 
   I John 1:10 - If we say we have not sinned, we make him a liar, and his word is not in us. (ESV)
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -148222,13 +148251,13 @@ glory of God. But compromising the truth of Scripture is not something I want to
 burying the light is also not something I want to do. May God correct me and correct any error in the writings I
 have made as I seek to understand and convey the God's word faithfully to others.
 
-The gift of justification is received through faith in Jesus Christ apart from (G5565 chōris) works, and God's
-righteousness is apart from the (G5565 chōris) law, and is through this faith which is apart from (G5565 chōris)
+The gift of justification is received through faith in Jesus Christ apart from ^(G5565 chōris) works, and God's
+righteousness is apart from the ^(G5565 chōris) law, and is through this faith which is apart from ^(G5565 chōris)
 works. For someone who has faith presently in Jesus Christ, their former sins are forgiven. We must go on in
 faith. Whatever does not proceed from faith is sin. We must "stop sinning" and go on in faith. That's true gospel
 teaching.
 
-  Romans 3:21-26 - But now the righteousness of God has been manifested apart from (G5565 chōris) the law (G3551
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
   nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
   Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
   and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
@@ -148258,11 +148287,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-03 Thu 00:00
+Date: 2026-12-04 Fri 00:00
 
 Author: Shane Mulligan
 
-Created: 2026-12-04 Fri 11:31
+Created: 2026-12-04 Fri 14:49
 
 Validate
 
