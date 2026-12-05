@@ -20,6 +20,7 @@ fieldset {
     /* top: 0; */
     /* right: 50vw; */
     height: 30%;
+    max-height: 30%;
     z-index: 1000;
     overflow-y: overlay;
 
