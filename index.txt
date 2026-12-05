@@ -182,6 +182,37 @@ Kingdom.
   Colossians 1:13 - He has delivered us from the domain of darkness and transferred us to the kingdom of his
   beloved Son, (ESV)
 
+The trusting, believing, loving of the truth of Jesus Christ must continue:
+
+  Proverbs 30:4 - Who has ascended to heaven and come down? Who has gathered the wind in his fists? Who has
+  wrapped up the waters in a garment? Who has established all the ends of the earth? What is his name, and what is
+  his son's name? Surely you know! (ESV)
+
+• G4100 πιστεύων (pisteuōn): This is the present participle form of the verb "πιστεύω" (G4100 pisteuō), meaning
+"to trust" / "to believe" / "to have faith." In the participle form, it functions as a verbal adjective and
+can be translated as "believing" / "trusting."
+
+  I John 5:10-13 - Whoever believes (G4100 pisteuōn - is believing (verb)) in the Son of God has the testimony in
+  himself
+
+  John 3:13-20 - No one has ascended into heaven except he who descended from heaven, the Son of Man. And as Moses
+  lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may
+  have eternal life. For God so loved the world, that he gave his only Son, that whoever believes (G4100 pisteuōn
+  - is believing (verb))] in him should not perish but have eternal life. For God did not send his Son into the
+  world to condemn the world, but in order that the world might be saved through him. Whoever believes in him is
+  not condemned, but whoever does not believe is condemned already, because he has not believed in the name of the
+  only Son of God. And this is the judgment: the light has come into the world, and people loved the darkness
+  rather than the light because their deeds were evil. For everyone who does wicked things hates the light and
+  does not come to the light, lest his deeds should be exposed. (ESV)
+
+  Luke 8:11-15 - Now the parable is this: The seed is the word of God. The ones along the path are those who have
+  heard. Then the devil comes and takes away the word from their hearts, so that they may not believe and be
+  saved. And the ones on the rock are those who, when they hear the word, receive it with joy. But these have no
+  root; they believe for a while, and in time of testing fall away. And as for what fell among the thorns, they
+  are those who hear, but as they go on their way they are choked by the cares and riches and pleasures of life,
+  and their fruit does not mature. As for that in the good soil, they are those who, hearing the word, hold it
+  fast in an honest and good heart, and bear fruit with patience. (ESV)
+
 God helps us as we hold the faith (Jude 1:20-21, Ephesians 2:4-10, Matthew 19:25-26):
 
   Jude 1:20-21 - But you, beloved, build yourselves up in your most holy faith; pray in the Holy Spirit; keep
@@ -783,10 +814,41 @@ sin):
   I John 3:6 - No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or known
   him. (ESV)
 
+God draws a person to Jesus. Those people being drawn to Jesus have the love of God in them.
+
 Father God drawing a person to Jesus coincides with a person being willing (John 5:40) to come and coincides with
-having faith and doing what is true (John 3:19-21) (such as repentance from sin, giving alms etc.). Being called,
-a person still needs to obediently respond to the call with faith (Jn 6:37,44,64-65, Acts 10:21-27, Acts
-10:28-45):
+having faith and doing what is true (John 3:19-21) (such as repentance from sin, giving alms etc.).
+
+  John 6:45 - It is written in the Prophets, And they will all be taught by God. Everyone who has heard and
+  learned from the Father comes to me— (ESV)
+
+Proverbs 12:22 (Interlinear)
+
+─────────────────────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration  Hebrew     Translation              Grammar
+─────────────────────────────────────────────────────────────────────────────────────
+H8441         tō·w·‘a·ḇaṯ      תועבת   An abomination to  N‑fsc
+H3068         Yah·weh          יהוה    YHWH               N‑proper‑ms
+H8193         śip·ṯê-          שפתי־   [are] lips         N‑fdc
+H8267         šā·qer;          שקר     of falsehood       N‑ms
+H6213         wə·‘ō·śê         ועשי    and those acting   Conj‑w ¦ V‑Qal‑Prtcpl‑mpc
+H530          ’ĕ·mū·nāh        אמונה   [in] truth         N‑fs
+H7522         rə·ṣō·w·nōw.     רצונו׃  [are] His delight  N‑msc ¦ 3ms
+─────────────────────────────────────────────────────────────────────────────────────
+
+  John 5:42-47 - But I know that you do not have the love of God within you. I have come in my Father's name, and
+  you do not receive me. If another comes in his own name, you will receive him. How can you believe, when you
+  receive glory from one another and do not seek the glory that comes from the only God? Do not think that I will
+  accuse you to the Father. There is one who accuses you: Moses, on whom you have set your hope. If you believed
+  Moses, you would believe me; for he wrote of me. But if you do not believe his writings, how will you believe my
+  words? (ESV)
+
+  John 14:23-24 - Jesus answered him, If anyone loves me, he will keep my word, and my Father will love him, and
+  we will come to him and make our home with him. Whoever does not love me does not keep my words. And the word
+  that you hear is not mine but the Father's who sent me. (ESV)
+
+Being called, a person still needs to obediently respond to the call with faith (Jn 6:37,44,64-65, Acts 10:21-27,
+Acts 10:28-45):
 
   I Peter 1:21 - who through him are believers in God, who raised him from the dead and gave him glory, so that
   your faith and hope are in God. (ESV)
@@ -833,8 +895,8 @@ Being forgiven by Jesus a person loves Jesus and is able to keep His words becau
   we will come to him and make our home with him. Whoever does not love me does not keep my words. And the word
   that you hear is not mine but the Father's who sent me. (ESV)
 
-So we should "do good". Putting on the new self, and be renewed in mind, and truly love in the way which God
-requires:
+So from the love of God we should do "good", and "do good" to all, even those who hate us. Putting on the new
+self, and be renewed in mind, and truly love in the way which God requires:
 
   Luke 6:32-36 - If you love those who love you, what benefit is that to you? For even sinners love those who love
   them. And if you do good to those who do good to you, what benefit is that to you? For even sinners do the same.
@@ -1588,7 +1650,7 @@ and not merely hearing:
   of the word and not a doer, he is like a man who looks intently at his natural face in a mirror. For he looks at
   himself and goes away and at once forgets what he was like. (ESV)
 
-  Matthew 13:9-15 - ^9 He who has ears, let him hear.”/ ^10 Then the disciples came and said to him, “Why do you
+  Matthew 13:9-15 - ^9 He who has ears, let him hear.” ^10 Then the disciples came and said to him, “Why do you
   speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
   kingdom of heaven, but to them it has not been given. ^12 For to the one who has, more will be given, and he
   will have an abundance, but from the one who has not, even what he has will be taken away. ^13 This is why I
@@ -3158,11 +3220,14 @@ is actually different from "committing sin". We can confess sin that we have (1 
 from it.
 
 Someone who is born-again has had their old self crucified, and has been set free from sin (Romans 6:6-8) in the
-sense that they now have the power to rule over sin and to put sinful desires to death. If a born-again person
-loves Jesus more than some evil desire, then they have the power through faith in Jesus to put that evil desire to
-death completely and to stop doing the evil deeds that arise from that bad desire, and to put a stop to those evil
-deeds. We are instructed to, from a love of the truth, practice righteousness with our members instead (Galatians
-5:16-18, Romans 6:10-13, Matthew 5:29-30).
+sense that they now have the power to rule over sin and to put sinful desires to death.
+
+  Proverbs 5:22 - The iniquities of the wicked ensnare him, and he is held fast in the cords of his sin. (ESV)
+
+If a born-again person loves Jesus more than some evil desire, then they have the power through faith in Jesus to
+put that evil desire to death completely and to stop doing the evil deeds that arise from that bad desire, and to
+put a stop to those evil deeds. We are instructed to, from a love of the truth, practice righteousness with our
+members instead (Galatians 5:16-18, Romans 6:10-13, Matthew 5:29-30).
 
   I Corinthians 10:5-6 - Nevertheless, with most of them God was not pleased, for they were overthrown in the
   wilderness. Now these things took place as examples for us, that we might not desire evil as they did. (ESV)
@@ -3505,6 +3570,8 @@ By faith, in obedience to Jesus Christ we are to overcome evil with good loving 
 
 The mind of the repentant person must continue on in the love for the truth practicing righteousness. At the end
 of sanctification is eternal life and receiving the inheritance.
+
+  Proverbs 23:17 - Let not your heart envy sinners, but continue in the fear of the Lord all the day. (ESV)
 
 But from what I've seen, shaking off this mindset of the former self can be challenging while one's company is
 still clinging to the ways of the flesh resisting the new creation, but I think the way forward most importantly
@@ -4173,7 +4240,7 @@ A person who is being taught by Father God, comes to Jesus (John 6:45).
 This person must be holding fast to what they hear. So as we learn from God's word we need to hold fast to what we
 have heard:
 
-  Matthew 13:9-15 - ^9 He who has ears, let him hear.”/ ^10 Then the disciples came and said to him, “Why do you
+  Matthew 13:9-15 - ^9 He who has ears, let him hear.” ^10 Then the disciples came and said to him, “Why do you
   speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
   kingdom of heaven, but to them it has not been given. ^12 For to the one who has, more will be given, and he
   will have an abundance, but from the one who has not, even what he has will be taken away. ^13 This is why I
@@ -4251,7 +4318,7 @@ parables could not understand. The more we believe and understand, the more will
 understand. So we need to hold fast God's word, retain it, and persevere with it and rebuke and refute those who
 contradict it:
 
-  Matthew 13:9-15 - ^9 He who has ears, let him hear.”/ ^10 Then the disciples came and said to him, “Why do you
+  Matthew 13:9-15 - ^9 He who has ears, let him hear.” ^10 Then the disciples came and said to him, “Why do you
   speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
   kingdom of heaven, but to them it has not been given. ^12 For to the one who has, more will be given, and he
   will have an abundance, but from the one who has not, even what he has will be taken away. ^13 This is why I
@@ -8211,7 +8278,7 @@ So as we go on as believers, we must hold fast to what is true (retaining the wo
   Luke 8:18 - Take care then how you hear, for to the one who has, more will be given, and from the one who has
   not, even what he thinks that he has will be taken away. (ESV)
 
-  Matthew 13:9-15 - ^9 He who has ears, let him hear.”/ ^10 Then the disciples came and said to him, “Why do you
+  Matthew 13:9-15 - ^9 He who has ears, let him hear.” ^10 Then the disciples came and said to him, “Why do you
   speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
   kingdom of heaven, but to them it has not been given. ^12 For to the one who has, more will be given, and he
   will have an abundance, but from the one who has not, even what he has will be taken away. ^13 This is why I
@@ -8237,7 +8304,7 @@ and not merely hearing:
   of the word and not a doer, he is like a man who looks intently at his natural face in a mirror. For he looks at
   himself and goes away and at once forgets what he was like. (ESV)
 
-  Matthew 13:9-15 - ^9 He who has ears, let him hear.”/ ^10 Then the disciples came and said to him, “Why do you
+  Matthew 13:9-15 - ^9 He who has ears, let him hear.” ^10 Then the disciples came and said to him, “Why do you
   speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
   kingdom of heaven, but to them it has not been given. ^12 For to the one who has, more will be given, and he
   will have an abundance, but from the one who has not, even what he has will be taken away. ^13 This is why I
@@ -26135,7 +26202,7 @@ parables could not understand. The more we believe and understand, the more will
 (Luke 8:18). So we need to hold fast God's word, retain it, and persevere with it and rebuke and refute those who
 contradict it:
 
-  Matthew 13:9-15 - ^9 He who has ears, let him hear.”/ ^10 Then the disciples came and said to him, “Why do you
+  Matthew 13:9-15 - ^9 He who has ears, let him hear.” ^10 Then the disciples came and said to him, “Why do you
   speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
   kingdom of heaven, but to them it has not been given. ^12 For to the one who has, more will be given, and he
   will have an abundance, but from the one who has not, even what he has will be taken away. ^13 This is why I
@@ -45380,6 +45447,8 @@ right.
 
 Freedom isn't "license to sin without consequences" but it's license to choose who you will obey, but to choose
 sin would be defiling and enslaving, but to choose to obey Jesus is purifying and liberating.
+
+  Proverbs 5:22 - The iniquities of the wicked ensnare him, and he is held fast in the cords of his sin. (ESV)
 
 youtube.com: Donald Trump: "Two Corinthians…" {C-SPAN} {@CSPAN} @time: 26 sec
 2 Corinthians 3:17. That's the whole ball game. Where the spirit of the Lord is there is liberty.
@@ -148459,7 +148528,7 @@ Date: 2026-12-05 Sat 00:00
 
 Author: Shane Mulligan
 
-Created: 2026-12-05 Sat 12:52
+Created: 2026-12-05 Sat 18:45
 
 Validate
 
