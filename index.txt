@@ -455,6 +455,24 @@ corrupt and must be put off. Rather, we must put on the new self:
   renewed in the spirit of your minds, and to put on the new self, created after the likeness of God in true
   righteousness and holiness. (ESV)
 
+From hypocrisy, malice and evil in the heart come evil deeds. But the true Christian must cleanse out the old
+leaven of disbelief and sinful desire from the heart. Going forward, the Christian practices righteousness in
+sincerity and truth (in reality from the heart);
+
+  Luke 12:1 - In the meantime, when so many thousands of the people had gathered together that they were trampling
+  one another, he began to say to his disciples first, Beware of the leaven of the Pharisees, which is hypocrisy.
+  (ESV)
+
+  I Corinthians 5:7-13 - Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For
+  Christ, our Passover lamb, has been sacrificed. Let us therefore celebrate the festival, not with the old
+  leaven, the leaven of malice and evil, but with the unleavened bread of sincerity and truth. I wrote to you in
+  my letter not to associate with sexually immoral people— not at all meaning the sexually immoral of this world,
+  or the greedy and swindlers, or idolaters, since then you would need to go out of the world. But now I am
+  writing to you not to associate with anyone who bears the name of brother if he is guilty of sexual immorality
+  or greed, or is an idolater, reviler, drunkard, or swindler—not even to eat with such a one. For what have I to
+  do with judging outsiders? Is it not those inside the church whom you are to judge? God judges those outside.
+  Purge the evil person from among you. (ESV)
+
 If a person does good from faith in Jesus Christ and His words and commandments then when they are doing good they
 are not doing evil.
 
@@ -477,6 +495,12 @@ are not doing evil.
   Hebrews 3:12-13 - Take care, brothers, lest there be in any of you an evil, unbelieving heart, leading you to
   fall away from the living God. But exhort one another every day, as long as it is called today, that none of you
   may be hardened by the deceitfulness of sin. (ESV)
+
+Polycarp 6:3
+Let us therefore so serve Him with fear and all reverence, as He himself gave commandment and the Apostles who
+preached the Gospel to us and the prophets who proclaimed beforehand the coming of our Lord; being zealous as
+touching that which is good, abstaining from offenses and from the false brethren and from them that bear the name
+of the Lord in hypocrisy, who lead foolish men astray.
 
 Faith is in the heart and confession is speaking the same as God. Justification is given to those who God commends
 as having faith in Jesus Christ and is a "here and now" thing for a "here and now" doing of faith (i.e. in the
@@ -35910,8 +35934,67 @@ trusting/believing (G4100 pisteuo) in Him may not perish, but may have life ever
   practice righteousness is not of God, nor is the one who does not love his brother. For this is the message that
   you have heard from the beginning, that we should love one another. (ESV)
 
-But the old creation in the sinful flesh rejects Jesus. We want to be sanctified, so as we trust and obey Jesus,
-continuing to receive Jesus, we are cleaned up to love Him with everything. In the grand scheme of things,
+But the old creation in the sinful flesh rejects Jesus.
+
+  Romans 7:15-25 - I do not understand my own actions. For I do not do what I want, but I do the very thing I
+  hate. Now if I do what I do not want, I agree with the law, that it is good. So now it is no longer I who do it,
+  but sin that dwells within me. For I know that nothing good dwells in me, that is, in my flesh. For I have the
+  desire to do what is right, but not the ability to carry it out. For I do not do the good I want, but the evil I
+  do not want is what I keep on doing. Now if I do what I do not want, it is no longer I who do it, but sin that
+  dwells within me. So I find it to be a law that when I want to do right, evil lies close at hand. For I delight
+  in the law of God, in my inner being, but I see in my members another law waging war against the law of my mind
+  and making me captive to the law of sin that dwells in my members. Wretched man that I am! Who will deliver me
+  from this body of death? Thanks be to God through Jesus Christ our Lord! So then, I myself serve the law of God
+  with my mind, but with my flesh I serve the law of sin. (ESV)
+
+We want to be sanctified, so as we trust and obey Jesus, we receive that sanctification. Faith in Jesus Christ is
+effective immediately. God puts a person into Christ and in Christ that person is cleaned up to love God with
+their whole heart and soul as they continue abiding in Jesus Christ and His words. A person who has a loving faith
+in Jesus Christ abiding (remaining) in the teaching of Christ (including His commandments) remains justified (they
+have the righteousness to be able to confidently draw near to Father God through Jesus Christ).
+
+  Hebrews 10:15-27 - And the Holy Spirit also bears witness to us; for after saying, This is the covenant that I
+  will make with them after those days, declares the Lord: I will put my laws on their hearts, and write them on
+  their minds, then he adds, I will remember their sins and their lawless deeds no more. Where there is
+  forgiveness of these, there is no longer any offering for sin. Therefore, brothers, since we have confidence to
+  enter the holy places by the blood of Jesus, by the new and living way that he opened for us through the
+  curtain, that is, through his flesh, and since we have a great priest over the house of God, let us draw near
+  with a true heart in full assurance of faith, with our hearts sprinkled clean from an evil conscience and our
+  bodies washed with pure water. Let us hold fast the confession of our hope without wavering, for he who promised
+  is faithful. And let us consider how to stir up one another to love and good works, not neglecting to meet
+  together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing
+  near. For if we go on sinning deliberately after receiving the knowledge of the truth, there no longer remains a
+  sacrifice for sins, but a fearful expectation of judgment, and a fury of fire that will consume the adversaries.
+  (ESV)
+
+Continuing to receive Jesus Christ and His words, we are cleaned up to love Him with our whole heart and soul.
+Living and walking by the spirit from the heart, we have also the hope of one day receiving a new flesh body in
+the resurrection of the body.
+
+God 'circumcises' our heart to fulfill the Great commandments, so it by God's grace that we can love God from all
+our heart (Deuteronomy 30:6):
+
+  Deuteronomy 30:6 - And the LORD your God will circumcise your heart and the heart of your offspring, so that you
+  will love the LORD your God with all your heart and with all your soul, that you may live. (ESV)
+
+  Ezekiel 11:19-20 - And I will give them one heart, and a new spirit I will put within them. I will remove the
+  heart of stone from their flesh and give them a heart of flesh, that they may walk in my statutes and keep my
+  rules and obey them. And they shall be my people, and I will be their God. (ESV)
+
+  Luke 10:25-37 - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
+  inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, You shall
+  love the Lord your God with all your heart and with all your soul and with all your strength and with all your
+  mind, and your neighbor as yourself. And he said to him, You have answered correctly; do this, and you will
+  live. But he, desiring to justify himself, said to Jesus, And who is my neighbor? Jesus replied, A man was going
+  down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving
+  him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other
+  side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan,
+  as he journeyed, came to where he was, and when he saw him, he had compassion. He went to him and bound up his
+  wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of
+  him. And the next day he took out two denarii and gave them to the innkeeper, saying, Take care of him, and
+  whatever more you spend, I will repay you when I come back. Which of these three, do you think, proved to be a
+  neighbor to the man who fell among the robbers? He said, The one who showed him mercy. And Jesus said to him,
+  You go, and do likewise. (ESV)
 
 youtube.com: I Asked The Lord by John Newton - Indelible Grace
 Hymn lyrics:
@@ -40586,17 +40669,45 @@ distinguish one from the other:
 G5259. hupo
 by, under, beneath, through
 
- | 3756 1510     5259  3551
- | ouk  esmen    hypo  nomon
- | οὐκ  ἐσμὲν    ὑπὸ   νόμον ,
- | not  we are   under law
- | Adv  V-PIA-1P Prep  N-AMS
- |
- | 235  5259  5485
- | alla hypo  charin
- | ἀλλὰ ὑπὸ   χάριν ?
- |  but  under grace
- |  Conj Prep  N-AFS
+Romans 6:14 (Interlinear)
+
+──────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration     Greek      Translation    Grammar
+──────────────────────────────────────────────────────────────────────
+G266          hamartia         ἁμαρτία      sin             N-NFS
+G1063         gar              γὰρ          indeed          Conj
+G4771         hymōn            ὑμῶν         you             PPro-G2P
+G3756         ou               οὐ           not             Adv
+G2961         kyrieusei        κυριεύσει ,  will rule over  V-FIA-3S
+G3756         ou               οὐ           not             Adv
+G1063         gar              γάρ          indeed          Conj
+G1510         este             ἐστε         you are         V-PIA-2P
+G5259         hypo             ὑπὸ          under           Prep
+G3551         nomon            νόμον ,      law             N-AMS
+G235          alla             ἀλλὰ         but             Conj
+G5259         hypo             ὑπὸ          under           Prep
+G5485         charin           χάριν .      grace           N-AFS
+──────────────────────────────────────────────────────────────────────
+
+Romans 6:15 (Interlinear)
+
+────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration     Greek     Translation   Grammar
+────────────────────────────────────────────────────────────────────
+G5101         Ti               Τί           What          IPro-ANS
+G3767         oun              οὖν ?        then          Conj
+G264          hamartēsōmen     ἁμαρτήσωμεν  shall we sin  V-ASA-1P
+G3754         hoti             ὅτι          because       Conj
+G3756         ouk              οὐκ          not           Adv
+G1510         esmen            ἐσμὲν        we are        V-PIA-1P
+G5259         hypo             ὑπὸ          under         Prep
+G3551         nomon            νόμον ,      law           N-AMS
+G235          alla             ἀλλὰ         but           Conj
+G5259         hypo             ὑπὸ          under         Prep
+G5485         charin           χάριν ?      grace         N-AFS
+G3361         mē               μὴ           never         Adv
+G1096         genoito          γένοιτο !    may it be     V-AOM-3S
+────────────────────────────────────────────────────────────────────
 
 We're not under law because Christ redeemed us from the curse of the law, but only if we are led by the Spirit:
 
@@ -63945,17 +64056,45 @@ distinguish one from the other:
 G5259. hupo
 by, under, beneath, through
 
- | 3756 1510     5259  3551
- | ouk  esmen    hypo  nomon
- | οὐκ  ἐσμὲν    ὑπὸ   νόμον ,
- | not  we are   under law
- | Adv  V-PIA-1P Prep  N-AMS
- |
- | 235  5259  5485
- | alla hypo  charin
- | ἀλλὰ ὑπὸ   χάριν ?
- |  but  under grace
- |  Conj Prep  N-AFS
+Romans 6:14 (Interlinear)
+
+──────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration     Greek      Translation    Grammar
+──────────────────────────────────────────────────────────────────────
+G266          hamartia         ἁμαρτία      sin             N-NFS
+G1063         gar              γὰρ          indeed          Conj
+G4771         hymōn            ὑμῶν         you             PPro-G2P
+G3756         ou               οὐ           not             Adv
+G2961         kyrieusei        κυριεύσει ,  will rule over  V-FIA-3S
+G3756         ou               οὐ           not             Adv
+G1063         gar              γάρ          indeed          Conj
+G1510         este             ἐστε         you are         V-PIA-2P
+G5259         hypo             ὑπὸ          under           Prep
+G3551         nomon            νόμον ,      law             N-AMS
+G235          alla             ἀλλὰ         but             Conj
+G5259         hypo             ὑπὸ          under           Prep
+G5485         charin           χάριν .      grace           N-AFS
+──────────────────────────────────────────────────────────────────────
+
+Romans 6:15 (Interlinear)
+
+────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration     Greek     Translation   Grammar
+────────────────────────────────────────────────────────────────────
+G5101         Ti               Τί           What          IPro-ANS
+G3767         oun              οὖν ?        then          Conj
+G264          hamartēsōmen     ἁμαρτήσωμεν  shall we sin  V-ASA-1P
+G3754         hoti             ὅτι          because       Conj
+G3756         ouk              οὐκ          not           Adv
+G1510         esmen            ἐσμὲν        we are        V-PIA-1P
+G5259         hypo             ὑπὸ          under         Prep
+G3551         nomon            νόμον ,      law           N-AMS
+G235          alla             ἀλλὰ         but           Conj
+G5259         hypo             ὑπὸ          under         Prep
+G5485         charin           χάριν ?      grace         N-AFS
+G3361         mē               μὴ           never         Adv
+G1096         genoito          γένοιτο !    may it be     V-AOM-3S
+────────────────────────────────────────────────────────────────────
 
 And we're not under law because Christ redeemed us from the curse of the law. But rather, we are under grace
 (Jesus is helping us but we are abiding in Jesus' commandments).
@@ -148747,11 +148886,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-06 Sun 09:35
+Date: 2026-12-06 Sun 11:34
 
 Author: Shane Mulligan
 
-Created: 2026-12-06 Sun 10:44
+Created: 2026-12-06 Sun 12:02
 
 Validate
 
