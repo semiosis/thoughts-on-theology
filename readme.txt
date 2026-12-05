@@ -35914,29 +35914,41 @@ But the old creation in the sinful flesh rejects Jesus. We want to be sanctified
 continuing to receive Jesus, we are cleaned up to love Him with everything. In the grand scheme of things,
 
 youtube.com: I Asked The Lord by John Newton - Indelible Grace
+Hymn lyrics:
  1. I asked the Lord that I might grow;
+In faith and love and every grace;
+Might more of His salvation know;
+And seek more earnestly His face;
 
-In faith and love and every grace; Might more of His salvation know; And seek more earnestly His face;
+ 2. Twas He who taught me thus to pray;
+And He I trust has answered prayer;
+But it has been in such a way;
+As almost drove me to despair;
 
- 1. Twas He who taught me thus to pray;
+ 3. I hoped that in some favored hour;
+At once He'd answer my request;
+And by His love's constraining power;
+Subdue my sins and give me rest;
 
-And He I trust has answered prayer; But it has been in such a way; As almost drove me to despair;
+ 4. Instead of this He made me feel;
+The hidden evils of my heart;
+And let the angry powers of Hell;
+Assault my soul in every part;
 
- 1. I hoped that in some favored hour;
+ 5. Yea more with His own hand He seemed;
+Intent to aggrivate my woe;
+Crossed all the fair designs I schemed;
+Cast out my feelings, laid me low
 
-At once He'd answer my request; And by His love's constraining power; Subdue my sins and give me rest;
+ 6. Lord why is this, I trembling cried;
+Wilt Thou pursue thy worm to death?;
+"Tis in this way" The Lord replied;
+"I answer prayer for grace and faith";
 
- 1. Instead of this He made me feel;
-
-The hidden evils of my heart; And let the angry powers of Hell; Assault my soul in every part;
-
- 1. Lord why is this, I trembling cried;
-
-Wilt Thou pursue thy worm to death?; "Tis in this way" The Lord replied; "I answer prayer for grace and faith";
-
- 1. "These inward trials I employ;
-
-From self and pride to set thee free; And break thy schemes of earthly joy; That thou mayest seek thy all in me,;
+ 7. "These inward trials I employ;
+From self and pride to set thee free;
+And break thy schemes of earthly joy;
+That thou mayest seek thy all in me,;
 That thou mayest seek thy all in me.";
 
 It's in Jesus Christ, abiding in His commandments, that we walk in the light and have fellowship with our family
@@ -148739,7 +148751,7 @@ Date: 2026-12-06 Sun 09:35
 
 Author: Shane Mulligan
 
-Created: 2026-12-06 Sun 09:42
+Created: 2026-12-06 Sun 10:44
 
 Validate
 
