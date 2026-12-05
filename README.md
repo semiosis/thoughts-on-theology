@@ -65,6 +65,18 @@ We are God's friends if we love in the way He has commanded us:
 
 > **[Proverbs 8:17](https://www.biblegateway.com/passage/?search=Proverbs%208%3A17&version=ESV)** - “I love those who love me; And those who diligently seek me will find me. (NASB)
 
+-   **[youtube.com:  Ray Comfort Preached on Fox About Sin . See the Host ' s Amazing Reaction ! {@ LivingWaters } @time: 3 min 18 sec](https://youtube.com/watch?v=vAfDCncaW9U&t=198):** So, do you know the Old
+    Testament God promised he would destroy
+    death and in the New Testament it tells
+    us how he did it? Did you know that? And
+    I say, "I didn't know that." I say,
+    "You're interested." And so, I share the
+    gospel with them that the Bible says this, Jesus Christ has
+    abolished death and brought life and
+    immortality to light through the gospel.
+
+> **[Proverbs 8:35-36](https://www.biblegateway.com/passage/?search=Proverbs%208%3A35-36&version=ESV)** - For whoever finds me finds life and obtains favor from the LORD, but he who fails to find me injures himself; all who hate me love death. (ESV)
+
 -   **[youtube.com:  The Gospel Before Jesus Died {@ desiringGod } @time: 10 min 31 sec](https://youtube.com/watch?v=WdH2sIVaMZ8&t=631):** And if we ask, "How much did various people understand in order to be saved?" Because people were saved by the death of Christ before the death of Christ.
     We know that from Romans 3:25. The best way to answer that question, I think, is to say people <ins>generally embraced Christ with very different levels of understanding</ins>
     and whether that initial faith was real and saving (with its imperfect understanding), whether or not it was real was proved by whether or not a person
@@ -73,6 +85,20 @@ We are God's friends if we love in the way He has commanded us:
 > **[Luke 2:10-11](https://www.biblegateway.com/passage/?search=Luke%202%3A10-11&version=ESV)** - And the angel said to them, Fear not, for behold, I bring you good news of a great joy that will be for all the people. For unto you is born this day in the city of David a Savior, who is Christ the Lord. (ESV)
 
 > **[Romans 3:25](https://www.biblegateway.com/passage/?search=Romans%203%3A25&version=ESV)** - whom God put forward as a propitiation by his blood, to be received by faith. This was to show God's righteousness, because in his divine forbearance he had passed over former sins. (ESV)
+
+Real faith in God and in Jesus Christ His Son is receiving, believing, trusting Jesus **and** His words. If a person is doing that then they are obeying the Gospel of Jesus Christ:
+
+> **[John 5:24](https://www.biblegateway.com/passage/?search=John%205%3A24&version=ESV)** - Truly, truly, I say to you, whoever hears my word and believes him who sent me has eternal life. He does not come into judgment, but has passed from death to life. (ESV)
+
+> **[John 12:44-50](https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV)** - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me. And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me may not remain in darkness. If anyone hears my words and does not keep them, I do not judge him; for I did not come to judge the world but to save the world. The one who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last day. For I have not spoken on my own authority, but **the Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me.** (ESV)
+
+> **[Romans 10:14-21](https://www.biblegateway.com/passage/?search=Romans%2010%3A14-21&version=ESV)** - **But how are they to call on him in whom they have not believed?** And how are they to believe in him of whom they have never heard? And how are they to hear without someone preaching? And how are they to preach unless they are sent? As it is written, How beautiful are the feet of those who preach the good news! But they have not all obeyed the gospel. For Isaiah says, Lord, who has believed what he has heard from us? So faith comes from hearing, and hearing through the word of Christ. But I ask, have they not heard? Indeed they have, for Their voice has gone out to all the earth, and their words to the ends of the world. But I ask, did Israel not understand? First Moses says, I will make you jealous of those who are not a nation; with a foolish nation I will make you angry. Then Isaiah is so bold as to say, I have been found by those who did not seek me; I have shown myself to those who did not ask for me. But of Israel he says, All day long I have held out my hands to a disobedient and contrary people. (ESV)
+
+-   **[youtube.com:  What Is the Gospel ? The Royal Proclamation {@ preservedwordministries1270 } @time: 4 min 22 sec](https://youtube.com/watch?v=oFPQ6KUvIUI&t=262):** The gospel is the royal proclamation that the Rightful King, Jesus Christ, has come from heaven to establish God's sovereign kingdom right here and right now - and because He is King, every person is commanded to step down from ruling themselves, bow the knee in loyal obedience to Him, and be rescued out of the kingdom of darkness into His Kingdom.
+
+> **[Mark 1:14-15](https://www.biblegateway.com/passage/?search=Mark%201%3A14-15&version=ESV)** - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying, *“The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.”* (ESV)
+
+> **[Colossians 1:13](https://www.biblegateway.com/passage/?search=Colossians%201%3A13&version=ESV)** - He has delivered us from the domain of darkness and transferred us to the kingdom of his beloved Son, (ESV)
 
 God helps us as we hold the faith (**[Jude 1:20-21](https://www.biblegateway.com/passage/?search=Jude%201%3A20-21&version=ESV)**, **[Ephesians 2:4-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-10&version=ESV)**, **[Matthew 19:25-26](https://www.biblegateway.com/passage/?search=Matthew%2019%3A25-26&version=ESV)**):
 
@@ -328,9 +354,23 @@ A person is saved by Jesus out from practicing wickedness (wickedness which whic
 
 > **[Matthew 25:31-40](https://www.biblegateway.com/passage/?search=Matthew%2025%3A31-40&version=ESV)** - When the Son of Man comes in his glory, and all the angels with him, then he will sit on his glorious throne. Before him will be gathered all the nations, and he will separate people one from another as a shepherd separates the sheep from the goats. And he will place the sheep on his right, but the goats on the left. Then the King will say to those on his right, Come, you who are blessed by my Father, inherit the kingdom prepared for you from the foundation of the world. For I was hungry and you gave me food, I was thirsty and you gave me drink, I was a stranger and you welcomed me, I was naked and you clothed me, I was sick and you visited me, I was in prison and you came to me. Then the righteous will answer him, saying, Lord, when did we see you hungry and feed you, or thirsty and give you drink? And when did we see you a stranger and welcome you, or naked and clothe you? And when did we see you sick or in prison and visit you? And the King will answer them, Truly, I say to you, as you did it to one of the least of these my brothers, you did it to me. (ESV)
 
+A person needs regeneration (to be born-again) in order to <ins>maintain</ins> faith (i.e. to be set free from committing sin):
+
+> **[John 8:31-32](https://www.biblegateway.com/passage/?search=John%208%3A31-32&version=ESV)** - So Jesus said to the Jews who had believed [&#8203;<sup>(G4100 pepisteukotas; having believed)</sup>](G4100) in him, **If** you abide [&#8203;<sup>(G3306 meinēte; remain, abide, stay, continue, dwell, endure)</sup>](G3306) in my word, you are truly my disciples, and you will know the truth [&#8203;<sup>(G225 alētheia; truth, reality; i.e. walking in reality)</sup>](G225), and the truth will set you free. (ESV)
+
 > **[Romans 6:22](https://www.biblegateway.com/passage/?search=Romans%206%3A22&version=ESV)** - But now that you have been set free from sin and have become slaves of God, the fruit you get leads to sanctification and its end, eternal life. (ESV)
 
 > **[Titus 3:3-6](https://www.biblegateway.com/passage/?search=Titus%203%3A3-6&version=ESV)** - For we ourselves were once foolish, disobedient, led astray, slaves to various passions and pleasures, passing our days in malice and envy, hated by others and hating one another. But when the goodness and loving kindness of God our Savior appeared, he saved us, not because of works done by us in righteousness, but according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit, whom he poured out on us richly through Jesus Christ our Savior, (ESV)
+
+> **[I John 3:6](https://www.biblegateway.com/passage/?search=1%20John%203%3A6&version=ESV)** - No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or **known** him. (ESV)
+
+Father God drawing a person to Jesus coincides with a person being willing (**[John 5:40](https://www.biblegateway.com/passage/?search=John%205%3A40&version=ESV)**) to come and coincides with having faith and doing what is true (**[John 3:19-21](https://www.biblegateway.com/passage/?search=John%203%3A19-21&version=ESV)**) (such as repentance from sin, giving alms etc.). Being called, a person still needs to obediently respond to the call with faith (**[Jn 6:37,44,64-65](https://www.biblegateway.com/passage/?search=John%206%3A37%2C44%2C64-65&version=ESV)**, **[Acts 10:21-27](https://www.biblegateway.com/passage/?search=Acts%2010%3A21-27&version=ESV)**, **[Acts 10:28-45](https://www.biblegateway.com/passage/?search=Acts%2010%3A28-45&version=ESV)**):
+
+> **[I Peter 1:21](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A21&version=ESV)** - who through him are believers in God, who raised him from the dead and gave him glory, so that your faith and hope are in God. (ESV)
+
+> **[John 5:40](https://www.biblegateway.com/passage/?search=John%205%3A40&version=ESV)** - yet you refuse to come {not [(G3756 ou)](https://www.blueletterbible.org/lexicon/g3756/kjv/tr/0-1/) you are willing [(G2309 thelete)](https://www.blueletterbible.org/lexicon/g2309/kjv/tr/0-1/) to come [(G2064 elthein)](https://www.blueletterbible.org/lexicon/g2064/kjv/tr/0-1/)} to me that you may have life. (ESV)
+
+> **[Jn 6:37,44,64-65](https://www.biblegateway.com/passage/?search=John%206%3A37%2C44%2C64-65&version=ESV)** - All that the Father gives me will come to me, and whoever comes to me I will never cast out. No one can come to me unless the Father who sent me draws him. And I will raise him up on the last day. But there are some of you who do not believe. (For Jesus knew from the beginning who those were who did not believe, and who it was who would betray him.) And he said, This is why I told you that no one can come to me unless it is granted him by the Father. (ESV)
 
 Without the love of God, the love for the truth, in them, a person can't have saving faith:
 
@@ -339,6 +379,14 @@ Without the love of God, the love for the truth, in them, a person can't have sa
 > **[Luke 6:45](https://www.biblegateway.com/passage/?search=Luke%206%3A45&version=ESV)** - The good person out of the good treasure of his heart produces good, and the evil person out of his evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
 
 > **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> (engbsb2020eb)
+
+Being forgiven by Jesus a person loves Jesus and is able to keep His words because they have love for Him:
+
+> **[Luke 7:40-50](https://www.biblegateway.com/passage/?search=Luke%207%3A40-50&version=ESV)** - [&#8203;<sup>40</sup>](Luke 7:40 (ESV)) And Jesus answering said to him, *“Simon, I have something to say to you.”* And he answered, “Say it, Teacher.” [&#8203;<sup>41</sup>](Luke 7:41 (ESV)) *“A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. [&#8203;<sup>42</sup>](Luke 7:42 (ESV)) When they could not pay, he cancelled the debt of both. Now which of them will love him more?”* [&#8203;<sup>43</sup>](Luke 7:43 (ESV)) Simon answered, *“The one, I suppose, for whom he cancelled the larger debt.”* And he said to him, “You have judged rightly.” [&#8203;<sup>44</sup>](Luke 7:44 (ESV)) Then turning toward the woman he said to Simon, *“Do you see this woman? I entered your house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. [&#8203;<sup>45</sup>](Luke 7:45 (ESV)) You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. [&#8203;<sup>46</sup>](Luke 7:46 (ESV)) You did not anoint my head with oil, but she has anointed my feet with ointment. [&#8203;<sup>47</sup>](Luke 7:47 (ESV)) Therefore I tell you, her sins, which are many, are forgiven—for she loved much. But he who is forgiven little, loves little.”* [&#8203;<sup>48</sup>](Luke 7:48 (ESV)) And he said to her, *“Your sins are forgiven.”* [&#8203;<sup>49</sup>](Luke 7:49 (ESV)) Then those who were at table with him began to say among themselves, *“Who is this, who even forgives sins?”* [&#8203;<sup>50</sup>](Luke 7:50 (ESV)) And he said to the woman, *“Your faith has saved you; go in peace.”* (ESV)
+
+> **[John 14:15](https://www.biblegateway.com/passage/?search=John%2014%3A15&version=ESV)** - If you love me, you will keep my commandments. (ESV)
+
+> **[John 14:23-24](https://www.biblegateway.com/passage/?search=John%2014%3A23-24&version=ESV)** - Jesus answered him, If anyone loves me, he will keep my word, and my Father will love him, and we will come to him and make our home with him. Whoever does not love me does not keep my words. And the word that you hear is not mine but the Father's who sent me. (ESV)
 
 So we should "do good". Putting on the new self, and be renewed in mind, and truly love in the way which God requires:
 
@@ -445,7 +493,7 @@ Indeed, even after being born-again by God's grace, we are instructed to do God'
 
 -   **Journal <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-02 Wed 12:26&gt;</span></span>:** While a person can't "work their way to heaven on their own merit apart from Jesus' merit",
     I think that a person comes to Jesus by practicing the truth, learning from Father God ([John 6:45](https://www.biblegateway.com/passage/?search=John%206%3A45&version=ESV), [John 5:46](https://www.biblegateway.com/passage/?search=John%205%3A46&version=ESV)),
-    and may also come to Jesus Christ doing the truth which may involve doing deeds and observing commandments ([Acts 10:22](https://www.biblegateway.com/passage/?search=Acts%2010%3A22&version=ESV)),
+    and may also come to Jesus Christ doing the truth (**[John 1:23](https://www.biblegateway.com/passage/?search=John%201%3A23&version=ESV)**, **[John 5:42-47](https://www.biblegateway.com/passage/?search=John%205%3A42-47&version=ESV)**) which may involve doing deeds and observing commandments ([Acts 10:22](https://www.biblegateway.com/passage/?search=Acts%2010%3A22&version=ESV)),
     but upon encountering the Lord Jesus Christ must submit to God's righteousness
     and receive Jesus for who He is (the Christ, the Son of God, the Son of Man, God's only-begotten Son with whom He is pleased).
     Then Jesus Christ brings a person to Father God as they follow Jesus.
@@ -7117,7 +7165,7 @@ Those who are the good soil have the love of truth (God's Word) in their heart (
 
 I believe that this teaching of "many are called but few are chosen" can be connected with Luke 8:12-15. Those who hate (**[I John 3:13-16](https://www.biblegateway.com/passage/?search=1%20John%203%3A13-16&version=ESV)**) and outright reject Jesus (**[John 1:11](https://www.biblegateway.com/passage/?search=John%201%3A11&version=ESV)**) are the ones who murdered the messengers. Those who receive Jesus are believers who believe in Jesus with love for Him, even for His name (**[John 1:12-13](https://www.biblegateway.com/passage/?search=John%201%3A12-13&version=ESV)**), not falling out of a loving agreement with God that Jesus Christ is God's Son with whom He is well pleased. And those who are the wedding guests with wedding garments have Jesus Christ as their advocate, even when they sin (**[I John 2:1-6](https://www.biblegateway.com/passage/?search=1%20John%202%3A1-6&version=ESV)**) but a state of unrepentant sin is not a place that someone can safely remain in (**[I Corinthians 10:5-11](https://www.biblegateway.com/passage/?search=1%20Corinthians%2010%3A5-11&version=ESV)**, **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)**, **[I John 3:23-24](https://www.biblegateway.com/passage/?search=1%20John%203%3A23-24&version=ESV)**, **[II John 1:9](https://www.biblegateway.com/passage/?search=2%20John%201%3A9&version=ESV)**) lest they be grafted out (**[Romans 11:20-25](https://www.biblegateway.com/passage/?search=Romans%2011%3A20-25&version=ESV)**) and/or destroyed (**[Hebrews 10:37-39](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A37-39&version=ESV)**):
 
-> **[Matthew 22:1-14](https://www.biblegateway.com/passage/?search=Matthew%2022%3A1-14&version=ESV)** - And again Jesus spoke to them in parables, saying, The kingdom of heaven may be compared to a king who gave a wedding feast for his son, and sent his servants to call those who were invited to the wedding feast, but they would not come. Again he sent other servants, saying, Tell those who are invited, See, I have prepared my dinner, my oxen and my fat calves have been slaughtered, and everything is ready. Come to the wedding feast. <ins>But they paid no attention and went off, one to his farm, another to his business, while the rest seized his servants, treated them shamefully, and killed them</ins>. The king was angry, and he sent his troops and destroyed those murderers and burned their city. Then he said to his servants, The wedding feast is ready, but those invited were not worthy. Go therefore to the main roads and invite to the wedding feast as many as you find. And those servants went out into the roads and gathered all whom they found, both bad and good. So the wedding hall was filled with guests. But when the king came in to look at the guests, he saw there a man who had no wedding garment. And he said to him, Friend, how did you get in here without a wedding garment? And he was speechless. Then the king said to the attendants, Bind him hand and foot and cast him into the outer darkness. In that place there will be weeping and gnashing of teeth. For many are called, but few are chosen. (ESV)
+> **[Matthew 22:1-14](https://www.biblegateway.com/passage/?search=Matthew%2022%3A1-14&version=ESV)** - [&#8203;<sup>22:1</sup>](Matthew 22:1 (ESV)) And again Jesus spoke to them in parables, saying, [&#8203;<sup>2</sup>](Matthew 22:2 (ESV)) “The kingdom of heaven may be compared to a king who gave a wedding feast for his son, [&#8203;<sup>3</sup>](Matthew 22:3 (ESV)) and sent his servants to call those who were invited to the wedding feast, but they would not come. [&#8203;<sup>4</sup>](Matthew 22:4 (ESV)) Again he sent other servants, saying, ‘Tell those who are invited, See, I have prepared my dinner, my oxen and my fat calves have been slaughtered, and everything is ready. Come to the wedding feast.’ [&#8203;<sup>5</sup>](Matthew 22:5 (ESV)) <span class="underline">But they paid no attention and went off, one to his farm, another to his business, [&#8203;<sup>6</sup>](Matthew 22:6 (ESV)) while the rest seized his servants, treated them shamefully, and killed them.</span> [&#8203;<sup>7</sup>](Matthew 22:7 (ESV)) The king was angry, and he sent his troops and destroyed those murderers and burned their city. [&#8203;<sup>8</sup>](Matthew 22:8 (ESV)) Then he said to his servants, ‘The wedding feast is ready, but those invited were not worthy. [&#8203;<sup>9</sup>](Matthew 22:9 (ESV)) Go therefore to the main roads and invite to the wedding feast as many as you find.’ [&#8203;<sup>10</sup>](Matthew 22:10 (ESV)) And those servants went out into the roads and gathered all whom they found, both bad and good. So the wedding hall was filled with guests. [&#8203;<sup>11</sup>](Matthew 22:11 (ESV)) But when the king came in to look at the guests, he saw there a man who had no wedding garment. [&#8203;<sup>12</sup>](Matthew 22:12 (ESV)) And he said to him, ‘Friend, how did you get in here without a wedding garment?’ And he was speechless. [&#8203;<sup>13</sup>](Matthew 22:13 (ESV)) Then the king said to the attendants, ‘Bind him hand and foot and cast him into the outer darkness. In that place there will be weeping and gnashing of teeth.’ [&#8203;<sup>14</sup>](Matthew 22:14 (ESV)) For many are called, but few are chosen.” (ESV)
 
 It seems as though **not** having the wedding garment coincides with essentially **not** getting ready or acting to do the will of God:
 
@@ -7160,7 +7208,7 @@ Notice how this faith that we must have looks like Abraham's faith. That's becau
 
 > **[John 14:21](https://www.biblegateway.com/passage/?search=John%2014%3A21&version=ESV)** - Whoever has my commandments and keeps them, he it is who loves me. And he who loves me will be loved by my Father, and I will love him and manifest myself to him. (ESV)
 
-> **[John 12:44-50](https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV)** - And Jesus cried out and said, <ins>Whoever believes in me, believes not in me but in him who sent me. And whoever sees me sees him who sent me.</ins> I have come into the world as light, so that whoever believes in me may not remain in darkness. If anyone **hears my words** and does not **keep them**, I do not judge him; for I did not come to judge the world but to save the world. The one who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last day. For I have not spoken on my own authority, but the Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me. (ESV)
+> **[John 12:44-50](https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV)** - [&#8203;<sup>44</sup>](John 12:44 (ESV)) And Jesus cried out and said, “Whoever believes in me, believes not in me but in him who sent me. [&#8203;<sup>45</sup>](John 12:45 (ESV)) And whoever sees me sees him who sent me. [&#8203;<sup>46</sup>](John 12:46 (ESV)) I have come into the world as light, so that whoever believes in me may not remain in darkness. [&#8203;<sup>47</sup>](John 12:47 (ESV)) If anyone hears my words and does not keep them, I do not judge him; for I did not come to judge the world but to save the world. [&#8203;<sup>48</sup>](John 12:48 (ESV)) The one who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last day. [&#8203;<sup>49</sup>](John 12:49 (ESV)) For I have not spoken on my own authority, but the Father who sent me has himself given me a commandment—what to say and what to speak. [&#8203;<sup>50</sup>](John 12:50 (ESV)) And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me.” (ESV)
 
 We should look to the brightest thing we can, Jesus Christ, **receive Him and learn from Him and seek to imitate Him**:
 
@@ -11591,7 +11639,7 @@ The Apostle Paul evidently was not a spiritual father to Andronicus and Junia as
     
     If someone appears to be referring to earthly family, even apparently unbelieving family with the words "father", "mother", "brother", "sister", "son", "daughter" etc. then I believe that John 12:44-50 applies in that there is no need to judge other people for not doing what Jesus Christ has instructed but that this instruction would judge them on the last day.
     
-    > **[John 12:44-50](https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV)** - And Jesus cried out and said, <ins>Whoever believes in me, believes not in me but in him who sent me. And whoever sees me sees him who sent me.</ins> I have come into the world as light, so that whoever believes in me may not remain in darkness. If anyone **hears my words** and does not **keep them**, I do not judge him; for I did not come to judge the world but to save the world. The one who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last day. For I have not spoken on my own authority, but the Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me. (ESV)
+    > **[John 12:44-50](https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV)** - [&#8203;<sup>44</sup>](John 12:44 (ESV)) And Jesus cried out and said, “Whoever believes in me, believes not in me but in him who sent me. [&#8203;<sup>45</sup>](John 12:45 (ESV)) And whoever sees me sees him who sent me. [&#8203;<sup>46</sup>](John 12:46 (ESV)) I have come into the world as light, so that whoever believes in me may not remain in darkness. [&#8203;<sup>47</sup>](John 12:47 (ESV)) If anyone hears my words and does not keep them, I do not judge him; for I did not come to judge the world but to save the world. [&#8203;<sup>48</sup>](John 12:48 (ESV)) The one who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last day. [&#8203;<sup>49</sup>](John 12:49 (ESV)) For I have not spoken on my own authority, but the Father who sent me has himself given me a commandment—what to say and what to speak. [&#8203;<sup>50</sup>](John 12:50 (ESV)) And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me.” (ESV)
     
     In a strict sense, I think it would be totally fine in a Christian household to teach one's biological children to refer to God as their father and
     heavenly Jerusalem as mother, and to refer to their bioligical parents as "sir" and "madam", for example, rather than father and mother.
@@ -15380,43 +15428,40 @@ We need to be **doers** of the word of God::
 
 > **[Matthew 23:2](https://www.biblegateway.com/passage/?search=Matthew%2023%3A2&version=ESV)** - The scribes and the Pharisees sit on Moses' seat, (ESV)
 
--   **[Matthew 23:2](https://www.biblegateway.com/passage/?search=Matthew%2023%3A2&version=ESV):** saying [&#8203;<sup>(G3004 legōn)</sup>](G3004)
-    On [&#8203;<sup>(G1909 Epi)</sup>](G1909)
-    
-    -   [&#8203;<sup>(G3588 tēs)</sup>](G3588)
-    
-    Moses' [&#8203;<sup>(G3475 Mōuseōs)</sup>](G3475)
-    seat [&#8203;<sup>(G2515 kathedras)</sup>](G2515)
-    have sat down [&#8203;<sup>(G2523 ekathisan)</sup>](G2523)
-    the [&#8203;<sup>(G3588 hoi)</sup>](G3588)
-    scribes [&#8203;<sup>(G1122 grammateis)</sup>](G1122)
-    and [&#8203;<sup>(G2532 kai)</sup>](G2532)
-    the [&#8203;<sup>(G3588 hoi)</sup>](G3588)
-    Pharisees [&#8203;<sup>(G5330 Pharisaioi)</sup>](G5330)
+-   **[Matthew 23:2](https://biblehub.com/interlinear/matthew/23-2.htm) (Interlinear):** saying [(G3004 legōn)](G3004)
+    On [(G1909 Epi)](G1909) - [(G3588 tēs)](G3588)
+    Moses' [(G3475 Mōuseōs)](G3475)
+    seat [(G2515 kathedras)](G2515)
+    have sat down [(G2523 ekathisan)](G2523)
+    the [(G3588 hoi)](G3588)
+    scribes [(G1122 grammateis)](G1122)
+    and [(G2532 kai)](G2532)
+    the [(G3588 hoi)](G3588)
+    Pharisees [(G5330 Pharisaioi)](G5330)
 
 > **[Matthew 23:3](https://www.biblegateway.com/passage/?search=Matthew%2023%3A3&version=ESV)** - so practice and observe whatever they tell you—but not what they do. For they preach, but do not practice. (ESV)
 
--   **[Matthew 23:3](https://www.biblegateway.com/passage/?search=Matthew%2023%3A3&version=ESV):** all things [&#8203;<sup>(G3956 panta)</sup>](G3956)
-    therefore [&#8203;<sup>(G3767 oun)</sup>](G3767)
-    how many [&#8203;<sup>(G3745 hosa)</sup>](G3745)
-    if [&#8203;<sup>(G1437 ean)</sup>](G1437)
-    they might tell [&#8203;<sup>(G3004 eipōsin)</sup>](G3004)
-    you [&#8203;<sup>(G4771 hymin)</sup>](G4771)
-    keep [&#8203;<sup>(G4160 poiēsate)</sup>](G4160)
-    also [&#8203;<sup>(G2532 kai)</sup>](G2532)
-    keep [&#8203;<sup>(G5083 tēreite)</sup>](G5083)
-    after [&#8203;<sup>(G2596 kata)</sup>](G2596)
-    however [&#8203;<sup>(G1161 de)</sup>](G1161)
-    the [&#8203;<sup>(G3588 ta)</sup>](G3588)
-    works [&#8203;<sup>(G2041 erga)</sup>](G2041)
-    of them [&#8203;<sup>(G846 autōn)</sup>](G846)
-    not [&#8203;<sup>(G3361 mē)</sup>](G3361)
-    do [&#8203;<sup>(G4160 poieite)</sup>](G4160)
-    they speak [&#8203;<sup>(G3004 legousin)</sup>](G3004)
-    indeed [&#8203;<sup>(G1063 gar)</sup>](G1063)
-    and [&#8203;<sup>(G2532 kai)</sup>](G2532)
-    not [&#8203;<sup>(G3756 ou)</sup>](G3756)
-    act [&#8203;<sup>(G4160 poiousin)</sup>](G4160)
+-   **[Matthew 23:3](https://biblehub.com/interlinear/matthew/23-3.htm) (Interlinear):** all things [(G3956 panta)](G3956)
+    therefore [(G3767 oun)](G3767)
+    how many [(G3745 hosa)](G3745)
+    if [(G1437 ean)](G1437)
+    they might tell [(G3004 eipōsin)](G3004)
+    you [(G4771 hymin)](G4771)
+    keep [(G4160 poiēsate)](G4160)
+    also [(G2532 kai)](G2532)
+    keep [(G5083 tēreite)](G5083)
+    after [(G2596 kata)](G2596)
+    however [(G1161 de)](G1161)
+    the [(G3588 ta)](G3588)
+    works [(G2041 erga)](G2041)
+    of them [(G846 autōn)](G846)
+    not [(G3361 mē)](G3361)
+    do [(G4160 poieite)](G4160)
+    they speak [(G3004 legousin)](G3004)
+    indeed [(G1063 gar)](G1063)
+    and [(G2532 kai)](G2532)
+    not [(G3756 ou)](G3756)
+    act [(G4160 poiousin)](G4160)
 
 > **[Matthew 23:4](https://www.biblegateway.com/passage/?search=Matthew%2023%3A4&version=ESV)** - They tie up heavy burdens, hard to bear, and lay them on people's shoulders, but they themselves are not willing to move them with their finger. (ESV)
 
@@ -15743,7 +15788,7 @@ When a person receives Jesus Christ, they are in agreement with God that Jesus C
     
     I think that it's vital to not lose one's faith in the name of Jesus Christ, and to remain in agreement with God that Jesus Christ is God's Son who He is pleased with. I like to think that Jesus advocates for all the guests here (even the bad ones) except for the one without a wedding garment:
     
-    > **[Matthew 22:1-14](https://www.biblegateway.com/passage/?search=Matthew%2022%3A1-14&version=ESV)** - And again Jesus spoke to them in parables, saying, The kingdom of heaven may be compared to a king who gave a wedding feast for his son, and sent his servants to call those who were invited to the wedding feast, but they would not come. Again he sent other servants, saying, Tell those who are invited, See, I have prepared my dinner, my oxen and my fat calves have been slaughtered, and everything is ready. Come to the wedding feast. <ins>But they paid no attention and went off, one to his farm, another to his business, while the rest seized his servants, treated them shamefully, and killed them</ins>. The king was angry, and he sent his troops and destroyed those murderers and burned their city. Then he said to his servants, The wedding feast is ready, but those invited were not worthy. Go therefore to the main roads and invite to the wedding feast as many as you find. And those servants went out into the roads and gathered all whom they found, both bad and good. So the wedding hall was filled with guests. But when the king came in to look at the guests, he saw there a man who had no wedding garment. And he said to him, Friend, how did you get in here without a wedding garment? And he was speechless. Then the king said to the attendants, Bind him hand and foot and cast him into the outer darkness. In that place there will be weeping and gnashing of teeth. For many are called, but few are chosen. (ESV)
+    > **[Matthew 22:1-14](https://www.biblegateway.com/passage/?search=Matthew%2022%3A1-14&version=ESV)** - [&#8203;<sup>22:1</sup>](Matthew 22:1 (ESV)) And again Jesus spoke to them in parables, saying, [&#8203;<sup>2</sup>](Matthew 22:2 (ESV)) “The kingdom of heaven may be compared to a king who gave a wedding feast for his son, [&#8203;<sup>3</sup>](Matthew 22:3 (ESV)) and sent his servants to call those who were invited to the wedding feast, but they would not come. [&#8203;<sup>4</sup>](Matthew 22:4 (ESV)) Again he sent other servants, saying, ‘Tell those who are invited, See, I have prepared my dinner, my oxen and my fat calves have been slaughtered, and everything is ready. Come to the wedding feast.’ [&#8203;<sup>5</sup>](Matthew 22:5 (ESV)) <span class="underline">But they paid no attention and went off, one to his farm, another to his business, [&#8203;<sup>6</sup>](Matthew 22:6 (ESV)) while the rest seized his servants, treated them shamefully, and killed them.</span> [&#8203;<sup>7</sup>](Matthew 22:7 (ESV)) The king was angry, and he sent his troops and destroyed those murderers and burned their city. [&#8203;<sup>8</sup>](Matthew 22:8 (ESV)) Then he said to his servants, ‘The wedding feast is ready, but those invited were not worthy. [&#8203;<sup>9</sup>](Matthew 22:9 (ESV)) Go therefore to the main roads and invite to the wedding feast as many as you find.’ [&#8203;<sup>10</sup>](Matthew 22:10 (ESV)) And those servants went out into the roads and gathered all whom they found, both bad and good. So the wedding hall was filled with guests. [&#8203;<sup>11</sup>](Matthew 22:11 (ESV)) But when the king came in to look at the guests, he saw there a man who had no wedding garment. [&#8203;<sup>12</sup>](Matthew 22:12 (ESV)) And he said to him, ‘Friend, how did you get in here without a wedding garment?’ And he was speechless. [&#8203;<sup>13</sup>](Matthew 22:13 (ESV)) Then the king said to the attendants, ‘Bind him hand and foot and cast him into the outer darkness. In that place there will be weeping and gnashing of teeth.’ [&#8203;<sup>14</sup>](Matthew 22:14 (ESV)) For many are called, but few are chosen.” (ESV)
 
 It seems as though **not** having the wedding garment coincides with essentially **not** getting ready or acting to do the will of God:
 
@@ -24649,7 +24694,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgfd0032b) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgbb26338) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -31322,7 +31367,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org5747c81).
+I didn't know but it turned out to be the last day of my [sentence](#orgd0fbeee).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -31578,19 +31623,148 @@ Yet I believe that sanctification is ongoing in some sense. The entire time I've
 
 > **[Romans 6:16-18](https://www.biblegateway.com/passage/?search=Romans%206%3A16-18&version=ESV)** - Do you not know that if you present yourselves to anyone as obedient slaves, you are slaves of the one whom you obey, either of sin, which leads to death, or of obedience, which leads to righteousness? But thanks be to God, that you who were once slaves of sin have become obedient from the heart to the standard of teaching to which you were committed, and, having been set free from sin, have become slaves of righteousness. (ESV)
 
-[II Corinthians 5:17 (Interlinear)](https://biblehub.com/interlinear/2_corinthians/5-17.htm)
-
-     1  5620      1487 5100     1722    5547      2537          2937 [e]  3588
-     2  hōste     ei   tis      en      Christō   kainē         ktisis    ta
-     3  ὥστε      εἴ   τις      ἐν      Χριστῷ  , καινὴ         κτίσις  . τὰ
-     4  Therefore if   anyone   [is] in Christ    [he is] a new creation  [[https://www.blueletterbible.org/lexicon/g2537/kjv/tr/0-1/][(G2537 kainē; new)]] [[https://www.blueletterbible.org/lexicon/g2937/kjv/tr/0-1/][(G2937 ktisis; creation)]]  The
-     5  Conj      Conj IPro-NMS Prep    N-DMS     Adj-NFS       N-NFS     Art-NNP
-     6  
-     7  744        3928             2400     1096 [e]            2537
-     8  archaia    parēlthen        idou     gegonen             kaina
-     9  ἀρχαῖα     παρῆλθεν  ;      ἰδοὺ  ,  γέγονεν             καινά  .
-    10  old things have passed away behold   has come into being [the] new
-    11  Adj-NNP    V-AIA-3S         V-AMA-2S V-RIA-3S            Adj-NNP
+-   **[II Corinthians 5:17](https://biblehub.com/interlinear/2_corinthians/5-17.htm) (Interlinear):** <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+    
+    
+    <colgroup>
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    </colgroup>
+    <thead>
+    <tr>
+    <th scope="col" class="org-left">Strongs Code</th>
+    <th scope="col" class="org-left">Transliteration</th>
+    <th scope="col" class="org-left">Greek</th>
+    <th scope="col" class="org-left">Translation</th>
+    <th scope="col" class="org-left">Grammar</th>
+    </tr>
+    </thead>
+    
+    <tbody>
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5620/kjv/tr/0-1/">G5620</a></td>
+    <td class="org-left">hōste</td>
+    <td class="org-left">ὥστε</td>
+    <td class="org-left">Therefore</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1487/kjv/tr/0-1/">G1487</a></td>
+    <td class="org-left">ei</td>
+    <td class="org-left">εἴ</td>
+    <td class="org-left">if</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5100/kjv/tr/0-1/">G5100</a></td>
+    <td class="org-left">tis</td>
+    <td class="org-left">τις</td>
+    <td class="org-left">anyone</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/ipro-nms.htm">IPro-NMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1722/kjv/tr/0-1/">G1722</a></td>
+    <td class="org-left">en</td>
+    <td class="org-left">ἐν</td>
+    <td class="org-left">[is] in</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5547/kjv/tr/0-1/">G5547</a></td>
+    <td class="org-left">Christō</td>
+    <td class="org-left">Χριστῷ ,</td>
+    <td class="org-left">Christ</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-dms.htm">N-DMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2537/kjv/tr/0-1/">G2537</a></td>
+    <td class="org-left">kainē</td>
+    <td class="org-left">καινὴ</td>
+    <td class="org-left">[he is] a new</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/adj-nfs.htm">Adj-NFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2937/kjv/tr/0-1/">G2937</a></td>
+    <td class="org-left">ktisis</td>
+    <td class="org-left">κτίσις .</td>
+    <td class="org-left">creation</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-nfs.htm">N-NFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">ta</td>
+    <td class="org-left">τὰ</td>
+    <td class="org-left">the</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-nnp.htm">Art-NNP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g744/kjv/tr/0-1/">G744</a></td>
+    <td class="org-left">archaia</td>
+    <td class="org-left">ἀρχαῖα</td>
+    <td class="org-left">old things</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/adj-nnp.htm">Adj-NNP</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3928/kjv/tr/0-1/">G3928</a></td>
+    <td class="org-left">parēlthen</td>
+    <td class="org-left">παρῆλθεν ;</td>
+    <td class="org-left">have passed away</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-aia-3s.htm">V-AIA-3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3708/kjv/tr/0-1/">G3708</a></td>
+    <td class="org-left">idou</td>
+    <td class="org-left">ἰδοὺ ,</td>
+    <td class="org-left">Behold</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-ama-2s.htm">V-AMA-2S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1096/kjv/tr/0-1/">G1096</a></td>
+    <td class="org-left">gegonen</td>
+    <td class="org-left">γέγονεν</td>
+    <td class="org-left">has emerged</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-ria-3s.htm">V-RIA-3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2537/kjv/tr/0-1/">G2537</a></td>
+    <td class="org-left">kaina</td>
+    <td class="org-left">καινά .</td>
+    <td class="org-left">[the] new</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/adj-nnp.htm">Adj-NNP</a></td>
+    </tr>
+    </tbody>
+    </table>
 
 > **[Galatians 6:15](https://www.biblegateway.com/passage/?search=Galatians%206%3A15&version=ESV)** - For neither circumcision counts for anything, nor uncircumcision, but a new creation [(G2537 kainē; new)](https://www.blueletterbible.org/lexicon/g2537/kjv/tr/0-1/) [(G2937 ktisis; creation)](https://www.blueletterbible.org/lexicon/g2937/kjv/tr/0-1/). (ESV)
 
@@ -31757,7 +31931,7 @@ So that is a little more evidence to me to suggest that being born-again of the 
 
 This explanation seems correct:
 
--   **[youtube.com: The difference between being born again and receiving the Holy kSpirit ? {@CWOWI}](https://www.youtube.com/watch?v=Mt1YIT1Bwco):** Hey everybody, John Fen here, Church of
+-   **[youtube.com: The difference between being born again and receiving the Holy Spirit ? {@CWOWI}](https://www.youtube.com/watch?v=Mt1YIT1Bwco):** Hey everybody, John Fen here, Church of
     Without Walls International,
     cwi.org. We are a house church network.
     We celebrate the gathering of saints in
@@ -42336,7 +42510,7 @@ And we love our Lord Jesus Christ, agape love Him **from** all our heart and wit
 
 We must have time for Jesus and treasure Him:
 
-> **[Matthew 22:1-14](https://www.biblegateway.com/passage/?search=Matthew%2022%3A1-14&version=ESV)** - And again Jesus spoke to them in parables, saying, The kingdom of heaven may be compared to a king who gave a wedding feast for his son, and sent his servants to call those who were invited to the wedding feast, but they would not come. Again he sent other servants, saying, Tell those who are invited, See, I have prepared my dinner, my oxen and my fat calves have been slaughtered, and everything is ready. Come to the wedding feast. <ins>But they paid no attention and went off, one to his farm, another to his business, while the rest seized his servants, treated them shamefully, and killed them</ins>. The king was angry, and he sent his troops and destroyed those murderers and burned their city. Then he said to his servants, The wedding feast is ready, but those invited were not worthy. Go therefore to the main roads and invite to the wedding feast as many as you find. And those servants went out into the roads and gathered all whom they found, both bad and good. So the wedding hall was filled with guests. But when the king came in to look at the guests, he saw there a man who had no wedding garment. And he said to him, Friend, how did you get in here without a wedding garment? And he was speechless. Then the king said to the attendants, Bind him hand and foot and cast him into the outer darkness. In that place there will be weeping and gnashing of teeth. For many are called, but few are chosen. (ESV)
+> **[Matthew 22:1-14](https://www.biblegateway.com/passage/?search=Matthew%2022%3A1-14&version=ESV)** - [&#8203;<sup>22:1</sup>](Matthew 22:1 (ESV)) And again Jesus spoke to them in parables, saying, [&#8203;<sup>2</sup>](Matthew 22:2 (ESV)) “The kingdom of heaven may be compared to a king who gave a wedding feast for his son, [&#8203;<sup>3</sup>](Matthew 22:3 (ESV)) and sent his servants to call those who were invited to the wedding feast, but they would not come. [&#8203;<sup>4</sup>](Matthew 22:4 (ESV)) Again he sent other servants, saying, ‘Tell those who are invited, See, I have prepared my dinner, my oxen and my fat calves have been slaughtered, and everything is ready. Come to the wedding feast.’ [&#8203;<sup>5</sup>](Matthew 22:5 (ESV)) <span class="underline">But they paid no attention and went off, one to his farm, another to his business, [&#8203;<sup>6</sup>](Matthew 22:6 (ESV)) while the rest seized his servants, treated them shamefully, and killed them.</span> [&#8203;<sup>7</sup>](Matthew 22:7 (ESV)) The king was angry, and he sent his troops and destroyed those murderers and burned their city. [&#8203;<sup>8</sup>](Matthew 22:8 (ESV)) Then he said to his servants, ‘The wedding feast is ready, but those invited were not worthy. [&#8203;<sup>9</sup>](Matthew 22:9 (ESV)) Go therefore to the main roads and invite to the wedding feast as many as you find.’ [&#8203;<sup>10</sup>](Matthew 22:10 (ESV)) And those servants went out into the roads and gathered all whom they found, both bad and good. So the wedding hall was filled with guests. [&#8203;<sup>11</sup>](Matthew 22:11 (ESV)) But when the king came in to look at the guests, he saw there a man who had no wedding garment. [&#8203;<sup>12</sup>](Matthew 22:12 (ESV)) And he said to him, ‘Friend, how did you get in here without a wedding garment?’ And he was speechless. [&#8203;<sup>13</sup>](Matthew 22:13 (ESV)) Then the king said to the attendants, ‘Bind him hand and foot and cast him into the outer darkness. In that place there will be weeping and gnashing of teeth.’ [&#8203;<sup>14</sup>](Matthew 22:14 (ESV)) For many are called, but few are chosen.” (ESV)
 
 It seems as though **not** having the wedding garment coincides with essentially **not** getting ready or acting to do the will of God:
 
@@ -58957,7 +59131,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#orgd320989)
+See: [33.4.1](#orgae298e5)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -82583,7 +82757,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#orgd320989)
+See: [33.4.1](#orgae298e5)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -85368,7 +85542,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#orgd0fb5b4) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#orgcf31f82) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -94769,7 +94943,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#orgd0fb5b4) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#orgcf31f82) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -96609,7 +96783,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgb6ae12d)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org83755f0)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
@@ -101865,6 +102039,101 @@ Salvation belongs to Yahweh:
     You give and take away
     My heart will choose to say
     Lord, blessed be Your name
+
+
+### Journal <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-04 Fri 19:55&gt;</span></span>
+
+> **[II Chronicles 20:3-9](https://www.biblegateway.com/passage/?search=2%20Chronicles%2020%3A3-9&version=ESV)** - [&#8203;<sup>3</sup>](II Chronicles 20:3 (ESV)) Then Jehoshaphat was afraid and set his face to seek the Lord, and proclaimed a fast throughout all Judah. [&#8203;<sup>4</sup>](II Chronicles 20:4 (ESV)) And Judah assembled to seek help from the Lord; from all the cities of Judah they came to seek the Lord. [&#8203;<sup>5</sup>](II Chronicles 20:5 (ESV)) And Jehoshaphat stood in the assembly of Judah and Jerusalem, in the house of the Lord, before the new court, [&#8203;<sup>6</sup>](II Chronicles 20:6 (ESV)) and said, /“O Lord, God of our fathers, are you not God in heaven? You rule over all the kingdoms of the nations. In your hand are power and might, so that none is able to withstand you. [&#8203;<sup>7</sup>](II Chronicles 20:7 (ESV)) Did you not, our God, drive out the inhabitants of this land before your people Israel, and give it forever to the descendants of Abraham your friend? [&#8203;<sup>8</sup>](II Chronicles 20:8 (ESV)) And they have lived in it and have built for you in it a sanctuary for your name, saying, [&#8203;<sup>9</sup>](II Chronicles 20:9 (ESV)) ‘If disaster comes upon us, the sword, judgment, or pestilence, or famine, we will stand before this house and before you—for your name is in this house—and cry out to you in our affliction, and you will hear and save.’ (ESV)
+
+I am appreciating this as I watch it now:
+
+-   **[youtube.com:  God , I Don ' t Know What to Do Anymore . {@ SteveMcKenzie }](https://www.youtube.com/watch?v=wbeqJldZ_Kk):** What if your leader said [sighs]
+    I don't know what to do.
+    What if you said, "I don't know what to do".
+    I am in that spot right now.
+    I don't know what to do.
+    
+    And there was a king in [ **II Chronicles 20:9-12** ], King Jehoshaphat.
+    
+    And he said to [ God before ] all the people "We do not know what to do but our eyes are on You."
+    Have you felt that way before where you just,
+    you totally don't know what to do?
+    You just, you don't know what to do?
+    
+    All the doors are closed.
+    All the options are exhausted.
+    There's no one to help.
+    
+    You have no money, no friends, no chances left.
+    That is a tough place to be.
+    
+    And I don't know what else to tell you
+    other than say what Jehoshaphat, King Jehoshaphat said.
+    
+    We do not know what to do but our eyes are you
+    to completely humbly throw yourself on the Lord.
+    This is not going to be in my strength.
+    This is going to be entirely you, God.
+    This is going to be you and you alone.
+    
+    It is a, a terrible place to be when you don't know what to do, but it is a comforting place to be when your eyes are on the Lord.
+    What else are you going to do?
+    Who else are you going to turn to?
+    You don't know what to do, so you're surely not going to rely on yourself.
+    And I don't know that anyone else would have a better solution for your situation other than God.
+    We do not know what to do, but our eyes are on you.
+    
+    You, the God who made this universe,
+    who made the intricacies of every living
+    creature,
+    who made the lightning bug
+    whose butt lit up,
+    the jellyfish
+    translucent,
+    who floats in the water.
+    The ant who can carry 50 times its
+    weight.
+    
+    The fact that we can breathe,
+    that our heart can beat
+    without us even trying.
+    
+    You are glorious, Lord.
+    You are worthy.
+    God, it's a horrible day.
+    It's been a horrible week.
+    But you are it.
+    Our eyes are on you.
+    I don't know what to do.
+    I truly do not know what to do.
+    I am helpless.
+    Completely helpless.
+    I need to rest.
+    I need to relax.
+    I need the stress to go away.
+    
+    I'm afraid. And that is why I need to trust in you.
+    You surround me with songs of deliverance.
+    You, God, surround me with of deliverance.
+    Open my ears that I may hear.
+    I need your hope.
+    I need your peace.
+    I need your strength right now.
+    I need your warmth because it is cold outside.
+    Come to my rescue, Lord.
+    Lord, you are my shepherd.
+    I lack nothing [sighs] which I don't understand right now because I don't have anything.
+    
+    I need you to open my eyes to that. Help me to know that I lack nothing because it sure feels like it right now.
+    
+    Oh, Lord, [sighs] help me.
+    Release me, Lord.
+    Comfort me.
+    Let my heart rejoice once more.
+    Let me hear joy and gladness.
+    I do not know what to do, but my eyes are on you.
+
+> **[II Chronicles 20:9-12](https://www.biblegateway.com/passage/?search=2%20Chronicles%2020%3A9-12&version=ESV)** - [&#8203;<sup>9</sup>](II Chronicles 20:9 (ESV)) ‘If disaster comes upon us, the sword, judgment, or pestilence, or famine, we will stand before this house and before you—for your name is in this house—and cry out to you in our affliction, and you will hear and save.’ [&#8203;<sup>10</sup>](II Chronicles 20:10 (ESV)) And now behold, the men of Ammon and Moab and Mount Seir, whom you would not let Israel invade when they came from the land of Egypt, and whom they avoided and did not destroy— [&#8203;<sup>11</sup>](II Chronicles 20:11 (ESV)) behold, they reward us by coming to drive us out of your possession, which you have given us to inherit. [&#8203;<sup>12</sup>](II Chronicles 20:12 (ESV)) O our God, will you not execute judgment on them? For we are powerless against this great horde that is coming against us. We do not know what to do, but our eyes are on you.”/ (ESV)
 
 
 ## Prayer of thanks

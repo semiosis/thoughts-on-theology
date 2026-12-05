@@ -120,6 +120,16 @@ We are God's friends if we love in the way He has commanded us:
 
   Proverbs 8:17 - “I love those who love me; And those who diligently seek me will find me. (NASB)
 
+youtube.com: Ray Comfort Preached on Fox About Sin . See the Host ' s Amazing Reaction ! {@ LivingWaters } @time:
+3 min 18 sec
+So, do you know the Old Testament God promised he would destroy death and in the New Testament it tells us how he
+did it? Did you know that? And I say, "I didn't know that." I say, "You're interested." And so, I share the gospel
+with them that the Bible says this, Jesus Christ has abolished death and brought life and immortality to light
+through the gospel.
+
+  Proverbs 8:35-36 - For whoever finds me finds life and obtains favor from the LORD, but he who fails to find me
+  injures himself; all who hate me love death. (ESV)
+
 youtube.com: The Gospel Before Jesus Died {@ desiringGod } @time: 10 min 31 sec
 And if we ask, "How much did various people understand in order to be saved?" Because people were saved by the
 death of Christ before the death of Christ. We know that from Romans 3:25. The best way to answer that question, I
@@ -134,6 +144,43 @@ that's exactly the way it is today.
 
   Romans 3:25 - whom God put forward as a propitiation by his blood, to be received by faith. This was to show
   God's righteousness, because in his divine forbearance he had passed over former sins. (ESV)
+
+Real faith in God and in Jesus Christ His Son is receiving, believing, trusting Jesus and His words. If a person
+is doing that then they are obeying the Gospel of Jesus Christ:
+
+  John 5:24 - Truly, truly, I say to you, whoever hears my word and believes him who sent me has eternal life. He
+  does not come into judgment, but has passed from death to life. (ESV)
+
+  John 12:44-50 - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me.
+  And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me
+  may not remain in darkness. If anyone hears my words and does not keep them, I do not judge him; for I did not
+  come to judge the world but to save the world. The one who rejects me and does not receive my words has a judge;
+  the word that I have spoken will judge him on the last day. For I have not spoken on my own authority, but the
+  Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his
+  commandment is eternal life. What I say, therefore, I say as the Father has told me. (ESV)
+
+  Romans 10:14-21 - But how are they to call on him in whom they have not believed? And how are they to believe in
+  him of whom they have never heard? And how are they to hear without someone preaching? And how are they to
+  preach unless they are sent? As it is written, How beautiful are the feet of those who preach the good news! But
+  they have not all obeyed the gospel. For Isaiah says, Lord, who has believed what he has heard from us? So faith
+  comes from hearing, and hearing through the word of Christ. But I ask, have they not heard? Indeed they have,
+  for Their voice has gone out to all the earth, and their words to the ends of the world. But I ask, did Israel
+  not understand? First Moses says, I will make you jealous of those who are not a nation; with a foolish nation I
+  will make you angry. Then Isaiah is so bold as to say, I have been found by those who did not seek me; I have
+  shown myself to those who did not ask for me. But of Israel he says, All day long I have held out my hands to a
+  disobedient and contrary people. (ESV)
+
+youtube.com: What Is the Gospel ? The Royal Proclamation {@ preservedwordministries1270 } @time: 4 min 22 sec
+The gospel is the royal proclamation that the Rightful King, Jesus Christ, has come from heaven to establish God's
+sovereign kingdom right here and right now - and because He is King, every person is commanded to step down from
+ruling themselves, bow the knee in loyal obedience to Him, and be rescued out of the kingdom of darkness into His
+Kingdom.
+
+  Mark 1:14-15 - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying,
+  “The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.” (ESV)
+
+  Colossians 1:13 - He has delivered us from the domain of darkness and transferred us to the kingdom of his
+  beloved Son, (ESV)
 
 God helps us as we hold the faith (Jude 1:20-21, Ephesians 2:4-10, Matthew 19:25-26):
 
@@ -716,6 +763,14 @@ commandments (I John 3:3-11, I John 2:3-6):
   and clothe you? And when did we see you sick or in prison and visit you? And the King will answer them, Truly, I
   say to you, as you did it to one of the least of these my brothers, you did it to me. (ESV)
 
+A person needs regeneration (to be born-again) in order to maintain faith (i.e. to be set free from committing
+sin):
+
+  John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
+  abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
+  you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
+  free. (ESV)
+
   Romans 6:22 - But now that you have been set free from sin and have become slaves of God, the fruit you get
   leads to sanctification and its end, eternal life. (ESV)
 
@@ -724,6 +779,26 @@ commandments (I John 3:3-11, I John 2:3-6):
   and loving kindness of God our Savior appeared, he saved us, not because of works done by us in righteousness,
   but according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit, whom he poured
   out on us richly through Jesus Christ our Savior, (ESV)
+
+  I John 3:6 - No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or known
+  him. (ESV)
+
+Father God drawing a person to Jesus coincides with a person being willing (John 5:40) to come and coincides with
+having faith and doing what is true (John 3:19-21) (such as repentance from sin, giving alms etc.). Being called,
+a person still needs to obediently respond to the call with faith (Jn 6:37,44,64-65, Acts 10:21-27, Acts
+10:28-45):
+
+  I Peter 1:21 - who through him are believers in God, who raised him from the dead and gave him glory, so that
+  your faith and hope are in God. (ESV)
+
+  John 5:40 - yet you refuse to come {not (G3756 ou) you are willing (G2309 thelete) to come (G2064 elthein)} to
+  me that you may have life. (ESV)
+
+  Jn 6:37,44,64-65 - All that the Father gives me will come to me, and whoever comes to me I will never cast out.
+  No one can come to me unless the Father who sent me draws him. And I will raise him up on the last day. But
+  there are some of you who do not believe. (For Jesus knew from the beginning who those were who did not believe,
+  and who it was who would betray him.) And he said, This is why I told you that no one can come to me unless it
+  is granted him by the Father. (ESV)
 
 Without the love of God, the love for the truth, in them, a person can't have saving faith:
 
@@ -737,6 +812,26 @@ Without the love of God, the love for the truth, in them, a person can't have sa
   consign your gold to the dust and the gold of Ophir to the stones of the ravines, then the Almighty will be your
   gold and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.
   (engbsb2020eb)
+
+Being forgiven by Jesus a person loves Jesus and is able to keep His words because they have love for Him:
+
+  Luke 7:40-50 - ^40 And Jesus answering said to him, “Simon, I have something to say to you.” And he answered,
+  “Say it, Teacher.” ^41 “A certain moneylender had two debtors. One owed five hundred denarii, and the other
+  fifty. ^42 When they could not pay, he cancelled the debt of both. Now which of them will love him more?” ^43
+  Simon answered, “The one, I suppose, for whom he cancelled the larger debt.” And he said to him, “You have
+  judged rightly.” ^44 Then turning toward the woman he said to Simon, “Do you see this woman? I entered your
+  house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair.
+  ^45 You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint
+  my head with oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are
+  many, are forgiven—for she loved much. But he who is forgiven little, loves little.” ^48 And he said to her,
+  “Your sins are forgiven.” ^49 Then those who were at table with him began to say among themselves, “Who is this,
+  who even forgives sins?” ^50 And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
+
+  John 14:15 - If you love me, you will keep my commandments. (ESV)
+
+  John 14:23-24 - Jesus answered him, If anyone loves me, he will keep my word, and my Father will love him, and
+  we will come to him and make our home with him. Whoever does not love me does not keep my words. And the word
+  that you hear is not mine but the Father's who sent me. (ESV)
 
 So we should "do good". Putting on the new self, and be renewed in mind, and truly love in the way which God
 requires:
@@ -932,10 +1027,10 @@ Journal <2026-12-02 Wed 12:26>
 
 While a person can't "work their way to heaven on their own merit apart from Jesus' merit", I think that a person
 comes to Jesus by practicing the truth, learning from Father God (John 6:45, John 5:46), and may also come to
-Jesus Christ doing the truth which may involve doing deeds and observing commandments (Acts 10:22), but upon
-encountering the Lord Jesus Christ must submit to God's righteousness and receive Jesus for who He is (the Christ,
-the Son of God, the Son of Man, God's only-begotten Son with whom He is pleased). Then Jesus Christ brings a
-person to Father God as they follow Jesus.
+Jesus Christ doing the truth (John 1:23, John 5:42-47) which may involve doing deeds and observing commandments
+(Acts 10:22), but upon encountering the Lord Jesus Christ must submit to God's righteousness and receive Jesus for
+who He is (the Christ, the Son of God, the Son of Man, God's only-begotten Son with whom He is pleased). Then
+Jesus Christ brings a person to Father God as they follow Jesus.
 
 For a genuine faith in Jesus Christ as the Son of God, one would recognise that Jesus Christ practiced
 righteousness and is righteous. And for a genuine faith that He is the Christ, one would recognise that He will
@@ -10066,19 +10161,20 @@ but a state of unrepentant sin is not a place that someone can safely remain in 
 15:4-7, I John 3:23-24, II John 1:9) lest they be grafted out (Romans 11:20-25) and/or destroyed (Hebrews
 10:37-39):
 
-  Matthew 22:1-14 - And again Jesus spoke to them in parables, saying, The kingdom of heaven may be compared to a
-  king who gave a wedding feast for his son, and sent his servants to call those who were invited to the wedding
-  feast, but they would not come. Again he sent other servants, saying, Tell those who are invited, See, I have
-  prepared my dinner, my oxen and my fat calves have been slaughtered, and everything is ready. Come to the
-  wedding feast. But they paid no attention and went off, one to his farm, another to his business, while the rest
-  seized his servants, treated them shamefully, and killed them. The king was angry, and he sent his troops and
-  destroyed those murderers and burned their city. Then he said to his servants, The wedding feast is ready, but
-  those invited were not worthy. Go therefore to the main roads and invite to the wedding feast as many as you
-  find. And those servants went out into the roads and gathered all whom they found, both bad and good. So the
-  wedding hall was filled with guests. But when the king came in to look at the guests, he saw there a man who had
-  no wedding garment. And he said to him, Friend, how did you get in here without a wedding garment? And he was
-  speechless. Then the king said to the attendants, Bind him hand and foot and cast him into the outer darkness.
-  In that place there will be weeping and gnashing of teeth. For many are called, but few are chosen. (ESV)
+  Matthew 22:1-14 - ^22:1 And again Jesus spoke to them in parables, saying, ^2 “The kingdom of heaven may be
+  compared to a king who gave a wedding feast for his son, ^3 and sent his servants to call those who were invited
+  to the wedding feast, but they would not come. ^4 Again he sent other servants, saying, ‘Tell those who are
+  invited, See, I have prepared my dinner, my oxen and my fat calves have been slaughtered, and everything is
+  ready. Come to the wedding feast.’ ^5 But they paid no attention and went off, one to his farm, another to his
+  business, ^6 while the rest seized his servants, treated them shamefully, and killed them. ^7 The king was
+  angry, and he sent his troops and destroyed those murderers and burned their city. ^8 Then he said to his
+  servants, ‘The wedding feast is ready, but those invited were not worthy. ^9 Go therefore to the main roads and
+  invite to the wedding feast as many as you find.’ ^10 And those servants went out into the roads and gathered
+  all whom they found, both bad and good. So the wedding hall was filled with guests. ^11 But when the king came
+  in to look at the guests, he saw there a man who had no wedding garment. ^12 And he said to him, ‘Friend, how
+  did you get in here without a wedding garment?’ And he was speechless. ^13 Then the king said to the attendants,
+  ‘Bind him hand and foot and cast him into the outer darkness. In that place there will be weeping and gnashing
+  of teeth.’ ^14 For many are called, but few are chosen.” (ESV)
 
 It seems as though not having the wedding garment coincides with essentially not getting ready or acting to do the
 will of God:
@@ -10181,13 +10277,14 @@ Jesus and His words:
   John 14:21 - Whoever has my commandments and keeps them, he it is who loves me. And he who loves me will be
   loved by my Father, and I will love him and manifest myself to him. (ESV)
 
-  John 12:44-50 - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me.
-  And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me
-  may not remain in darkness. If anyone hears my words and does not keep them, I do not judge him; for I did not
-  come to judge the world but to save the world. The one who rejects me and does not receive my words has a judge;
-  the word that I have spoken will judge him on the last day. For I have not spoken on my own authority, but the
-  Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his
-  commandment is eternal life. What I say, therefore, I say as the Father has told me. (ESV)
+  John 12:44-50 - ^44 And Jesus cried out and said, “Whoever believes in me, believes not in me but in him who
+  sent me. ^45 And whoever sees me sees him who sent me. ^46 I have come into the world as light, so that whoever
+  believes in me may not remain in darkness. ^47 If anyone hears my words and does not keep them, I do not judge
+  him; for I did not come to judge the world but to save the world. ^48 The one who rejects me and does not
+  receive my words has a judge; the word that I have spoken will judge him on the last day. ^49 For I have not
+  spoken on my own authority, but the Father who sent me has himself given me a commandment—what to say and what
+  to speak. ^50 And I know that his commandment is eternal life. What I say, therefore, I say as the Father has
+  told me.” (ESV)
 
 We should look to the brightest thing we can, Jesus Christ, receive Him and learn from Him and seek to imitate
 Him:
@@ -18544,13 +18641,14 @@ If someone appears to be referring to earthly family, even apparently unbelievin
 no need to judge other people for not doing what Jesus Christ has instructed but that this instruction would judge
 them on the last day.
 
-  John 12:44-50 - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me.
-  And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me
-  may not remain in darkness. If anyone hears my words and does not keep them, I do not judge him; for I did not
-  come to judge the world but to save the world. The one who rejects me and does not receive my words has a judge;
-  the word that I have spoken will judge him on the last day. For I have not spoken on my own authority, but the
-  Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his
-  commandment is eternal life. What I say, therefore, I say as the Father has told me. (ESV)
+  John 12:44-50 - ^44 And Jesus cried out and said, “Whoever believes in me, believes not in me but in him who
+  sent me. ^45 And whoever sees me sees him who sent me. ^46 I have come into the world as light, so that whoever
+  believes in me may not remain in darkness. ^47 If anyone hears my words and does not keep them, I do not judge
+  him; for I did not come to judge the world but to save the world. ^48 The one who rejects me and does not
+  receive my words has a judge; the word that I have spoken will judge him on the last day. ^49 For I have not
+  spoken on my own authority, but the Father who sent me has himself given me a commandment—what to say and what
+  to speak. ^50 And I know that his commandment is eternal life. What I say, therefore, I say as the Father has
+  told me.” (ESV)
 
 In a strict sense, I think it would be totally fine in a Christian household to teach one's biological children to
 refer to God as their father and heavenly Jerusalem as mother, and to refer to their bioligical parents as "sir"
@@ -24748,23 +24846,19 @@ We need to be doers of the word of God::
 
   Matthew 23:2 - The scribes and the Pharisees sit on Moses' seat, (ESV)
 
-Matthew 23:2
-
-saying ^(G3004 legōn) On ^(G1909 Epi)
-
-• ^(G3588 tēs)
-
-Moses' ^(G3475 Mōuseōs) seat ^(G2515 kathedras) have sat down ^(G2523 ekathisan) the ^(G3588 hoi) scribes ^(G1122
-grammateis) and ^(G2532 kai) the ^(G3588 hoi) Pharisees ^(G5330 Pharisaioi)
+Matthew 23:2 (Interlinear)
+saying (G3004 legōn) On (G1909 Epi) - (G3588 tēs) Moses' (G3475 Mōuseōs) seat (G2515 kathedras) have sat down
+(G2523 ekathisan) the (G3588 hoi) scribes (G1122 grammateis) and (G2532 kai) the (G3588 hoi) Pharisees (G5330
+Pharisaioi)
 
   Matthew 23:3 - so practice and observe whatever they tell you—but not what they do. For they preach, but do not
   practice. (ESV)
 
-Matthew 23:3
-all things ^(G3956 panta) therefore ^(G3767 oun) how many ^(G3745 hosa) if ^(G1437 ean) they might tell ^(G3004
-eipōsin) you ^(G4771 hymin) keep ^(G4160 poiēsate) also ^(G2532 kai) keep ^(G5083 tēreite) after ^(G2596 kata)
-however ^(G1161 de) the ^(G3588 ta) works ^(G2041 erga) of them ^(G846 autōn) not ^(G3361 mē) do ^(G4160 poieite)
-they speak ^(G3004 legousin) indeed ^(G1063 gar) and ^(G2532 kai) not ^(G3756 ou) act ^(G4160 poiousin)
+Matthew 23:3 (Interlinear)
+all things (G3956 panta) therefore (G3767 oun) how many (G3745 hosa) if (G1437 ean) they might tell (G3004
+eipōsin) you (G4771 hymin) keep (G4160 poiēsate) also (G2532 kai) keep (G5083 tēreite) after (G2596 kata) however
+(G1161 de) the (G3588 ta) works (G2041 erga) of them (G846 autōn) not (G3361 mē) do (G4160 poieite) they speak
+(G3004 legousin) indeed (G1063 gar) and (G2532 kai) not (G3756 ou) act (G4160 poiousin)
 
   Matthew 23:4 - They tie up heavy burdens, hard to bear, and lay them on people's shoulders, but they themselves
   are not willing to move them with their finger. (ESV)
@@ -25332,19 +25426,20 @@ I think that it's vital to not lose one's faith in the name of Jesus Christ, and
 that Jesus Christ is God's Son who He is pleased with. I like to think that Jesus advocates for all the guests
 here (even the bad ones) except for the one without a wedding garment:
 
-  Matthew 22:1-14 - And again Jesus spoke to them in parables, saying, The kingdom of heaven may be compared to a
-  king who gave a wedding feast for his son, and sent his servants to call those who were invited to the wedding
-  feast, but they would not come. Again he sent other servants, saying, Tell those who are invited, See, I have
-  prepared my dinner, my oxen and my fat calves have been slaughtered, and everything is ready. Come to the
-  wedding feast. But they paid no attention and went off, one to his farm, another to his business, while the rest
-  seized his servants, treated them shamefully, and killed them. The king was angry, and he sent his troops and
-  destroyed those murderers and burned their city. Then he said to his servants, The wedding feast is ready, but
-  those invited were not worthy. Go therefore to the main roads and invite to the wedding feast as many as you
-  find. And those servants went out into the roads and gathered all whom they found, both bad and good. So the
-  wedding hall was filled with guests. But when the king came in to look at the guests, he saw there a man who had
-  no wedding garment. And he said to him, Friend, how did you get in here without a wedding garment? And he was
-  speechless. Then the king said to the attendants, Bind him hand and foot and cast him into the outer darkness.
-  In that place there will be weeping and gnashing of teeth. For many are called, but few are chosen. (ESV)
+  Matthew 22:1-14 - ^22:1 And again Jesus spoke to them in parables, saying, ^2 “The kingdom of heaven may be
+  compared to a king who gave a wedding feast for his son, ^3 and sent his servants to call those who were invited
+  to the wedding feast, but they would not come. ^4 Again he sent other servants, saying, ‘Tell those who are
+  invited, See, I have prepared my dinner, my oxen and my fat calves have been slaughtered, and everything is
+  ready. Come to the wedding feast.’ ^5 But they paid no attention and went off, one to his farm, another to his
+  business, ^6 while the rest seized his servants, treated them shamefully, and killed them. ^7 The king was
+  angry, and he sent his troops and destroyed those murderers and burned their city. ^8 Then he said to his
+  servants, ‘The wedding feast is ready, but those invited were not worthy. ^9 Go therefore to the main roads and
+  invite to the wedding feast as many as you find.’ ^10 And those servants went out into the roads and gathered
+  all whom they found, both bad and good. So the wedding hall was filled with guests. ^11 But when the king came
+  in to look at the guests, he saw there a man who had no wedding garment. ^12 And he said to him, ‘Friend, how
+  did you get in here without a wedding garment?’ And he was speechless. ^13 Then the king said to the attendants,
+  ‘Bind him hand and foot and cast him into the outer darkness. In that place there will be weeping and gnashing
+  of teeth.’ ^14 For many are called, but few are chosen.” (ESV)
 
 It seems as though not having the wedding garment coincides with essentially not getting ready or acting to do the
 will of God:
@@ -49725,17 +49820,23 @@ new spirit and then I had to become obedient to the standard of teaching which I
 
 II Corinthians 5:17 (Interlinear)
 
- | 5620      1487 5100     1722    5547      2537          2937 [e]  3588
- | hōste     ei   tis      en      Christō   kainē         ktisis    ta
- | ὥστε      εἴ   τις      ἐν      Χριστῷ  , καινὴ         κτίσις  . τὰ
- | Therefore if   anyone   [is] in Christ    [he is] a new creation  [[https://www.blueletterbible.org/lexicon/g2537/kjv/tr/0-1/][(G2537 kainē; new)]] [[https://www.blueletterbible.org/lexicon/g2937/kjv/tr/0-1/][(G2937 ktisis; creation)]]  The
- | Conj      Conj IPro-NMS Prep    N-DMS     Adj-NFS       N-NFS     Art-NNP
- |
- | 744        3928             2400     1096 [e]            2537
- | archaia    parēlthen        idou     gegonen             kaina
- | ἀρχαῖα     παρῆλθεν  ;      ἰδοὺ  ,  γέγονεν             καινά  .
- |  old things have passed away behold   has come into being [the] new
- |  Adj-NNP    V-AIA-3S         V-AMA-2S V-RIA-3S            Adj-NNP
+───────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration    Greek       Translation     Grammar
+───────────────────────────────────────────────────────────────────────
+G5620         hōste            ὥστε        Therefore         Conj
+G1487         ei               εἴ          if                Conj
+G5100         tis              τις         anyone            IPro-NMS
+G1722         en               ἐν          [is] in           Prep
+G5547         Christō          Χριστῷ ,    Christ            N-DMS
+G2537         kainē            καινὴ       [he is] a new     Adj-NFS
+G2937         ktisis           κτίσις .    creation          N-NFS
+G3588         ta               τὰ          the               Art-NNP
+G744          archaia          ἀρχαῖα      old things        Adj-NNP
+G3928         parēlthen        παρῆλθεν ;  have passed away  V-AIA-3S
+G3708         idou             ἰδοὺ ,      Behold            V-AMA-2S
+G1096         gegonen          γέγονεν     has emerged       V-RIA-3S
+G2537         kaina            καινά .     [the] new         Adj-NNP
+───────────────────────────────────────────────────────────────────────
 
   Galatians 6:15 - For neither circumcision counts for anything, nor uncircumcision, but a new creation (G2537
   kainē; new) (G2937 ktisis; creation). (ESV)
@@ -49851,7 +49952,7 @@ very well easily been going on for
 
 This explanation seems correct:
 
-youtube.com: The difference between being born again and receiving the Holy kSpirit ? {@CWOWI}
+youtube.com: The difference between being born again and receiving the Holy Spirit ? {@CWOWI}
 Hey everybody, John Fen here, Church of Without Walls International, cwi.org. We are a house church network. We
 celebrate the gathering of saints in homes as they did in the early church for the first 300 years. And similarly,
 we take turns hosting, we take turns leading so that a core group of people who uh become used to hosting and
@@ -64835,19 +64936,20 @@ And we love our Lord Jesus Christ, agape love Him from all our heart and with al
 
 We must have time for Jesus and treasure Him:
 
-  Matthew 22:1-14 - And again Jesus spoke to them in parables, saying, The kingdom of heaven may be compared to a
-  king who gave a wedding feast for his son, and sent his servants to call those who were invited to the wedding
-  feast, but they would not come. Again he sent other servants, saying, Tell those who are invited, See, I have
-  prepared my dinner, my oxen and my fat calves have been slaughtered, and everything is ready. Come to the
-  wedding feast. But they paid no attention and went off, one to his farm, another to his business, while the rest
-  seized his servants, treated them shamefully, and killed them. The king was angry, and he sent his troops and
-  destroyed those murderers and burned their city. Then he said to his servants, The wedding feast is ready, but
-  those invited were not worthy. Go therefore to the main roads and invite to the wedding feast as many as you
-  find. And those servants went out into the roads and gathered all whom they found, both bad and good. So the
-  wedding hall was filled with guests. But when the king came in to look at the guests, he saw there a man who had
-  no wedding garment. And he said to him, Friend, how did you get in here without a wedding garment? And he was
-  speechless. Then the king said to the attendants, Bind him hand and foot and cast him into the outer darkness.
-  In that place there will be weeping and gnashing of teeth. For many are called, but few are chosen. (ESV)
+  Matthew 22:1-14 - ^22:1 And again Jesus spoke to them in parables, saying, ^2 “The kingdom of heaven may be
+  compared to a king who gave a wedding feast for his son, ^3 and sent his servants to call those who were invited
+  to the wedding feast, but they would not come. ^4 Again he sent other servants, saying, ‘Tell those who are
+  invited, See, I have prepared my dinner, my oxen and my fat calves have been slaughtered, and everything is
+  ready. Come to the wedding feast.’ ^5 But they paid no attention and went off, one to his farm, another to his
+  business, ^6 while the rest seized his servants, treated them shamefully, and killed them. ^7 The king was
+  angry, and he sent his troops and destroyed those murderers and burned their city. ^8 Then he said to his
+  servants, ‘The wedding feast is ready, but those invited were not worthy. ^9 Go therefore to the main roads and
+  invite to the wedding feast as many as you find.’ ^10 And those servants went out into the roads and gathered
+  all whom they found, both bad and good. So the wedding hall was filled with guests. ^11 But when the king came
+  in to look at the guests, he saw there a man who had no wedding garment. ^12 And he said to him, ‘Friend, how
+  did you get in here without a wedding garment?’ And he was speechless. ^13 Then the king said to the attendants,
+  ‘Bind him hand and foot and cast him into the outer darkness. In that place there will be weeping and gnashing
+  of teeth.’ ^14 For many are called, but few are chosen.” (ESV)
 
 It seems as though not having the wedding garment coincides with essentially not getting ready or acting to do the
 will of God:
@@ -148211,6 +148313,72 @@ Salvation belongs to Yahweh:
 youtube.com: Matt Redman - Blessed Be Your Name { Live } {@ MattRedmanOfficial }
 You give and take away You give and take away My heart will choose to say Lord, blessed be Your name
 
+78.4.99. Journal <2026-12-04 Fri 19:55>
+
+  II Chronicles 20:3-9 - ^3 Then Jehoshaphat was afraid and set his face to seek the Lord, and proclaimed a fast
+  throughout all Judah. ^4 And Judah assembled to seek help from the Lord; from all the cities of Judah they came
+  to seek the Lord. ^5 And Jehoshaphat stood in the assembly of Judah and Jerusalem, in the house of the Lord,
+  before the new court, ^6 and said, /“O Lord, God of our fathers, are you not God in heaven? You rule over all
+  the kingdoms of the nations. In your hand are power and might, so that none is able to withstand you. ^7 Did you
+  not, our God, drive out the inhabitants of this land before your people Israel, and give it forever to the
+  descendants of Abraham your friend? ^8 And they have lived in it and have built for you in it a sanctuary for
+  your name, saying, ^9 ‘If disaster comes upon us, the sword, judgment, or pestilence, or famine, we will stand
+  before this house and before you—for your name is in this house—and cry out to you in our affliction, and you
+  will hear and save.’ (ESV)
+
+I am appreciating this as I watch it now:
+
+youtube.com: God , I Don ' t Know What to Do Anymore . {@ SteveMcKenzie }
+
+What if your leader said [sighs] I don't know what to do. What if you said, "I don't know what to do". I am in
+that spot right now. I don't know what to do.
+
+And there was a king in [ II Chronicles 20:9-12 ], King Jehoshaphat.
+
+And he said to [ God before ] all the people "We do not know what to do but our eyes are on You." Have you felt
+that way before where you just, you totally don't know what to do? You just, you don't know what to do?
+
+All the doors are closed. All the options are exhausted. There's no one to help.
+
+You have no money, no friends, no chances left. That is a tough place to be.
+
+And I don't know what else to tell you other than say what Jehoshaphat, King Jehoshaphat said.
+
+We do not know what to do but our eyes are you to completely humbly throw yourself on the Lord. This is not going
+to be in my strength. This is going to be entirely you, God. This is going to be you and you alone.
+
+It is a, a terrible place to be when you don't know what to do, but it is a comforting place to be when your eyes
+are on the Lord. What else are you going to do? Who else are you going to turn to? You don't know what to do, so
+you're surely not going to rely on yourself. And I don't know that anyone else would have a better solution for
+your situation other than God. We do not know what to do, but our eyes are on you.
+
+You, the God who made this universe, who made the intricacies of every living creature, who made the lightning bug
+whose butt lit up, the jellyfish translucent, who floats in the water. The ant who can carry 50 times its weight.
+
+The fact that we can breathe, that our heart can beat without us even trying.
+
+You are glorious, Lord. You are worthy. God, it's a horrible day. It's been a horrible week. But you are it. Our
+eyes are on you. I don't know what to do. I truly do not know what to do. I am helpless. Completely helpless. I
+need to rest. I need to relax. I need the stress to go away.
+
+I'm afraid. And that is why I need to trust in you. You surround me with songs of deliverance. You, God, surround
+me with of deliverance. Open my ears that I may hear. I need your hope. I need your peace. I need your strength
+right now. I need your warmth because it is cold outside. Come to my rescue, Lord. Lord, you are my shepherd. I
+lack nothing [sighs] which I don't understand right now because I don't have anything.
+
+I need you to open my eyes to that. Help me to know that I lack nothing because it sure feels like it right now.
+
+Oh, Lord, [sighs] help me. Release me, Lord. Comfort me. Let my heart rejoice once more. Let me hear joy and
+gladness. I do not know what to do, but my eyes are on you.
+
+  II Chronicles 20:9-12 - ^9 ‘If disaster comes upon us, the sword, judgment, or pestilence, or famine, we will
+  stand before this house and before you—for your name is in this house—and cry out to you in our affliction, and
+  you will hear and save.’ ^10 And now behold, the men of Ammon and Moab and Mount Seir, whom you would not let
+  Israel invade when they came from the land of Egypt, and whom they avoided and did not destroy— ^11 behold, they
+  reward us by coming to drive us out of your possession, which you have given us to inherit. ^12 O our God, will
+  you not execute judgment on them? For we are powerless against this great horde that is coming against us. We do
+  not know what to do, but our eyes are on you.”/ (ESV)
+
 78.5. Prayer of thanks
 
   I Chronicles 29:11 - Yours, O LORD, is the greatness and the power and the glory and the victory and the
@@ -148287,11 +148455,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-04 Fri 00:00
+Date: 2026-12-05 Sat 00:00
 
 Author: Shane Mulligan
 
-Created: 2026-12-04 Fri 14:49
+Created: 2026-12-05 Sat 12:52
 
 Validate
 
