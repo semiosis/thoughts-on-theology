@@ -17,7 +17,7 @@ In trusting Jesus and His words, we are led by Him. And it's **very** important 
 
 > **[John 10:27](https://www.biblegateway.com/passage/?search=John%2010%3A27&version=ESV)** - My sheep hear my voice, and I know them, and they follow me. (ESV)
 
-> **[Psalms 138:6-8](https://www.biblegateway.com/passage/?search=Psalms%20138%3A6-8&version=ESV)** - For though JEHOVAH is high, yet he looks after the lowly; but the proud, he knows from afar. Though I walk in the midst of trouble, you will revive me. You will stretch forth your hand against the wrath of my enemies. Your right hand will save me. JEHOVAH will fulfill that which concerns me; your loving kindness, JEHOVAH, endures forever. Do not forsake the works of your own hands. (NHEBJE)
+> **[Psalms 138:6-8](https://www.biblegateway.com/passage/?search=Psalms%20138%3A6-8&version=ESV)** - For though JEHOVAH is high, yet he looks after the lowly; but the proud, he knows from afar. Though I walk in the midst of trouble, you will revive me. You will stretch forth your hand against the wrath of my enemies. Your right hand will save me. JEHOVAH will fulfill that which concerns me; your loving kindness, JEHOVAH, endures forever. Do not forsake the works of your own hands. [(NHEBJE)](https://bibread.org/read/nhebje/)
 
 > **[John 10:14-16](https://www.biblegateway.com/passage/?search=John%2010%3A14-16&version=ESV)** - I am the good shepherd. I know my own and my own know me, just as the Father knows me and I know the Father; and I lay down my life for the sheep. And I have other sheep that are not of this fold. I must bring them also, and they will listen to my voice. So there will be one flock, one shepherd. (ESV)
 
@@ -354,6 +354,8 @@ A believer in Jesus is promised good deeds, and every true believer will carry t
 I believe that someone with a genuine faith in Jesus Christ purifies themself as Jesus Himself is pure.
 So somebody with a genuine faith in Jesus Christ abstains from committing sin, and loves one-another in the truth (so that means, not in idolatry for example, not in murder, lying, stealing, coveting, etc.).
 
+> **[I Thessalonians 1:8-10](https://www.biblegateway.com/passage/?search=1%20Thessalonians%201%3A8-10&version=ESV)** - For not only has the word of the Lord sounded forth from you in Macedonia and Achaia, but your faith in God has gone forth everywhere, so that we need not say anything. For they themselves report concerning us the kind of reception we had among you, and how **you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he raised from the dead, Jesus who delivers us from the wrath to come.** (ESV)
+
 > **[I John 3:3-11](https://www.biblegateway.com/passage/?search=1%20John%203%3A3-11&version=ESV)** - [&#8203;<sup>3</sup>](I John 3:3 (ESV)) And everyone who thus hopes in him purifies himself as he is pure. [&#8203;<sup>4</sup>](I John 3:4 (ESV)) Everyone who makes a practice of sinning also practices lawlessness; sin is lawlessness. [&#8203;<sup>5</sup>](I John 3:5 (ESV)) You know that he appeared to take away sins, and in him there is no sin. [&#8203;<sup>6</sup>](I John 3:6 (ESV)) No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or known him. [&#8203;<sup>7</sup>](I John 3:7 (ESV)) Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is righteous. [&#8203;<sup>8</sup>](I John 3:8 (ESV)) Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. [&#8203;<sup>9</sup>](I John 3:9 (ESV)) No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of God. [&#8203;<sup>10</sup>](I John 3:10 (ESV)) By this it is evident who are the children of God, and who are the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. [&#8203;<sup>11</sup>](I John 3:11 (ESV)) For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
 > **[I Thessalonians 5:22-24](https://www.biblegateway.com/passage/?search=1%20Thessalonians%205%3A22-24&version=ESV)** - Abstain from every form of evil. Now may the God of peace himself sanctify you completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus Christ. He who calls you is faithful; he will surely do it. (ESV)
@@ -489,7 +491,7 @@ Without the love of God, the love for the truth, in them, a person can't have sa
 
 > **[Luke 6:45](https://www.biblegateway.com/passage/?search=Luke%206%3A45&version=ESV)** - The good person out of the good treasure of his heart produces good, and the evil person out of his evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
 
-> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> (engbsb2020eb)
+> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 Being forgiven by Jesus a person loves Jesus and is able to keep His words because they have love for Him:
 
@@ -519,7 +521,7 @@ Doing good must come from a good heart, from a heart with good treasure in it (*
 
 > **[Romans 3:20](https://www.biblegateway.com/passage/?search=Romans%203%3A20&version=ESV)** - For by works of the law no human being will be justified in his sight, since through the law comes knowledge of sin. (ESV)
 
-> **[I Samuel 16:7](https://www.biblegateway.com/passage/?search=1%20Samuel%2016%3A7&version=ESV)** - But JEHOVAH said to Samuel, "Do not look on his face, or on the height of his stature; because I have rejected him: for I see not as man sees; for man looks at the outward appearance, but JEHOVAH looks at the heart." (NHEBJE)
+> **[I Samuel 16:7](https://www.biblegateway.com/passage/?search=1%20Samuel%2016%3A7&version=ESV)** - But JEHOVAH said to Samuel, "Do not look on his face, or on the height of his stature; because I have rejected him: for I see not as man sees; for man looks at the outward appearance, but JEHOVAH looks at the heart." [(NHEBJE)](https://bibread.org/read/nhebje/)
 
 > **[Luke 6:45](https://www.biblegateway.com/passage/?search=Luke%206%3A45&version=ESV)** - The good person out of the **good treasure** of his heart produces good, and the evil person out of his evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
 
@@ -609,7 +611,7 @@ Indeed, even after being born-again by God's grace, we are instructed to do God'
     and receive Jesus for who He is (the Christ, the Son of God, the Son of Man, God's only-begotten Son with whom He is pleased).
     Then Jesus Christ brings a person to Father God as they follow Jesus.
     
-    For a genuine faith in Jesus Christ as the Son of God, one would recognise that Jesus Christ practiced righteousness and is righteous. And for a genuine faith that He is the Christ, one would recognise that He will save His people from their ins. So it is necessary to admit that one has sinned and that they need Jesus.
+    For a genuine faith in Jesus Christ as the Son of God, one would recognise that Jesus Christ practiced righteousness and is righteous. And for a genuine faith that He is the Christ, one would recognise that He will save His people from their sins. So it is necessary to admit that one has sinned and that they need Jesus.
     
     > **[Romans 3:19-25](https://www.biblegateway.com/passage/?search=Romans%203%3A19-25&version=ESV)** - Now we know that whatever the law says it speaks to those who are under the law, so that every mouth may be stopped, and the whole world may be held accountable to God. For by works of the law no human being will be justified in his sight, since through the law comes knowledge of sin. **But now the righteousness of God has been manifested apart from [&#8203;<sup>(G5565 chōris)</sup>](G5565) the law [&#8203;<sup>(G3551 nomou)</sup>](G3551), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus Christ for all who believe.** For there is no distinction: for all have sinned and fall short of the glory of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward as a propitiation by his blood, to be received by faith. This was to show God's righteousness, because in his divine forbearance he had passed over **former sins**. (ESV)
     
@@ -1358,6 +1360,8 @@ It's important to continue to abide in Jesus Christ's teachings. We should withd
 
 > **[I Timothy 6:3-5](https://www.biblegateway.com/passage/?search=1%20Timothy%206%3A3-5&version=ESV)** - [&#8203;<sup>3</sup>](I Timothy 6:3 (ESV)) If anyone teaches a different doctrine and does not agree with the sound words of our Lord Jesus Christ and the teaching that accords with godliness, [&#8203;<sup>4</sup>](I Timothy 6:4 (ESV)) he is puffed up with conceit and understands nothing. He has an unhealthy craving for controversy and for quarrels about words, which produce envy, dissension, slander, evil suspicions, [&#8203;<sup>5</sup>](I Timothy 6:5 (ESV)) and constant friction among people who are depraved in mind and deprived of the truth, **imagining that godliness is a means of gain.** (ESV)
 
+> **[Micah 3:9-12](https://bibread.org/read/nhebje/micah/3)** - [&#8203;<sup>9</sup>](Micah 3:9 (NHEBJE)) Please listen to this, you heads of the house of Jacob, and rulers of the house of Israel, who abhor justice, and pervert all equity. [&#8203;<sup>10</sup>](Micah 3:10 (NHEBJE)) They build up Zion with blood, and Jerusalem with iniquity. [&#8203;<sup>11</sup>](Micah 3:11 (NHEBJE)) Her leaders judge for bribes, and her priests teach for a price, and her prophets of it tell fortunes for money: yet they lean on Jehovah, and say, "Isn't Jehovah in the midst of us? No disaster will come on us." [&#8203;<sup>12</sup>](Micah 3:12 (NHEBJE)) Therefore Zion for your sake will be plowed like a field, and Jerusalem will become heaps of rubble, and the mountain of the temple like the high places of a forest. [(NHEBJE)](https://bibread.org/read/nhebje/)
+
 -   **[I Timothy 6:3](https://biblehub.com/interlinear/1_timothy/6-3.htm) (Interlinear):** <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
     
     
@@ -1990,6 +1994,8 @@ We need to continue trusting Jesus. It's not possible to simultaneously commit s
 
 > **[Hebrews 3:12-19](https://www.biblegateway.com/passage/?search=Hebrews%203%3A12-19&version=ESV)** - Take care, brothers, lest there be in any of you an evil, unbelieving heart, leading you to fall away from the living God. But exhort one another every day, as long as it is called today, that none of you may be hardened by the deceitfulness of sin. For we share in Christ, if indeed we hold our original confidence firm to the end. As it is said, Today, if you hear his voice, do not harden your hearts as in the rebellion. For who were those who heard and yet rebelled? Was it not all those who left Egypt led by Moses? And with whom was he provoked for forty years? Was it not with those who sinned, whose bodies fell in the wilderness? And to whom did he swear that they would not enter his rest, but to those who were disobedient? So we see that they were unable to enter because of unbelief. (ESV)
 
+> **[I Thessalonians 1:8-10](https://www.biblegateway.com/passage/?search=1%20Thessalonians%201%3A8-10&version=ESV)** - For not only has the word of the Lord sounded forth from you in Macedonia and Achaia, but your faith in God has gone forth everywhere, so that we need not say anything. For they themselves report concerning us the kind of reception we had among you, and how **you turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he raised from the dead, Jesus who delivers us from the wrath to come.** (ESV)
+
 -   **[youtube.com:  Will the Sins of Born - Again Believers Be Judged ? | Michael Heiser {@ stefanlouw6395 }](https://www.youtube.com/watch?v=yIuGPT58Hc8):** I commented here:
     
     I don't think it's right to say "believers sin". When a person sins they are an unbeliever when they sin.
@@ -2094,9 +2100,9 @@ The promises are to those who love God, so we have to love God rather than sin:
 
 > **[Isaiah 66:2](https://www.biblegateway.com/passage/?search=Isaiah%2066%3A2&version=ESV)** - All these things my hand has made, and so all these things came to be, declares the LORD. But this is the one to whom I will look: he who is humble and contrite in spirit and trembles at my word. (ESV)
 
-> **[Psalms 138:6-8](https://www.biblegateway.com/passage/?search=Psalms%20138%3A6-8&version=ESV)** - For though JEHOVAH is high, yet he looks after the lowly; but the proud, he knows from afar. Though I walk in the midst of trouble, you will revive me. You will stretch forth your hand against the wrath of my enemies. Your right hand will save me. JEHOVAH will fulfill that which concerns me; your loving kindness, JEHOVAH, endures forever. Do not forsake the works of your own hands. (NHEBJE)
+> **[Psalms 138:6-8](https://www.biblegateway.com/passage/?search=Psalms%20138%3A6-8&version=ESV)** - For though JEHOVAH is high, yet he looks after the lowly; but the proud, he knows from afar. Though I walk in the midst of trouble, you will revive me. You will stretch forth your hand against the wrath of my enemies. Your right hand will save me. JEHOVAH will fulfill that which concerns me; your loving kindness, JEHOVAH, endures forever. Do not forsake the works of your own hands. [(NHEBJE)](https://bibread.org/read/nhebje/)
 
-> **[Psalms 51:1-7](https://www.biblegateway.com/passage/?search=Psalms%2051%3A1-7&version=ESV)** - For the Chief Musician. A Psalm by David, when Nathan the prophet came to him, after he had gone in to Bathsheba. Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions. Wash me thoroughly from my iniquity. Cleanse me from my sin. For I know my transgressions. My sin is constantly before me. Against you, and you only, have I sinned, and done that which is evil in your sight; that you may be proved right when you speak, and justified when you judge. Behold, I was brought forth in iniquity. In sin my mother conceived me. Behold, you desire truth in the inward parts. You teach me wisdom in the inmost place. Purify me with hyssop, and I will be clean. Wash me, and I will be whiter than snow. (NHEBJE)
+> **[Psalms 51:1-7](https://www.biblegateway.com/passage/?search=Psalms%2051%3A1-7&version=ESV)** - For the Chief Musician. A Psalm by David, when Nathan the prophet came to him, after he had gone in to Bathsheba. Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions. Wash me thoroughly from my iniquity. Cleanse me from my sin. For I know my transgressions. My sin is constantly before me. Against you, and you only, have I sinned, and done that which is evil in your sight; that you may be proved right when you speak, and justified when you judge. Behold, I was brought forth in iniquity. In sin my mother conceived me. Behold, you desire truth in the inward parts. You teach me wisdom in the inmost place. Purify me with hyssop, and I will be clean. Wash me, and I will be whiter than snow. [(NHEBJE)](https://bibread.org/read/nhebje/)
 
 So I'll attempt to articulate this clearly in one sentence: While a person is not condemned 'presently' by Jesus if they are 'presently' holding faith in Him (**[John 3:17-21](https://www.biblegateway.com/passage/?search=John%203%3A17-21&version=ESV)**), and while Jesus did not 'judge' those who heard but did not do what He said, the same word that they rejected will judge later (**[John 12:44-50](https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV)**) and there is still a day of wrath coming for those who are not sanctified into loving their neighbour the way God has commanded them to (**[Matthew 25:31-46](https://www.biblegateway.com/passage/?search=Matthew%2025%3A31-46&version=ESV)**).
 
@@ -3239,9 +3245,27 @@ and pitted against the knowledge of God. It does not lead to producing good frui
 
 > **[Jeremiah 7:8-11](https://www.biblegateway.com/passage/?search=Jeremiah%207%3A8-11&version=ESV)** - Behold, ye trust in lying words, that cannot profit. Will ye steal, murder, and commit adultery, and swear falsely, and burn incense unto Baal, and walk after other gods whom ye know not; And come and stand before me in this house, which is called by my name, and say, We are delivered to do all these abominations? Is this house, which is called by my name, become a den of robbers in your eyes? Behold, even I have seen it, saith the LORD. (KJV)
 
+The justification is by faith in Jesus Christ, and it's a here and now thing and a matter of the heart. [It doesn't take time, but it does take faith.](https://www.youtube.com/watch?v=PV2FfCQwhd0) Holding this faith in Jesus Christ a person receives forgiveness from God and is cleansed from sin, and that cleansing happens firstly in the inner man where the heart is cleansed that the person may serve God with a cleansed conscience. Jesus Christ's blood is the reason why a person can be cleansed from sin. This propitiation for sin is received by faith in Jesus Christ. If someone is holding faith in Jesus Christ (i.e. trusting Him and His word, receiving His teaching, abiding in His teaching even His teaching which accords to godliness) then they are receiving this propitiation for sin. It's the heart and soul that is cleansed first (**[Hebrews 9:13-15](https://www.biblegateway.com/passage/?search=Hebrews%209%3A13-15&version=ESV)**, **[I Peter 1:22](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A22&version=ESV)**) and from that cleansed heart, going forward in sincerity and truth the person's behaviour changes (**[I Corinthians 5:1-13](https://www.biblegateway.com/passage/?search=1%20Corinthians%205%3A1-13&version=ESV)**) to reflect that inner transformation:
+
+> **[Romans 10:8-10](https://www.biblegateway.com/passage/?search=Romans%2010%3A8-10&version=ESV)** - But what does it say? The word is near you, in your mouth and in your heart (that is, the word of faith that we proclaim); because, if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. For with the heart one believes and is justified, and with the mouth one confesses and is saved. (ESV)
+
+> **[Romans 14:1-3](https://www.biblegateway.com/passage/?search=Romans%2014%3A1-3&version=ESV)** - As for the one who is weak in faith, welcome him, but not to quarrel over opinions. One person believes he may eat anything, while the weak person eats only vegetables. Let not the one who eats despise the one who abstains, and let not the one who abstains pass judgment on the one who eats, for God has welcomed him. (ESV)
+
+> **[Romans 3:21-26](https://www.biblegateway.com/passage/?search=Romans%203%3A21-26&version=ESV)** - But now the righteousness of God has been manifested apart from [&#8203;<sup>(G5565 chōris)</sup>](G5565) the law [&#8203;<sup>(G3551 nomou)</sup>](G3551), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward as a **propitiation** by his blood, to be **received by faith**. This was to show God's righteousness, because in his divine forbearance he had passed over former sins. It was to show his righteousness at the present time, so that he might be just and the justifier of the one who has faith in Jesus. (ESV)
+
+> **[Hebrews 9:22](https://www.biblegateway.com/passage/?search=Hebrews%209%3A22&version=ESV)** - Indeed, under the law almost everything is purified with blood, and without the shedding of blood there is no forgiveness of sins. (ESV)
+
 The truth is that we can do that which pleases God:
 
+> **[I Timothy 1:18-19](https://www.biblegateway.com/passage/?search=1%20Timothy%201%3A18-19&version=ESV)** - This charge I entrust to you, Timothy, my child, in accordance with the prophecies previously made about you, that by them you may wage the good warfare, <ins>holding faith and a good conscience. By rejecting this, some have made shipwreck of their faith,</ins> (ESV)
+
+> **[Romans 2:9-16](https://www.biblegateway.com/passage/?search=Romans%202%3A9-16&version=ESV)** - There will be tribulation and distress for every human being who does evil, the Jew first and also the Greek, but glory and honor and peace for everyone who does good, the Jew first and also the Greek. For God shows no partiality. For all who have sinned without the law will also perish without the law, and all who have sinned under the law will be judged by the law. For it is not the hearers of the law who are righteous before God, but the doers of the law who will be justified. For when Gentiles, who do not have the law, by nature do what the law requires, they are a law to themselves, even though they do not have the law. They show that the work of the law is written on their hearts, while their conscience also bears witness, and their conflicting thoughts accuse or even excuse them on that day when, according to my gospel, God judges the secrets of men by Christ Jesus. (ESV)
+
 > **[I John 3:21-22](https://www.biblegateway.com/passage/?search=1%20John%203%3A21-22&version=ESV)** - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask we receive from him, because we keep his commandments and do what pleases him. (ESV)
+
+> **[Colossians 4:12](https://www.biblegateway.com/passage/?search=Colossians%204%3A12&version=ESV)** - Epaphras, who is one of you, a servant of Christ Jesus, greets you, always struggling on your behalf in his prayers, that you may stand mature and **fully assured in all the will of God.** (ESV)
+
+> **[Hebrews 10:19-23](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A19-23&version=ESV)** - Therefore, brothers, since we have confidence to enter the holy places by the blood of Jesus, by the new and living way that he opened for us through the curtain, that is, through his flesh, and since we have a great priest over the house of God, <ins>let us draw near with a true heart in full assurance of faith, with our hearts sprinkled clean from an evil conscience and our bodies washed with pure water.</ins> **Let us hold fast the confession of our hope without wavering, for he who promised is faithful**. (ESV)
 
 Satanic and false 'humility' says the lie that God justifes the one who does not have faith in an attempt to give themself the rest rather than follow Jesus in love, faith and obedience and allow Jesus to give the rest.
 Satanic and false 'humility' tries to "steal the rest" like a thief would, to try to enter into the sheepfold "some other way", refusing to believe in Jesus Christ and His words, rather than to do the will of God in order to enter that rest:
@@ -4110,7 +4134,7 @@ So understanding this passage, Jesus is in the full context implying that humbli
 
 So in God's Kingdom lead by example, rather than enforce by 'lording' (**[Nehemiah 5:15](https://www.biblegateway.com/passage/?search=Nehemiah%205%3A15&version=ESV)**, **[I Peter 5:1-3](https://www.biblegateway.com/passage/?search=1%20Peter%205%3A1-3&version=ESV)**, **[II Thessalonians 3:9](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A9&version=ESV)**, **[Philippians 3:17](https://www.biblegateway.com/passage/?search=Philippians%203%3A17&version=ESV)**, **[Philippians 4:9](https://www.biblegateway.com/passage/?search=Philippians%204%3A9&version=ESV)**, **[I Thessalonians 1:5-6](https://www.biblegateway.com/passage/?search=1%20Thessalonians%201%3A5-6&version=ESV)**).
 
-> **[Luke 22:25-26](https://www.biblegateway.com/passage/?search=Luke%2022%3A25-26&version=ESV)** - So Jesus declared, “The kings of the Gentiles lord it over them, and those in authority over them call themselves benefactors. But you shall not be like them. Instead, the greatest among you should be like the youngest, and the one who leads like the one who serves. (engbsb2020eb)
+> **[Luke 22:25-26](https://www.biblegateway.com/passage/?search=Luke%2022%3A25-26&version=ESV)** - So Jesus declared, “The kings of the Gentiles lord it over them, and those in authority over them call themselves benefactors. But you shall not be like them. Instead, the greatest among you should be like the youngest, and the one who leads like the one who serves. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 I believe that the writing of God's commandments on our hearts comes with sanctification after being born-again (given a new heart of flesh). A heart of stone can't be circumcised (**[Ezekiel 11:19-20](https://www.biblegateway.com/passage/?search=Ezekiel%2011%3A19-20&version=ESV)**). God gives us a new heart that fears Him and is responsive to correction (**[Ezekiel 36:25-28](https://www.biblegateway.com/passage/?search=Ezekiel%2036%3A25-28&version=ESV)**, **[Ezekiel 18:31](https://www.biblegateway.com/passage/?search=Ezekiel%2018%3A31&version=ESV)**) then circumcises our hearts to love Him with **all** our heart (**[Deuteronomy 30:6](https://www.biblegateway.com/passage/?search=Deuteronomy%2030%3A6&version=ESV)**), and loving God with all our heart I do believe involves having the complete (rather than partial) love of God (**[I John 2:4-6](https://www.biblegateway.com/passage/?search=1%20John%202%3A4-6&version=ESV)**) which means that we love others how God has loved us, not merely appreciating God ([youtube.com:  John Piper on Why We Glorify God ' by ' Enjoying Him {@ universegroove }](https://www.youtube.com/watch?v=cFGZ_eaj2LE)) but also loving one-another as we have been loved by God. With the new heart that fears God and is responsive to correction and from the love of Jesus Christ we then by faith love our neighbour the way that is actually loving our neighbour (**[Romans 13:9-10](https://www.biblegateway.com/passage/?search=Romans%2013%3A9-10&version=ESV)**, **[Romans 8:3-4](https://www.biblegateway.com/passage/?search=Romans%208%3A3-4&version=ESV)**).
 
@@ -4491,7 +4515,7 @@ A person who loves Jesus Christ **is** law-abiding by the law of faith in Christ
 
 > **[Luke 6:45](https://www.biblegateway.com/passage/?search=Luke%206%3A45&version=ESV)** - The good person out of the good treasure of his heart produces good, and the evil person out of his evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
 
-> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> (engbsb2020eb)
+> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 So it's **absolutely key** to have a loving faith in Jesus Christ:
 
@@ -4909,7 +4933,7 @@ Even though Jesus Christ Son of God is Lord, God His Father is still also reigni
 
 > **[John 3:36](https://www.biblegateway.com/passage/?search=John%203%3A36&version=ESV)** - Whoever believes ([G4100 pisteuōn](https://biblehub.com/greek/pisteuo_n_4100.htm) - *is believing (verb)*) in the Son **has** eternal life; whoever does not obey ([544. apeitheó](https://biblehub.com/greek/544.htm)) the Son shall not **see** life, but <ins>the wrath of God remains on him.</ins> (ESV)
 
-> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. (engbsb2020eb)
+> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Acts 17:30-31](https://www.biblegateway.com/passage/?search=Acts%2017%3A30-31&version=ESV)** - The times of ignorance God overlooked, but now he commands all people everywhere to repent, because he has fixed a day on which he will judge the world in righteousness by a man whom he has appointed; and of this he has given assurance to all by raising him from the dead. (ESV)
 
@@ -4943,7 +4967,7 @@ When God justifies an ungodly person for their faith in Jesus, it's as they are 
 
 A person cannot have justification while they are presently committing willful sin. Because what is not done in faith is sin and we need faith in Jesus for justification. So if a person does commit sin, then they need to return to faith:
 
-> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. (engbsb2020eb)
+> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Hebrews 10:37-39](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A37-39&version=ESV)** - For, Yet a little while, and the coming one will come and will not delay; \_but my righteous one shall live by faith, and if he shrinks back, my soul has no pleasure in him. **But we are not of those who shrink back and are destroyed, but of those who have faith and preserve their souls**. (ESV)
 
@@ -5136,7 +5160,7 @@ Why does a person decide to keep Jesus' commandments? It should be out of a lovi
     
     > **[John 5:39-40](https://www.biblegateway.com/passage/?search=John%205%3A39-40&version=ESV)** - You search the Scriptures because you think that in them you have eternal life; it is these that testify about Me; and you are unwilling to come to Me so that you may have life. (NASB)
     
-    > **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. (engbsb2020eb)
+    > **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   ****[youtube.com: Post from John 14:6](https://www.youtube.com/post/UgkxZLki3CszXhLeZXho9L6A2RwfJccnB94Y)**:** I replied to a comment,
     
@@ -9248,7 +9272,7 @@ Someone who is "in Christ Jesus" has God's righteousness who is Jesus Christ, an
 
 > **[Isaiah 45:25](https://www.biblegateway.com/passage/?search=Isaiah%2045%3A25&version=ESV)** - In Jehovah are all the seed of Israel justified, And they boast themselves.' (YLT)
 
-> **[I Corinthians 1:30](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A30&version=ESV)** - It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. (engbsb2020eb)
+> **[I Corinthians 1:30](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A30&version=ESV)** - It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I John 3:21-24](https://www.biblegateway.com/passage/?search=1%20John%203%3A21-24&version=ESV)** - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask we receive from him, because we keep his commandments and do what pleases him. And this is his commandment, that we believe in the name of his Son Jesus Christ and love one another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this we know that he abides in us, by the Spirit whom he has given us. (ESV)
 
@@ -9426,7 +9450,7 @@ God doesn't force us to love Him, but we need to (**[John 5:37-42](https://www.b
 
 God hands people who resist Him over to their own counsel, leading to their self-destruction. As God speaks through the prophet Ezekiel [ in **[Ezekiel 18:30](https://www.biblegateway.com/passage/?search=Ezekiel%2018%3A30&version=ESV)** ], "Repent and turn from all your transgressions, lest iniquity be your ruin":
 
-> **[Psalms 81:12-15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A12-15&version=ESV)** - So I gave them up to their stubborn hearts to follow their own devices. If only My people would listen to Me, if Israel would follow My ways, how soon I would subdue their enemies and turn My hand against their foes! Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:12-15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A12-15&version=ESV)** - So I gave them up to their stubborn hearts to follow their own devices. If only My people would listen to Me, if Israel would follow My ways, how soon I would subdue their enemies and turn My hand against their foes! Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Romans 1:24-27](https://www.biblegateway.com/passage/?search=Romans%201%3A24-27&version=ESV)** - Therefore God gave them up in the lusts of their hearts to impurity, to the dishonoring of their bodies among themselves, because they exchanged the truth about God for a lie and worshiped and served the creature rather than the Creator, who is blessed forever! Amen. For this reason God gave them up to dishonorable passions. For their women exchanged natural relations for those that are contrary to nature; and the men likewise gave up natural relations with women and were consumed with passion for one another, men committing shameless acts with men and receiving in themselves the due penalty for their error. (ESV)
 
@@ -9736,7 +9760,7 @@ God's universal love for people is demonstrated in what He has done already in s
 
 > **[John 3:36](https://www.biblegateway.com/passage/?search=John%203%3A36&version=ESV)** - Whoever believes ([G4100 pisteuōn](https://biblehub.com/greek/pisteuo_n_4100.htm) - *is believing, faithing (verb)*) in the Son **has** eternal life; whoever does not obey ([G544 - apeitheó](https://biblehub.com/greek/544.htm) - *unpersuaded by, distrusting, disobeying*) the Son shall not **see** life, but <ins>the wrath of God remains on him.</ins> (ESV)
 
-> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. (engbsb2020eb)
+> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Acts 17:30-31](https://www.biblegateway.com/passage/?search=Acts%2017%3A30-31&version=ESV)** - The times of ignorance God overlooked, but now he commands all people everywhere to repent, because he has fixed a day on which he will judge the world in righteousness by a man whom he has appointed; and of this he has given assurance to all by raising him from the dead. (ESV)
 
@@ -10335,7 +10359,7 @@ Clearly we must continue in the faith:
 
 Maintain faith in Jesus. Remain in Him:
 
-> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. (engbsb2020eb)
+> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 It's one thing to say, "I have been displeasing to God." And haven't we all.
 It's another thing to say, "Nothing I can do can please God."
@@ -10450,7 +10474,7 @@ It's **prideful** to think that a person does not need to continue on in faith a
 
 > **[Matthew 18:21-35](https://www.biblegateway.com/passage/?search=Matthew%2018%3A21-35&version=ESV)** - Then Peter came up and said to him, Lord, how often will my brother sin against me, and I forgive him? As many as seven times? Jesus said to him, I do not say to you seven times, but seventy times seven. Therefore the kingdom of heaven may be compared to a king who wished to settle accounts with his servants. When he began to settle, one was brought to him who owed him ten thousand talents. And since he could not pay, his master ordered him to be sold, with his wife and children and all that he had, and payment to be made. So the servant fell on his knees, imploring him, Have patience with me, and I will pay you everything. And out of pity for him, the master of that servant released him and forgave him the debt. But when that same servant went out, he found one of his fellow servants who owed him a hundred denarii, and seizing him, he began to choke him, saying, Pay what you owe. So his fellow servant fell down and pleaded with him, Have patience with me, and I will pay you. He refused and went and put him in prison until he should pay the debt. When his fellow servants saw what had taken place, they were greatly distressed, and they went and reported to their master all that had taken place. Then his master summoned him and said to him, **You wicked servant! I forgave you all that debt because you pleaded with me. And should not you have had mercy on your fellow servant, as I had mercy on you?** And in anger his master delivered him to the jailers, until he should pay all his debt. So also my heavenly Father will do to every one of you, if you do not **forgive your brother from your heart.** (ESV)
 
-> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. (engbsb2020eb)
+> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[John 8:34-35](https://www.biblegateway.com/passage/?search=John%208%3A34-35&version=ESV)** - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to sin. The slave does not remain in the house forever; the son remains forever. (ESV)
 
@@ -10575,7 +10599,7 @@ So we should trust and obey Jesus and Jesus will baptise us with Holy Spirit:
 
 > **[John 15:9-14](https://www.biblegateway.com/passage/?search=John%2015%3A9-14&version=ESV)** - As the Father has loved me, so have I loved you. Abide in my love. If you keep my commandments, you will abide in my love, just as I have kept my Father's commandments and abide in his love. **These things I have spoken to you, that my joy may be in you, and that your joy may be full.** This is my commandment, that you love one another as I have loved you. Greater love has no one than this, that someone lays down his life for his friends. You are my friends if you do what I command you. (ESV)
 
-> **[Ezekiel 33:31-32](https://www.biblegateway.com/passage/?search=Ezekiel%2033%3A31-32&version=ESV)** - So My people come to you as usual, sit before you, and hear your words; but they do not put them into practice. Although they express love with their mouths, their hearts pursue dishonest gain. Indeed, you are to them like a singer of love songs with a beautiful voice, who skillfully plays an instrument. They hear your words but do not put them into practice. (engbsb2020eb)
+> **[Ezekiel 33:31-32](https://www.biblegateway.com/passage/?search=Ezekiel%2033%3A31-32&version=ESV)** - So My people come to you as usual, sit before you, and hear your words; but they do not put them into practice. Although they express love with their mouths, their hearts pursue dishonest gain. Indeed, you are to them like a singer of love songs with a beautiful voice, who skillfully plays an instrument. They hear your words but do not put them into practice. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Luke 8:21](https://www.biblegateway.com/passage/?search=Luke%208%3A21&version=ESV)** - But he answered them, My mother and my brothers are those who hear the word of God and do it. (ESV)
 
@@ -11103,7 +11127,7 @@ If we love the truth (if we have good treasure in our heart) then we will produc
 
 False obedience is where there is no love for God in the heart:
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 A person who is truly forgiven by Jesus will love Jesus:
 
@@ -11981,7 +12005,7 @@ The Apostle Paul evidently was not a spiritual father to Andronicus and Junia as
     
     > **[Matthew 12:33-37](https://www.biblegateway.com/passage/?search=Matthew%2012%3A33-37&version=ESV)** - Either make the tree good and its fruit good, or make the tree bad and its fruit bad, for the tree is known by its fruit. You brood of vipers! How can you speak good, when you are evil? For out of the abundance of the heart the mouth speaks. The good person out of his good treasure brings forth good, and the evil person out of his evil treasure brings forth evil. I tell you, on the day of judgment people will give account for every careless word they speak, for by your words you will be justified, and by your words you will be condemned. (ESV)
     
-    > **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. (engbsb2020eb)
+    > **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
     
     I believe that Holy Spirit coming upon Mary and God's power over shadowing her is instrumental to there being an immaculate conception of Jesus:
     
@@ -12673,7 +12697,7 @@ And Jesus must come to live inside a person:
 
 > **[Romans 7:1-17](https://www.biblegateway.com/passage/?search=Romans%207%3A1-17&version=ESV)** - [&#8203;<sup>7:1</sup>](Romans 7:1 (ESV)) Or do you not know, brothers—for I am speaking to those who know the law—that the law is binding on a person only as long as he lives? [&#8203;<sup>2</sup>](Romans 7:2 (ESV)) Thus a married woman is bound by law to her husband while he lives, but if her husband dies she is released from the law of marriage. [&#8203;<sup>3</sup>](Romans 7:3 (ESV)) Accordingly, she will be called an adulteress if she lives with another man while her husband is alive. But if her husband dies, she is free from that law, and if she marries another man she is not an adulteress. [&#8203;<sup>4</sup>](Romans 7:4 (ESV)) Likewise, **my brothers, you also have died to the law through the body of Christ, so that you may belong to another, to him who has been raised from the dead,** in order that we may bear fruit for God. [&#8203;<sup>5</sup>](Romans 7:5 (ESV)) For while we were living in the flesh, our sinful passions, aroused by the law, were at work in our members to bear fruit for death. [&#8203;<sup>6</sup>](Romans 7:6 (ESV)) But now we are released from the law, having died to that which held us captive, so that we serve not under the old written code but in the new life of the Spirit. [&#8203;<sup>7</sup>](Romans 7:7 (ESV)) What then shall we say? That the law is sin? By no means! Yet if it had not been for the law, I would not have known sin. I would not have known what it is to covet if the law had not said, You shall not covet. [&#8203;<sup>8</sup>](Romans 7:8 (ESV)) But sin, seizing an opportunity through the commandment, produced in me all kinds of covetousness. Apart from the law, sin lies dead. [&#8203;<sup>9</sup>](Romans 7:9 (ESV)) I was once alive apart from the law, but when the commandment came, sin came alive and I died. [&#8203;<sup>10</sup>](Romans 7:10 (ESV)) The very commandment that promised life proved to be death to me. [&#8203;<sup>11</sup>](Romans 7:11 (ESV)) For sin, seizing an opportunity through the commandment, deceived me and through it killed me. [&#8203;<sup>12</sup>](Romans 7:12 (ESV)) So the law is holy, and the commandment is holy and righteous and good. [&#8203;<sup>13</sup>](Romans 7:13 (ESV)) Did that which is good, then, bring death to me? By no means! It was sin, producing death in me through what is good, in order that sin might be shown to be sin, and through the commandment might become sinful beyond measure. [&#8203;<sup>14</sup>](Romans 7:14 (ESV)) For we know that the law is spiritual, but I am of the flesh, sold under sin. [&#8203;<sup>15</sup>](Romans 7:15 (ESV)) I do not understand my own actions. For I do not do what I want, but I do the very thing I hate. [&#8203;<sup>16</sup>](Romans 7:16 (ESV)) Now if I do what I do not want, I agree with the law, that it is good. [&#8203;<sup>17</sup>](Romans 7:17 (ESV)) So now it is no longer I who do it, but sin that dwells within me. (ESV)
 
-> **[Ephesians 2:14-16](https://www.biblegateway.com/passage/?search=Ephesians%202%3A14-16&version=ESV)** - For He Himself is our peace, who has made the two one and has torn down the dividing wall of hostility by abolishing in His flesh the law of commandments and decrees. He did this to create in Himself one new man out of the two, thus making peace and reconciling both of them to God in one body through the cross, by which He extinguished their hostility. (engbsb2020eb)
+> **[Ephesians 2:14-16](https://www.biblegateway.com/passage/?search=Ephesians%202%3A14-16&version=ESV)** - For He Himself is our peace, who has made the two one and has torn down the dividing wall of hostility by abolishing in His flesh the law of commandments and decrees. He did this to create in Himself one new man out of the two, thus making peace and reconciling both of them to God in one body through the cross, by which He extinguished their hostility. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Ephesians 2:14-16](https://www.biblegateway.com/passage/?search=Ephesians%202%3A14-16&version=ESV)** - For He Himself is our peace, who made both groups into one and broke down the barrier of the dividing wall, by abolishing in His flesh the enmity, which is the Law of commandments contained in ordinances, so that in Himself He might make the two into one new man, thus establishing peace, and might reconcile them both in one body to God through the cross, by it having put to death the enmity. (NASB)
 
@@ -12727,7 +12751,7 @@ I'd just mention though, that without justifying myself, I want to clarify my po
 
 False obedience is where there is no love for God in the heart:
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   **[youtube.com:  The Hebrew Word Translated Obey Doesn ' t Mean What You Think { Shema Explained } {@ gclmedia } @time: 10 min 30 sec](https://youtube.com/watch?v=uKkm_tsE8WA&t=630):** I have to quiet the noise and shama.
     Hear the voice of the provider.
@@ -12938,7 +12962,7 @@ We must continue in faith, and we do that by continuing in faith in Jesus Christ
 
 > **[Ezekiel 18:20-24](https://www.biblegateway.com/passage/?search=Ezekiel%2018%3A20-24&version=ESV)** - The soul who sins shall die. The son shall not suffer for the iniquity of the father, nor the father suffer for the iniquity of the son. The righteousness of the righteous shall be upon himself, and the wickedness of the wicked shall be upon himself. But if a wicked person turns away from all his sins that he has committed and keeps all my statutes and does what is just and right, he shall surely live; he shall not die. None of the transgressions that he has committed shall be remembered against him; for the righteousness that he has done he shall live. Have I any pleasure in the death of the wicked, declares the Lord GOD, and not rather that he should turn from his way and live? But when a righteous person turns away from his righteousness and does injustice and does the same abominations that the wicked person does, shall he live? None of the righteous deeds that he has done shall be remembered; for the treachery of which he is guilty and the sin he has committed, for them he shall die. (ESV)
 
-> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from [&#8203;<sup>(G5565 chōris)</sup>](G5565) Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. (engbsb2020eb)
+> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from [&#8203;<sup>(G5565 chōris)</sup>](G5565) Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[John 8:31-47](https://www.biblegateway.com/passage/?search=John%208%3A31-47&version=ESV)** - [&#8203;<sup>31</sup>](John 8:31 (ESV)) So Jesus said to the Jews who had believed ([G4100 pepisteukotas: having believed](G4100) ['V-RPA-AMP past tense'](https://biblehub.com/grammar/v-rpa-amp.htm)) in him, If you abide in my word, you are truly my disciples, [&#8203;<sup>32</sup>](John 8:32 (ESV)) and you will know the truth, and the truth will set you free. [&#8203;<sup>33</sup>](John 8:33 (ESV)) They answered him, We are offspring of Abraham and have never been enslaved to anyone. How is it that you say, You will become free? [&#8203;<sup>34</sup>](John 8:34 (ESV)) Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to sin. [&#8203;<sup>35</sup>](John 8:35 (ESV)) The slave does not remain in the house forever; the son remains forever. [&#8203;<sup>36</sup>](John 8:36 (ESV)) So if the Son sets you free, you will be free indeed. [&#8203;<sup>37</sup>](John 8:37 (ESV)) I know that you are offspring of Abraham; yet you seek to kill me because my word finds no place in you. [&#8203;<sup>38</sup>](John 8:38 (ESV)) I speak of what I have seen with my Father, and you do what you have heard from your father. [&#8203;<sup>39</sup>](John 8:39 (ESV)) They answered him, Abraham is our father. Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, [&#8203;<sup>40</sup>](John 8:40 (ESV)) but now you seek to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. [&#8203;<sup>41</sup>](John 8:41 (ESV)) You are doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even God. [&#8203;<sup>42</sup>](John 8:42 (ESV)) Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own accord, but he sent me. [&#8203;<sup>43</sup>](John 8:43 (ESV)) Why do you not understand what I say? It is because you cannot bear to hear my word. [&#8203;<sup>44</sup>](John 8:44 (ESV)) You are of your father the devil, and your will is to do your father's desires. He was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out of his own character, for he is a liar and the father of lies. [&#8203;<sup>45</sup>](John 8:45 (ESV)) But because I tell the truth, you do not believe me. [&#8203;<sup>46</sup>](John 8:46 (ESV)) Which one of you convicts me of sin? If I tell the truth, why do you not believe me? [&#8203;<sup>47</sup>](John 8:47 (ESV)) Whoever is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
@@ -13164,7 +13188,7 @@ and <ins>a person who is obedient to Jesus has the love of God in their heart</i
 
 False obedience is where there is no love for God in the heart:
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 Faith in Jesus Christ looks like trusting, believing, receiving, accepting, having confidence in Jesus Christ and what Jesus Christ has said. The one who is receptive to, the one who who receives Jesus Christ, the one who loves Jesus Christ, the one who continues to receive Jesus Christ, the one who does not push Jesus away but who accepts Jesus Christ and His words and His deeds, that is the person who has eternal life:
 
@@ -13377,7 +13401,7 @@ Outcome comes from faith. Outcome comes from deed (external action done from fai
     
     The word [&#8203;<sup>(G5565 chōris)</sup>](G5565) is used not to show that Jesus doesn't exist, but that separate from Him, we cannot bear fruit. Just as how, even if separate from Jesus, Jesus would still exist, so too even if faith is counted separate from the works, the works still [may] exist:
     
-    > **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from [&#8203;<sup>(G5565 chōris)</sup>](G5565) Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. (engbsb2020eb)
+    > **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from [&#8203;<sup>(G5565 chōris)</sup>](G5565) Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
     
     I think that a person can be justified by deeds, as Abraham was also justified by works of faith, but the basis for this justification is the faith (Abraham was seen to have the fear of God).
     
@@ -13523,7 +13547,7 @@ Good deeds will naturally flow from having the love of God in us (**[Luke 6:45](
 
 False obedience is where there is no love for God in the heart:
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 That faith that is not based on one's past works is a presently trusting faith (**[John 14:1](https://www.biblegateway.com/passage/?search=John%2014%3A1&version=ESV)**, **[Romans 8:1-4](https://www.biblegateway.com/passage/?search=Romans%208%3A1-4&version=ESV)**) that will produce good deeds naturally:
 
@@ -13962,7 +13986,7 @@ This makes it it quite clear that we must be law-abiding (lawful). The righteous
 
 Maintain faith in Jesus. Remain in Him:
 
-> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. (engbsb2020eb)
+> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   **Analogy for abiding in Jesus:** Since Jesus is the Telos of the Law and we're not "under the Law" but "law-abiding" to Christ's law then the person "under the Law" trying to fulfill the whole law might be compared to a person who is walking to a train station but the journey is impossibly difficult. God has done this in Jesus Christ. What is impossible for man to have done, Jesus did. And the other thing God does which is impossible for man to do without God is put us into Christ. According to the metaphor, then, God then puts us at the train station. And the person who is "law-abiding" to Christ's law would be someone who has come to Jesus, someone who Father God has drawn to Christ, and is now at the metaphorical train station (Jesus Christ who is the Telos of the law). God put them at the train station in Jesus. And Jesus asks us to "remain in Him". And so the analogy would be "remain at the train station" (i.e. You're already there, just don't leave the train station). Jesus won't expell you (i.e. no-one can snatch us from His hand) but He asks you to remain (i.e. abide) in Him. Don't go off wondering away. Don't leave the metaphorical train station. We examine ourselves to see if we are in the faith. For example, if we hate our brother then we have left the train station. If we do not believe Jesus is the Son of God then we have left the train station, and like the prodigal son, we must return to God by repentance. If we the branches remain in a place of not abiding in Christ then we wither. And at the end of the age the branches that are not abiding in Jesus are collected and burned.
 
@@ -14302,7 +14326,7 @@ All of us have a duty to keep God's commandments for us, (notably Christ's comma
 
 > **[Romans 15:1-4](https://www.biblegateway.com/passage/?search=Romans%2015%3A1-4&version=ESV)** - We who are strong have an obligation to bear with the failings of the weak, and not to please ourselves. Let each of us please his neighbor for his good, to build him up. For Christ did not please himself, but as it is written, The reproaches of those who reproached you fell on me. For whatever was written in former days was written for our instruction, that through endurance and through the encouragement of the Scriptures we might have hope. (ESV)
 
-> **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. (engbsb2020eb)
+> **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Romans 13:8-10](https://www.biblegateway.com/passage/?search=Romans%2013%3A8-10&version=ESV)** - Owe no one anything, except to love each other, for the one who loves another has fulfilled the law. The commandments, You shall not commit adultery, You shall not murder, You shall not steal, You shall not covet, and any other commandment, are summed up in this word: You shall love your neighbor as yourself. Love does no wrong to a neighbor; therefore love is the fulfilling of the law. (ESV)
 
@@ -15138,7 +15162,7 @@ There is no partnership between light and darkness:
 
 False obedience is where there is no love for God in the heart:
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 God trains us through discipline for holiness to behave righteously and the fruit of that yields peace:
 
@@ -15460,7 +15484,7 @@ We are instructed to not agape love the world "possessions", nor take pride in o
 
 As a born-again Christian, it's not right to be "dependent on the world":
 
-> **[I Corinthians 7:29-31](https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A29-31&version=ESV)** - What I am saying, brothers, is that the time is short. From now on those who have wives should live as if they had none; those who weep, as if they did not; those who are joyful, as if they were not; those who make a purchase, as if they had nothing; and those who use the things of this world, as if not dependent on them. For this world in its present form is passing away. (engbsb2020eb)
+> **[I Corinthians 7:29-31](https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A29-31&version=ESV)** - What I am saying, brothers, is that the time is short. From now on those who have wives should live as if they had none; those who weep, as if they did not; those who are joyful, as if they were not; those who make a purchase, as if they had nothing; and those who use the things of this world, as if not dependent on them. For this world in its present form is passing away. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I Corinthians 7:29-31](https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A29-31&version=ESV)** - This is what I mean, brothers: the appointed time has grown very short. From now on, let those who have wives live as though they had none, and those who mourn as though they were not mourning, and those who rejoice as though they were not rejoicing, and those who buy as though they had no goods, and those who deal with the world as though they had no dealings with it. For the present form of this world is passing away. (ESV)
 
@@ -15605,7 +15629,7 @@ I'm not judging people until the Lord Jesus Christ does (**[I Corinthians 6:1-20
 of men by Christ Jesus and when we are judged by Jesus Christ (**[I Corinthians 11:32](https://www.biblegateway.com/passage/?search=1%20Corinthians%2011%3A32&version=ESV)**) He disciplines us
 in advance that we may not be condemned with the world (**[I Corinthians 11:32](https://www.biblegateway.com/passage/?search=1%20Corinthians%2011%3A32&version=ESV)**).
 
-> **[Job 5:17-18](https://www.biblegateway.com/passage/?search=Job%205%3A17-18&version=ESV)** - Blessed indeed is the man whom God corrects; so do not despise the discipline of the Almighty. For He wounds, but He also binds; He strikes, but His hands also heal. (engbsb2020eb)
+> **[Job 5:17-18](https://www.biblegateway.com/passage/?search=Job%205%3A17-18&version=ESV)** - Blessed indeed is the man whom God corrects; so do not despise the discipline of the Almighty. For He wounds, but He also binds; He strikes, but His hands also heal. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I Corinthians 6:1-4](https://www.biblegateway.com/passage/?search=1%20Corinthians%206%3A1-4&version=ESV)** - When one of you has a grievance against another, does he dare go to law before the unrighteous instead of the saints? Or do you not know that the saints will judge the world? And if the world is to be judged by you, are you incompetent to try trivial cases? Do you not know that we are to judge angels? How much more, then, matters pertaining to this life! So if you have such cases, why do you lay them before those who have no standing in the church? (ESV)
 
@@ -15784,7 +15808,7 @@ We are trusting God when we Trust His words:
 
 > **[Psalms 18:30](https://www.biblegateway.com/passage/?search=Psalms%2018%3A30&version=ESV)** - This God—his way is perfect; the word of the LORD proves true; he is a shield for all those who take refuge in him. (ESV)
 
-> **[Proverbs 30:5-6](https://www.biblegateway.com/passage/?search=Proverbs%2030%3A5-6&version=ESV)** - Every word of God is flawless; He is a shield to those who take refuge in Him. Do not add to His words, lest He rebuke you and prove you a liar. (engbsb2020eb)
+> **[Proverbs 30:5-6](https://www.biblegateway.com/passage/?search=Proverbs%2030%3A5-6&version=ESV)** - Every word of God is flawless; He is a shield to those who take refuge in Him. Do not add to His words, lest He rebuke you and prove you a liar. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[John 6:47](https://www.biblegateway.com/passage/?search=John%206%3A47&version=ESV)** - Truly, truly, I say to you, whoever believes has eternal life. (ESV)
 
@@ -15937,7 +15961,7 @@ God is just when He justifies. God is right when He declares someone is walking 
 
 Someone who is "in Christ Jesus" has God's righteousness who is Jesus Christ, and they are abiding in Jesus Christ's commandments:
 
-> **[I Corinthians 1:30](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A30&version=ESV)** - It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. (engbsb2020eb)
+> **[I Corinthians 1:30](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A30&version=ESV)** - It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I John 3:21-24](https://www.biblegateway.com/passage/?search=1%20John%203%3A21-24&version=ESV)** - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask we receive from him, because we keep his commandments and do what pleases him. And this is his commandment, that we believe in the name of his Son Jesus Christ and love one another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this we know that he abides in us, by the Spirit whom he has given us. (ESV)
 
@@ -16589,7 +16613,7 @@ It's **prideful** to think that a person does not need to continue on in faith a
 
 > **[Matthew 18:21-35](https://www.biblegateway.com/passage/?search=Matthew%2018%3A21-35&version=ESV)** - Then Peter came up and said to him, Lord, how often will my brother sin against me, and I forgive him? As many as seven times? Jesus said to him, I do not say to you seven times, but seventy times seven. Therefore the kingdom of heaven may be compared to a king who wished to settle accounts with his servants. When he began to settle, one was brought to him who owed him ten thousand talents. And since he could not pay, his master ordered him to be sold, with his wife and children and all that he had, and payment to be made. So the servant fell on his knees, imploring him, Have patience with me, and I will pay you everything. And out of pity for him, the master of that servant released him and forgave him the debt. But when that same servant went out, he found one of his fellow servants who owed him a hundred denarii, and seizing him, he began to choke him, saying, Pay what you owe. So his fellow servant fell down and pleaded with him, Have patience with me, and I will pay you. He refused and went and put him in prison until he should pay the debt. When his fellow servants saw what had taken place, they were greatly distressed, and they went and reported to their master all that had taken place. Then his master summoned him and said to him, **You wicked servant! I forgave you all that debt because you pleaded with me. And should not you have had mercy on your fellow servant, as I had mercy on you?** And in anger his master delivered him to the jailers, until he should pay all his debt. So also my heavenly Father will do to every one of you, if you do not **forgive your brother from your heart.** (ESV)
 
-> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. (engbsb2020eb)
+> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[John 8:34-35](https://www.biblegateway.com/passage/?search=John%208%3A34-35&version=ESV)** - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to sin. The slave does not remain in the house forever; the son remains forever. (ESV)
 
@@ -16689,7 +16713,7 @@ It's **prideful** to think that a person does not need to continue on in faith a
 
 > **[Matthew 18:21-35](https://www.biblegateway.com/passage/?search=Matthew%2018%3A21-35&version=ESV)** - Then Peter came up and said to him, Lord, how often will my brother sin against me, and I forgive him? As many as seven times? Jesus said to him, I do not say to you seven times, but seventy times seven. Therefore the kingdom of heaven may be compared to a king who wished to settle accounts with his servants. When he began to settle, one was brought to him who owed him ten thousand talents. And since he could not pay, his master ordered him to be sold, with his wife and children and all that he had, and payment to be made. So the servant fell on his knees, imploring him, Have patience with me, and I will pay you everything. And out of pity for him, the master of that servant released him and forgave him the debt. But when that same servant went out, he found one of his fellow servants who owed him a hundred denarii, and seizing him, he began to choke him, saying, Pay what you owe. So his fellow servant fell down and pleaded with him, Have patience with me, and I will pay you. He refused and went and put him in prison until he should pay the debt. When his fellow servants saw what had taken place, they were greatly distressed, and they went and reported to their master all that had taken place. Then his master summoned him and said to him, **You wicked servant! I forgave you all that debt because you pleaded with me. And should not you have had mercy on your fellow servant, as I had mercy on you?** And in anger his master delivered him to the jailers, until he should pay all his debt. So also my heavenly Father will do to every one of you, if you do not **forgive your brother from your heart.** (ESV)
 
-> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. (engbsb2020eb)
+> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[John 8:34-35](https://www.biblegateway.com/passage/?search=John%208%3A34-35&version=ESV)** - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to sin. The slave does not remain in the house forever; the son remains forever. (ESV)
 
@@ -17356,7 +17380,7 @@ Satan (the 'god' of this age) has been judged already and tries to stop others f
 
 > **[John 16:8-11](https://www.biblegateway.com/passage/?search=John%2016%3A8-11&version=ESV)** - And when he comes, he will convict the world concerning sin and righteousness and judgment: concerning sin, because they do not believe in me; concerning righteousness, because I go to the Father, and you will see me no longer; concerning judgment, because the ruler of this world is judged. (ESV)
 
-> **[II Corinthians 4:4](https://www.biblegateway.com/passage/?search=2%20Corinthians%204%3A4&version=ESV)** - The god of this age has blinded the minds of unbelievers so they cannot see the light of the gospel of the glory of Christ, who is the image of God. (engbsb2020eb)
+> **[II Corinthians 4:4](https://www.biblegateway.com/passage/?search=2%20Corinthians%204%3A4&version=ESV)** - The god of this age has blinded the minds of unbelievers so they cannot see the light of the gospel of the glory of Christ, who is the image of God. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[John 14:9](https://www.biblegateway.com/passage/?search=John%2014%3A9&version=ESV)** - Jesus said to him, Have I been with you so long, and you still do not know me, Philip? Whoever has seen me has seen the Father. How can you say, Show us the Father? (ESV)
 
@@ -18715,7 +18739,7 @@ While we may fall short as concerns the law, we still serve Christ, abiding in H
 
 > **[I Thessalonians 5:20-25](https://www.biblegateway.com/passage/?search=1%20Thessalonians%205%3A20-25&version=ESV)** - Do not despise prophecies, but test everything; **hold fast what is good. Abstain from every form of evil**. Now may the God of peace himself sanctify you completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus Christ. He who calls you is faithful; he will surely do it. Brothers, pray for us. (ESV)
 
-> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. (engbsb2020eb)
+> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I Peter 4:7-8](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A7-8&version=ESV)** - The end of all things is at hand; therefore be self-controlled and sober-minded for the sake of your prayers. Above all, keep loving one another earnestly, since love covers a multitude of sins. (ESV)
 
@@ -20557,7 +20581,7 @@ It's **prideful** to think that a person does not need to continue on in faith a
 
 > **[Matthew 18:21-35](https://www.biblegateway.com/passage/?search=Matthew%2018%3A21-35&version=ESV)** - Then Peter came up and said to him, Lord, how often will my brother sin against me, and I forgive him? As many as seven times? Jesus said to him, I do not say to you seven times, but seventy times seven. Therefore the kingdom of heaven may be compared to a king who wished to settle accounts with his servants. When he began to settle, one was brought to him who owed him ten thousand talents. And since he could not pay, his master ordered him to be sold, with his wife and children and all that he had, and payment to be made. So the servant fell on his knees, imploring him, Have patience with me, and I will pay you everything. And out of pity for him, the master of that servant released him and forgave him the debt. But when that same servant went out, he found one of his fellow servants who owed him a hundred denarii, and seizing him, he began to choke him, saying, Pay what you owe. So his fellow servant fell down and pleaded with him, Have patience with me, and I will pay you. He refused and went and put him in prison until he should pay the debt. When his fellow servants saw what had taken place, they were greatly distressed, and they went and reported to their master all that had taken place. Then his master summoned him and said to him, **You wicked servant! I forgave you all that debt because you pleaded with me. And should not you have had mercy on your fellow servant, as I had mercy on you?** And in anger his master delivered him to the jailers, until he should pay all his debt. So also my heavenly Father will do to every one of you, if you do not **forgive your brother from your heart.** (ESV)
 
-> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. (engbsb2020eb)
+> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[John 8:34-35](https://www.biblegateway.com/passage/?search=John%208%3A34-35&version=ESV)** - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to sin. The slave does not remain in the house forever; the son remains forever. (ESV)
 
@@ -21480,7 +21504,7 @@ We must "walk in the light" (love in the truth, love in the light, love in actua
 
 > **[Proverbs 26:24](https://www.biblegateway.com/passage/?search=Proverbs%2026%3A24&version=ESV)** - Whoever hates disguises himself with his lips and harbors deceit in his heart; (ESV)
 
-> **[Psalms 81:12-15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A12-15&version=ESV)** - So I gave them up to their stubborn hearts to follow their own devices. If only My people would listen to Me, if Israel would follow My ways, how soon I would subdue their enemies and turn My hand against their foes! Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:12-15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A12-15&version=ESV)** - So I gave them up to their stubborn hearts to follow their own devices. If only My people would listen to Me, if Israel would follow My ways, how soon I would subdue their enemies and turn My hand against their foes! Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 Good deeds come out of sincerely obeying Jesus Christ out of faith in Him. Jesus commanded us to love one another as He loved us and He commanded us to love our family in Christ as a must. We must love our family in Christ. The deeds will come from a genuine love in the truth from the heart:
 
@@ -21764,7 +21788,7 @@ We must love in the truth:
 
 > **[II John 1:1-4](https://www.biblegateway.com/passage/?search=2%20John%201%3A1-4&version=ESV)** - The elder to the elect lady and her children, whom **I love in truth, and not only I, but also all who know the truth**, because of the truth that abides in us and will be with us forever: Grace, mercy, and peace will be with us, from God the Father and from Jesus Christ the Father's Son, in truth and love. I rejoiced greatly to find some of your children walking in the truth, just as we were commanded by the Father. (ESV)
 
-> **[Ezekiel 33:31-32](https://www.biblegateway.com/passage/?search=Ezekiel%2033%3A31-32&version=ESV)** - So My people come to you as usual, sit before you, and hear your words; but they do not put them into practice. Although they express love with their mouths, their hearts pursue dishonest gain. Indeed, you are to them like a singer of love songs with a beautiful voice, who skillfully plays an instrument. They hear your words but do not put them into practice. (engbsb2020eb)
+> **[Ezekiel 33:31-32](https://www.biblegateway.com/passage/?search=Ezekiel%2033%3A31-32&version=ESV)** - So My people come to you as usual, sit before you, and hear your words; but they do not put them into practice. Although they express love with their mouths, their hearts pursue dishonest gain. Indeed, you are to them like a singer of love songs with a beautiful voice, who skillfully plays an instrument. They hear your words but do not put them into practice. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   **[youtube.com: The Deception Behind the Saying: God is Love {@DerekPrinceMinistries} @time: 5 min 9 sec](https://youtube.com/watch?v=ZNB9udFxVqg&t=309):** I agree that love is the greatest thing.
     But the trouble is that people are not
@@ -22233,7 +22257,7 @@ Jesus' servants (people who believe and obey Him) are found **in him**. We know 
 
 And they were put in Him by Him:
 
-> **[I Corinthians 1:30](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A30&version=ESV)** - It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. (engbsb2020eb)
+> **[I Corinthians 1:30](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A30&version=ESV)** - It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Titus 3:5-7](https://www.biblegateway.com/passage/?search=Titus%203%3A5-7&version=ESV)** - he saved us, not because of works done by us in righteousness, but **according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit**, whom he poured out on us richly through Jesus Christ our Savior, so that being justified by his grace we might become heirs according to the hope of eternal life. (ESV)
 
@@ -22456,7 +22480,7 @@ Jesus Christ is the Son of God whom is the heir of all things, through whom also
 
 > **[Hebrews 1:2-9](https://www.biblegateway.com/passage/?search=Hebrews%201%3A2-9&version=ESV)** - but in these last days he has spoken to us by his Son, whom he appointed the heir of all things, through whom also he created the world. He is the radiance of the glory of God and the exact imprint of his nature, and he upholds the universe by the word of his power. After making purification for sins, he sat down at the right hand of the Majesty on high, having become as much superior to angels as the name he has inherited is more excellent than theirs. For to which of the angels did God ever say, You are my Son, today I have begotten you? Or again, I will be to him a father, and he shall be to me a son? And again, when he brings the firstborn into the world, he says, Let all God's angels worship him. Of the angels he says, He makes his angels winds, and his ministers a flame of fire. But of the Son he says, Your throne, O God, is forever and ever, the scepter of uprightness is the scepter of your kingdom. You have loved righteousness and hated wickedness; therefore God, your God, has anointed you with the oil of gladness beyond your companions. (ESV)
 
-> **[Zechariah 2:8-10](https://www.biblegateway.com/passage/?search=Zechariah%202%3A8-10&version=ESV)** - For thus says JEHOVAH of hosts: 'For honor he has sent me to the nations which plundered you; for he who touches you touches the apple of his eye. For, behold, I will shake my hand over them, and they will be a spoil to those who served them; and you will know that JEHOVAH of hosts has sent me. Sing and rejoice, daughter of Zion; for, behold, I come, and I will dwell in the midst of you,' says JEHOVAH. (NHEBJE)
+> **[Zechariah 2:8-10](https://www.biblegateway.com/passage/?search=Zechariah%202%3A8-10&version=ESV)** - For thus says JEHOVAH of hosts: 'For honor he has sent me to the nations which plundered you; for he who touches you touches the apple of his eye. For, behold, I will shake my hand over them, and they will be a spoil to those who served them; and you will know that JEHOVAH of hosts has sent me. Sing and rejoice, daughter of Zion; for, behold, I come, and I will dwell in the midst of you,' says JEHOVAH. [(NHEBJE)](https://bibread.org/read/nhebje/)
 
 Jesus is the Word of God made flesh and all His words are spirit and life
 
@@ -23992,7 +24016,7 @@ Those who teach others to disobey Jesus, calling Jesus' commandments contrary to
 
 > **[Philippians 2:8](https://www.biblegateway.com/passage/?search=Philippians%202%3A8&version=ESV)** - And being found in human form, he humbled himself by becoming obedient to the point of death, even death on a cross. (ESV)
 
-> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. (engbsb2020eb)
+> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 We're not being set free from Jesus - we're getting married to Him. But Jesus indeed did give us freedom. We can resist people who try to put us under a yoke of slavery, but we don't teach people to disobey Jesus as to do so is to teach pride and lawlessness and against trusting in Jesus, and against obeying Jesus, and against believing Jesus regarding all the warnings about disobedience and disbelief, and I think it's without the fear of God to teach others to disobey Jesus.
 
@@ -24100,7 +24124,7 @@ We are commanded to have faith in Jesus, to trust in Jesus, to trust Jesus, to h
 
 > **[Hebrews 11:24-26](https://www.biblegateway.com/passage/?search=Hebrews%2011%3A24-26&version=ESV)** - By faith Moses, when he was grown up, refused to be called the son of Pharaoh's daughter, choosing rather to be mistreated with the people of God than to enjoy the fleeting pleasures of sin. He considered the reproach of Christ greater wealth than the treasures of Egypt, for he was looking to the reward. (ESV)
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 While the law of God revives the soul while we are actually meditating on it and doing it, the law doesn't 'save' to perfection, and it finds fault in all of us who have sinned. All have sinned and fall short of God's glory. We need to follow Christ first and foremost:
 
@@ -24212,7 +24236,7 @@ Keep in mind that what Jesus means by "perfect" is possible, because Jesus said 
 
 In Christ, we must "be perfect" in the sense that Jesus means when He says "You, therefore, must be perfect, as your heavenly Father is perfect." In Christ, we must not hate one another. In Christ, we **must** agape love one another:
 
-> **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. (engbsb2020eb)
+> **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I John 4:19-21](https://www.biblegateway.com/passage/?search=1%20John%204%3A19-21&version=ESV)** - We love because he first loved us. If anyone says, I love God, and hates his brother, he is a liar; for he who does not love his brother whom he has seen cannot love God whom he has not seen. And this commandment we have from him: **whoever loves God must also love his brother**. (ESV)
 
@@ -24810,7 +24834,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orge7403ea) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org9c193de) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -25800,7 +25824,7 @@ True freedom in Christ is still while keeping the commandments of God that are f
 
 > **[I Corinthians 7:19](https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A19&version=ESV)** - For neither circumcision counts for anything nor uncircumcision, but keeping the commandments of God. (ESV)
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[John 14:15](https://www.biblegateway.com/passage/?search=John%2014%3A15&version=ESV)** - If you love me, you will keep my commandments. (ESV)
 
@@ -27128,7 +27152,7 @@ Obedience to Jesus, keeping His commandments is a means of grace:
 
 > **[I John 3:20-24](https://www.biblegateway.com/passage/?search=1%20John%203%3A20-24&version=ESV)** - for whenever our heart condemns us, God is greater than our heart, and he knows everything. Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask we receive from him, because we keep his   commandments and do what pleases him. And this is his commandment, that we believe in the name of his Son Jesus Christ and love one another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this we know that he abides in us, by the Spirit whom he has given us. (ESV)
 
-> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have   kept My Father’s commandments and remain in His love. (engbsb2020eb)
+> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have   kept My Father’s commandments and remain in His love. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 Circumcision of the flesh does not matter because salvation by faith is available for both the circumcised (justification by faith with works of faith like Abraham's), and the uncircumcised (justification by faith alone). But we continue to abide in Christ's teachings/doctrines and the facts about Him and as we learn more of His words commandments, are corrected/salted and sanctified by Him:
 
@@ -27803,7 +27827,7 @@ I'm not KJV-only but I trust in Jesus and I trust that God justifies the one who
 
 -   **[youtube.com:  Post from Truth is Christ](https://www.youtube.com/post/UgkxqbK9cO9THxiHNobqG4TxJRBfT0Ut-foE):** I commented,
     
-    > **[Proverbs 30:5-6](https://www.biblegateway.com/passage/?search=Proverbs%2030%3A5-6&version=ESV)** - Every word of God is flawless; He is a shield to those who take refuge in Him. Do not add to His words, lest He rebuke you and prove you a liar. (engbsb2020eb)
+    > **[Proverbs 30:5-6](https://www.biblegateway.com/passage/?search=Proverbs%2030%3A5-6&version=ESV)** - Every word of God is flawless; He is a shield to those who take refuge in Him. Do not add to His words, lest He rebuke you and prove you a liar. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
     
     > **[II Thessalonians 3:10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A10&version=ESV)** - For even when we were with you, we would give you this command: If anyone is not willing [&#8203;<sup>(G2309 thelei; is willing)</sup>](G2309) to work, let him not eat. (ESV)
     
@@ -27826,7 +27850,7 @@ I'm not KJV-only but I trust in Jesus and I trust that God justifies the one who
     
     Any type of obedience that doesn't come from the love of the truth is feigned and not real obedience:
     
-    > **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+    > **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
     
     > **[John 14:15](https://www.biblegateway.com/passage/?search=John%2014%3A15&version=ESV)** - If you love me, you will keep my commandments. (ESV)
     
@@ -27911,7 +27935,7 @@ And brought into doing the will of God:
 
 > **[Romans 15:17-18](https://www.biblegateway.com/passage/?search=Romans%2015%3A17-18&version=ESV)** - In Christ Jesus, then, I have reason to be proud of my work for God. For I will not venture to speak of anything except what Christ has accomplished through me to bring the Gentiles to **obedience—by word and deed,**
 
-> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> (engbsb2020eb)
+> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   **God wants us to love Him, treasure Him ([25. agapaó](https://biblehub.com/greek/25.htm)), value Him with **all** our heart, and love and value and treasure one another ([25. agapaó](https://biblehub.com/greek/25.htm)) as ourselves:** [youtube.com: What Is It Like to Enjoy God? @time: 35 min 16 sec](https://youtube.com/watch?v=JkSAMTp5leQ&t=2116)
 
@@ -29211,11 +29235,11 @@ So believers **must** go on in Jesus' love for one another as one of Jesus' comm
 
 Keep Jesus' commandments. Remain in His love:
 
-> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. (engbsb2020eb)
+> **[John 15:10](https://www.biblegateway.com/passage/?search=John%2015%3A10&version=ESV)** - If you keep My commandments, you will remain in My love, just as I have kept My Father’s commandments and remain in His love. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 Maintain faith in Jesus. Remain in Him:
 
-> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. (engbsb2020eb)
+> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   **Analogy for abiding in Jesus:** Since Jesus is the Telos of the Law and we're not "under the Law" but "law-abiding" to Christ's law then the person "under the Law" trying to fulfill the whole law might be compared to a person who is walking to a train station but the journey is impossibly difficult. God has done this in Jesus Christ. What is impossible for man to have done, Jesus did. And the other thing God does which is impossible for man to do without God is put us into Christ. According to the metaphor, then, God then puts us at the train station. And the person who is "law-abiding" to Christ's law would be someone who has come to Jesus, someone who Father God has drawn to Christ, and is now at the metaphorical train station (Jesus Christ who is the Telos of the law). God put them at the train station in Jesus. And Jesus asks us to "remain in Him". And so the analogy would be "remain at the train station" (i.e. You're already there, just don't leave the train station). Jesus won't expell you (i.e. no-one can snatch us from His hand) but He asks you to remain (i.e. abide) in Him. Don't go off wondering away. Don't leave the metaphorical train station. We examine ourselves to see if we are in the faith. For example, if we hate our brother then we have left the train station. If we do not believe Jesus is the Son of God then we have left the train station, and like the prodigal son, we must return to God by repentance. If we the branches remain in a place of not abiding in Christ then we wither. And at the end of the age the branches that are not abiding in Jesus are collected and burned.
 
@@ -29227,7 +29251,7 @@ We want to abide in God's love through following Jesus' commandments, and then n
 
 > **[Romans 8:36-39](https://www.biblegateway.com/passage/?search=Romans%208%3A36-39&version=ESV)** - As it is written, For your sake we are being killed all the day long; we are regarded as sheep to be slaughtered. No, in all these things we are more than conquerors through him who loved us. For I am sure that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers, nor height nor depth, **nor anything else in all creation, will be able to separate us from the love of God in Christ Jesus our Lord**.
 
-> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. (engbsb2020eb)
+> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 But when talking about Father God, it's correct to say that God loved you, sending Jesus, and Father God will love you if you love Jesus and believe He was sent from God.
 
@@ -29303,7 +29327,7 @@ Who Christians **must** agape love:
 -   Your spouse
     -   <https://biblehub.com/interlinear/ephesians/5-28.htm>
 -   Others in Christ
-    -   **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. (engbsb2020eb)
+    -   **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
     -   **[I John 3:17](https://www.biblegateway.com/passage/?search=1%20John%203%3A17&version=ESV)** - But if anyone has the world's goods and sees his brother in need, yet closes his heart against him, how does God's love abide in him? (ESV)
 
 > **[Proverbs 3:27](https://www.biblegateway.com/passage/?search=Proverbs%203%3A27&version=ESV)** - Do not withhold good from those to whom it is due, when it is in your power to do it. (ESV)
@@ -30516,7 +30540,7 @@ We must live in the spirit the way God does, not for human passions, but for the
     
     > **[Romans 8:36-39](https://www.biblegateway.com/passage/?search=Romans%208%3A36-39&version=ESV)** - As it is written, For your sake we are being killed all the day long; we are regarded as sheep to be slaughtered. No, in all these things we are more than conquerors through him who loved us. For I am sure that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers, nor height nor depth, **nor anything else in all creation, will be able to separate us from the love of God in Christ Jesus our Lord**.
     
-    > **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. (engbsb2020eb)
+    > **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
     
     When we believe God's word given through Jesus, we have passed from death to life. We should definitely then listen to Jesus to see what He has actually spoken.
     
@@ -30909,9 +30933,9 @@ Fear of God is not only about having the heart to repent from sin and "beat hand
 
 > **[Isaiah 66:2](https://www.biblegateway.com/passage/?search=Isaiah%2066%3A2&version=ESV)** - All these things my hand has made, and so all these things came to be, declares the LORD. But this is the one to whom I will look: he who is humble and contrite in spirit and trembles at my word. (ESV)
 
-> **[Psalms 138:6-8](https://www.biblegateway.com/passage/?search=Psalms%20138%3A6-8&version=ESV)** - For though JEHOVAH is high, yet he looks after the lowly; but the proud, he knows from afar. Though I walk in the midst of trouble, you will revive me. You will stretch forth your hand against the wrath of my enemies. Your right hand will save me. JEHOVAH will fulfill that which concerns me; your loving kindness, JEHOVAH, endures forever. Do not forsake the works of your own hands. (NHEBJE)
+> **[Psalms 138:6-8](https://www.biblegateway.com/passage/?search=Psalms%20138%3A6-8&version=ESV)** - For though JEHOVAH is high, yet he looks after the lowly; but the proud, he knows from afar. Though I walk in the midst of trouble, you will revive me. You will stretch forth your hand against the wrath of my enemies. Your right hand will save me. JEHOVAH will fulfill that which concerns me; your loving kindness, JEHOVAH, endures forever. Do not forsake the works of your own hands. [(NHEBJE)](https://bibread.org/read/nhebje/)
 
-> **[Psalms 51:1-7](https://www.biblegateway.com/passage/?search=Psalms%2051%3A1-7&version=ESV)** - For the Chief Musician. A Psalm by David, when Nathan the prophet came to him, after he had gone in to Bathsheba. Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions. Wash me thoroughly from my iniquity. Cleanse me from my sin. For I know my transgressions. My sin is constantly before me. Against you, and you only, have I sinned, and done that which is evil in your sight; that you may be proved right when you speak, and justified when you judge. Behold, I was brought forth in iniquity. In sin my mother conceived me. Behold, you desire truth in the inward parts. You teach me wisdom in the inmost place. Purify me with hyssop, and I will be clean. Wash me, and I will be whiter than snow. (NHEBJE)
+> **[Psalms 51:1-7](https://www.biblegateway.com/passage/?search=Psalms%2051%3A1-7&version=ESV)** - For the Chief Musician. A Psalm by David, when Nathan the prophet came to him, after he had gone in to Bathsheba. Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions. Wash me thoroughly from my iniquity. Cleanse me from my sin. For I know my transgressions. My sin is constantly before me. Against you, and you only, have I sinned, and done that which is evil in your sight; that you may be proved right when you speak, and justified when you judge. Behold, I was brought forth in iniquity. In sin my mother conceived me. Behold, you desire truth in the inward parts. You teach me wisdom in the inmost place. Purify me with hyssop, and I will be clean. Wash me, and I will be whiter than snow. [(NHEBJE)](https://bibread.org/read/nhebje/)
 
 > **[II Corinthians 7:1](https://www.biblegateway.com/passage/?search=2%20Corinthians%207%3A1&version=ESV)** - Since we have these promises, beloved, let us cleanse ourselves from every defilement of body and spirit, bringing holiness to completion in the fear of God. (ESV)
 
@@ -30956,11 +30980,11 @@ So we build our life on the Eternal Rock (the Rock of Ages) Jehovah and we have 
 
 > **[Isaiah 26:4](https://www.biblegateway.com/passage/?search=Isaiah%2026%3A4&version=ESV)** - Trust ye in Jehovah for ever, For in Jah Jehovah is a **rock of ages**, (YLT)
 
-> **[Isaiah 26:4](https://www.biblegateway.com/passage/?search=Isaiah%2026%3A4&version=ESV)** - Trust in the LORD forever, because GOD the LORD is the Rock eternal. (engbsb2020eb)
+> **[Isaiah 26:4](https://www.biblegateway.com/passage/?search=Isaiah%2026%3A4&version=ESV)** - Trust in the LORD forever, because GOD the LORD is the Rock eternal. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 God knows how many ages there are and God knows the day Jesus comes for us:
 
-> **[Isaiah 45:17](https://www.biblegateway.com/passage/?search=Isaiah%2045%3A17&version=ESV)** - But Israel will be saved by the LORD with an everlasting salvation; you will not be put to shame or humiliated, **to ages everlasting.** (engbsb2020eb)
+> **[Isaiah 45:17](https://www.biblegateway.com/passage/?search=Isaiah%2045%3A17&version=ESV)** - But Israel will be saved by the LORD with an everlasting salvation; you will not be put to shame or humiliated, **to ages everlasting.** ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Isaiah 45:17](https://www.biblegateway.com/passage/?search=Isaiah%2045%3A17&version=ESV)** - Israel hath been saved in Jehovah, A salvation age-during! Ye are not ashamed nor confounded Unto the ages of eternity! (YLT)
 
@@ -31485,7 +31509,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org3090b56).
+I didn't know but it turned out to be the last day of my [sentence](#org5b755e7).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -31676,7 +31700,7 @@ Catholics are really good at musical praise and worship, and it's amazing to beh
 
 > **[I Corinthians 3:11-15](https://www.biblegateway.com/passage/?search=1%20Corinthians%203%3A11-15&version=ESV)** - For no one can lay a foundation other than that which is laid, which is Jesus Christ. Now if anyone builds on the foundation with gold, silver, precious stones, wood, hay, straw— each one's work will become manifest, for the Day will disclose it, because it will be revealed by fire, and the fire will test what sort of work each one has done. If the work that anyone has built on the foundation survives, he will receive a reward. If anyone's work is burned up, he will suffer loss, though he himself will be saved, but only as through fire. (ESV)
 
-> **[Proverbs 30:5-6](https://www.biblegateway.com/passage/?search=Proverbs%2030%3A5-6&version=ESV)** - Every word of God is flawless; He is a shield to those who take refuge in Him. Do not add to His words, lest He rebuke you and prove you a liar. (engbsb2020eb)
+> **[Proverbs 30:5-6](https://www.biblegateway.com/passage/?search=Proverbs%2030%3A5-6&version=ESV)** - Every word of God is flawless; He is a shield to those who take refuge in Him. Do not add to His words, lest He rebuke you and prove you a liar. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I Corinthians 4:6](https://www.biblegateway.com/passage/?search=1%20Corinthians%204%3A6&version=ESV)** - I have applied all these things to myself and Apollos for your benefit, brothers, that you may learn by us not to go beyond what is written, that none of you may be puffed up in favor of one against another. (ESV)
 
@@ -32630,7 +32654,7 @@ We should walk in an agape love of the truth, and the blood of Jesus Christ clea
 
 The wrath of God still comes on people who are not repentant from sin, who do not turn from their wickedness and don't have the fear of God, who don't have true faith God, who don't have the fear of God and a love for the truth, but who still love their sin. People born-again of Spirit absolutely must be repentant, and not be suppressing the truth of God, and must agape love the truth, and agape love the children of God:
 
-> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. (engbsb2020eb)
+> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Hebrews 10:38](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A38&version=ESV)** - but my righteous one shall live by faith, **and if he shrinks back, my soul has no pleasure in him.** (ESV)
 
@@ -33935,7 +33959,7 @@ God's spirit really helps us to stop sinning. Actively believing in Jesus should
 
 The wrath of God still comes on people who are not repentant from sin, who do not turn from their wickedness and don't have the fear of God, who don't have true faith God, who don't have the fear of God and a love for the truth, but who still love their sin. People born-again of Spirit absolutely must be repentant, and not be suppressing the truth of God, and must agape love the truth, and agape love the children of God:
 
-> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. (engbsb2020eb)
+> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Revelation of John 21:8](https://www.biblegateway.com/passage/?search=Revelation%2021%3A8&version=ESV)** - But as for the cowardly [&#8203;<sup>(G1169 deilós)</sup>](G1169), the faithless, the detestable, as for murderers, the sexually immoral, sorcerers, idolaters, and all liars, their portion will be in the lake that burns with fire and sulfur, which is the second death. (ESV)
 
@@ -33944,13 +33968,13 @@ The wrath of God still comes on people who are not repentant from sin, who do no
 
 True faith is faith which results in us loving those who have faith in Jesus Christ, loving them as we follow God's commandments:
 
-> **[I John 3:14-15](https://www.biblegateway.com/passage/?search=1%20John%203%3A14-15&version=ESV)** - We know that we have passed from death to life, because we love our brothers. The one who does not love remains in death. Everyone who hates his brother is a murderer, and you know that eternal life does not reside in a murderer. (engbsb2020eb)
+> **[I John 3:14-15](https://www.biblegateway.com/passage/?search=1%20John%203%3A14-15&version=ESV)** - We know that we have passed from death to life, because we love our brothers. The one who does not love remains in death. Everyone who hates his brother is a murderer, and you know that eternal life does not reside in a murderer. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I John 5:2](https://www.biblegateway.com/passage/?search=1%20John%205%3A2&version=ESV)** - By this we know that we love the children of God, when we love God and obey his commandments. (ESV)
 
 It's suppressing the truth by a person's wickedness which incurs the judgement. People who suppress the truth about God with wickedness prefer the darkness to the light. Those who have true faith in God have the fear of God, they have a love of the truth:
 
-> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. (engbsb2020eb)
+> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 We need to heed Jesus' warning that we need to change our minds or perish. We have to stop believing falsehood and believe the truth, believe/trust Jesus and Jesus' words:
 
@@ -35622,7 +35646,7 @@ Continuing to be sanctified by faith is a process where a person continues in Je
 
 Persevere to lack in nothing. This perseverance is done in faith:
 
-> **[James 1:2-4](https://www.biblegateway.com/passage/?search=James%201%3A2-4&version=ESV)** - Consider it pure joy, my brothers, when you encounter trials of many kinds, because you know that the testing of your faith develops perseverance. Allow perseverance to finish its work, so that you may be mature and complete, not lacking anything. (engbsb2020eb)
+> **[James 1:2-4](https://www.biblegateway.com/passage/?search=James%201%3A2-4&version=ESV)** - Consider it pure joy, my brothers, when you encounter trials of many kinds, because you know that the testing of your faith develops perseverance. Allow perseverance to finish its work, so that you may be mature and complete, not lacking anything. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 To be sanctified by faith in Jesus is an applied process, I think. There's an initial "being set apart" / consecrated / sanctification which is necessary to have access to continued sanctification, though when reading **[Hebrews 10:10](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A10&version=ESV)** I don't see any explicit evidence that this person may not simply reflecting on their own process of sanctification so I want to be careful to not read into it more than it says. Sanctification is a process. Christ, being the author and finisher of our faith in the one in charge of how long it takes:
 
@@ -36949,7 +36973,7 @@ God is just when He justifies. God is right when He declares someone is walking 
 
 Someone who is "in Christ Jesus" has God's righteousness who is Jesus Christ, and they are abiding in Jesus Christ's commandments:
 
-> **[I Corinthians 1:30](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A30&version=ESV)** - It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. (engbsb2020eb)
+> **[I Corinthians 1:30](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A30&version=ESV)** - It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I John 3:21-24](https://www.biblegateway.com/passage/?search=1%20John%203%3A21-24&version=ESV)** - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask we receive from him, because we keep his commandments and do what pleases him. And this is his commandment, that we believe in the name of his Son Jesus Christ and love one another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this we know that he abides in us, by the Spirit whom he has given us. (ESV)
 
@@ -37001,7 +37025,7 @@ God is just when He justifies. God is right when He declares someone is walking 
 
 Someone who is "in Christ Jesus" has God's righteousness who is Jesus Christ, and they are abiding in Jesus Christ's commandments:
 
-> **[I Corinthians 1:30](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A30&version=ESV)** - It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. (engbsb2020eb)
+> **[I Corinthians 1:30](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A30&version=ESV)** - It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I John 3:21-24](https://www.biblegateway.com/passage/?search=1%20John%203%3A21-24&version=ESV)** - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask we receive from him, because we keep his commandments and do what pleases him. And this is his commandment, that we believe in the name of his Son Jesus Christ and love one another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this we know that he abides in us, by the Spirit whom he has given us. (ESV)
 
@@ -38728,7 +38752,7 @@ It's a '\_working out\_' of the salvation that is free-grace.
     
     > **[Philippians 2:7-9](https://www.biblegateway.com/passage/?search=Philippians%202%3A7-9&version=ESV)** - but made himself nothing, taking the form of a servant, being born in the likeness of men. And being found in human form, he humbled himself by becoming obedient to the point of death, even death on a cross. Therefore God has highly exalted him and bestowed on him the name that is above every name, (ESV)
     
-    > **[Philippians 2:7-9](https://www.biblegateway.com/passage/?search=Philippians%202%3A7-9&version=ESV)** - but emptied Himself, taking the form of a servant, being made in human likeness. And being found in appearance as a man, He humbled Himself and became obedient to death— even death on a cross. Therefore God exalted Him to the highest place and gave Him the name above all names, (engbsb2020eb)
+    > **[Philippians 2:7-9](https://www.biblegateway.com/passage/?search=Philippians%202%3A7-9&version=ESV)** - but emptied Himself, taking the form of a servant, being made in human likeness. And being found in appearance as a man, He humbled Himself and became obedient to death— even death on a cross. Therefore God exalted Him to the highest place and gave Him the name above all names, ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
     
     I actually that emptied Himself seems more accurate than "made Himself of no reputation".
     
@@ -39229,7 +39253,7 @@ We are slaves to Christ and no other. We're not slaves to sin, we're not slaves 
 
 We still do not want to allow sin to reign in our bodies. We're dead to sin, and alive to God, we've been set free from sin and now we must let Jesus reign in our bodies. We must go on obeying Christ Jesus, and not obeying sin:
 
-> **[Romans 6:6-7](https://www.biblegateway.com/passage/?search=Romans%206%3A6-7&version=ESV)** - We know that our old self was crucified with Him so that the body of sin might be rendered powerless, that we should no longer be slaves to sin. For anyone who has died has been freed from sin. (engbsb2020eb)
+> **[Romans 6:6-7](https://www.biblegateway.com/passage/?search=Romans%206%3A6-7&version=ESV)** - We know that our old self was crucified with Him so that the body of sin might be rendered powerless, that we should no longer be slaves to sin. For anyone who has died has been freed from sin. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Genesis 4:7](https://www.biblegateway.com/passage/?search=Genesis%204%3A7&version=ESV)** - If you do well, will you not be accepted? And if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it. (ESV)
 
@@ -39269,7 +39293,7 @@ We want to abide in God's love through following Jesus' commandments, and then n
 
 > **[Romans 8:36-39](https://www.biblegateway.com/passage/?search=Romans%208%3A36-39&version=ESV)** - As it is written, For your sake we are being killed all the day long; we are regarded as sheep to be slaughtered. No, in all these things we are more than conquerors through him who loved us. For I am sure that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers, nor height nor depth, **nor anything else in all creation, will be able to separate us from the love of God in Christ Jesus our Lord**.
 
-> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. (engbsb2020eb)
+> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 Worldly wisdom says you don't need to keep Jesus' commandments to abide in Him.
 That is because the world cannot receive Holy Spirit.
@@ -39528,7 +39552,7 @@ Everything we do shuold be to the glory of God:
 
 Persevere to lack in nothing. This perseverance is done in faith:
 
-> **[James 1:2-4](https://www.biblegateway.com/passage/?search=James%201%3A2-4&version=ESV)** - Consider it pure joy, my brothers, when you encounter trials of many kinds, because you know that the testing of your faith develops perseverance. Allow perseverance to finish its work, so that you may be mature and complete, not lacking anything. (engbsb2020eb)
+> **[James 1:2-4](https://www.biblegateway.com/passage/?search=James%201%3A2-4&version=ESV)** - Consider it pure joy, my brothers, when you encounter trials of many kinds, because you know that the testing of your faith develops perseverance. Allow perseverance to finish its work, so that you may be mature and complete, not lacking anything. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 The faith Paul talks about is faith towards God. The faith towards God believes God and believes Jesus:
 
@@ -39569,7 +39593,7 @@ Jesus must be our number 1 heart's desire. If we treasure Jesus and His words an
 
 God wants Him to be our treasure. We must obey Jesus and Jehovah Jireh will provide:
 
-> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> (engbsb2020eb)
+> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 We must love Jesus by keeping His commandments:
 
@@ -40606,7 +40630,7 @@ Keep in mind that what Jesus means by "perfect" is possible, because Jesus said 
 
 In Christ, we must "be perfect" in the sense that Jesus means when He says "You, therefore, must be perfect, as your heavenly Father is perfect." In Christ, we must not hate one another. In Christ, we **must** agape love one another:
 
-> **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. (engbsb2020eb)
+> **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I John 4:19-21](https://www.biblegateway.com/passage/?search=1%20John%204%3A19-21&version=ESV)** - We love because he first loved us. If anyone says, I love God, and hates his brother, he is a liar; for he who does not love his brother whom he has seen cannot love God whom he has not seen. And this commandment we have from him: **whoever loves God must also love his brother**. (ESV)
 
@@ -40896,7 +40920,7 @@ We must not in wickedness and in ungodliness suppress the truth. Everything we d
 
 > **[Acts 10:42-43](https://www.biblegateway.com/passage/?search=Acts%2010%3A42-43&version=ESV)** - And he commanded us to preach to the people and to testify that he is the one appointed by God to be judge of the living and the dead. To him all the prophets bear witness that everyone who believes in him receives forgiveness of sins through his name. (ESV)
 
-> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. (engbsb2020eb)
+> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Mark 16:15-16](https://www.biblegateway.com/passage/?search=Mark%2016%3A15-16&version=ESV)** - And he said to them, Go into all the world and proclaim the gospel to the whole creation. Whoever believes and is baptized will be saved, but whoever does not believe will be condemned. (ESV)
 
@@ -41978,7 +42002,7 @@ Priorities:
 
 > **[Matthew 6:24](https://www.biblegateway.com/passage/?search=Matthew%206%3A24&version=ESV)** - No one can serve two masters, for either he will hate the one and love the other, or he will be devoted to the one and despise the other. You cannot serve God and money. (ESV)
 
-> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> (engbsb2020eb)
+> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   **God wants us to love Him, treasure Him ([25. agapaó](https://biblehub.com/greek/25.htm)), value Him with **all** our heart, and love and value and treasure one another ([25. agapaó](https://biblehub.com/greek/25.htm)) as ourselves:** [youtube.com: What Is It Like to Enjoy God? @time: 35 min 16 sec](https://youtube.com/watch?v=JkSAMTp5leQ&t=2116)
 
@@ -42002,7 +42026,7 @@ We should be willing to have our pockets completely emptied as we give mercy to 
 
 > **[Luke 12:23](https://www.biblegateway.com/passage/?search=Luke%2012%3A23&version=ESV)** - For life is more than food, and the body more than clothing. (ESV)
 
-> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> (engbsb2020eb)
+> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   **[youtube.com: JESUS | Full Album | Jesus Image @time: 21 min 58 sec](https://youtube.com/watch?v=XcR-wbN3vIc&t=1318):** God You're still good and I thank You for what we do have. We may not have all that we've been asking for but we thank You that we have everything that we need because we have You, Jesus!
 
@@ -42872,7 +42896,7 @@ We come into agreement with the truth, we agree with what God says, and that inc
 
 We should keep the word of truth in our hearts, hold on to it, trust it and obey it and if the word of truth remains in is then we will also remain in the Son and in the Father. We **must** abide in love:
 
-> **[I John 2:24-25](https://www.biblegateway.com/passage/?search=1%20John%202%3A24-25&version=ESV)** - As for you, let what you have heard from the beginning remain in you. If it does, you will also remain in the Son and in the Father. And this is the promise that He Himself made to us: eternal life. (engbsb2020eb)
+> **[I John 2:24-25](https://www.biblegateway.com/passage/?search=1%20John%202%3A24-25&version=ESV)** - As for you, let what you have heard from the beginning remain in you. If it does, you will also remain in the Son and in the Father. And this is the promise that He Himself made to us: eternal life. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 From infants in Christ to maturity, people who keep Jesus' commandments are found in Christ who is in God:
 
@@ -43949,7 +43973,7 @@ Keep God's word:
 
 Keeping God's word given through Jesus, having God's name revealed:
 
-> **[John 17:6](https://www.biblegateway.com/passage/?search=John%2017%3A6&version=ESV)** - I have revealed [(G5319 phaneroó)](https://www.blueletterbible.org/lexicon/g5319/kjv/tr/0-1/) Your name [(G3686 onoma)](https://www.blueletterbible.org/lexicon/g3686/kjv/tr/0-1/) to those You have given Me out of the world. They were Yours; You gave them to Me, and they have kept Your word. (engbsb2020eb)
+> **[John 17:6](https://www.biblegateway.com/passage/?search=John%2017%3A6&version=ESV)** - I have revealed [(G5319 phaneroó)](https://www.blueletterbible.org/lexicon/g5319/kjv/tr/0-1/) Your name [(G3686 onoma)](https://www.blueletterbible.org/lexicon/g3686/kjv/tr/0-1/) to those You have given Me out of the world. They were Yours; You gave them to Me, and they have kept Your word. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   **[G5319 phaneroó](https://www.blueletterbible.org/lexicon/g5319/kjv/tr/0-1/):** Definition: To make manifest, to reveal, to make known, to show openly. Meaning: I make clear (visible, manifest), make known.  Word Origin: From the Greek word φανερός (phaneros), meaning "visible" or "manifest."
 
@@ -45949,7 +45973,7 @@ Abraham was <ins>justified when He believed with an obedient heart</ins> but fai
 
 False obedience is where there is no love for God in the heart:
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 [John 3:19](https://www.biblegateway.com/passage/?search=John%203%3A19&version=ESV) connects faith with deeds. Evil deeds come from a love of darkness. [Luke 6:45](https://www.biblegateway.com/passage/?search=Luke%206%3A45&version=ESV) also connects faith with deeds. Good deeds come from a love of the truth.
 
@@ -46715,7 +46739,7 @@ I repeat this:
 
 Maintain faith in Jesus. Remain in Him:
 
-> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. (engbsb2020eb)
+> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   **Analogy for abiding in Jesus:** Since Jesus is the Telos of the Law and we're not "under the Law" but "law-abiding" to Christ's law then the person "under the Law" trying to fulfill the whole law might be compared to a person who is walking to a train station but the journey is impossibly difficult. God has done this in Jesus Christ. What is impossible for man to have done, Jesus did. And the other thing God does which is impossible for man to do without God is put us into Christ. According to the metaphor, then, God then puts us at the train station. And the person who is "law-abiding" to Christ's law would be someone who has come to Jesus, someone who Father God has drawn to Christ, and is now at the metaphorical train station (Jesus Christ who is the Telos of the law). God put them at the train station in Jesus. And Jesus asks us to "remain in Him". And so the analogy would be "remain at the train station" (i.e. You're already there, just don't leave the train station). Jesus won't expell you (i.e. no-one can snatch us from His hand) but He asks you to remain (i.e. abide) in Him. Don't go off wondering away. Don't leave the metaphorical train station. We examine ourselves to see if we are in the faith. For example, if we hate our brother then we have left the train station. If we do not believe Jesus is the Son of God then we have left the train station, and like the prodigal son, we must return to God by repentance. If we the branches remain in a place of not abiding in Christ then we wither. And at the end of the age the branches that are not abiding in Jesus are collected and burned.
 
@@ -46727,7 +46751,7 @@ We want to abide in God's love through following Jesus' commandments, and then n
 
 > **[Romans 8:36-39](https://www.biblegateway.com/passage/?search=Romans%208%3A36-39&version=ESV)** - As it is written, For your sake we are being killed all the day long; we are regarded as sheep to be slaughtered. No, in all these things we are more than conquerors through him who loved us. For I am sure that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers, nor height nor depth, **nor anything else in all creation, will be able to separate us from the love of God in Christ Jesus our Lord**.
 
-> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. (engbsb2020eb)
+> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 God draws the person to Jesus:
 
@@ -49152,7 +49176,7 @@ Jesus wants us to keep His commandments. If a person keeps Jesus' commandments a
 
 > **[Titus 1:9](https://www.biblegateway.com/passage/?search=Titus%201%3A9&version=ESV)** - He must hold firm to the trustworthy word as taught, so that he may be able to give instruction in sound doctrine and also to rebuke those who contradict it. (ESV)
 
-> **[Psalms 81:12-15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A12-15&version=ESV)** - So I gave them up to their stubborn hearts to follow their own devices. If only My people would listen to Me, if Israel would follow My ways, how soon I would subdue their enemies and turn My hand against their foes! Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:12-15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A12-15&version=ESV)** - So I gave them up to their stubborn hearts to follow their own devices. If only My people would listen to Me, if Israel would follow My ways, how soon I would subdue their enemies and turn My hand against their foes! Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 The gospel of Jesus is in accordance to sound doctrine, and being lawless and disobedient is contrary to sound doctrine:
 
@@ -49404,7 +49428,7 @@ So if a person were to tell someone who is in Christ to "go to hell" and they re
 
 Maintain faith in Jesus. Remain in Him:
 
-> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. (engbsb2020eb)
+> **[John 15:4-7](https://www.biblegateway.com/passage/?search=John%2015%3A4-7&version=ESV)** - Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me. I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing. If anyone does not remain in Me, he is like a branch that is thrown away and withers. Such branches are gathered up, thrown into the fire, and burned. If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   **Analogy for abiding in Jesus:** Since Jesus is the Telos of the Law and we're not "under the Law" but "law-abiding" to Christ's law then the person "under the Law" trying to fulfill the whole law might be compared to a person who is walking to a train station but the journey is impossibly difficult. God has done this in Jesus Christ. What is impossible for man to have done, Jesus did. And the other thing God does which is impossible for man to do without God is put us into Christ. According to the metaphor, then, God then puts us at the train station. And the person who is "law-abiding" to Christ's law would be someone who has come to Jesus, someone who Father God has drawn to Christ, and is now at the metaphorical train station (Jesus Christ who is the Telos of the law). God put them at the train station in Jesus. And Jesus asks us to "remain in Him". And so the analogy would be "remain at the train station" (i.e. You're already there, just don't leave the train station). Jesus won't expell you (i.e. no-one can snatch us from His hand) but He asks you to remain (i.e. abide) in Him. Don't go off wondering away. Don't leave the metaphorical train station. We examine ourselves to see if we are in the faith. For example, if we hate our brother then we have left the train station. If we do not believe Jesus is the Son of God then we have left the train station, and like the prodigal son, we must return to God by repentance. If we the branches remain in a place of not abiding in Christ then we wither. And at the end of the age the branches that are not abiding in Jesus are collected and burned.
 
@@ -50676,7 +50700,7 @@ Jesus manifested / made known this name. Jesus, the Only Begotten Son from God, 
 
 > **[John 17:6](https://www.biblegateway.com/passage/?search=John%2017%3A6&version=ESV)** - I have manifested your name to the people whom you gave me out of the world. Yours they were, and you gave them to me, and they have kept your word. (ESV)
 
-> **[John 17:6](https://www.biblegateway.com/passage/?search=John%2017%3A6&version=ESV)** - I have revealed [(G5319 phaneroó)](https://www.blueletterbible.org/lexicon/g5319/kjv/tr/0-1/) Your name [(G3686 onoma)](https://www.blueletterbible.org/lexicon/g3686/kjv/tr/0-1/) to those You have given Me out of the world. They were Yours; You gave them to Me, and they have kept Your word. (engbsb2020eb)
+> **[John 17:6](https://www.biblegateway.com/passage/?search=John%2017%3A6&version=ESV)** - I have revealed [(G5319 phaneroó)](https://www.blueletterbible.org/lexicon/g5319/kjv/tr/0-1/) Your name [(G3686 onoma)](https://www.blueletterbible.org/lexicon/g3686/kjv/tr/0-1/) to those You have given Me out of the world. They were Yours; You gave them to Me, and they have kept Your word. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[John 17:26](https://www.biblegateway.com/passage/?search=John%2017%3A26&version=ESV)** - I made known to them your name, and I will continue to make it known, that the love with which you have loved me may be in them, and I in them. (ESV)
 
@@ -53093,7 +53117,7 @@ But I do not believe that Matthew 11:13 actually reads like that the Greek. I be
 Consider that Jesus Christ is the telos of the Law and Jesus also gave commandments (Christ's Law), it also makes sense that He is the "telos of the prophets". Jesus is the Son of God, but that doesn't mean He is not also regarded as a prophet.
 Jesus also made prophets Himself.
 
-> **[Ephesians 4:11-13](https://www.biblegateway.com/passage/?search=Ephesians%204%3A11-13&version=ESV)** - And it was He who gave some to be apostles, some to be prophets, some to be evangelists, and some to be pastors and teachers, to equip the saints for works of ministry and to build up the body of Christ, until we all reach unity in the faith and in the knowledge of the Son of God, as we mature to the full measure of the stature of Christ. (engbsb2020eb)
+> **[Ephesians 4:11-13](https://www.biblegateway.com/passage/?search=Ephesians%204%3A11-13&version=ESV)** - And it was He who gave some to be apostles, some to be prophets, some to be evangelists, and some to be pastors and teachers, to equip the saints for works of ministry and to build up the body of Christ, until we all reach unity in the faith and in the knowledge of the Son of God, as we mature to the full measure of the stature of Christ. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 And if those who Jesus sends are speaking by the Holy Spirit, then what they say will be speaking the same [(G3670 homologeó)](https://biblehub.com/greek/3670.htm) Jesus. Their words would not contradict Jesus Christ's words. Their words will not be contradicting who Jesus is. Their words would not contradict what the Old Testament prophets have spoken about Jesus.
 
@@ -55248,13 +55272,13 @@ It's true that we must "be believing", and continue believing:
 
 > **[John 3:32-36](https://www.biblegateway.com/passage/?search=John%203%3A32-36&version=ESV)** - \`And what he hath seen and heard this he doth testify, and his testimony none receiveth; he who is receiving his testimony did seal that God is true; for he whom God sent, the sayings of God he speaketh; for not by measure doth God give the Spirit; the Father doth love the Son, and all things hath given into his hand; he who is believing in the Son, hath life age-during; and he who is not believing the Son, shall not see life, but the wrath of God doth remain upon him.' (YLT)
 
-> **[John 5:24](https://www.biblegateway.com/passage/?search=John%205%3A24&version=ESV)** - Truly, truly, I tell you, whoever hears My word and believes Him who sent Me has eternal life and will not come under judgment. Indeed, he has crossed over from death to life. (engbsb2020eb)
+> **[John 5:24](https://www.biblegateway.com/passage/?search=John%205%3A24&version=ESV)** - Truly, truly, I tell you, whoever hears My word and believes Him who sent Me has eternal life and will not come under judgment. Indeed, he has crossed over from death to life. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[John 5:24](https://www.biblegateway.com/passage/?search=John%205%3A24&version=ESV)** - \`Verily, verily, I say to you&#x2013;He who is hearing my word, and is believing Him who sent me, hath life age-during, and to judgment he doth not come, but hath passed out of the death to the life. (YLT)
 
 True faith is faith which results in us agape loving those who have faith in Jesus Christ:
 
-> **[I John 3:14-15](https://www.biblegateway.com/passage/?search=1%20John%203%3A14-15&version=ESV)** - We know that we have passed from death to life, because we love our brothers. The one who does not love remains in death. Everyone who hates his brother is a murderer, and you know that eternal life does not reside in a murderer. (engbsb2020eb)
+> **[I John 3:14-15](https://www.biblegateway.com/passage/?search=1%20John%203%3A14-15&version=ESV)** - We know that we have passed from death to life, because we love our brothers. The one who does not love remains in death. Everyone who hates his brother is a murderer, and you know that eternal life does not reside in a murderer. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 We are fine to rebuke family in Christ who sin:
 
@@ -55478,7 +55502,7 @@ Obey the Truth means obey Jesus:
 
 ### Faith in Jesus Christ doesn't exclude obedience. Knowing Jesus is more than knowing about Jesus. About the Galatian error for those who try to use this passage in order to avoid obeying Jesus
 
-> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> (engbsb2020eb)
+> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   **God wants us to love Him, treasure Him ([25. agapaó](https://biblehub.com/greek/25.htm)), value Him with **all** our heart, and love and value and treasure one another ([25. agapaó](https://biblehub.com/greek/25.htm)) as ourselves:** [youtube.com: What Is It Like to Enjoy God? @time: 35 min 16 sec](https://youtube.com/watch?v=JkSAMTp5leQ&t=2116)
 
@@ -57772,7 +57796,7 @@ We must be obedient, "ready to do" (heart attitudes) good works, someone who wil
 
 > **[John 14:12](https://www.biblegateway.com/passage/?search=John%2014%3A12&version=ESV)** - Truly, truly, I say to you, whoever believes in me will also do the works that I do; and greater works than these will he do, because I am going to the Father. (ESV)
 
-> **[Psalms 81:12-15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A12-15&version=ESV)** - So I gave them up to their stubborn hearts to follow their own devices. If only My people would listen to Me, if Israel would follow My ways, how soon I would subdue their enemies and turn My hand against their foes! **Those who hate the LORD would feign obedience,** and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:12-15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A12-15&version=ESV)** - So I gave them up to their stubborn hearts to follow their own devices. If only My people would listen to Me, if Israel would follow My ways, how soon I would subdue their enemies and turn My hand against their foes! **Those who hate the LORD would feign obedience,** and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 There is nothing at all wrong with faith working righteousness. That is certainly where we want to be.
 Working righteousness from faith is what a saved person does (**[Galatians 5:1-6](https://www.biblegateway.com/passage/?search=Galatians%205%3A1-6&version=ESV)**).
@@ -58393,7 +58417,7 @@ James believes that people can see the evidence of faith by works:
 
 False obedience is where there is no love for God in the heart:
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 [John 3:19](https://www.biblegateway.com/passage/?search=John%203%3A19&version=ESV) connects faith with deeds. Evil deeds come from a love of darkness. [Luke 6:45](https://www.biblegateway.com/passage/?search=Luke%206%3A45&version=ESV) also connects faith with deeds. Good deeds come from a love of the truth.
 
@@ -59273,7 +59297,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org8dc0f5b)
+See: [33.4.1](#org4c7d9dc)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -59907,7 +59931,7 @@ With an obedient heart, a person will receive revelation as they hear the teachi
 
 False obedience is where there is no love for God in the heart:
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 [John 3:19](https://www.biblegateway.com/passage/?search=John%203%3A19&version=ESV) connects faith with deeds. Evil deeds come from a love of darkness. [Luke 6:45](https://www.biblegateway.com/passage/?search=Luke%206%3A45&version=ESV) also connects faith with deeds. Good deeds come from a love of the truth.
 
@@ -62447,7 +62471,7 @@ The reason why demons hate the children of God is because they don't love God:
 
 > **[I John 5:1-2](https://www.biblegateway.com/passage/?search=1%20John%205%3A1-2&version=ESV)** - Everyone who believes that Jesus is the Christ has been born of God, and everyone who loves the Father loves whoever has been born of him. <ins>By this we know that we love the children of God, when we love God **and** obey his commandments.</ins> (ESV)
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 This morning <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-03-15 Sat&gt; </span></span> once again I woke up to a variety of things attacking me:
 
@@ -64021,7 +64045,7 @@ God wants to be our treasure, our heart's desire. I want that too:
 
 > **[Matthew 6:21](https://www.biblegateway.com/passage/?search=Matthew%206%3A21&version=ESV)** - For where your treasure is, there your heart will be also. (ESV)
 
-> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> (engbsb2020eb)
+> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Luke 6:45](https://www.biblegateway.com/passage/?search=Luke%206%3A45&version=ESV)** - The good person out of the good treasure of his heart produces good, and the evil person out of his evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
 
@@ -65660,7 +65684,7 @@ Jesus does respect people who practice righteousness. Holding faith in Jesus and
 -   **Lie 8**: *"We are in control of our own destiny"*
     -   Refutation: **[Job 14:5](https://www.biblegateway.com/passage/?search=Job%2014%3A5&version=ESV)** - Since his days are determined, and the number of his months is with you, and you have appointed his limits that he cannot pass, (ESV)
     -   Refutation: **[Jeremiah 10:23](https://www.biblegateway.com/passage/?search=Jeremiah%2010%3A23&version=ESV)** - I know, O LORD, that the way of man is not in himself, that it is not in man who walks to direct his steps. (ESV)
-    -   Refutation: **[Proverbs 16:9](https://www.biblegateway.com/passage/?search=Proverbs%2016%3A9&version=ESV)** - A man’s heart plans his course, but the LORD determines his steps. (engbsb2020eb)
+    -   Refutation: **[Proverbs 16:9](https://www.biblegateway.com/passage/?search=Proverbs%2016%3A9&version=ESV)** - A man’s heart plans his course, but the LORD determines his steps. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 -   **Lie 9**: *"People have a chance to repent once they are in hades"*
     -   Refutation: **[Luke 16:26-31](https://www.biblegateway.com/passage/?search=Luke%2016%3A26-31&version=ESV)** - And besides all this, between us and you a great chasm has been fixed, in order that those who would pass from here to you may not be able, and none may cross from there to us. And he said, Then I beg you, father, to send him to my father's house— for I have five brothers—so that he may warn them, lest they also come into this place of torment. But Abraham said, They have Moses and the Prophets; let them hear them. And he said, No, father Abraham, but if someone goes to them from the dead, they will repent. He said to him, **If they do not hear Moses and the Prophets, neither will they be convinced if someone should rise from the dead.** (ESV)
 -   **Lie 10**: *"The church is [merely] about your [emotional] needs being met and [can] put teaching aside teaching. Come to the church to cry out to the Lord all your things that you're going through, that's all it's about"*
@@ -65715,7 +65739,7 @@ When it comes to being an elder in a church, an "undershepherd" of Jesus Christ,
 
 > **[I Peter 5:1-4](https://www.biblegateway.com/passage/?search=1%20Peter%205%3A1-4&version=ESV)** - The elders which are among you I exhort, who am also an elder, and a witness of the sufferings of Christ, and also a partaker of the glory that shall be revealed: Feed the flock of God which is among you, taking the oversight thereof, **not by constraint (G317 anagkastós, involuntarily), but willingly**; not for filthy lucre, but of a ready mind; Neither as being lords over God’s heritage, but being ensamples to the flock. And when the chief Shepherd shall appear, ye shall receive a crown of glory that fadeth not away. (KJV)
 
-> **[I Peter 5:1-3](https://www.biblegateway.com/passage/?search=1%20Peter%205%3A1-3&version=ESV)** - As a fellow elder, a witness of Christ’s sufferings, and a partaker of the glory to be revealed, I appeal to the elders among you: Be shepherds of God’s flock that is among you, **watching over them not out of compulsion, but because it is God’s will**; not out of greed, but out of eagerness; not lording it over those entrusted to you, but being examples to the flock. (engbsb2020eb)
+> **[I Peter 5:1-3](https://www.biblegateway.com/passage/?search=1%20Peter%205%3A1-3&version=ESV)** - As a fellow elder, a witness of Christ’s sufferings, and a partaker of the glory to be revealed, I appeal to the elders among you: Be shepherds of God’s flock that is among you, **watching over them not out of compulsion, but because it is God’s will**; not out of greed, but out of eagerness; not lording it over those entrusted to you, but being examples to the flock. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Romans 2:6-8](https://www.biblegateway.com/passage/?search=Romans%202%3A6-8&version=ESV)** - He will render to each one according to his works: <ins>to those who by patience in well-doing **seek for glory** and honor and immortality, he will give eternal life;</ins> but for those who are **self-seeking** and do not obey the truth\_, but obey unrighteousness, there will be wrath and fury. (ESV)
 
@@ -66031,7 +66055,7 @@ The demons believe and tremble because they don't have the kind of faith that pr
 
 We are supposed to be harmless, innocent like children, but wise and mature, in both thinking and deed:
 
-> **[I Corinthians 14:20](https://www.biblegateway.com/passage/?search=1%20Corinthians%2014%3A20&version=ESV)** - Brothers, stop thinking like children. In regard to evil be infants, but in your thinking be mature. (engbsb2020eb)
+> **[I Corinthians 14:20](https://www.biblegateway.com/passage/?search=1%20Corinthians%2014%3A20&version=ESV)** - Brothers, stop thinking like children. In regard to evil be infants, but in your thinking be mature. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Matthew 10:16](https://www.biblegateway.com/passage/?search=Matthew%2010%3A16&version=ESV)** - Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves. (KJV)
 
@@ -67740,9 +67764,9 @@ Fear of God is not only about having the heart to repent from sin and "beat hand
 
 > **[Isaiah 66:2](https://www.biblegateway.com/passage/?search=Isaiah%2066%3A2&version=ESV)** - All these things my hand has made, and so all these things came to be, declares the LORD. But this is the one to whom I will look: he who is humble and contrite in spirit and trembles at my word. (ESV)
 
-> **[Psalms 138:6-8](https://www.biblegateway.com/passage/?search=Psalms%20138%3A6-8&version=ESV)** - For though JEHOVAH is high, yet he looks after the lowly; but the proud, he knows from afar. Though I walk in the midst of trouble, you will revive me. You will stretch forth your hand against the wrath of my enemies. Your right hand will save me. JEHOVAH will fulfill that which concerns me; your loving kindness, JEHOVAH, endures forever. Do not forsake the works of your own hands. (NHEBJE)
+> **[Psalms 138:6-8](https://www.biblegateway.com/passage/?search=Psalms%20138%3A6-8&version=ESV)** - For though JEHOVAH is high, yet he looks after the lowly; but the proud, he knows from afar. Though I walk in the midst of trouble, you will revive me. You will stretch forth your hand against the wrath of my enemies. Your right hand will save me. JEHOVAH will fulfill that which concerns me; your loving kindness, JEHOVAH, endures forever. Do not forsake the works of your own hands. [(NHEBJE)](https://bibread.org/read/nhebje/)
 
-> **[Psalms 51:1-7](https://www.biblegateway.com/passage/?search=Psalms%2051%3A1-7&version=ESV)** - For the Chief Musician. A Psalm by David, when Nathan the prophet came to him, after he had gone in to Bathsheba. Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions. Wash me thoroughly from my iniquity. Cleanse me from my sin. For I know my transgressions. My sin is constantly before me. Against you, and you only, have I sinned, and done that which is evil in your sight; that you may be proved right when you speak, and justified when you judge. Behold, I was brought forth in iniquity. In sin my mother conceived me. Behold, you desire truth in the inward parts. You teach me wisdom in the inmost place. Purify me with hyssop, and I will be clean. Wash me, and I will be whiter than snow. (NHEBJE)
+> **[Psalms 51:1-7](https://www.biblegateway.com/passage/?search=Psalms%2051%3A1-7&version=ESV)** - For the Chief Musician. A Psalm by David, when Nathan the prophet came to him, after he had gone in to Bathsheba. Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions. Wash me thoroughly from my iniquity. Cleanse me from my sin. For I know my transgressions. My sin is constantly before me. Against you, and you only, have I sinned, and done that which is evil in your sight; that you may be proved right when you speak, and justified when you judge. Behold, I was brought forth in iniquity. In sin my mother conceived me. Behold, you desire truth in the inward parts. You teach me wisdom in the inmost place. Purify me with hyssop, and I will be clean. Wash me, and I will be whiter than snow. [(NHEBJE)](https://bibread.org/read/nhebje/)
 
 The repentant sinner next to Jesus on the cross knew he deserved his punishment, and he even demonstrated that he had a heart that obeys the gospel (whereas the other person appears to have been disobedient to the gospel to death):
 
@@ -68231,7 +68255,7 @@ Also, I still think that people, and acts of kindness towards people can be heav
 
 ### We need to treasure Jesus, and from there we should keep Jesus' commandments. Jesus must be our number 1
 
-> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> (engbsb2020eb)
+> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   **God wants us to love Him, treasure Him ([25. agapaó](https://biblehub.com/greek/25.htm)), value Him with **all** our heart, and love and value and treasure one another ([25. agapaó](https://biblehub.com/greek/25.htm)) as ourselves:** [youtube.com: What Is It Like to Enjoy God? @time: 35 min 16 sec](https://youtube.com/watch?v=JkSAMTp5leQ&t=2116)
 
@@ -69363,7 +69387,7 @@ A person, I think, can be justified by faith that includes obedient action.
 
 False obedience is where there is no love for God in the heart:
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 [John 3:19](https://www.biblegateway.com/passage/?search=John%203%3A19&version=ESV) connects faith with deeds. Evil deeds come from a love of darkness. [Luke 6:45](https://www.biblegateway.com/passage/?search=Luke%206%3A45&version=ESV) also connects faith with deeds. Good deeds come from a love of the truth.
 
@@ -70955,7 +70979,7 @@ we can literally be discrediting God's
 word by our lives. And I know I don't
 want to be doing that. [Romans 16:1-12](https://www.biblegateway.com/passage/?search=Romans%2016%3A1-12&version=ESV), we see women in ministry here.
 
-> **[Romans 16:1-12](https://www.biblegateway.com/passage/?search=Romans%2016%3A1-12&version=ESV)** - I commend to you our sister Phoebe, a servant of the church in Cenchrea. Welcome her in the Lord in a manner worthy of the saints, and assist her with anything she may need from you. For she has been a great help to many people, including me. Greet Prisca and Aquila, my fellow workers in Christ Jesus, who have risked their lives for me. Not only I but all the churches of the Gentiles are grateful to them. Greet also the church that meets at their house. Greet my beloved Epenetus, who was the first convert to Christ in the province of Asia. Greet Mary, who has worked very hard for you. Greet Andronicus and Junia, my fellow countrymen and fellow prisoners. They are outstanding among the apostles, and they were in Christ before I was. Greet Ampliatus, my beloved in the Lord. Greet Urbanus, our fellow worker in Christ, and my beloved Stachys. Greet Apelles, who is approved in Christ. Greet those who belong to the household of Aristobulus. Greet Herodion, my fellow countryman. Greet those from the household of Narcissus who are in the Lord. Greet Tryphena and Tryphosa, women who have worked hard in the Lord. Greet my beloved Persis, who has worked very hard in the Lord. (engbsb2020eb)
+> **[Romans 16:1-12](https://www.biblegateway.com/passage/?search=Romans%2016%3A1-12&version=ESV)** - I commend to you our sister Phoebe, a servant of the church in Cenchrea. Welcome her in the Lord in a manner worthy of the saints, and assist her with anything she may need from you. For she has been a great help to many people, including me. Greet Prisca and Aquila, my fellow workers in Christ Jesus, who have risked their lives for me. Not only I but all the churches of the Gentiles are grateful to them. Greet also the church that meets at their house. Greet my beloved Epenetus, who was the first convert to Christ in the province of Asia. Greet Mary, who has worked very hard for you. Greet Andronicus and Junia, my fellow countrymen and fellow prisoners. They are outstanding among the apostles, and they were in Christ before I was. Greet Ampliatus, my beloved in the Lord. Greet Urbanus, our fellow worker in Christ, and my beloved Stachys. Greet Apelles, who is approved in Christ. Greet those who belong to the household of Aristobulus. Greet Herodion, my fellow countryman. Greet those from the household of Narcissus who are in the Lord. Greet Tryphena and Tryphosa, women who have worked hard in the Lord. Greet my beloved Persis, who has worked very hard in the Lord. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 The point of that, even though I
 messed up all of the names, I'm so
@@ -75735,7 +75759,7 @@ We must love in the truth:
 
 > **[II John 1:1-4](https://www.biblegateway.com/passage/?search=2%20John%201%3A1-4&version=ESV)** - The elder to the elect lady and her children, whom **I love in truth, and not only I, but also all who know the truth**, because of the truth that abides in us and will be with us forever: Grace, mercy, and peace will be with us, from God the Father and from Jesus Christ the Father's Son, in truth and love. I rejoiced greatly to find some of your children walking in the truth, just as we were commanded by the Father. (ESV)
 
-> **[Ezekiel 33:31-32](https://www.biblegateway.com/passage/?search=Ezekiel%2033%3A31-32&version=ESV)** - So My people come to you as usual, sit before you, and hear your words; but they do not put them into practice. Although they express love with their mouths, their hearts pursue dishonest gain. Indeed, you are to them like a singer of love songs with a beautiful voice, who skillfully plays an instrument. They hear your words but do not put them into practice. (engbsb2020eb)
+> **[Ezekiel 33:31-32](https://www.biblegateway.com/passage/?search=Ezekiel%2033%3A31-32&version=ESV)** - So My people come to you as usual, sit before you, and hear your words; but they do not put them into practice. Although they express love with their mouths, their hearts pursue dishonest gain. Indeed, you are to them like a singer of love songs with a beautiful voice, who skillfully plays an instrument. They hear your words but do not put them into practice. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Colossians 3:14](https://www.biblegateway.com/passage/?search=Colossians%203%3A14&version=ESV)** - Beyond all ([G3956 pas](https://www.blueletterbible.org/lexicon/g3956/kjv/tr/0-1/)) these things put on love ([G26 agape](https://www.blueletterbible.org/lexicon/g26/kjv/tr/0-1/)), which ([G3739 hos](https://www.blueletterbible.org/lexicon/g3739/kjv/tr/0-1/)) is the perfect bond of unity. (NASB)
 
@@ -78131,7 +78155,7 @@ Opinionated statements:
 
 > **[II John 1:9-10](https://www.biblegateway.com/passage/?search=2%20John%201%3A9-10&version=ESV)** - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have God. Whoever abides in the teaching has both the Father and the Son. If anyone comes to you and does not bring this teaching, do not receive him into your house or give him any greeting, (ESV)
 
-> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> (engbsb2020eb)
+> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Proverbs 7:1-3](https://www.biblegateway.com/passage/?search=Proverbs%207%3A1-3&version=ESV)** - My son, **keep my words** and treasure up my commandments with you; **keep my commandments** and live; keep my teaching as the apple of your eye; bind them on your fingers; write them on the tablet of your heart. (ESV)
 
@@ -78941,7 +78965,7 @@ Self defence:
 
 Think about appropriate penalties. Ideally, a thief would make full restitution rather than be executed. In the the situation of the thief breaking in at night, self-defence was involved because the thief breaking in at night posed a danger. The thief shouldn't have been there, and the other person defended the household, but the loss of life is not ideal:
 
-> **[Exodus 22:2-3](https://www.biblegateway.com/passage/?search=Exodus%2022%3A2-3&version=ESV)** - If a thief is caught breaking in and is beaten to death, no one shall be guilty of bloodshed. But if it happens after sunrise, there is guilt for his bloodshed. A thief must make full restitution; if he has nothing, he himself shall be sold for his theft. (engbsb2020eb)
+> **[Exodus 22:2-3](https://www.biblegateway.com/passage/?search=Exodus%2022%3A2-3&version=ESV)** - If a thief is caught breaking in and is beaten to death, no one shall be guilty of bloodshed. But if it happens after sunrise, there is guilt for his bloodshed. A thief must make full restitution; if he has nothing, he himself shall be sold for his theft. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 I believe the teachings about self-defence can help answer the question of "Should a nation ever go to war?"
 
@@ -79053,7 +79077,7 @@ household) where the circumstances (such as it being dark) had made it difficult
 and where the intruder dies in that situation, the defender of the household is not guilty of murder.
 But if there is visibility and precautions could be taken to avoid taking the intruder's life, then the use of excessive force resulting in the death of the intruder would come with guilt for his bloodshed:
 
-> **[Exodus 22:2-3](https://www.biblegateway.com/passage/?search=Exodus%2022%3A2-3&version=ESV)** - If a thief is caught breaking in and is beaten to death, no one shall be guilty of bloodshed. But if it happens after sunrise, there is guilt for his bloodshed. A thief must make full restitution; if he has nothing, he himself shall be sold for his theft. (engbsb2020eb)
+> **[Exodus 22:2-3](https://www.biblegateway.com/passage/?search=Exodus%2022%3A2-3&version=ESV)** - If a thief is caught breaking in and is beaten to death, no one shall be guilty of bloodshed. But if it happens after sunrise, there is guilt for his bloodshed. A thief must make full restitution; if he has nothing, he himself shall be sold for his theft. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 So the prevention of hateful harm and minimisation of harm (even to a criminal) is still important. And the "in the moment" situation of defending against someone who is presently attacking is also a very different issue to the issue of enforcing justice for someone having done something in the past.
 
@@ -80396,7 +80420,7 @@ Thus so (**[Houtōs](https://biblehub.com/greek/3779.htm)**) (in this way) did G
 -   Your spouse
     -   <https://biblehub.com/interlinear/ephesians/5-28.htm>
 -   Others in Christ
-    -   **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. (engbsb2020eb)
+    -   **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
     -   **[I John 3:17](https://www.biblegateway.com/passage/?search=1%20John%203%3A17&version=ESV)** - But if anyone has the world's goods and sees his brother in need, yet closes his heart against him, how does God's love abide in him? (ESV)
 
 > **[Proverbs 3:27](https://www.biblegateway.com/passage/?search=Proverbs%203%3A27&version=ESV)** - Do not withhold good from those to whom it is due, when it is in your power to do it. (ESV)
@@ -81539,7 +81563,7 @@ Jesus' servants (people who believe and obey Him) are found **in him**. We know 
 
 And they were put in Him by Him:
 
-> **[I Corinthians 1:30](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A30&version=ESV)** - It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. (engbsb2020eb)
+> **[I Corinthians 1:30](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A30&version=ESV)** - It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Titus 3:5-7](https://www.biblegateway.com/passage/?search=Titus%203%3A5-7&version=ESV)** - he saved us, not because of works done by us in righteousness, but **according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit**, whom he poured out on us richly through Jesus Christ our Savior, so that being justified by his grace we might become heirs according to the hope of eternal life. (ESV)
 
@@ -81819,7 +81843,7 @@ Whoever wishes to see the Lord must be holy:
 
 > **[Leviticus 10:1-3](https://www.biblegateway.com/passage/?search=Leviticus%2010%3A1-3&version=ESV)** - Now Nadab and Abihu, the sons of Aaron, took their respective firepans, and after putting fire in them, placed incense on it and offered strange fire before the LORD, which He had not commanded them. And fire came out from the presence of the LORD and consumed them, and they died before the LORD. Then Moses said to Aaron, “It is what the LORD spoke, saying, **‘By those who come near Me I will be treated as holy, And before all the people I will be honored.’”** So Aaron, therefore, kept silent. (NASB)
 
-> **[Leviticus 10:1-3](https://www.biblegateway.com/passage/?search=Leviticus%2010%3A1-3&version=ESV)** - Now Aaron’s sons Nadab and Abihu took their censers, put fire in them and added incense, and offered unauthorized fire before the LORD, contrary to His command. So fire came out from the presence of the LORD and consumed them, and they died in the presence of the LORD. Then Moses said to Aaron, “This is what the LORD meant when He said: ‘To those who come near Me I will show My holiness, and in the sight of all the people I will reveal My glory.’” But Aaron remained silent. (engbsb2020eb)
+> **[Leviticus 10:1-3](https://www.biblegateway.com/passage/?search=Leviticus%2010%3A1-3&version=ESV)** - Now Aaron’s sons Nadab and Abihu took their censers, put fire in them and added incense, and offered unauthorized fire before the LORD, contrary to His command. So fire came out from the presence of the LORD and consumed them, and they died in the presence of the LORD. Then Moses said to Aaron, “This is what the LORD meant when He said: ‘To those who come near Me I will show My holiness, and in the sight of all the people I will reveal My glory.’” But Aaron remained silent. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Leviticus 10:1-3](https://www.biblegateway.com/passage/?search=Leviticus%2010%3A1-3&version=ESV)** - And the sons of Aaron, Nadab and Abihu, take each his censer, and put in them fire, and put on it perfume, and bring near before Jehovah strange fire, which He hath not commanded them; and fire goeth out from before Jehovah, and consumeth them, and they die before Jehovah. And Moses saith unto Aaron, \`It is that which Jehovah hath spoken, saying, By those drawing near to Me I am sanctified, and in the face of all the people I am honoured;' and Aaron is silent. (YLT)
 
@@ -82899,7 +82923,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org8dc0f5b)
+See: [33.4.1](#org4c7d9dc)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -83475,7 +83499,7 @@ We follow them in faith.
     
     In Christ, we must "be perfect" in the sense that Jesus means when He says "You, therefore, must be perfect, as your heavenly Father is perfect." In Christ, we must not hate one another. In Christ, we **must** agape love one another:
     
-    > **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. (engbsb2020eb)
+    > **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
     
     > **[I John 4:19-21](https://www.biblegateway.com/passage/?search=1%20John%204%3A19-21&version=ESV)** - We love because he first loved us. If anyone says, I love God, and hates his brother, he is a liar; for he who does not love his brother whom he has seen cannot love God whom he has not seen. And this commandment we have from him: **whoever loves God must also love his brother**. (ESV)
     
@@ -84773,7 +84797,7 @@ Clean yourself up first before the Lord judges you (in this world) - the Lord ju
 
 It's suppressing the truth by a person's wickedness which is the judgement. OK, so then people who do sinful stuff suppress the truth and it's this suppression of the truth which incurs the wrath of God.
 
-> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. (engbsb2020eb)
+> **[Romans 1:17-18](https://www.biblegateway.com/passage/?search=Romans%201%3A17-18&version=ESV)** - For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.” The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 I know this is talking specifically about taking communion, but I believe it applies also at the macroscopic level.
 
@@ -85629,7 +85653,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Romans 15:1-4](https://www.biblegateway.com/passage/?search=Romans%2015%3A1-4&version=ESV)** - We who are strong have an obligation to bear with the failings of the weak, and not to please ourselves. Let each of us please his neighbor for his good, to build him up. For Christ did not please himself, but as it is written, The reproaches of those who reproached you fell on me. For whatever was written in former days was written for our instruction, that through endurance and through the encouragement of the Scriptures we might have hope. (ESV)
     
-    > **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. (engbsb2020eb)
+    > **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
     
     If we're really keeping Jesus' commandments (as in trusting and loving God, God's word and loving our family in Christ) then we should have confidence that we abide in Jesus. Of course we don't commend ourselves for this, but we should be doing as Jesus instructed (i.e. having faith in Him with love for one another):
     
@@ -85684,7 +85708,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org218fe5f) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#orgd53815e) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -86293,7 +86317,7 @@ Keep in mind that what Jesus means by "perfect" is possible, because Jesus said 
 
 In Christ, we must "be perfect" in the sense that Jesus means when He says "You, therefore, must be perfect, as your heavenly Father is perfect." In Christ, we must not hate one another. In Christ, we **must** agape love one another:
 
-> **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. (engbsb2020eb)
+> **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I John 4:19-21](https://www.biblegateway.com/passage/?search=1%20John%204%3A19-21&version=ESV)** - We love because he first loved us. If anyone says, I love God, and hates his brother, he is a liar; for he who does not love his brother whom he has seen cannot love God whom he has not seen. And this commandment we have from him: **whoever loves God must also love his brother**. (ESV)
 
@@ -86658,7 +86682,7 @@ Keep in mind that what Jesus means by "perfect" is possible, because Jesus said 
 
 In Christ, we must "be perfect" in the sense that Jesus means when He says "You, therefore, must be perfect, as your heavenly Father is perfect." In Christ, we must not hate one another. In Christ, we **must** agape love one another:
 
-> **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. (engbsb2020eb)
+> **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I John 4:19-21](https://www.biblegateway.com/passage/?search=1%20John%204%3A19-21&version=ESV)** - We love because he first loved us. If anyone says, I love God, and hates his brother, he is a liar; for he who does not love his brother whom he has seen cannot love God whom he has not seen. And this commandment we have from him: **whoever loves God must also love his brother**. (ESV)
 
@@ -90067,7 +90091,7 @@ We must walk in Jesus' commandments and believe that He came from God.
 -   Your spouse
     -   <https://biblehub.com/interlinear/ephesians/5-28.htm>
 -   Others in Christ
-    -   **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. (engbsb2020eb)
+    -   **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
     -   **[I John 3:17](https://www.biblegateway.com/passage/?search=1%20John%203%3A17&version=ESV)** - But if anyone has the world's goods and sees his brother in need, yet closes his heart against him, how does God's love abide in him? (ESV)
 
 > **[Proverbs 3:27](https://www.biblegateway.com/passage/?search=Proverbs%203%3A27&version=ESV)** - Do not withhold good from those to whom it is due, when it is in your power to do it. (ESV)
@@ -90210,7 +90234,7 @@ Jesus abides in the Father (and is in the bosom of the Father):
 
 > **[Mark 14:27](https://www.biblegateway.com/passage/?search=Mark%2014%3A27&version=ESV)** - And Jesus said to them, You will all fall away, for it is written, I will strike the shepherd, and the sheep will be scattered. (ESV)
 
-> **[Zechariah 13:7](https://www.biblegateway.com/passage/?search=Zechariah%2013%3A7&version=ESV)** - Awake, O sword, against My Shepherd, against the man who is My Companion, declares the LORD of Hosts. Strike the Shepherd, and the sheep will be scattered, and I will turn My hand against the little ones. (engbsb2020eb)
+> **[Zechariah 13:7](https://www.biblegateway.com/passage/?search=Zechariah%2013%3A7&version=ESV)** - Awake, O sword, against My Shepherd, against the man who is My Companion, declares the LORD of Hosts. Strike the Shepherd, and the sheep will be scattered, and I will turn My hand against the little ones. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 Jesus Christ is at the Father's side (and has made Father God known):
 
@@ -92895,7 +92919,7 @@ Keep in mind that what Jesus means by "perfect" is possible, because Jesus said 
 
 In Christ, we must "be perfect" in the sense that Jesus means when He says "You, therefore, must be perfect, as your heavenly Father is perfect." In Christ, we must not hate one another. In Christ, we **must** agape love one another:
 
-> **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. (engbsb2020eb)
+> **[Colossians 3:13-14](https://www.biblegateway.com/passage/?search=Colossians%203%3A13-14&version=ESV)** - Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you. And over all these virtues put on love (**[26. agapé](https://biblehub.com/greek/agape_n_26.htm)**), which is the bond of perfect unity. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[I John 4:19-21](https://www.biblegateway.com/passage/?search=1%20John%204%3A19-21&version=ESV)** - We love because he first loved us. If anyone says, I love God, and hates his brother, he is a liar; for he who does not love his brother whom he has seen cannot love God whom he has not seen. And this commandment we have from him: **whoever loves God must also love his brother**. (ESV)
 
@@ -93226,7 +93250,7 @@ Jesus delivers us from the present evil age, that we may seek to please God as s
     We have to read verse three to get the
     sentence.
     
-    **[II Corinthians 4:4](https://www.biblegateway.com/passage/?search=2%20Corinthians%204%3A4&version=ESV)** - The god of this age has blinded the minds of unbelievers so they cannot see the light of the gospel of the glory of Christ, who is the image of God. (engbsb2020eb)
+    **[II Corinthians 4:4](https://www.biblegateway.com/passage/?search=2%20Corinthians%204%3A4&version=ESV)** - The god of this age has blinded the minds of unbelievers so they cannot see the light of the gospel of the glory of Christ, who is the image of God. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
     
     Who is the God who blinds the minds of
     unbelievers? Satan. And you know what he
@@ -93555,7 +93579,7 @@ Now I'm saying that it's all in God's hands, and I've made an effort to have Jes
 
 > **[I Timothy 1:19](https://www.biblegateway.com/passage/?search=1%20Timothy%201%3A19&version=ESV)** - holding faith and a good conscience. By rejecting this, some have made shipwreck of their faith, (ESV)
 
-> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> (engbsb2020eb)
+> **[Job 22:23-26](https://www.biblegateway.com/passage/?search=Job%2022%3A23-26&version=BSB)** - <ins>If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, **then the Almighty will be your gold** and the finest silver for you. Surely then you will delight in the Almighty and lift up your face to God.</ins> ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 -   **God wants us to love Him, treasure Him ([25. agapaó](https://biblehub.com/greek/25.htm)), value Him with **all** our heart, and love and value and treasure one another ([25. agapaó](https://biblehub.com/greek/25.htm)) as ourselves:** [youtube.com: What Is It Like to Enjoy God? @time: 35 min 16 sec](https://youtube.com/watch?v=JkSAMTp5leQ&t=2116)
 
@@ -95085,7 +95109,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org218fe5f) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#orgd53815e) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -96027,7 +96051,7 @@ It's obedience which leads to righteousness, even the righteousness of faith:
 
 False obedience is where there is no love for God in the heart:
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 Real Christian obedience is where there is love of the truth in the heart:
 
@@ -96925,7 +96949,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orge5fcc44)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org2c82ae1)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
@@ -97032,7 +97056,7 @@ Jesus is our life. God must be our first love:
 That's what I would say, that the dividing line is between:
 
 -   faith in God, or faith in self or something else in preference to God
-    -   **[Psalms 146:3](https://www.biblegateway.com/passage/?search=Psalms%20146%3A3&version=ESV)** - Put not your trust in princes, in mortal man, who cannot save. (engbsb2020eb)
+    -   **[Psalms 146:3](https://www.biblegateway.com/passage/?search=Psalms%20146%3A3&version=ESV)** - Put not your trust in princes, in mortal man, who cannot save. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
     -   **[II Corinthians 4:3](https://www.biblegateway.com/passage/?search=2%20Corinthians%204%3A3&version=ESV)** - And even if our gospel is veiled, it is veiled only to those who are perishing. (ESV)
     -   **[I Cor 1:18,21,27](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A18%2C21%2C27&version=ESV)** - For the word of the cross is folly to those who are perishing, but to us who are being saved it is the power of God. For since, in the wisdom of God, the world did not know God through wisdom, it pleased God through the folly of what we preach to save those who believe. But God chose what is foolish in the world to shame the wise; God chose what is weak in the world to shame the strong; (ESV)
 -   fear of God, or no fear of God,
@@ -97083,7 +97107,7 @@ Fighting for the country could mean supporting one-another, working etc..
 
 God knows how many ages there are and God knows the day Jesus comes for us:
 
-> **[Isaiah 45:17](https://www.biblegateway.com/passage/?search=Isaiah%2045%3A17&version=ESV)** - But Israel will be saved by the LORD with an everlasting salvation; you will not be put to shame or humiliated, **to ages everlasting.** (engbsb2020eb)
+> **[Isaiah 45:17](https://www.biblegateway.com/passage/?search=Isaiah%2045%3A17&version=ESV)** - But Israel will be saved by the LORD with an everlasting salvation; you will not be put to shame or humiliated, **to ages everlasting.** ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Isaiah 45:17](https://www.biblegateway.com/passage/?search=Isaiah%2045%3A17&version=ESV)** - Israel hath been saved in Jehovah, A salvation age-during! Ye are not ashamed nor confounded Unto the ages of eternity! (YLT)
 
@@ -99086,7 +99110,7 @@ We then do everything out of a heart that has faith in the truth and love for th
 
 False obedience is where there is no love for God in the heart:
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 I think that the breastplate of righteousness (breastplate of faith and love) **depends** on faith and love. To love God and our neighbour is our duty:
 
@@ -99133,7 +99157,7 @@ But I do not believe that [Matthew 11:13](https://www.biblegateway.com/passage/?
 Consider that Jesus Christ is the telos of the Law and Jesus also gave commandments (Christ's Law), it also makes sense that He is the "telos of the prophets". Jesus is the Son of God, but that doesn't mean He is not also regarded as a prophet.
 Jesus also made prophets Himself.
 
-> **[Ephesians 4:11-13](https://www.biblegateway.com/passage/?search=Ephesians%204%3A11-13&version=ESV)** - And it was He who gave some to be apostles, some to be prophets, some to be evangelists, and some to be pastors and teachers, to equip the saints for works of ministry and to build up the body of Christ, until we all reach unity in the faith and in the knowledge of the Son of God, as we mature to the full measure of the stature of Christ. (engbsb2020eb)
+> **[Ephesians 4:11-13](https://www.biblegateway.com/passage/?search=Ephesians%204%3A11-13&version=ESV)** - And it was He who gave some to be apostles, some to be prophets, some to be evangelists, and some to be pastors and teachers, to equip the saints for works of ministry and to build up the body of Christ, until we all reach unity in the faith and in the knowledge of the Son of God, as we mature to the full measure of the stature of Christ. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 And if those who Jesus sends are speaking by the Holy Spirit, then what they say will be speaking the same [(G3670 homologeó)](https://biblehub.com/greek/3670.htm) Jesus. Their words would not contradict Jesus Christ's words. Their words will not be contradicting who Jesus is. Their words would not contradict what the Old Testament prophets have spoken about Jesus.
 
@@ -100378,7 +100402,7 @@ We don't want to deny Jesus. We must be obedient to Jesus. We must have the love
 
 > **[Titus 1:15-16](https://www.biblegateway.com/passage/?search=Titus%201%3A15-16&version=ESV)** - To the pure, all things are pure, but to the defiled and unbelieving, nothing is pure; but both their minds and their consciences are defiled. They profess to know God, but they deny him by their works. They are detestable, disobedient, unfit for any good work. (ESV)
 
-> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. (engbsb2020eb)
+> **[Psalms 81:15](https://www.biblegateway.com/passage/?search=Psalms%2081%3A15&version=ESV)** - Those who hate the LORD would feign obedience, and their doom would last forever. ([engbsb2020eb](https://www.freechristianebooks.org/dl-bsb-bible.html))
 
 > **[Colossians 2:6-10](https://www.biblegateway.com/passage/?search=Colossians%202%3A6-10&version=ESV)** - Therefore, as you received Christ Jesus the Lord, so walk in him, rooted and built up in him and established in the faith, just as you were taught, abounding in thanksgiving. See to it that no one takes you captive by philosophy and empty deceit, according to human tradition, according to the elemental spirits of the world, and not according to Christ. For in him the whole fullness of deity dwells bodily, and you have been filled in him, who is the head of all rule and authority. (ESV)
 

@@ -753,6 +753,12 @@ I believe that someone with a genuine faith in Jesus Christ purifies themself as
 somebody with a genuine faith in Jesus Christ abstains from committing sin, and loves one-another in the truth (so
 that means, not in idolatry for example, not in murder, lying, stealing, coveting, etc.).
 
+  I Thessalonians 1:8-10 - For not only has the word of the Lord sounded forth from you in Macedonia and Achaia,
+  but your faith in God has gone forth everywhere, so that we need not say anything. For they themselves report
+  concerning us the kind of reception we had among you, and how you turned to God from idols to serve the living
+  and true God, and to wait for his Son from heaven, whom he raised from the dead, Jesus who delivers us from the
+  wrath to come. (ESV)
+
   I John 3:3-11 - ^3 And everyone who thus hopes in him purifies himself as he is pure. ^4 Everyone who makes a
   practice of sinning also practices lawlessness; sin is lawlessness. ^5 You know that he appeared to take away
   sins, and in him there is no sin. ^6 No one who abides in him keeps on sinning; no one who keeps on sinning has
@@ -1096,7 +1102,7 @@ Jesus Christ brings a person to Father God as they follow Jesus.
 
 For a genuine faith in Jesus Christ as the Son of God, one would recognise that Jesus Christ practiced
 righteousness and is righteous. And for a genuine faith that He is the Christ, one would recognise that He will
-save His people from their ins. So it is necessary to admit that one has sinned and that they need Jesus.
+save His people from their sins. So it is necessary to admit that one has sinned and that they need Jesus.
 
   Romans 3:19-25 - Now we know that whatever the law says it speaks to those who are under the law, so that every
   mouth may be stopped, and the whole world may be held accountable to God. For by works of the law no human being
@@ -2551,6 +2557,13 @@ producing godly behaviour:
   dissension, slander, evil suspicions, ^5 and constant friction among people who are depraved in mind and
   deprived of the truth, imagining that godliness is a means of gain. (ESV)
 
+  Micah 3:9-12 - ^9 Please listen to this, you heads of the house of Jacob, and rulers of the house of Israel, who
+  abhor justice, and pervert all equity. ^10 They build up Zion with blood, and Jerusalem with iniquity. ^11 Her
+  leaders judge for bribes, and her priests teach for a price, and her prophets of it tell fortunes for money: yet
+  they lean on Jehovah, and say, "Isn't Jehovah in the midst of us? No disaster will come on us." ^12 Therefore
+  Zion for your sake will be plowed like a field, and Jerusalem will become heaps of rubble, and the mountain of
+  the temple like the high places of a forest. (NHEBJE)
+
 I Timothy 6:3 (Interlinear)
 
 ─────────────────────────────────────────────────────────────────────────────────────────
@@ -2776,6 +2789,12 @@ So we must resist committing sin:
   he provoked for forty years? Was it not with those who sinned, whose bodies fell in the wilderness? And to whom
   did he swear that they would not enter his rest, but to those who were disobedient? So we see that they were
   unable to enter because of unbelief. (ESV)
+
+  I Thessalonians 1:8-10 - For not only has the word of the Lord sounded forth from you in Macedonia and Achaia,
+  but your faith in God has gone forth everywhere, so that we need not say anything. For they themselves report
+  concerning us the kind of reception we had among you, and how you turned to God from idols to serve the living
+  and true God, and to wait for his Son from heaven, whom he raised from the dead, Jesus who delivers us from the
+  wrath to come. (ESV)
 
 youtube.com: Will the Sins of Born - Again Believers Be Judged ? | Michael Heiser {@ stefanlouw6395 }
 
@@ -5288,10 +5307,64 @@ knowledge of God. It does not lead to producing good fruit.
   abominations? Is this house, which is called by my name, become a den of robbers in your eyes? Behold, even I
   have seen it, saith the LORD. (KJV)
 
+The justification is by faith in Jesus Christ, and it's a here and now thing and a matter of the heart. It doesn't
+take time, but it does take faith. Holding this faith in Jesus Christ a person receives forgiveness from God and
+is cleansed from sin, and that cleansing happens firstly in the inner man where the heart is cleansed that the
+person may serve God with a cleansed conscience. Jesus Christ's blood is the reason why a person can be cleansed
+from sin. This propitiation for sin is received by faith in Jesus Christ. If someone is holding faith in Jesus
+Christ (i.e. trusting Him and His word, receiving His teaching, abiding in His teaching even His teaching which
+accords to godliness) then they are receiving this propitiation for sin. It's the heart and soul that is cleansed
+first (Hebrews 9:13-15, I Peter 1:22) and from that cleansed heart, going forward in sincerity and truth the
+person's behaviour changes (I Corinthians 5:1-13) to reflect that inner transformation:
+
+  Romans 10:8-10 - But what does it say? The word is near you, in your mouth and in your heart (that is, the word
+  of faith that we proclaim); because, if you confess with your mouth that Jesus is Lord and believe in your heart
+  that God raised him from the dead, you will be saved. For with the heart one believes and is justified, and with
+  the mouth one confesses and is saved. (ESV)
+
+  Romans 14:1-3 - As for the one who is weak in faith, welcome him, but not to quarrel over opinions. One person
+  believes he may eat anything, while the weak person eats only vegetables. Let not the one who eats despise the
+  one who abstains, and let not the one who abstains pass judgment on the one who eats, for God has welcomed him.
+  (ESV)
+
+  Romans 3:21-26 - But now the righteousness of God has been manifested apart from ^(G5565 chōris) the law ^(G3551
+  nomou), although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus
+  Christ for all who believe. For there is no distinction: for all have sinned and fall short of the glory of God,
+  and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward
+  as a propitiation by his blood, to be received by faith. This was to show God's righteousness, because in his
+  divine forbearance he had passed over former sins. It was to show his righteousness at the present time, so that
+  he might be just and the justifier of the one who has faith in Jesus. (ESV)
+
+  Hebrews 9:22 - Indeed, under the law almost everything is purified with blood, and without the shedding of blood
+  there is no forgiveness of sins. (ESV)
+
 The truth is that we can do that which pleases God:
+
+  I Timothy 1:18-19 - This charge I entrust to you, Timothy, my child, in accordance with the prophecies
+  previously made about you, that by them you may wage the good warfare, holding faith and a good conscience. By
+  rejecting this, some have made shipwreck of their faith, (ESV)
+
+  Romans 2:9-16 - There will be tribulation and distress for every human being who does evil, the Jew first and
+  also the Greek, but glory and honor and peace for everyone who does good, the Jew first and also the Greek. For
+  God shows no partiality. For all who have sinned without the law will also perish without the law, and all who
+  have sinned under the law will be judged by the law. For it is not the hearers of the law who are righteous
+  before God, but the doers of the law who will be justified. For when Gentiles, who do not have the law, by
+  nature do what the law requires, they are a law to themselves, even though they do not have the law. They show
+  that the work of the law is written on their hearts, while their conscience also bears witness, and their
+  conflicting thoughts accuse or even excuse them on that day when, according to my gospel, God judges the secrets
+  of men by Christ Jesus. (ESV)
 
   I John 3:21-22 - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask
   we receive from him, because we keep his commandments and do what pleases him. (ESV)
+
+  Colossians 4:12 - Epaphras, who is one of you, a servant of Christ Jesus, greets you, always struggling on your
+  behalf in his prayers, that you may stand mature and fully assured in all the will of God. (ESV)
+
+  Hebrews 10:19-23 - Therefore, brothers, since we have confidence to enter the holy places by the blood of Jesus,
+  by the new and living way that he opened for us through the curtain, that is, through his flesh, and since we
+  have a great priest over the house of God, let us draw near with a true heart in full assurance of faith, with
+  our hearts sprinkled clean from an evil conscience and our bodies washed with pure water. Let us hold fast the
+  confession of our hope without wavering, for he who promised is faithful. (ESV)
 
 Satanic and false 'humility' says the lie that God justifes the one who does not have faith in an attempt to give
 themself the rest rather than follow Jesus in love, faith and obedience and allow Jesus to give the rest. Satanic
@@ -148662,11 +148735,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-05 Sat 00:00
+Date: 2026-12-06 Sun 09:35
 
 Author: Shane Mulligan
 
-Created: 2026-12-05 Sat 21:34
+Created: 2026-12-06 Sun 09:42
 
 Validate
 
