@@ -3866,6 +3866,12 @@ So what we need is not to simply agree with some of God's precepts from His law,
 
 > **[Revelation of John 2:4-6](https://www.biblegateway.com/passage/?search=Revelation%202%3A4-6&version=ESV)** - But I have this against you, that you have abandoned the love you had at first. Remember therefore from where you have fallen; repent, and do the works you did at first. If not, I will come to you and remove your lampstand from its place, unless you repent. Yet this you have: you hate the works of the Nicolaitans, which I also hate. (ESV)
 
+God's Right Hand is righteous:
+
+> **[Isaiah 41:10](https://www.biblegateway.com/passage/?search=Isaiah%2041%3A10&version=ESV)** - fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, **I will uphold you with my righteous right hand.** (ESV)
+
+> **[Colossians 3:1](https://www.biblegateway.com/passage/?search=Colossians%203%3A1&version=ESV)** - If then you have been raised with Christ, seek the things that are above, where **Christ is, seated at the right hand of God.** (ESV)
+
 Jesus Christ is the righteousness that God has revealed who we must love first and foremost as Christians but loving Him includes loving His family and serving Him involves serving His family. No Christian can exceed God's righteousness and no Christian can take the place of Christ who is the head of His body the church (**[Colossians 1:15-18](https://www.biblegateway.com/passage/?search=Colossians%201%3A15-18&version=ESV)**). No messenger is greater than the one who sent them (**[John 13:12-16](https://www.biblegateway.com/passage/?search=John%2013%3A12-16&version=ESV)**):
 
 > **[Romans 3:23-26](https://www.biblegateway.com/passage/?search=Romans%203%3A23-26&version=ESV)** - for all have sinned and fall short of the glory of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward as a propitiation by his blood, to be received by faith. **This was to show God's righteousness, because in his divine forbearance he had passed over former sins. It was to show his righteousness at the present time, so that he might be just and the justifier of the one who has faith in Jesus.** (ESV)
@@ -5154,6 +5160,12 @@ The righteousness [&#8203;<sup>(G1343 dikaiosynē)</sup>](G1343) of God [&#8203;
 That faith is not a hatred of Jesus Christ, but is a love for Jesus Christ.
 
 > **[Galatians 2:16](https://www.biblegateway.com/passage/?search=Galatians%202%3A16&version=YLT)** - having known also that a man is not declared righteous by works of law, if not through the faith of Jesus Christ, also we in Christ Jesus did believe, that we might be declared righteous by the faith of Christ, and not by works of law, wherefore declared righteous by works of law shall be no flesh.' (YLT)
+
+God's Right Hand is righteous:
+
+> **[Isaiah 41:10](https://www.biblegateway.com/passage/?search=Isaiah%2041%3A10&version=ESV)** - fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, **I will uphold you with my righteous right hand.** (ESV)
+
+> **[Colossians 3:1](https://www.biblegateway.com/passage/?search=Colossians%203%3A1&version=ESV)** - If then you have been raised with Christ, seek the things that are above, where **Christ is, seated at the right hand of God.** (ESV)
 
 We "pursue" Jesus:
 
@@ -9616,7 +9628,7 @@ If our love for God is real then we must forgive and love one-another in Christ:
     
     Forgiveness is in Christ. In Christ, we abide in Christ's commandments. When Jesus petitioned His Father to forgive those for they do not know what they do, those people were in ignorance. The Apostle Paul received mercy because he acted ignorantly in disbelief. But when people sin against the truth, not in ignorance, but are genuinely unrepentant and against the truth, trying to deter you from following Jesus, it's actually fine to withhold forgiveness until they repent, but hope they will repent, and then if your "brother" (family in Christ so now trusting Jesus rather than not trusting Jesus) comes to you and says they repent (change their mind), or listens to you as you explain their fault (i.e. the word you are saying finds place in them), we must forgive them. Nothing wrong with rebuking someone who is trying to deter you from following Jesus. It's not unloving to rebuke. 
     
-    **[Leviticus 19:17-18](https://www.biblegateway.com/passage/?search=Leviticus%2019%3A17-18&version=ESV)** - **‘You shall not hate your fellow countryman in your heart; you may surely reprove your neighbor, but shall not incur sin because of him**. You shall not take vengeance, nor bear any grudge against the sons of your people, but you shall love your neighbor as yourself; I am the LORD. (NASB)
+    > **[Leviticus 19:17-18](https://www.biblegateway.com/passage/?search=Leviticus%2019%3A17-18&version=ESV)** - **‘You shall not hate your fellow countryman in your heart; you may surely reprove your neighbor, but shall not incur sin because of him**. You shall not take vengeance, nor bear any grudge against the sons of your people, but you shall love your neighbor as yourself; I am the LORD. (NASB)
     
     Jesus rebuked the Apostle Peter, but I think it's implied that Peter listened to Jesus and received correction. Jesus reproved Peter. Christians are supposed to exhort and admonish one another. No-one can forgive antichrist spirit because they're against receiving forgiveness because forgiveness is to be had in Christ having faith in Christ (faith in Jesus and His words). Those who are antichrist will perish in their sin. Someone walking by antichrist spirit must repent or perish.
     
@@ -10413,75 +10425,83 @@ Yet, if we have come to love Jesus Christ then it's by God's grace:
 
 This song also I think accurately reflects the truth of Scripture which shows that faith is necessary to "board the train" of salvation, so to speak. We do need to continue in faith. And the hopeless sinner here does speak of a person who does not have that faith. God justifies the ungodly who have faith in Jesus Christ. Thank God:
 
--   **[youtube.com:  Al Green singing People Get Ready {@ antoniobagera }](https://www.youtube.com/watch?v=h8NWqO85P6Y):** 1  People get ready
-        2  There's a train a comin'
-        3  You don't need no baggage
-        4  You just get on board
-        5  All you need is faith
-        6  To hear the diesels hummin'
-        7  You don't need no ticket
-        8  You just thank the Lord
-    
-        1  So people get ready
-        2  There'a a train to Jordan
-        3  Picking up passengers
-        4  Coast to coast
-        5  Faith is the key
-        6  Open the doors and board them
-        7  There's hope for all
-        8  Among those loved the most
-    
-        1  There ain't no room
-        2  For the hopeless sinner
-        3  Who would hurt all mankind
-        4  Just to save his own
-        5  Have pity on those whose
-        6  Chances grow thinner
-        7  There's no hiding place
-        8  Against the Kingdom's throne
-    
-        1  So people get ready
-        2  There's a train a comin'
-        3  You don't need no baggage
-        4  You just get on board
-        5  All you need is faith
-        6  To hear the diesels hummin'
-        7  Don't need no ticket
-        8  You just thank the Lord
+-   **[youtube.com:  Al Green singing People Get Ready {@ antoniobagera }](https://www.youtube.com/watch?v=h8NWqO85P6Y):** 1.  <p class="verse">
+        People get ready<br />
+        There's a train a comin'<br />
+        You don't need no baggage<br />
+        You just get on board<br />
+        All you need is faith<br />
+        To hear the diesels hummin'<br />
+        You don't need no ticket<br />
+        You just thank the Lord<br />
+        </p>
+    2.  <p class="verse">
+        So people get ready<br />
+        There'a a train to Jordan<br />
+        Picking up passengers<br />
+        Coast to coast<br />
+        Faith is the key<br />
+        Open the doors and board them<br />
+        There's hope for all<br />
+        Among those loved the most<br />
+        </p>
+    3.  <p class="verse">
+        There ain't no room<br />
+        For the hopeless sinner<br />
+        Who would hurt all mankind<br />
+        Just to save his own<br />
+        Have pity on those whose<br />
+        Chances grow thinner<br />
+        There's no hiding place<br />
+        Against the Kingdom's throne<br />
+        </p>
+    4.  <p class="verse">
+        So people get ready<br />
+        There's a train a comin'<br />
+        You don't need no baggage<br />
+        You just get on board<br />
+        All you need is faith<br />
+        To hear the diesels hummin'<br />
+        Don't need no ticket<br />
+        You just thank the Lord<br />
+        </p>
 
--   **[youtube.com:  People Get Ready , Jesus Is Comin '](https://www.youtube.com/watch?v=ijs1fr2pl3g):** [Verse 1]
-    Lord I'm ready now
-    I'm waiting for Your triumphant return
-    You're coming so soon
-    This world has nothing for me
-    I find my peace and joy solely in You
-    Only in You
-    I want the world to see that
-    You're alive and living well in me
-    Let me be a part of the harvest
-    For the days are few
-    He's coming soon
-    
-    [Chorus]
-    People get ready Jesus is comin'
-    Soon we'll be going home
-    People get ready Jesus is comin'
-    To take from the world His own
-    
-    [Verse 2]
-    There will be a day
-    When we will be divided right and left
-    For those who know Him
-    And those who do not know
-    Those who know Him well
-    Will meet Him in the air
-    Hallelujah
-    God is with us
-    Those who do not know
-    They will hear "Depart, I knew you not"
-    For my friends you see
-    There will be a day when we'll be counted
-    So know Him well, know Him well
+Children of the Kingdom of God purify themselves as they hope in Jesus (**[I John 3:1-11](https://www.biblegateway.com/passage/?search=1%20John%203%3A1-11&version=ESV)**), but children of the devil do not.
+
+-   **[youtube.com:  People Get Ready , Jesus Is Comin '](https://www.youtube.com/watch?v=ijs1fr2pl3g):** 1.  <p class="verse">
+        Lord I'm ready now<br />
+        I'm waiting for Your triumphant return<br />
+        You're coming so soon<br />
+        This world has nothing for me<br />
+        I find my peace and joy solely in You<br />
+        Only in You<br />
+        I want the world to see that<br />
+        You're alive and living well in me<br />
+        Let me be a part of the harvest<br />
+        For the days are few<br />
+        He's coming soon<br />
+        <br />
+        [Chorus]<br />
+        People get ready Jesus is comin'<br />
+        Soon we'll be going home<br />
+        People get ready Jesus is comin'<br />
+        To take from the world His own<br />
+        </p>
+    2.  <p class="verse">
+        There will be a day<br />
+        When we will be divided right and left<br />
+        For those who know Him<br />
+        And those who do not know<br />
+        Those who know Him well<br />
+        Will meet Him in the air<br />
+        Hallelujah<br />
+        God is with us<br />
+        Those who do not know<br />
+        They will hear "Depart, I knew you not"<br />
+        For my friends you see<br />
+        There will be a day when we'll be counted<br />
+        So know Him well, know Him well<br />
+        </p>
 
 I believe we say thank you to God in advance with hope of salvation. But it's not without seeking commendation from God. If we pat ourselves on the back and commend ourselves for having done the will of God and think we "did it already" and then stop actually doing it, then that's not abiding in Jesus Christ anymore. Because Jesus' family continues doing the will of God. Everything we do should be done in faith. In Christ, no-one hates one-another:
 
@@ -12474,7 +12494,7 @@ When a person gets born-again, they stop sinning because God heals the heart and
     
     The one born of God who is seated with Christ in heavenly places ([Ephesians 2:6](https://www.biblegateway.com/passage/?search=Ephesians%202%3A6&version=ESV)), far from sinners ([Hebrews 7:26](https://www.biblegateway.com/passage/?search=Hebrews%207%3A26&version=ESV)), simultaneously agrees with and speaks the truth about Jesus Christ ([I John 4:15](https://www.biblegateway.com/passage/?search=1%20John%204%3A15&version=ESV), [I John 4:3](https://www.biblegateway.com/passage/?search=1%20John%204%3A3&version=ESV)), and they love as commanded and they do not sin ([I John 5:18](https://www.biblegateway.com/passage/?search=1%20John%205%3A18&version=ESV)). The one born of God is not a sinner by nature (I Peter 4:12-19, [Ephesians 2:1-3](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-3&version=ESV), [Ephesians 2:4-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-9&version=ESV)).
     
-    [Ephesians 2:1-3](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-3&version=ESV), [Ephesians 2:4-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-9&version=ESV), [Hebrews 7:26](https://www.biblegateway.com/passage/?search=Hebrews%207%3A26&version=ESV), [1Jn 3:4](https://www.biblegateway.com/passage/?search=1%20John%203%3A4&version=ESV),6,8,9
+    [Ephesians 2:1-3](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-3&version=ESV), [Ephesians 2:4-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-9&version=ESV), [Hebrews 7:26](https://www.biblegateway.com/passage/?search=Hebrews%207%3A26&version=ESV), [1Jn 3:4,6,8,9](https://www.biblegateway.com/passage/?search=1%20John%203%3A4%2C6%2C8%2C9&version=ESV)
     
     [I John 5:18](https://www.biblegateway.com/passage/?search=1%20John%205%3A18&version=ESV)
     
@@ -17465,7 +17485,8 @@ Blessed are those who have been taught Christ's doctrine and also practice it in
 
 > **[I Peter 1:22](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A22&version=ESV)** - Having purified your souls by your obedience to the truth for a sincere brotherly love, love one another earnestly from a pure heart, (ESV)
 
-Children of the Kingdom of God purify themselves, but children of the devil do not. The children of the devil are the weeds (they affirm (**[Psalms 52:1-5](https://www.biblegateway.com/passage/?search=Psalms%2052%3A1-5&version=ESV)**) rather than forsake sin). We must be cleaned by obedience to the Truth for a sincere love of our family in Christ that we may see Him. At the end of sanctification is having eternal life and not being able to lose that eternal life and the salvation of our souls. The "one born of God" (the new creation self) keeps himself (is mindful for obedience to God) and the devil does not harm him (**[I John 5:18](https://www.biblegateway.com/passage/?search=1%20John%205%3A18&version=ESV)**, **[Proverbs 16:7](https://www.biblegateway.com/passage/?search=Proverbs%2016%3A7&version=ESV)**, **[Psalms 115:11](https://www.biblegateway.com/passage/?search=Psalms%20115%3A11&version=ESV)**):
+Children of the Kingdom of God purify themselves as they hope in Jesus (**[I John 3:1-11](https://www.biblegateway.com/passage/?search=1%20John%203%3A1-11&version=ESV)**), but children of the devil do not.
+The children of the devil are the weeds (they affirm (**[Psalms 52:1-5](https://www.biblegateway.com/passage/?search=Psalms%2052%3A1-5&version=ESV)**) rather than forsake sin). We must be cleaned by obedience to the Truth for a sincere love of our family in Christ that we may see Him. At the end of sanctification is having eternal life and not being able to lose that eternal life and the salvation of our souls. The "one born of God" (the new creation self) keeps himself (is mindful for obedience to God) and the devil does not harm him (**[I John 5:18](https://www.biblegateway.com/passage/?search=1%20John%205%3A18&version=ESV)**, **[Proverbs 16:7](https://www.biblegateway.com/passage/?search=Proverbs%2016%3A7&version=ESV)**, **[Psalms 115:11](https://www.biblegateway.com/passage/?search=Psalms%20115%3A11&version=ESV)**):
 
 > **[I John 3:1-11](https://www.biblegateway.com/passage/?search=1%20John%203%3A1-11&version=ESV)** - See what kind of love the Father has given to us, that we should be called children of God; and so we are. The reason why the world does not know us is that it did not know him. Beloved, we are God's children now, and what we will be has not yet appeared; but we know that <ins>when he appears we shall be like him, because we shall see him as he is.</ins> And **everyone who thus hopes in him purifies himself as he is pure**. Everyone who makes a practice of sinning also practices lawlessness; sin is lawlessness. You know that he appeared to take away sins, and in him there is no sin. No one who abides in him keeps on sinning; <ins>no one who keeps on sinning has either seen him or *known* him.</ins> Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is righteous. Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of God. By this it is evident who are the children of God, and who are the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
@@ -20433,7 +20454,8 @@ Children of God:
 -   Love their family in Christ
 -   Practices righteousness
 
-Children of the Kingdom of God purify themselves, but children of the devil do not. The children of the devil are the weeds (they affirm (**[Psalms 52:1-5](https://www.biblegateway.com/passage/?search=Psalms%2052%3A1-5&version=ESV)**) rather than forsake sin). We must be cleaned by obedience to the Truth for a sincere love of our family in Christ that we may see Him. At the end of sanctification is having eternal life and not being able to lose that eternal life and the salvation of our souls. The "one born of God" (the new creation self) keeps himself (is mindful for obedience to God) and the devil does not harm him (**[I John 5:18](https://www.biblegateway.com/passage/?search=1%20John%205%3A18&version=ESV)**, **[Proverbs 16:7](https://www.biblegateway.com/passage/?search=Proverbs%2016%3A7&version=ESV)**, **[Psalms 115:11](https://www.biblegateway.com/passage/?search=Psalms%20115%3A11&version=ESV)**):
+Children of the Kingdom of God purify themselves as they hope in Jesus (**[I John 3:1-11](https://www.biblegateway.com/passage/?search=1%20John%203%3A1-11&version=ESV)**), but children of the devil do not.
+The children of the devil are the weeds (they affirm (**[Psalms 52:1-5](https://www.biblegateway.com/passage/?search=Psalms%2052%3A1-5&version=ESV)**) rather than forsake sin). We must be cleaned by obedience to the Truth for a sincere love of our family in Christ that we may see Him. At the end of sanctification is having eternal life and not being able to lose that eternal life and the salvation of our souls. The "one born of God" (the new creation self) keeps himself (is mindful for obedience to God) and the devil does not harm him (**[I John 5:18](https://www.biblegateway.com/passage/?search=1%20John%205%3A18&version=ESV)**, **[Proverbs 16:7](https://www.biblegateway.com/passage/?search=Proverbs%2016%3A7&version=ESV)**, **[Psalms 115:11](https://www.biblegateway.com/passage/?search=Psalms%20115%3A11&version=ESV)**):
 
 > **[I John 3:1-11](https://www.biblegateway.com/passage/?search=1%20John%203%3A1-11&version=ESV)** - See what kind of love the Father has given to us, that we should be called children of God; and so we are. The reason why the world does not know us is that it did not know him. Beloved, we are God's children now, and what we will be has not yet appeared; but we know that <ins>when he appears we shall be like him, because we shall see him as he is.</ins> And **everyone who thus hopes in him purifies himself as he is pure**. Everyone who makes a practice of sinning also practices lawlessness; sin is lawlessness. You know that he appeared to take away sins, and in him there is no sin. No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or *known* him. Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is righteous. Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of God. By this it is evident who are the children of God, and who are the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
@@ -24900,7 +24922,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org4b449be) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgeee0f5b) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -29761,6 +29783,7 @@ See where else this word used to describe agape love is used:
 -   <https://biblehub.com/greek/agapa_25.htm>
 -   <https://biblehub.com/greek/agapate_25.htm>
 -   <https://biblehub.com/greek/26.htm>
+-   <https://biblehub.com/greek/agape_n_26.htm>
 
 Agape-love can be misplaced. We go from agape-loving (treasuring, valuing) darkness to agape-loving (treasuring, valuing) light:
 
@@ -32281,7 +32304,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org50e2dfa).
+I didn't know but it turned out to be the last day of my [sentence](#orga97e534).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -60343,7 +60366,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org5652c18)
+See: [33.4.1](#org341fa59)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -75302,7 +75325,8 @@ The kingdom of God is all about serving Christ, and having righteousness, peace 
 
 ### After entering the Kingdom, we must still abstain from sin and keep Christ's law/commandments
 
-Children of the Kingdom of God purify themselves, but children of the devil do not. The children of the devil are the weeds (they affirm (**[Psalms 52:1-5](https://www.biblegateway.com/passage/?search=Psalms%2052%3A1-5&version=ESV)**) rather than forsake sin). We must be cleaned by obedience to the Truth for a sincere love of our family in Christ that we may see Him. At the end of sanctification is having eternal life and not being able to lose that eternal life and the salvation of our souls. The "one born of God" (the new creation self) keeps himself (is mindful for obedience to God) and the devil does not harm him (**[I John 5:18](https://www.biblegateway.com/passage/?search=1%20John%205%3A18&version=ESV)**, **[Proverbs 16:7](https://www.biblegateway.com/passage/?search=Proverbs%2016%3A7&version=ESV)**, **[Psalms 115:11](https://www.biblegateway.com/passage/?search=Psalms%20115%3A11&version=ESV)**):
+Children of the Kingdom of God purify themselves as they hope in Jesus (**[I John 3:1-11](https://www.biblegateway.com/passage/?search=1%20John%203%3A1-11&version=ESV)**), but children of the devil do not.
+The children of the devil are the weeds (they affirm (**[Psalms 52:1-5](https://www.biblegateway.com/passage/?search=Psalms%2052%3A1-5&version=ESV)**) rather than forsake sin). We must be cleaned by obedience to the Truth for a sincere love of our family in Christ that we may see Him. At the end of sanctification is having eternal life and not being able to lose that eternal life and the salvation of our souls. The "one born of God" (the new creation self) keeps himself (is mindful for obedience to God) and the devil does not harm him (**[I John 5:18](https://www.biblegateway.com/passage/?search=1%20John%205%3A18&version=ESV)**, **[Proverbs 16:7](https://www.biblegateway.com/passage/?search=Proverbs%2016%3A7&version=ESV)**, **[Psalms 115:11](https://www.biblegateway.com/passage/?search=Psalms%20115%3A11&version=ESV)**):
 
 > **[I John 3:1-11](https://www.biblegateway.com/passage/?search=1%20John%203%3A1-11&version=ESV)** - See what kind of love the Father has given to us, that we should be called children of God; and so we are. The reason why the world does not know us is that it did not know him. Beloved, we are God's children now, and what we will be has not yet appeared; but we know that <ins>when he appears we shall be like him, because we shall see him as he is.</ins> And **everyone who thus hopes in him purifies himself as he is pure**. Everyone who makes a practice of sinning also practices lawlessness; sin is lawlessness. You know that he appeared to take away sins, and in him there is no sin. No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or *known* him. Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is righteous. Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of God. By this it is evident who are the children of God, and who are the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
@@ -81661,9 +81685,10 @@ The ones who are made perfect are the ones who are being sanctified:
     </tbody>
     </table>
 
--   <https://biblehub.com/greek/agapa_25.htm>
--   <https://biblehub.com/greek/agapate_25.htm>
--   <https://biblehub.com/greek/26.htm>
+> -   <https://biblehub.com/greek/agapa_25.htm>
+> -   <https://biblehub.com/greek/agapate_25.htm>
+> -   <https://biblehub.com/greek/26.htm>
+> -   <https://biblehub.com/greek/agape_n_26.htm>
 
 Agape-love can be misplaced. We go from agape-loving (treasuring, valuing) darkness to agape-loving (treasuring, valuing) light:
 
@@ -84400,7 +84425,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org5652c18)
+See: [33.4.1](#org341fa59)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -87185,7 +87210,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org89fc93f) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org3ebc652) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -91772,10 +91797,10 @@ We must walk in Jesus' commandments and believe that He came from God.
     </tbody>
     </table>
 
--   <https://biblehub.com/greek/agapa_25.htm>
--   <https://biblehub.com/greek/agapate_25.htm>
--   <https://biblehub.com/greek/26.htm>
--   <https://biblehub.com/greek/agape_n_26.htm>
+> -   <https://biblehub.com/greek/agapa_25.htm>
+> -   <https://biblehub.com/greek/agapate_25.htm>
+> -   <https://biblehub.com/greek/26.htm>
+> -   <https://biblehub.com/greek/agape_n_26.htm>
 
 > **[I Thessalonians 5:18](https://www.biblegateway.com/passage/?search=1%20Thessalonians%205%3A18&version=ESV)** - give thanks in all circumstances; for this is the will of God in Christ Jesus for you. (ESV)
 
@@ -96813,7 +96838,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org89fc93f) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org3ebc652) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -98653,7 +98678,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgb80d4f6)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgde8f927)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

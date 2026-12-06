@@ -6588,6 +6588,14 @@ fulfillment of God's law who is God's revelation of the embodiment of righteousn
   you and remove your lampstand from its place, unless you repent. Yet this you have: you hate the works of the
   Nicolaitans, which I also hate. (ESV)
 
+God's Right Hand is righteous:
+
+  Isaiah 41:10 - fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will
+  help you, I will uphold you with my righteous right hand. (ESV)
+
+  Colossians 3:1 - If then you have been raised with Christ, seek the things that are above, where Christ is,
+  seated at the right hand of God. (ESV)
+
 Jesus Christ is the righteousness that God has revealed who we must love first and foremost as Christians but
 loving Him includes loving His family and serving Him involves serving His family. No Christian can exceed God's
 righteousness and no Christian can take the place of Christ who is the head of His body the church (Colossians
@@ -8601,6 +8609,14 @@ of Jesus Christ, but is a love for Jesus Christ.
   Galatians 2:16 - having known also that a man is not declared righteous by works of law, if not through the
   faith of Jesus Christ, also we in Christ Jesus did believe, that we might be declared righteous by the faith of
   Christ, and not by works of law, wherefore declared righteous by works of law shall be no flesh.' (YLT)
+
+God's Right Hand is righteous:
+
+  Isaiah 41:10 - fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will
+  help you, I will uphold you with my righteous right hand. (ESV)
+
+  Colossians 3:1 - If then you have been raised with Christ, seek the things that are above, where Christ is,
+  seated at the right hand of God. (ESV)
 
 We "pursue" Jesus:
 
@@ -15191,9 +15207,9 @@ listens to you as you explain their fault (i.e. the word you are saying finds pl
 them. Nothing wrong with rebuking someone who is trying to deter you from following Jesus. It's not unloving to
 rebuke.
 
-Leviticus 19:17-18 - ‘You shall not hate your fellow countryman in your heart; you may surely reprove your
-neighbor, but shall not incur sin because of him. You shall not take vengeance, nor bear any grudge against the
-sons of your people, but you shall love your neighbor as yourself; I am the LORD. (NASB)
+  Leviticus 19:17-18 - ‘You shall not hate your fellow countryman in your heart; you may surely reprove your
+  neighbor, but shall not incur sin because of him. You shall not take vengeance, nor bear any grudge against the
+  sons of your people, but you shall love your neighbor as yourself; I am the LORD. (NASB)
 
 Jesus rebuked the Apostle Peter, but I think it's implied that Peter listened to Jesus and received correction.
 Jesus reproved Peter. Christians are supposed to exhort and admonish one another. No-one can forgive antichrist
@@ -16520,56 +16536,77 @@ the train" of salvation, so to speak. We do need to continue in faith. And the h
 a person who does not have that faith. God justifies the ungodly who have faith in Jesus Christ. Thank God:
 
 youtube.com: Al Green singing People Get Ready {@ antoniobagera }
+ 1. People get ready
+There's a train a comin'
+You don't need no baggage
+You just get on board
+All you need is faith
+To hear the diesels hummin'
+You don't need no ticket
+You just thank the Lord
 
- | People get ready
- | There's a train a comin'
- | You don't need no baggage
- | You just get on board
- | All you need is faith
- | To hear the diesels hummin'
- | You don't need no ticket
- | You just thank the Lord
+ 2. So people get ready
+There'a a train to Jordan
+Picking up passengers
+Coast to coast
+Faith is the key
+Open the doors and board them
+There's hope for all
+Among those loved the most
 
- | So people get ready
- | There'a a train to Jordan
- | Picking up passengers
- | Coast to coast
- | Faith is the key
- | Open the doors and board them
- | There's hope for all
- | Among those loved the most
+ 3. There ain't no room
+For the hopeless sinner
+Who would hurt all mankind
+Just to save his own
+Have pity on those whose
+Chances grow thinner
+There's no hiding place
+Against the Kingdom's throne
 
- | There ain't no room
- | For the hopeless sinner
- | Who would hurt all mankind
- | Just to save his own
- | Have pity on those whose
- | Chances grow thinner
- | There's no hiding place
- | Against the Kingdom's throne
+ 4. So people get ready
+There's a train a comin'
+You don't need no baggage
+You just get on board
+All you need is faith
+To hear the diesels hummin'
+Don't need no ticket
+You just thank the Lord
 
- | So people get ready
- | There's a train a comin'
- | You don't need no baggage
- | You just get on board
- | All you need is faith
- | To hear the diesels hummin'
- | Don't need no ticket
- | You just thank the Lord
+Children of the Kingdom of God purify themselves as they hope in Jesus (I John 3:1-11), but children of the devil
+do not.
 
 youtube.com: People Get Ready , Jesus Is Comin '
+ 1. Lord I'm ready now
+I'm waiting for Your triumphant return
+You're coming so soon
+This world has nothing for me
+I find my peace and joy solely in You
+Only in You
+I want the world to see that
+You're alive and living well in me
+Let me be a part of the harvest
+For the days are few
+He's coming soon
 
-[Verse 1] Lord I'm ready now I'm waiting for Your triumphant return You're coming so soon This world has nothing
-for me I find my peace and joy solely in You Only in You I want the world to see that You're alive and living well
-in me Let me be a part of the harvest For the days are few He's coming soon
+[Chorus]
+People get ready Jesus is comin'
+Soon we'll be going home
+People get ready Jesus is comin'
+To take from the world His own
 
-[Chorus] People get ready Jesus is comin' Soon we'll be going home People get ready Jesus is comin' To take from
-the world His own
-
-[Verse 2] There will be a day When we will be divided right and left For those who know Him And those who do not
-know Those who know Him well Will meet Him in the air Hallelujah God is with us Those who do not know They will
-hear "Depart, I knew you not" For my friends you see There will be a day when we'll be counted So know Him well,
-know Him well
+ 2. There will be a day
+When we will be divided right and left
+For those who know Him
+And those who do not know
+Those who know Him well
+Will meet Him in the air
+Hallelujah
+God is with us
+Those who do not know
+They will hear "Depart, I knew you not"
+For my friends you see
+There will be a day when we'll be counted
+So know Him well, know Him well
 
 I believe we say thank you to God in advance with hope of salvation. But it's not without seeking commendation
 from God. If we pat ourselves on the back and commend ourselves for having done the will of God and think we "did
@@ -28148,12 +28185,12 @@ Blessed are those who have been taught Christ's doctrine and also practice it in
   I Peter 1:22 - Having purified your souls by your obedience to the truth for a sincere brotherly love, love one
   another earnestly from a pure heart, (ESV)
 
-Children of the Kingdom of God purify themselves, but children of the devil do not. The children of the devil are
-the weeds (they affirm (Psalms 52:1-5) rather than forsake sin). We must be cleaned by obedience to the Truth for
-a sincere love of our family in Christ that we may see Him. At the end of sanctification is having eternal life
-and not being able to lose that eternal life and the salvation of our souls. The "one born of God" (the new
-creation self) keeps himself (is mindful for obedience to God) and the devil does not harm him (I John 5:18,
-Proverbs 16:7, Psalms 115:11):
+Children of the Kingdom of God purify themselves as they hope in Jesus (I John 3:1-11), but children of the devil
+do not. The children of the devil are the weeds (they affirm (Psalms 52:1-5) rather than forsake sin). We must be
+cleaned by obedience to the Truth for a sincere love of our family in Christ that we may see Him. At the end of
+sanctification is having eternal life and not being able to lose that eternal life and the salvation of our souls.
+The "one born of God" (the new creation self) keeps himself (is mindful for obedience to God) and the devil does
+not harm him (I John 5:18, Proverbs 16:7, Psalms 115:11):
 
   I John 3:1-11 - See what kind of love the Father has given to us, that we should be called children of God; and
   so we are. The reason why the world does not know us is that it did not know him. Beloved, we are God's children
@@ -32716,12 +32753,12 @@ Children of God:
 • Love their family in Christ
 • Practices righteousness
 
-Children of the Kingdom of God purify themselves, but children of the devil do not. The children of the devil are
-the weeds (they affirm (Psalms 52:1-5) rather than forsake sin). We must be cleaned by obedience to the Truth for
-a sincere love of our family in Christ that we may see Him. At the end of sanctification is having eternal life
-and not being able to lose that eternal life and the salvation of our souls. The "one born of God" (the new
-creation self) keeps himself (is mindful for obedience to God) and the devil does not harm him (I John 5:18,
-Proverbs 16:7, Psalms 115:11):
+Children of the Kingdom of God purify themselves as they hope in Jesus (I John 3:1-11), but children of the devil
+do not. The children of the devil are the weeds (they affirm (Psalms 52:1-5) rather than forsake sin). We must be
+cleaned by obedience to the Truth for a sincere love of our family in Christ that we may see Him. At the end of
+sanctification is having eternal life and not being able to lose that eternal life and the salvation of our souls.
+The "one born of God" (the new creation self) keeps himself (is mindful for obedience to God) and the devil does
+not harm him (I John 5:18, Proverbs 16:7, Psalms 115:11):
 
   I John 3:1-11 - See what kind of love the Father has given to us, that we should be called children of God; and
   so we are. The reason why the world does not know us is that it did not know him. Beloved, we are God's children
@@ -46695,6 +46732,7 @@ See where else this word used to describe agape love is used:
 • https://biblehub.com/greek/agapa_25.htm
 • https://biblehub.com/greek/agapate_25.htm
 • https://biblehub.com/greek/26.htm
+• https://biblehub.com/greek/agape_n_26.htm
 
 Agape-love can be misplaced. We go from agape-loving (treasuring, valuing) darkness to agape-loving (treasuring,
 valuing) light:
@@ -107851,12 +107889,12 @@ The kingdom of God is all about serving Christ, and having righteousness, peace 
 
 40.4.2. After entering the Kingdom, we must still abstain from sin and keep Christ's law/commandments
 
-Children of the Kingdom of God purify themselves, but children of the devil do not. The children of the devil are
-the weeds (they affirm (Psalms 52:1-5) rather than forsake sin). We must be cleaned by obedience to the Truth for
-a sincere love of our family in Christ that we may see Him. At the end of sanctification is having eternal life
-and not being able to lose that eternal life and the salvation of our souls. The "one born of God" (the new
-creation self) keeps himself (is mindful for obedience to God) and the devil does not harm him (I John 5:18,
-Proverbs 16:7, Psalms 115:11):
+Children of the Kingdom of God purify themselves as they hope in Jesus (I John 3:1-11), but children of the devil
+do not. The children of the devil are the weeds (they affirm (Psalms 52:1-5) rather than forsake sin). We must be
+cleaned by obedience to the Truth for a sincere love of our family in Christ that we may see Him. At the end of
+sanctification is having eternal life and not being able to lose that eternal life and the salvation of our souls.
+The "one born of God" (the new creation self) keeps himself (is mindful for obedience to God) and the devil does
+not harm him (I John 5:18, Proverbs 16:7, Psalms 115:11):
 
   I John 3:1-11 - See what kind of love the Father has given to us, that we should be called children of God; and
   so we are. The reason why the world does not know us is that it did not know him. Beloved, we are God's children
@@ -117699,14 +117737,10 @@ G1722         en               ἐν        in           Prep
 G846          autō             αὐτῷ ;    him          PPro-DM3S
 ─────────────────────────────────────────────────────────────────
 
-(no term)
-https://biblehub.com/greek/agapa_25.htm
-
-(no term)
-https://biblehub.com/greek/agapate_25.htm
-
-(no term)
-https://biblehub.com/greek/26.htm
+    • https://biblehub.com/greek/agapa_25.htm
+    • https://biblehub.com/greek/agapate_25.htm
+    • https://biblehub.com/greek/26.htm
+    • https://biblehub.com/greek/agape_n_26.htm
 
 Agape-love can be misplaced. We go from agape-loving (treasuring, valuing) darkness to agape-loving (treasuring,
 valuing) light:
@@ -131163,17 +131197,10 @@ G1722         en               ἐν        in           Prep
 G846          autō             αὐτῷ ;    him          PPro-DM3S
 ─────────────────────────────────────────────────────────────────
 
-(no term)
-https://biblehub.com/greek/agapa_25.htm
-
-(no term)
-https://biblehub.com/greek/agapate_25.htm
-
-(no term)
-https://biblehub.com/greek/26.htm
-
-(no term)
-https://biblehub.com/greek/agape_n_26.htm
+    • https://biblehub.com/greek/agapa_25.htm
+    • https://biblehub.com/greek/agapate_25.htm
+    • https://biblehub.com/greek/26.htm
+    • https://biblehub.com/greek/agape_n_26.htm
 
   I Thessalonians 5:18 - give thanks in all circumstances; for this is the will of God in Christ Jesus for you.
   (ESV)
@@ -149064,11 +149091,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-06 Sun 15:23
+Date: 2026-12-06 Sun 16:19
 
 Author: Shane Mulligan
 
-Created: 2026-12-06 Sun 15:29
+Created: 2026-12-06 Sun 16:24
 
 Validate
 
