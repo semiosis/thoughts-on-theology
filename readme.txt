@@ -19428,6 +19428,22 @@ but to call them one's own father is against the commandment:
   Whoever abides in the teaching has both the Father and the Son. If anyone comes to you and does not bring this
   teaching, do not receive him into your house or give him any greeting, (ESV)
 
+In John 7:1-7 where the "brothers" of Jesus are mentioned, it is clearly talking about "kinsmen according to the
+flesh" (Romans 9:3) rather than Jesus' "true family" (those who hear the word of God and do it):
+
+  John 7:1-7 - After this Jesus went about in Galilee. He would not go about in Judea, because the Jews were
+  seeking to kill him. Now the Jews' Feast of Booths was at hand. So his brothers said to him, “Leave here and go
+  to Judea, that your disciples also may see the works you are doing. For no one works in secret if he seeks to be
+  known openly. If you do these things, show yourself to the world.” For not even his brothers believed in him.
+  Jesus said to them, “My time has not yet come, but your time is always here. The world cannot hate you, but it
+  hates me because I testify about it that its works are evil. (ESV)
+
+  John 15:18-19 - If the world hates you, know that it has hated me before it hated you. If you were of the world,
+  the world would love you as its own; but because you are not of the world, but I chose you out of the world,
+  therefore the world hates you. (ESV)
+
+  Luke 8:21 - But he answered them, My mother and my brothers are those who hear the word of God and do it. (ESV)
+
 God abides in a person only if they love their family in Christ including Jesus Christ. If a person hates Jesus
 Christ then they are accursed, not saved:
 
@@ -32359,6 +32375,22 @@ We have family in the Lord which is different to our family of the flesh:
 
   Romans 9:3 - For I could wish that I myself were accursed and cut off from Christ for the sake of my brothers,
   my kinsmen according to the flesh. (ESV)
+
+In John 7:1-7 where the "brothers" of Jesus are mentioned, it is clearly talking about "kinsmen according to the
+flesh" (Romans 9:3) rather than Jesus' "true family" (those who hear the word of God and do it):
+
+  John 7:1-7 - After this Jesus went about in Galilee. He would not go about in Judea, because the Jews were
+  seeking to kill him. Now the Jews' Feast of Booths was at hand. So his brothers said to him, “Leave here and go
+  to Judea, that your disciples also may see the works you are doing. For no one works in secret if he seeks to be
+  known openly. If you do these things, show yourself to the world.” For not even his brothers believed in him.
+  Jesus said to them, “My time has not yet come, but your time is always here. The world cannot hate you, but it
+  hates me because I testify about it that its works are evil. (ESV)
+
+  John 15:18-19 - If the world hates you, know that it has hated me before it hated you. If you were of the world,
+  the world would love you as its own; but because you are not of the world, but I chose you out of the world,
+  therefore the world hates you. (ESV)
+
+  Luke 8:21 - But he answered them, My mother and my brothers are those who hear the word of God and do it. (ESV)
 
 We are family in Christ through abiding in Jesus' commandments, having faith in Jesus and agape loving one another
 as He commanded:
@@ -62685,7 +62717,10 @@ unrighteousness. I don't want the wrath of God!
 We must not in wickedness and in ungodliness suppress the truth. Everything we do ought to be done in faith and
 love and love certainly has no fear of punishment, or of not being able to get a job. It's not right to bury your
 light. I believe it's our duty to communicate the gospel of Jesus Christ in testifying to others of Jesus. This is
-why I mention on my CV that I've been writing theology:
+why I have historically mentioned that I've been writing theology on my CV, even when applying for jobs. I haven't
+every single time mentioned that "I have been writing theology on my CV", but I have mentioned it sometimes when
+talking about what I have been occupied with, or if I've felt as though it's relevant information, without caring
+about whether or not it will impact my chances of getting a job.
 
   Acts 10:42-43 - And he commanded us to preach to the people and to testify that he is the one appointed by God
   to be judge of the living and the dead. To him all the prophets bear witness that everyone who believes in him
@@ -149091,11 +149126,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-06 Sun 16:19
+Date: 2026-12-06 Sun 17:26
 
 Author: Shane Mulligan
 
-Created: 2026-12-06 Sun 16:24
+Created: 2026-12-06 Sun 17:29
 
 Validate
 
