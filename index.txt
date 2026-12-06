@@ -6181,24 +6181,24 @@ While in the sinful flesh, there will be a battle with sin, I'd imagine. But a p
 the spirit is not by nature a sinner anymore, by the grace of God. The believer who has not been born-again is
 still a sinner by nature.
 
-John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
-past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and the
-truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
-anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
-everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
-forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
-yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father, and
-you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to them, If
-you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a man who has
-told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your father did.
-They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said to them, If
-God were your Father, you would love me, for I came from God and I am here. I came not of my own accord, but he
-sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word. ^44 You are of
-your father the devil, and your will is to do your father's desires. He was a murderer from the beginning, and has
-nothing to do with the truth, because there is no truth in him. When he lies, he speaks out of his own character,
-for he is a liar and the father of lies. ^45 But because I tell the truth, you do not believe me. ^46 Which one of
-you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever is of God hears the words of
-God. The reason why you do not hear them is that you are not of God. (ESV)
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 I pointed John 8:31-47 to say that a person who has believed at some point still may not have been "born-again"
 yet. Because getting born-again, a person is baptised into Christ's death and their old self is crucified and they
@@ -9028,6 +9028,12 @@ according to His purposes, and so with the faith in the heart, even when the fle
 actions do not appear to work out the way one intended, God is still working things together for good.
 
 That's what I presently believe, anyway.
+
+Polycarp 7:2 (English)
+² Wherefore, forsaking the vanity of many, and their false doctrines, let us return to the word which has been
+handed down to us from the beginning; “watching unto prayer,” and persevering in fasting; beseeching in our
+supplications the all-seeing God to “not lead us into temptation.” As the Lord has said: “The spirit truly is
+willing, but the flesh is weak.”
 
 Salvation involves both justification and sanctification, though, justification being God's righteousness given to
 the person who has a heart attitude of loving faith in Jesus Christ and sanctification which is a process of being
@@ -11878,6 +11884,12 @@ somebody "born of God" inside of that sinful flesh:
   members another law waging war against the law of my mind and making me captive to the law of sin that dwells in
   my members. (ESV)
 
+Polycarp 7:2 (English)
+² Wherefore, forsaking the vanity of many, and their false doctrines, let us return to the word which has been
+handed down to us from the beginning; “watching unto prayer,” and persevering in fasting; beseeching in our
+supplications the all-seeing God to “not lead us into temptation.” As the Lord has said: “The spirit truly is
+willing, but the flesh is weak.”
+
 The Adamic flesh is the "old creature" inclusive of both the literal biological flesh and the mind of the person
 from before they are born-again of the spirit. A person gets born-again of the spirit, but is still inside the
 Adamic flesh, and retains some memory of the flesh, but they await to receive the redemption of their flesh, (i.e.
@@ -14220,22 +14232,33 @@ Coming to Jesus doesn't have to take long. You can do it here and now:
   who call on the Lord from a pure heart. (ESV)
 
 youtube.com: To God be the glory {@ THENBA }
-
 Lyrics:
+ 1. To God be the glory, great things He hath done,
+so loved He the world that He gave us His Son,
+who yielded His life an atonement for sin,
+and opened the life-gate that all may go in.
 
-  1 To God be the glory, great things He hath done, so loved He the world that He gave us His Son, who yielded His
-  life an atonement for sin, and opened the life-gate that all may go in.
+Refrain:
+  Praise the Lord, praise the Lord,
+  let the earth hear His voice!
+  Praise the Lord, praise the Lord,
+  let the people rejoice!
+  O come to the Father through Jesus the Son,
+  and give Him the glory, great things He hath done.
 
-  Refrain:
+ 2. O perfect redemption, the purchase of blood,
+to ev'ry believer the promise of God;
+the vilest offender who truly believes,
+that moment from Jesus a pardon receives.
 
-  Praise the Lord, praise the Lord, let the earth hear His voice! Praise the Lord, praise the Lord, let the people
-  rejoice! O come to the Father through Jesus the Son, and give Him the glory, great things He hath done.
+[Refrain]
 
-  2 O perfect redemption, the purchase of blood, to ev'ry believer the promise of God; the vilest offender who
-  truly believes, that moment from Jesus a pardon receives. [Refrain]
+ 3. Great things He hath taught us, great things He hath done,
+and great our rejoicing through Jesus the Son;
+but purer, and higher, and greater will be
+our wonder, our transport, when Jesus we see.
 
-  3 Great things He hath taught us, great things He hath done, and great our rejoicing through Jesus the Son; but
-  purer, and higher, and greater will be our wonder, our transport, when Jesus we see. [Refrain]
+[Refrain]
 
 If a person is learning from Father God (even from Jesus' words) and receiving Jesus, they're coming to Jesus:
 
@@ -20308,11 +20331,18 @@ how does a person continue on after that? Being authentically forgiven, with an 
 spirit of Jesus in them, "belonging to Jesus", rather than "belonging to the law", they hold their faith in Jesus,
 trusting and obeying Jesus. And from the position of having been forgiven, having faith in Jesus and His death and
 resurrection, we endeavour then to fulfill the requirement of the law which is to love God and our neighbour with
-our whole heart. And though the spirit is willing, the flesh is weak. The definition of "fulfulling the
-requirement of the law" is not "abiding in all things written in the book of the law", but rather it is to love
-God and one another in reality from a position of having been justified through faith in Jesus. That is only truly
-possible for someone who has the Spirit of Christ in them. So we're given the means, the grace in order to fulfill
-the 2 Great Commandments.
+our whole heart. And though the spirit is willing, the flesh
+
+Polycarp 7:2 (English)
+² Wherefore, forsaking the vanity of many, and their false doctrines, let us return to the word which has been
+handed down to us from the beginning; “watching unto prayer,” and persevering in fasting; beseeching in our
+supplications the all-seeing God to “not lead us into temptation.” As the Lord has said: “The spirit truly is
+willing, but the flesh is weak.”
+
+is weak. The definition of "fulfulling the requirement of the law" is not "abiding in all things written in the
+book of the law", but rather it is to love God and one another in reality from a position of having been justified
+through faith in Jesus. That is only truly possible for someone who has the Spirit of Christ in them. So we're
+given the means, the grace in order to fulfill the 2 Great Commandments.
 
   Romans 6:3-8 - Do you not know that all of us who have been baptized into Christ Jesus were baptized into his
   death? We were buried therefore with him by baptism into death, in order that, just as Christ was raised from
@@ -35998,41 +36028,41 @@ our heart (Deuteronomy 30:6):
 
 youtube.com: I Asked The Lord by John Newton - Indelible Grace
 Hymn lyrics:
- 1. I asked the Lord that I might grow;
-In faith and love and every grace;
-Might more of His salvation know;
-And seek more earnestly His face;
+ 1. I asked the Lord that I might grow
+In faith and love and every grace
+Might more of His salvation know
+And seek more earnestly His face
 
- 2. Twas He who taught me thus to pray;
-And He I trust has answered prayer;
-But it has been in such a way;
-As almost drove me to despair;
+ 2. Twas He who taught me thus to pray
+And He I trust has answered prayer
+But it has been in such a way
+As almost drove me to despair
 
- 3. I hoped that in some favored hour;
-At once He'd answer my request;
-And by His love's constraining power;
-Subdue my sins and give me rest;
+ 3. I hoped that in some favored hour
+At once He'd answer my request
+And by His love's constraining power
+Subdue my sins and give me rest
 
- 4. Instead of this He made me feel;
-The hidden evils of my heart;
-And let the angry powers of Hell;
-Assault my soul in every part;
+ 4. Instead of this He made me feel
+The hidden evils of my heart
+And let the angry powers of Hell
+Assault my soul in every part
 
- 5. Yea more with His own hand He seemed;
-Intent to aggrivate my woe;
-Crossed all the fair designs I schemed;
+ 5. Yea more with His own hand He seemed
+Intent to aggrivate my woe
+Crossed all the fair designs I schemed
 Cast out my feelings, laid me low
 
- 6. Lord why is this, I trembling cried;
-Wilt Thou pursue thy worm to death?;
-"Tis in this way" The Lord replied;
-"I answer prayer for grace and faith";
+ 6. Lord why is this, I trembling cried
+Wilt Thou pursue thy worm to death?
+"Tis in this way" The Lord replied
+"I answer prayer for grace and faith"
 
- 7. "These inward trials I employ;
-From self and pride to set thee free;
-And break thy schemes of earthly joy;
-That thou mayest seek thy all in me,;
-That thou mayest seek thy all in me.";
+ 7. "These inward trials I employ
+From self and pride to set thee free
+And break thy schemes of earthly joy
+That thou mayest seek thy all in me,
+That thou mayest seek thy all in me."
 
 It's in Jesus Christ, abiding in His commandments, that we walk in the light and have fellowship with our family
 in Christ, and are washed clean by the blood of Jesus Christ. So having fellowship with Jesus isn't contrived. To
@@ -46631,9 +46661,37 @@ People are worth infinitely more than chatbots or anything worldly, for example.
 
 26 (agápē) typically refers to divine love (= what God prefers).
 
+I John 2:15 (Interlinear)
+
+─────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration   Greek    Translation   Grammar
+─────────────────────────────────────────────────────────────────
+G3361         Mē               Μὴ        not          Adv
+G25           agapate          ἀγαπᾶτε   Love         V-PMA-2P
+G3588         ton              τὸν       the          Art-AMS
+G2889         kosmon           κόσμον ,  world        N-AMS
+G3366         mēde             μηδὲ      nor          Conj
+G3588         ta               τὰ        the things   Art-ANP
+G1722         en               ἐν        in           Prep
+G3588         tō               τῷ        the          Art-DMS
+G2889         kosmō            κόσμῳ .   world        N-DMS
+G1437         ean              ἐάν       If           Conj
+G5100         tis              τις       anyone       IPro-NMS
+G25           agapa            ἀγαπᾷ     should love  V-PSA-3S
+G3588         ton              τὸν       the          Art-AMS
+G2889         kosmon           κόσμον ,  world        N-AMS
+G3756         ouk              οὐκ       not          Adv
+G1510         estin            ἔστιν     is           V-PIA-3S
+G3588         hē               ἡ         the          Art-NFS
+G26           agapē            ἀγάπη     love         N-NFS
+G3588         tou              τοῦ       of the       Art-GMS
+G3962         Patros           Πατρὸς    Father       N-GMS
+G1722         en               ἐν        in           Prep
+G846          autō             αὐτῷ ;    him          PPro-DM3S
+─────────────────────────────────────────────────────────────────
+
 See where else this word used to describe agape love is used:
 
-• https://biblehub.com/interlinear/1_john/2-15.htm
 • https://biblehub.com/greek/agapa_25.htm
 • https://biblehub.com/greek/agapate_25.htm
 • https://biblehub.com/greek/26.htm
@@ -46894,15 +46952,20 @@ goods, to love our neighbour in deed with those goods:
 
 Who Christians are called to agape love:
 
-• All people, even enemies (those who hate you)
+All people, even enemies (those who hate you)
+
 • https://biblehub.com/greek/agapa_25.htm
-• https://biblehub.com/interlinear/matthew/5-44.htm
-• Matthew 5:43-48 - You have heard that it was said, You shall love your neighbor and hate your enemy. But
-I say to you, Love your enemies and pray for those who persecute you, so that you may be sons of your
-Father who is in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the
-just and on the unjust. For if you love those who love you, what reward do you have? Do not even the tax
-collectors do the same? And if you greet only your brothers, what more are you doing than others? Do not
-even the Gentiles do the same? You therefore must be perfect, as your heavenly Father is perfect. (ESV)
+
+  Matthew 5:43-48 - You have heard that it was said, You shall love your neighbor and hate your enemy. But I say
+  to you, Love your enemies and pray for those who persecute you, so that you may be sons of your Father who is in
+  heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For
+  if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you
+  greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You
+  therefore must be perfect, as your heavenly Father is perfect. (ESV)
+
+Matthew 5:44 (Interlinear)
+I however say to you Love (G25 agapate) - (G3588 tous) enemies (G2190 echthrous) of you and pray for those
+persecuting you bless those cursing you good do to those spitefully accusing you and hating you
 
 We should honor and be respectful to everyone. But when we talk about the brotherhood, it means our family in
 Christ. We must love our family in Christ:
@@ -47070,10 +47133,32 @@ the world who come to abide in Christ are no longer "of the world":
   Romans 11:15 - For if their rejection means the reconciliation of the world, what will their acceptance mean but
   life from the dead? (ESV)
 
-I Corinthians 4:9 (Interlinear)]]
-I think for - God us - apostles last has exhibited as appointed to death because a spectacle (G2302 theatron) we
-have become (G1096 egenēthēmen) to the (G3588 tō) world (G2889 kosmō) both (G2532 kai) to angels (G32 angelois)
-and (G2532 kai) to men (G444 anthrōpois)
+I Corinthians 4:9 (Interlinear)
+
+─────────────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration      Greek          Translation      Grammar
+─────────────────────────────────────────────────────────────────────────────
+G1380         dokō             δοκῶ            I think             V-PIA-1S
+G1063         gar              γάρ ,           for                 Conj
+G3588         ho               ὁ               -                   Art-NMS
+G2316         Theos            Θεὸς            God                 N-NMS
+G1473         hēmas            ἡμᾶς            us                  PPro-A1P
+G3588         tous             τοὺς            -                   Art-AMP
+G652          apostolous       ἀποστόλους      apostles            N-AMP
+G2078         eschatous        ἐσχάτους        last                Adj-AMP
+G584          apedeixen        ἀπέδειξεν ,     has exhibited       V-AIA-3S
+G5613         hōs              ὡς              as                  Adv
+G1935         epithanatious    ἐπιθανατίους ,  appointed to death  Adj-AMP
+G3754         hoti             ὅτι             because             Conj
+G2302         theatron         θέατρον         a spectacle         N-NNS
+G1096         egenēthēmen      ἐγενήθημεν      we have become      V-AIP-1P
+G3588         tō               τῷ              to the              Art-DMS
+G2889         kosmō            κόσμῳ ,         world               N-DMS
+G2532         kai              καὶ             both                Conj
+G32           angelois         ἀγγέλοις        to angels           N-DMP
+G2532         kai              καὶ             and                 Conj
+G444          anthrōpois       ἀνθρώποις .     to men              N-DMP
+─────────────────────────────────────────────────────────────────────────────
 
 II Peter 3:6-8 does actually connect "world" to the world used for "heavens and Earth", so they're not separate
 things. But the terms for "heavens and Earth" are not about the people who reside there. When we talk about the
@@ -117585,8 +117670,34 @@ neighbour looks like. We are instructed to share the gospel in the following of 
 Jesus Christ (Mark 8:34-36) and the passing on of Jesus' teachings and commandments, discipling others (Matthew
 28:18-20).
 
-(no term)
-https://biblehub.com/interlinear/1_john/2-15.htm
+I John 2:15 (Interlinear)
+
+─────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration   Greek    Translation   Grammar
+─────────────────────────────────────────────────────────────────
+G3361         Mē               Μὴ        not          Adv
+G25           agapate          ἀγαπᾶτε   Love         V-PMA-2P
+G3588         ton              τὸν       the          Art-AMS
+G2889         kosmon           κόσμον ,  world        N-AMS
+G3366         mēde             μηδὲ      nor          Conj
+G3588         ta               τὰ        the things   Art-ANP
+G1722         en               ἐν        in           Prep
+G3588         tō               τῷ        the          Art-DMS
+G2889         kosmō            κόσμῳ .   world        N-DMS
+G1437         ean              ἐάν       If           Conj
+G5100         tis              τις       anyone       IPro-NMS
+G25           agapa            ἀγαπᾷ     should love  V-PSA-3S
+G3588         ton              τὸν       the          Art-AMS
+G2889         kosmon           κόσμον ,  world        N-AMS
+G3756         ouk              οὐκ       not          Adv
+G1510         estin            ἔστιν     is           V-PIA-3S
+G3588         hē               ἡ         the          Art-NFS
+G26           agapē            ἀγάπη     love         N-NFS
+G3588         tou              τοῦ       of the       Art-GMS
+G3962         Patros           Πατρὸς    Father       N-GMS
+G1722         en               ἐν        in           Prep
+G846          autō             αὐτῷ ;    him          PPro-DM3S
+─────────────────────────────────────────────────────────────────
 
 (no term)
 https://biblehub.com/greek/agapa_25.htm
@@ -117651,15 +117762,20 @@ goods, to love our neighbour in deed with those goods:
 
 54.2.2. Who Christians are called to agape love:
 
-• All people, even enemies (those who hate you)
+All people, even enemies (those who hate you)
+
 • https://biblehub.com/greek/agapa_25.htm
-• https://biblehub.com/interlinear/matthew/5-44.htm
-• Matthew 5:43-48 - You have heard that it was said, You shall love your neighbor and hate your enemy. But
-I say to you, Love your enemies and pray for those who persecute you, so that you may be sons of your
-Father who is in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the
-just and on the unjust. For if you love those who love you, what reward do you have? Do not even the tax
-collectors do the same? And if you greet only your brothers, what more are you doing than others? Do not
-even the Gentiles do the same? You therefore must be perfect, as your heavenly Father is perfect. (ESV)
+
+  Matthew 5:43-48 - You have heard that it was said, You shall love your neighbor and hate your enemy. But I say
+  to you, Love your enemies and pray for those who persecute you, so that you may be sons of your Father who is in
+  heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For
+  if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you
+  greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You
+  therefore must be perfect, as your heavenly Father is perfect. (ESV)
+
+Matthew 5:44 (Interlinear)
+I however say to you Love (G25 agapate) - (G3588 tous) enemies (G2190 echthrous) of you and pray for those
+persecuting you bless those cursing you good do to those spitefully accusing you and hating you
 
 We should honor and be respectful to everyone. But when we talk about the brotherhood, it means our family in
 Christ. We must love our family in Christ:
@@ -117821,10 +117937,32 @@ the world who come to abide in Christ are no longer "of the world":
   Romans 11:15 - For if their rejection means the reconciliation of the world, what will their acceptance mean but
   life from the dead? (ESV)
 
-I Corinthians 4:9 (Interlinear)]]
-I think for - God us - apostles last has exhibited as appointed to death because a spectacle (G2302 theatron) we
-have become (G1096 egenēthēmen) to the (G3588 tō) world (G2889 kosmō) both (G2532 kai) to angels (G32 angelois)
-and (G2532 kai) to men (G444 anthrōpois)
+I Corinthians 4:9 (Interlinear)
+
+─────────────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration      Greek          Translation      Grammar
+─────────────────────────────────────────────────────────────────────────────
+G1380         dokō             δοκῶ            I think             V-PIA-1S
+G1063         gar              γάρ ,           for                 Conj
+G3588         ho               ὁ               -                   Art-NMS
+G2316         Theos            Θεὸς            God                 N-NMS
+G1473         hēmas            ἡμᾶς            us                  PPro-A1P
+G3588         tous             τοὺς            -                   Art-AMP
+G652          apostolous       ἀποστόλους      apostles            N-AMP
+G2078         eschatous        ἐσχάτους        last                Adj-AMP
+G584          apedeixen        ἀπέδειξεν ,     has exhibited       V-AIA-3S
+G5613         hōs              ὡς              as                  Adv
+G1935         epithanatious    ἐπιθανατίους ,  appointed to death  Adj-AMP
+G3754         hoti             ὅτι             because             Conj
+G2302         theatron         θέατρον         a spectacle         N-NNS
+G1096         egenēthēmen      ἐγενήθημεν      we have become      V-AIP-1P
+G3588         tō               τῷ              to the              Art-DMS
+G2889         kosmō            κόσμῳ ,         world               N-DMS
+G2532         kai              καὶ             both                Conj
+G32           angelois         ἀγγέλοις        to angels           N-DMP
+G2532         kai              καὶ             and                 Conj
+G444          anthrōpois       ἀνθρώποις .     to men              N-DMP
+─────────────────────────────────────────────────────────────────────────────
 
 II Peter 3:6-8 does actually connect "world" to the world used for "heavens and Earth", so they're not separate
 things. But the terms for "heavens and Earth" are not about the people who reside there. When we talk about the
@@ -127237,7 +127375,7 @@ Just fast for God, and focus on God:
 Have a goal reason for fasting e.g. before baptism.
 
 Read
-https://bibletranslation.ws/down/Polycarp_Epistle_To_The_Philippians.pdf[Polycarp to the Philippians, Chapter 7]]
+Polycarp to the Philippians, Chapter 7
 
 Polycarp 7:2 (Greek)
 διὸ ἀπολιπόντες τὴν ματαιότητα τῶν πολλῶν καὶ τὰς ψευδοδιδασκαλίας ἐπὶ τὸν ἐξ ἀρχῆς ἡμῖν παραδοθέντα λόγον
@@ -130996,11 +131134,46 @@ We must walk in Jesus' commandments and believe that He came from God.
 65.3. We must agape love God, and our family in Christ and called to agape love even our enemies - How Christians
 agape love:
 
-• https://biblehub.com/interlinear/1_john/2-15.htm
-• https://biblehub.com/greek/agapa_25.htm
-• https://biblehub.com/greek/agapate_25.htm
-• https://biblehub.com/greek/26.htm
-• https://biblehub.com/greek/agape_n_26.htm
+I John 2:15 (Interlinear)
+
+─────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration   Greek    Translation   Grammar
+─────────────────────────────────────────────────────────────────
+G3361         Mē               Μὴ        not          Adv
+G25           agapate          ἀγαπᾶτε   Love         V-PMA-2P
+G3588         ton              τὸν       the          Art-AMS
+G2889         kosmon           κόσμον ,  world        N-AMS
+G3366         mēde             μηδὲ      nor          Conj
+G3588         ta               τὰ        the things   Art-ANP
+G1722         en               ἐν        in           Prep
+G3588         tō               τῷ        the          Art-DMS
+G2889         kosmō            κόσμῳ .   world        N-DMS
+G1437         ean              ἐάν       If           Conj
+G5100         tis              τις       anyone       IPro-NMS
+G25           agapa            ἀγαπᾷ     should love  V-PSA-3S
+G3588         ton              τὸν       the          Art-AMS
+G2889         kosmon           κόσμον ,  world        N-AMS
+G3756         ouk              οὐκ       not          Adv
+G1510         estin            ἔστιν     is           V-PIA-3S
+G3588         hē               ἡ         the          Art-NFS
+G26           agapē            ἀγάπη     love         N-NFS
+G3588         tou              τοῦ       of the       Art-GMS
+G3962         Patros           Πατρὸς    Father       N-GMS
+G1722         en               ἐν        in           Prep
+G846          autō             αὐτῷ ;    him          PPro-DM3S
+─────────────────────────────────────────────────────────────────
+
+(no term)
+https://biblehub.com/greek/agapa_25.htm
+
+(no term)
+https://biblehub.com/greek/agapate_25.htm
+
+(no term)
+https://biblehub.com/greek/26.htm
+
+(no term)
+https://biblehub.com/greek/agape_n_26.htm
 
   I Thessalonians 5:18 - give thanks in all circumstances; for this is the will of God in Christ Jesus for you.
   (ESV)
@@ -131036,15 +131209,20 @@ goods, to love our neighbour in deed with those goods:
 
 65.3.2. Who Christians are called to agape love:
 
-• All people, even enemies (those who hate you)
+All people, even enemies (those who hate you)
+
 • https://biblehub.com/greek/agapa_25.htm
-• https://biblehub.com/interlinear/matthew/5-44.htm
-• Matthew 5:43-48 - You have heard that it was said, You shall love your neighbor and hate your enemy. But
-I say to you, Love your enemies and pray for those who persecute you, so that you may be sons of your
-Father who is in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the
-just and on the unjust. For if you love those who love you, what reward do you have? Do not even the tax
-collectors do the same? And if you greet only your brothers, what more are you doing than others? Do not
-even the Gentiles do the same? You therefore must be perfect, as your heavenly Father is perfect. (ESV)
+
+  Matthew 5:43-48 - You have heard that it was said, You shall love your neighbor and hate your enemy. But I say
+  to you, Love your enemies and pray for those who persecute you, so that you may be sons of your Father who is in
+  heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For
+  if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you
+  greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You
+  therefore must be perfect, as your heavenly Father is perfect. (ESV)
+
+Matthew 5:44 (Interlinear)
+I however say to you Love (G25 agapate) - (G3588 tous) enemies (G2190 echthrous) of you and pray for those
+persecuting you bless those cursing you good do to those spitefully accusing you and hating you
 
 We should honor and be respectful to everyone. But when we talk about the brotherhood, it means our family in
 Christ. We must love our family in Christ:
@@ -148886,11 +149064,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-06 Sun 11:34
+Date: 2026-12-06 Sun 15:23
 
 Author: Shane Mulligan
 
-Created: 2026-12-06 Sun 12:02
+Created: 2026-12-06 Sun 15:29
 
 Validate
 
