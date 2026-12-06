@@ -74265,8 +74265,13 @@ into heaven and is at the right hand of God, with angels, authorities, and power
 to him. (ESV)
 • Obeying Jesus Christ's commandments are not 'dead works'. It's obedience / walking in obedient faith.
 
-Consider that if taking communion "by works" rather than "by faith" (without discerning the body), there would be
-problems:
+Consider that if in similar manner to the Jews who pursued the Law by works rather than by faith (Romans 9:30-32),
+a person takes communion "by works" without discerning the body (discerning the body is to do with having faith),
+then there would be problems. I do not believe that the sacraments of the Lord's Supper and of Baptism are merely
+symbolic but that what is happening in the heart is primary. Faith and obedience and the love of God in the heart
+are primary. We need to from the love of God in the heart, obediently be having faith in Jesus Christ abiding in
+the teachings and commandments of Christ from the heart. From that place does a person correctly take the
+sacraments:
 
   I Corinthians 11:22-32 - What! Do you not have houses to eat and drink in? Or do you despise the church of God
   and humiliate those who have nothing? What shall I say to you? Shall I commend you in this? No, I will not. For
@@ -149230,11 +149235,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-07 Mon 11:10
+Date: 2026-12-07 Mon 11:45
 
 Author: Shane Mulligan
 
-Created: 2026-12-07 Mon 11:16
+Created: 2026-12-07 Mon 11:47
 
 Validate
 
