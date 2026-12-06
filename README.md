@@ -955,6 +955,14 @@ To be not "under the law" we need to be led by the Spirit. As we are having fait
 
 > **[I John 3:3-11](https://www.biblegateway.com/passage/?search=1%20John%203%3A3-11&version=ESV)** - [&#8203;<sup>3</sup>](I John 3:3 (ESV)) And everyone who thus hopes in him purifies himself as he is pure. [&#8203;<sup>4</sup>](I John 3:4 (ESV)) Everyone who makes a practice of sinning also practices lawlessness; sin is lawlessness. [&#8203;<sup>5</sup>](I John 3:5 (ESV)) You know that he appeared to take away sins, and in him there is no sin. [&#8203;<sup>6</sup>](I John 3:6 (ESV)) No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or known him. [&#8203;<sup>7</sup>](I John 3:7 (ESV)) Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is righteous. [&#8203;<sup>8</sup>](I John 3:8 (ESV)) Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. [&#8203;<sup>9</sup>](I John 3:9 (ESV)) No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of God. [&#8203;<sup>10</sup>](I John 3:10 (ESV)) By this it is evident who are the children of God, and who are the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. [&#8203;<sup>11</sup>](I John 3:11 (ESV)) For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
+The hope, I believe, is that God will finish His work of sanctifying the person into doing His will as they hold faith in Jesus Christ and are abstaining from evil:
+
+> **[Hebrews 10:23](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A23&version=ESV)** - Let us hold fast the confession of our hope without wavering, for he who promised is faithful. (ESV)
+
+> **[I Thessalonians 5:22-24](https://www.biblegateway.com/passage/?search=1%20Thessalonians%205%3A22-24&version=ESV)** - Abstain from every form of evil. Now may the God of peace himself sanctify you completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus Christ. He who calls you is faithful; he will surely do it. (ESV)
+
+> **[Hebrews 10:14-25](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A14-25&version=ESV)** - For by a single offering he has perfected for all time those who are being sanctified. And the Holy Spirit also bears witness to us; for after saying, This is the covenant that I will make with them after those days, declares the Lord: I will put my laws on their hearts, and write them on their minds, then he adds, I will remember their sins and their lawless deeds no more. Where there is forgiveness of these, there is no longer any offering for sin. Therefore, brothers, since we have confidence to enter the holy places by the blood of Jesus, by the new and living way that he opened for us through the curtain, that is, through his flesh, and since we have a great priest over the house of God, let us draw near with a true heart in full assurance of faith, with our hearts sprinkled clean from an evil conscience and our bodies washed with pure water. Let us hold fast the confession of our hope without wavering, for he who promised is faithful. And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near. (ESV)
+
 -   **[youtube.com:  Walking in The Spirit {@ BrotherMikeMcGary } @time: 4 min 39 sec](https://youtube.com/watch?v=CPhngBNbw7I&t=279):** The kingdom of God is me putting myself
     under his rule doing what he tells us to
     do. If he says do not steal and I steal,
@@ -5132,9 +5140,8 @@ We must make it our aim to please God without hypocrisy (**[Luke 12:1-9](https:/
     to forgive: for we are before the eyes of our Lord and God, and we
     must all stand at the judgment-seat of Christ, and each man must
     give an account of himself.
-    
-    [Polycarp 6:3](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html)
-    Let us therefore so serve Him with fear and all reverence, as He
+
+-   **[Polycarp 6:3](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Let us therefore so serve Him with fear and all reverence, as He
     himself gave commandment and the Apostles who preached the Gospel to
     us and the prophets who proclaimed beforehand the coming of our Lord;
     being zealous as touching that which is good,
@@ -18550,9 +18557,12 @@ God makes us born-again of the Spirit so that we are now "able" to please God.
 
 Through the gospel, God's living Word causes us to be born-again (receive a new heart and a new spirit):
 
-> **[I Peter 1:3-5](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A3-5&version=ESV)** - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being guarded through faith for a salvation ready to be revealed in the last time. (ESV)
+0 **[I Peter 1:3-5](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A3-5&version=ESV)** - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being guarded through faith for a salvation ready to be revealed in the last time. (ESV)
+\#+END\_QUOTE
 
 > **[I Peter 1:23](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A23&version=ESV)** - since you have been born again, not of perishable seed but of imperishable, through the living and abiding word of God; (ESV)
+
+> **[Hebrews 12:9](https://www.biblegateway.com/passage/?search=Hebrews%2012%3A9&version=ESV)** - Besides this, we have had earthly fathers who disciplined us and we respected them. Shall we not much more **be subject to the Father of spirits and live?** (ESV)
 
 > **[I Peter 1:13-25](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13-25&version=ESV)** - Therefore, preparing your minds for action, and being sober-minded, set your hope fully on the grace that will be brought to you at the revelation of Jesus Christ. As obedient children, do not be conformed to the passions of your former ignorance, but as he who called you is holy, you also be holy in all your conduct, since it is written, You shall be holy, for I am holy. And if you call on him as Father who judges impartially according to each one's deeds, conduct yourselves with fear throughout the time of your exile, knowing that you were ransomed from the futile ways inherited from your forefathers, not with perishable things such as silver or gold, but with the precious blood of Christ, like that of a lamb without blemish or spot. He was foreknown before the foundation of the world but was made manifest in the last times for your sake, who through him are believers in God, who raised him from the dead and gave him glory, so that your faith and hope are in God. Having purified your souls by your obedience to the truth for a sincere brotherly love, love one another earnestly from a pure heart, since you have been born again, not of perishable seed but of imperishable, through the living and abiding word of God; for All flesh is like grass and all its glory like the flower of grass. The grass withers, and the flower falls, but the word of the Lord remains forever. And this word is the good news that was preached to you. (ESV)
 
@@ -18720,6 +18730,14 @@ For sure, salvation is about believing loyalty. And salvation isn't gained by mo
 > **[John 8:34-35,36,42,51](https://www.biblegateway.com/passage/?search=John%208%3A34-35%2C36%2C42%2C51&version=ESV)** - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to sin. The slave does not remain in the house forever; the son remains forever. So if the Son sets you free, you will be free indeed. Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own accord, but he sent me. Truly, truly, I say to you, if anyone keeps my word, he will never see death. (ESV)
 
 > **[I John 3:1-11](https://www.biblegateway.com/passage/?search=1%20John%203%3A1-11&version=ESV)** - See what kind of love the Father has given to us, that we should be called children of God; and so we are. The reason why the world does not know us is that it did not know him. Beloved, we are God's children now, and what we will be has not yet appeared; but we know that <ins>when he appears we shall be like him, because we shall see him as he is.</ins> And **everyone who thus hopes in him purifies himself as he is pure**. Everyone who makes a practice of sinning also practices lawlessness; sin is lawlessness. You know that he appeared to take away sins, and in him there is no sin. No one who abides in him keeps on sinning; <ins>no one who keeps on sinning has either seen him or *known* him.</ins> Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is righteous. Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of God. By this it is evident who are the children of God, and who are the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. For this is the message that you have heard from the beginning, that we should love one another. (ESV)
+
+The hope, I believe, is that God will finish His work of sanctifying the person into doing His will as they hold faith in Jesus Christ and are abstaining from evil:
+
+> **[Hebrews 10:23](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A23&version=ESV)** - Let us hold fast the confession of our hope without wavering, for he who promised is faithful. (ESV)
+
+> **[I Thessalonians 5:22-24](https://www.biblegateway.com/passage/?search=1%20Thessalonians%205%3A22-24&version=ESV)** - Abstain from every form of evil. Now may the God of peace himself sanctify you completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus Christ. He who calls you is faithful; he will surely do it. (ESV)
+
+> **[Hebrews 10:14-25](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A14-25&version=ESV)** - For by a single offering he has perfected for all time those who are being sanctified. And the Holy Spirit also bears witness to us; for after saying, This is the covenant that I will make with them after those days, declares the Lord: I will put my laws on their hearts, and write them on their minds, then he adds, I will remember their sins and their lawless deeds no more. Where there is forgiveness of these, there is no longer any offering for sin. Therefore, brothers, since we have confidence to enter the holy places by the blood of Jesus, by the new and living way that he opened for us through the curtain, that is, through his flesh, and since we have a great priest over the house of God, let us draw near with a true heart in full assurance of faith, with our hearts sprinkled clean from an evil conscience and our bodies washed with pure water. Let us hold fast the confession of our hope without wavering, for he who promised is faithful. And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near. (ESV)
 
 -   **Dr. Michael S. Heiser:** The gospel isn't here so that you can keep on sinning (**[John 5:6-15](https://www.biblegateway.com/passage/?search=John%205%3A6-15&version=ESV)**). The gospel is what it is so that you know it is not performance-based. You can be at your worst and Christ still died for you.
 
@@ -24938,7 +24956,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org6e49c3d) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org74f79cc) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -32320,7 +32338,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org2094385).
+I didn't know but it turned out to be the last day of my [sentence](#org9366b04).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -50186,11 +50204,22 @@ We're not being justified by our works - we've already been redeemed, but we do 
 We accept that God justifies us, given we place our faith in Jesus, and that means trusting Jesus.
 Then we continue following Jesus out of faithful obedience.
 
-All of these I believe belong under the umbrella of faith, not works:
+Considering the heart motivations are of primary importance when taking the Lord's Supper or when getting baptised,
+all of these I believe belong under the umbrella of faith, not works:
 
 -   Taking communion is not 'dead works'. It's obedience / walking in obedient faith.
+    -   **[John 6:55-56](https://www.biblegateway.com/passage/?search=John%206%3A55-56&version=ESV)** - For my flesh is true food, and my blood is true drink. **Whoever feeds on my flesh and drinks my blood abides in me, and I in him**. (ESV)
+    -   **[John 5:24](https://www.biblegateway.com/passage/?search=John%205%3A24&version=ESV)** - Truly, truly, I say to you, whoever hears my word and believes him who sent me has eternal life. He does not come into judgment, but has passed from death to life. (ESV)
+    -   **[I John 3:22-23](https://www.biblegateway.com/passage/?search=1%20John%203%3A22-23&version=ESV)** - and whatever we ask we receive from him, because we keep his commandments and do what pleases him. And this is his commandment, that we believe in the name of his Son Jesus Christ and love one another, just as he has commanded us. (ESV)
 -   Getting baptised is not 'dead works'. It's obedience / walking in obedient faith.
+    -   **[I Peter 3:17-22](https://www.biblegateway.com/passage/?search=1%20Peter%203%3A17-22&version=ESV)** - For it is better to suffer for doing good, if that should be God's will, than for doing evil. For Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God, being put to death in the flesh but made alive in the spirit, in which he went and proclaimed to the spirits in prison, because they formerly did not obey, when God's patience waited in the days of Noah, while the ark was being prepared, in which a few, that is, eight persons, were brought safely through water. Baptism, which corresponds to this, now saves you, **not as a removal of dirt from the body but as an appeal to God for a good conscience,** through the resurrection of Jesus Christ, who has gone into heaven and is at the right hand of God, with angels, authorities, and powers having been subjected to him. (ESV)
 -   Obeying Jesus Christ's commandments are not 'dead works'. It's obedience / walking in obedient faith.
+
+Consider that if taking communion "by works" rather than "by faith" (without discerning the body), there would be problems:
+
+> **[I Corinthians 11:22-32](https://www.biblegateway.com/passage/?search=1%20Corinthians%2011%3A22-32&version=ESV)** - What! Do you not have houses to eat and drink in? Or do you despise the church of God and humiliate those who have nothing? What shall I say to you? Shall I commend you in this? No, I will not. For I received from the Lord what I also delivered to you, that the Lord Jesus on the night when he was betrayed took bread, and when he had given thanks, he broke it, and said, This is my body which is for you. Do this in remembrance of me. In the same way also he took the cup, after supper, saying, This cup is the new covenant in my blood. Do this, as often as you drink it, in remembrance of me. For as often as you eat this bread and drink the cup, you proclaim the Lord's death until he comes. Whoever, therefore, eats the bread or drinks the cup of the Lord in an unworthy manner will be guilty of profaning the body and blood of the Lord. Let a person examine himself, then, and so eat of the bread and drink of the cup. For anyone who eats and drinks without discerning (**[G1252 diakrinó](https://biblehub.com/greek/1252.htm)**) the body eats and drinks judgment on himself. That is why many of you are weak and ill, and some have died. But **if we judged ourselves truly, we would not be judged.** But when we are judged by the Lord, we are disciplined so that we may not be condemned along with the world. (ESV)
+
+> **[Romans 9:32-33](https://www.biblegateway.com/passage/?search=Romans%209%3A32-33&version=ESV)** - Why? Because they did not pursue it by faith, but as if it were based on works. They have stumbled over the stumbling stone, as it is written, Behold, I am laying in Zion a stone of stumbling, and a rock of offense; and whoever believes in him will not be put to shame. (ESV)
 
 Faith presses on, faithful to Jesus, walking in the manner which Jesus walked - even to spend the rest of the time on earth being obedient to Jesus to know Jesus and the power of His resurrection, becoming like Him in His death (i.e. being faithful to God, stopping sin, exercising righteousness, becoming a scapegoat (**[James 5:6](https://www.biblegateway.com/passage/?search=James%205%3A6&version=ESV)**), even to death like the Apostles, sharing in His sufferings, living has He lived) and His resurrection:
 
@@ -60382,7 +60411,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org60de27e)
+See: [33.4.1](#orgca00cd9)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -84441,7 +84470,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org60de27e)
+See: [33.4.1](#orgca00cd9)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -87226,7 +87255,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org016ffe7) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#orgd8e9c3d) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -90625,11 +90654,17 @@ We purify ourselves as we have faith in Jesus:
 
 > **[I John 3:3](https://www.biblegateway.com/passage/?search=1%20John%203%3A3&version=ESV)** - And everyone who thus hopes in him purifies himself as he is pure.
 
-Having purified ourselves by obedience to the truth:
+The hope, I believe, is that God will finish His work of sanctifying the person into doing His will as they hold faith in Jesus Christ and are abstaining from evil:
+
+> **[Hebrews 10:23](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A23&version=ESV)** - Let us hold fast the confession of our hope without wavering, for he who promised is faithful. (ESV)
+
+> **[I Thessalonians 5:22-24](https://www.biblegateway.com/passage/?search=1%20Thessalonians%205%3A22-24&version=ESV)** - Abstain from every form of evil. Now may the God of peace himself sanctify you completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus Christ. He who calls you is faithful; he will surely do it. (ESV)
+
+> **[Hebrews 10:14-25](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A14-25&version=ESV)** - For by a single offering he has perfected for all time those who are being sanctified. And the Holy Spirit also bears witness to us; for after saying, This is the covenant that I will make with them after those days, declares the Lord: I will put my laws on their hearts, and write them on their minds, then he adds, I will remember their sins and their lawless deeds no more. Where there is forgiveness of these, there is no longer any offering for sin. Therefore, brothers, since we have confidence to enter the holy places by the blood of Jesus, by the new and living way that he opened for us through the curtain, that is, through his flesh, and since we have a great priest over the house of God, let us draw near with a true heart in full assurance of faith, with our hearts sprinkled clean from an evil conscience and our bodies washed with pure water. Let us hold fast the confession of our hope without wavering, for he who promised is faithful. And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near. (ESV)
 
 This here says we must obey for the sake of purification of our souls even after being born-again:
 
-> **[I Peter 1:22-23](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A22-23&version=ESV)** - Having purified your souls by your obedience to the truth for a sincere brotherly love, love one another earnestly from a pure heart, since you have been born again, not of perishable seed but of imperishable, through the living and abiding word of God;
+> **[I Peter 1:22-23](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A22-23&version=ESV)** - **Having purified your souls by your obedience to the truth** for a sincere brotherly love, love one another earnestly from a pure heart, since you have been born again, not of perishable seed but of imperishable, through the living and abiding word of God;
 
 And Jesus instructs us to have an obedient heart if we want to know that Jesus' teaching is from God:
 
@@ -96854,7 +96889,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org016ffe7) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#orgd8e9c3d) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -98694,7 +98729,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgc32efeb)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orge94bb6c)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

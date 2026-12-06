@@ -1768,6 +1768,28 @@ the fruit of the Spirit (Romans 15:13), and since there is no law against the fr
   devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. ^11
   For this is the message that you have heard from the beginning, that we should love one another. (ESV)
 
+The hope, I believe, is that God will finish His work of sanctifying the person into doing His will as they hold
+faith in Jesus Christ and are abstaining from evil:
+
+  Hebrews 10:23 - Let us hold fast the confession of our hope without wavering, for he who promised is faithful.
+  (ESV)
+
+  I Thessalonians 5:22-24 - Abstain from every form of evil. Now may the God of peace himself sanctify you
+  completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus
+  Christ. He who calls you is faithful; he will surely do it. (ESV)
+
+  Hebrews 10:14-25 - For by a single offering he has perfected for all time those who are being sanctified. And
+  the Holy Spirit also bears witness to us; for after saying, This is the covenant that I will make with them
+  after those days, declares the Lord: I will put my laws on their hearts, and write them on their minds, then he
+  adds, I will remember their sins and their lawless deeds no more. Where there is forgiveness of these, there is
+  no longer any offering for sin. Therefore, brothers, since we have confidence to enter the holy places by the
+  blood of Jesus, by the new and living way that he opened for us through the curtain, that is, through his flesh,
+  and since we have a great priest over the house of God, let us draw near with a true heart in full assurance of
+  faith, with our hearts sprinkled clean from an evil conscience and our bodies washed with pure water. Let us
+  hold fast the confession of our hope without wavering, for he who promised is faithful. And let us consider how
+  to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but
+  encouraging one another, and all the more as you see the Day drawing near. (ESV)
+
 youtube.com: Walking in The Spirit {@ BrotherMikeMcGary } @time: 4 min 39 sec
 
 The kingdom of God is me putting myself under his rule doing what he tells us to do. If he says do not steal and I
@@ -8557,14 +8579,14 @@ We must make it our aim to please God without hypocrisy (Luke 12:1-9, II Timothy
   II Timothy 2:5 - An athlete is not crowned unless he competes according to the rules. (ESV)
 
 Polycarp 6:2
-
 If then we entreat the Lord that He would forgive us, we also ought to forgive: for we are before the eyes of our
 Lord and God, and we must all stand at the judgment-seat of Christ, and each man must give an account of himself.
 
-Polycarp 6:3 Let us therefore so serve Him with fear and all reverence, as He himself gave commandment and the
-Apostles who preached the Gospel to us and the prophets who proclaimed beforehand the coming of our Lord; being
-zealous as touching that which is good, abstaining from offenses and from the false brethren and from them that
-bear the name of the Lord in hypocrisy, who lead foolish men astray.
+Polycarp 6:3
+Let us therefore so serve Him with fear and all reverence, as He himself gave commandment and the Apostles who
+preached the Gospel to us and the prophets who proclaimed beforehand the coming of our Lord; being zealous as
+touching that which is good, abstaining from offenses and from the false brethren and from them that bear the name
+of the Lord in hypocrisy, who lead foolish men astray.
 
 And it's apart from the ^(G5565 chōris) the works of the law that we are justified by:
 
@@ -29542,13 +29564,16 @@ us born-again of the Spirit so that we are now "able" to please God.
 
 Through the gospel, God's living Word causes us to be born-again (receive a new heart and a new spirit):
 
-  I Peter 1:3-5 - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has
-  caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an
-  inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being
-  guarded through faith for a salvation ready to be revealed in the last time. (ESV)
+0 I Peter 1:3-5 - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has
+caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an
+inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being
+guarded through faith for a salvation ready to be revealed in the last time. (ESV) #+END_QUOTE
 
   I Peter 1:23 - since you have been born again, not of perishable seed but of imperishable, through the living
   and abiding word of God; (ESV)
+
+  Hebrews 12:9 - Besides this, we have had earthly fathers who disciplined us and we respected them. Shall we not
+  much more be subject to the Father of spirits and live? (ESV)
 
   I Peter 1:13-25 - Therefore, preparing your minds for action, and being sober-minded, set your hope fully on the
   grace that will be brought to you at the revelation of Jesus Christ. As obedient children, do not be conformed
@@ -29889,6 +29914,28 @@ cleansing, it's still necessary to retain "believing loyalty" to God:
   God. By this it is evident who are the children of God, and who are the children of the devil: whoever does not
   practice righteousness is not of God, nor is the one who does not love his brother. For this is the message that
   you have heard from the beginning, that we should love one another. (ESV)
+
+The hope, I believe, is that God will finish His work of sanctifying the person into doing His will as they hold
+faith in Jesus Christ and are abstaining from evil:
+
+  Hebrews 10:23 - Let us hold fast the confession of our hope without wavering, for he who promised is faithful.
+  (ESV)
+
+  I Thessalonians 5:22-24 - Abstain from every form of evil. Now may the God of peace himself sanctify you
+  completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus
+  Christ. He who calls you is faithful; he will surely do it. (ESV)
+
+  Hebrews 10:14-25 - For by a single offering he has perfected for all time those who are being sanctified. And
+  the Holy Spirit also bears witness to us; for after saying, This is the covenant that I will make with them
+  after those days, declares the Lord: I will put my laws on their hearts, and write them on their minds, then he
+  adds, I will remember their sins and their lawless deeds no more. Where there is forgiveness of these, there is
+  no longer any offering for sin. Therefore, brothers, since we have confidence to enter the holy places by the
+  blood of Jesus, by the new and living way that he opened for us through the curtain, that is, through his flesh,
+  and since we have a great priest over the house of God, let us draw near with a true heart in full assurance of
+  faith, with our hearts sprinkled clean from an evil conscience and our bodies washed with pure water. Let us
+  hold fast the confession of our hope without wavering, for he who promised is faithful. And let us consider how
+  to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but
+  encouraging one another, and all the more as you see the Day drawing near. (ESV)
 
 Dr. Michael S. Heiser
 The gospel isn't here so that you can keep on sinning (John 5:6-15). The gospel is what it is so that you know it
@@ -74195,11 +74242,48 @@ out of ongoing faith, ongoing obedience:
 We accept that God justifies us, given we place our faith in Jesus, and that means trusting Jesus. Then we
 continue following Jesus out of faithful obedience.
 
-All of these I believe belong under the umbrella of faith, not works:
+Considering the heart motivations are of primary importance when taking the Lord's Supper or when getting
+baptised, all of these I believe belong under the umbrella of faith, not works:
 
 • Taking communion is not 'dead works'. It's obedience / walking in obedient faith.
+• John 6:55-56 - For my flesh is true food, and my blood is true drink. Whoever feeds on my flesh and
+drinks my blood abides in me, and I in him. (ESV)
+• John 5:24 - Truly, truly, I say to you, whoever hears my word and believes him who sent me has eternal
+life. He does not come into judgment, but has passed from death to life. (ESV)
+• I John 3:22-23 - and whatever we ask we receive from him, because we keep his commandments and do what
+pleases him. And this is his commandment, that we believe in the name of his Son Jesus Christ and love
+one another, just as he has commanded us. (ESV)
 • Getting baptised is not 'dead works'. It's obedience / walking in obedient faith.
+• I Peter 3:17-22 - For it is better to suffer for doing good, if that should be God's will, than for doing
+evil. For Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us
+to God, being put to death in the flesh but made alive in the spirit, in which he went and proclaimed to
+the spirits in prison, because they formerly did not obey, when God's patience waited in the days of
+Noah, while the ark was being prepared, in which a few, that is, eight persons, were brought safely
+through water. Baptism, which corresponds to this, now saves you, not as a removal of dirt from the body
+but as an appeal to God for a good conscience, through the resurrection of Jesus Christ, who has gone
+into heaven and is at the right hand of God, with angels, authorities, and powers having been subjected
+to him. (ESV)
 • Obeying Jesus Christ's commandments are not 'dead works'. It's obedience / walking in obedient faith.
+
+Consider that if taking communion "by works" rather than "by faith" (without discerning the body), there would be
+problems:
+
+  I Corinthians 11:22-32 - What! Do you not have houses to eat and drink in? Or do you despise the church of God
+  and humiliate those who have nothing? What shall I say to you? Shall I commend you in this? No, I will not. For
+  I received from the Lord what I also delivered to you, that the Lord Jesus on the night when he was betrayed
+  took bread, and when he had given thanks, he broke it, and said, This is my body which is for you. Do this in
+  remembrance of me. In the same way also he took the cup, after supper, saying, This cup is the new covenant in
+  my blood. Do this, as often as you drink it, in remembrance of me. For as often as you eat this bread and drink
+  the cup, you proclaim the Lord's death until he comes. Whoever, therefore, eats the bread or drinks the cup of
+  the Lord in an unworthy manner will be guilty of profaning the body and blood of the Lord. Let a person examine
+  himself, then, and so eat of the bread and drink of the cup. For anyone who eats and drinks without discerning
+  (G1252 diakrinó) the body eats and drinks judgment on himself. That is why many of you are weak and ill, and
+  some have died. But if we judged ourselves truly, we would not be judged. But when we are judged by the Lord, we
+  are disciplined so that we may not be condemned along with the world. (ESV)
+
+  Romans 9:32-33 - Why? Because they did not pursue it by faith, but as if it were based on works. They have
+  stumbled over the stumbling stone, as it is written, Behold, I am laying in Zion a stone of stumbling, and a
+  rock of offense; and whoever believes in him will not be put to shame. (ESV)
 
 Faith presses on, faithful to Jesus, walking in the manner which Jesus walked - even to spend the rest of the time
 on earth being obedient to Jesus to know Jesus and the power of His resurrection, becoming like Him in His death
@@ -129893,7 +129977,27 @@ We purify ourselves as we have faith in Jesus:
 
   I John 3:3 - And everyone who thus hopes in him purifies himself as he is pure.
 
-Having purified ourselves by obedience to the truth:
+The hope, I believe, is that God will finish His work of sanctifying the person into doing His will as they hold
+faith in Jesus Christ and are abstaining from evil:
+
+  Hebrews 10:23 - Let us hold fast the confession of our hope without wavering, for he who promised is faithful.
+  (ESV)
+
+  I Thessalonians 5:22-24 - Abstain from every form of evil. Now may the God of peace himself sanctify you
+  completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus
+  Christ. He who calls you is faithful; he will surely do it. (ESV)
+
+  Hebrews 10:14-25 - For by a single offering he has perfected for all time those who are being sanctified. And
+  the Holy Spirit also bears witness to us; for after saying, This is the covenant that I will make with them
+  after those days, declares the Lord: I will put my laws on their hearts, and write them on their minds, then he
+  adds, I will remember their sins and their lawless deeds no more. Where there is forgiveness of these, there is
+  no longer any offering for sin. Therefore, brothers, since we have confidence to enter the holy places by the
+  blood of Jesus, by the new and living way that he opened for us through the curtain, that is, through his flesh,
+  and since we have a great priest over the house of God, let us draw near with a true heart in full assurance of
+  faith, with our hearts sprinkled clean from an evil conscience and our bodies washed with pure water. Let us
+  hold fast the confession of our hope without wavering, for he who promised is faithful. And let us consider how
+  to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but
+  encouraging one another, and all the more as you see the Day drawing near. (ESV)
 
 This here says we must obey for the sake of purification of our souls even after being born-again:
 
@@ -149126,11 +149230,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-06 Sun 17:26
+Date: 2026-12-07 Mon 11:10
 
 Author: Shane Mulligan
 
-Created: 2026-12-06 Sun 17:29
+Created: 2026-12-07 Mon 11:16
 
 Validate
 
