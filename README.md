@@ -86,13 +86,31 @@ We are God's friends if we love in the way He has commanded us:
 
 > **[Romans 3:25](https://www.biblegateway.com/passage/?search=Romans%203%3A25&version=ESV)** - whom God put forward as a propitiation by his blood, to be received by faith. This was to show God's righteousness, because in his divine forbearance he had passed over former sins. (ESV)
 
-Real faith in God and in Jesus Christ His Son is receiving, believing, trusting Jesus **and** His words. If a person is doing that then they are obeying the Gospel of Jesus Christ:
+The Gospel is Jesus Christ and His words and His deeds!
+
+> **[Mark 1:14-15](https://www.biblegateway.com/passage/?search=Mark%201%3A14-15&version=ESV)** - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying, “The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.” (ESV)
+
+Imitating God, imitating His love, we should bear with people in hope that they will repent and put their faith in Jesus. Jesus Christ says in Revelation, "I gave her time to repent." ([Revelation of John 2:21](https://www.biblegateway.com/passage/?search=Revelation%202%3A21&version=ESV)) God giving us time to repent is grace.
+
+Real faith in God and in Jesus Christ His Son is receiving, believing, trusting Jesus and His words. If a person is doing that then they are obeying the Gospel of Jesus Christ:
 
 > **[John 5:24](https://www.biblegateway.com/passage/?search=John%205%3A24&version=ESV)** - Truly, truly, I say to you, whoever hears my word and believes him who sent me has eternal life. He does not come into judgment, but has passed from death to life. (ESV)
 
-> **[John 12:44-50](https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV)** - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me. And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me may not remain in darkness. If anyone hears my words and does not keep them, I do not judge him; for I did not come to judge the world but to save the world. The one who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last day. For I have not spoken on my own authority, but **the Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me.** (ESV)
+> **[John 12:44-50](https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV)** - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me. And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me may not remain in darkness. If anyone hears my words and does not keep them, I do not judge him; for I did not come to judge the world but to save the world. The one who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last day. For I have not spoken on my own authority, but the Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me. (ESV)
 
-> **[Romans 10:14-21](https://www.biblegateway.com/passage/?search=Romans%2010%3A14-21&version=ESV)** - **But how are they to call on him in whom they have not believed?** And how are they to believe in him of whom they have never heard? And how are they to hear without someone preaching? And how are they to preach unless they are sent? As it is written, How beautiful are the feet of those who preach the good news! But they have not all obeyed the gospel. For Isaiah says, Lord, who has believed what he has heard from us? So faith comes from hearing, and hearing through the word of Christ. But I ask, have they not heard? Indeed they have, for Their voice has gone out to all the earth, and their words to the ends of the world. But I ask, did Israel not understand? First Moses says, I will make you jealous of those who are not a nation; with a foolish nation I will make you angry. Then Isaiah is so bold as to say, I have been found by those who did not seek me; I have shown myself to those who did not ask for me. But of Israel he says, All day long I have held out my hands to a disobedient and contrary people. (ESV)
+> **[Romans 10:14-21](https://www.biblegateway.com/passage/?search=Romans%2010%3A14-21&version=ESV)** - But how are they to call on him in whom they have not believed? And how are they to believe in him of whom they have never heard? And how are they to hear without someone preaching? And how are they to preach unless they are sent? As it is written, How beautiful are the feet of those who preach the good news! But they have not all obeyed the gospel. For Isaiah says, Lord, who has believed what he has heard from us? So faith comes from hearing, and hearing through the word of Christ. But I ask, have they not heard? Indeed they have, for Their voice has gone out to all the earth, and their words to the ends of the world. But I ask, did Israel not understand? First Moses says, I will make you jealous of those who are not a nation; with a foolish nation I will make you angry. Then Isaiah is so bold as to say, I have been found by those who did not seek me; I have shown myself to those who did not ask for me. But of Israel he says, All day long I have held out my hands to a disobedient and contrary people. (ESV)
+
+> **[I John 5:10-13](https://www.biblegateway.com/passage/?search=1%20John%205%3A10-13&version=ESV)** - Whoever believes (G4100 pisteuōn - is believing (verb)) in the Son of God has the testimony in himself. Whoever does not believe God has made him a liar, because he has not believed in the testimony that God has borne concerning his Son. And this is the testimony, that God gave us eternal life, and this life is in his Son. Whoever has the Son has life; whoever does not have the Son of God does not have life. I write these things to you who believe in the name of the Son of God that you may know that you have eternal life. (ESV)
+
+> **[Mark 9:7](https://www.biblegateway.com/passage/?search=Mark%209%3A7&version=ESV)** - And a cloud overshadowed them, and a voice came out of the cloud, This is my beloved Son; listen to him.
+
+> **[Luke 9:35](https://www.biblegateway.com/passage/?search=Luke%209%3A35&version=ESV)** - And a voice came out of the cloud, saying, This is my Son, my Chosen One; listen to him!
+
+> **[John 1:12-13](https://www.biblegateway.com/passage/?search=John%201%3A12-13&version=ESV)** - But to all who did receive him, who believed in his name, he gave the right to become children of God, who were born, not of blood nor of the will of the flesh nor of the will of man, but of God. (ESV)
+
+> **[I John 3:21-24](https://www.biblegateway.com/passage/?search=1%20John%203%3A21-24&version=ESV)** - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask we receive from him, because we keep his commandments and do what pleases him. And this is his commandment, that we believe in the name of his Son Jesus Christ and love one another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this we know that he abides in us, by the Spirit whom he has given us. (ESV)
+
+> **[John 8:31-32](https://www.biblegateway.com/passage/?search=John%208%3A31-32&version=ESV)** - So Jesus was saying to those Jews who had believed Him, “If you continue in My word, then you are truly disciples of Mine; and you will know the truth, and the truth will make you free.” (NASB)
 
 -   **[youtube.com:  What Is the Gospel ? The Royal Proclamation {@ preservedwordministries1270 } @time: 4 min 22 sec](https://youtube.com/watch?v=oFPQ6KUvIUI&t=262):** The gospel is the royal proclamation that the Rightful King, Jesus Christ, has come from heaven to establish God's sovereign kingdom right here and right now - and because He is King, every person is commanded to step down from ruling themselves, bow the knee in loyal obedience to Him, and be rescued out of the kingdom of darkness into His Kingdom.
 
@@ -106,7 +124,7 @@ The trusting, believing, loving of the truth of Jesus Christ must continue:
 
 -   [G4100 πιστεύων (pisteuōn)](https://biblehub.com/greek/pisteuo_n_4100.htm): This is the present participle form of the verb "πιστεύω" ([G4100 pisteuō](https://biblehub.com/greek/4100.htm)), meaning "to trust" / "to believe" / "to have faith." In the participle form, it functions as a verbal adjective and can be translated as "believing" / "trusting."
 
-> **[I John 5:10-13](https://www.biblegateway.com/passage/?search=1%20John%205%3A10-13&version=ESV)** - Whoever believes ([G4100 pisteuōn](https://biblehub.com/greek/pisteuo_n_4100.htm) - *is believing (verb)*) in the Son of God has the testimony in himself
+> **[I John 5:10-13](https://www.biblegateway.com/passage/?search=1%20John%205%3A10-13&version=ESV)** - Whoever believes ([G4100 pisteuōn](https://biblehub.com/greek/pisteuo_n_4100.htm) - *is believing (verb)*) in the Son of God has the testimony in himself. Whoever does not believe God has made him a liar, because he has not believed in the testimony that God has borne concerning his Son. And this is the testimony, that God gave us eternal life, and this life is in his Son. Whoever has the Son has life; whoever does not have the Son of God does not have life. I write these things to you who believe in the name of the Son of God that you may know that you have eternal life. (ESV)
 
 > **[John 3:13-20](https://www.biblegateway.com/passage/?search=John%203%3A13-20&version=ESV)** - No one has ascended into heaven except he who descended from heaven, the Son of Man. And as Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may have eternal life. For God so loved the world, that he gave his only Son, that whoever believes ([G4100 pisteuōn](https://biblehub.com/greek/pisteuo_n_4100.htm) - *is believing (verb)*)] in him should not perish but have eternal life. For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him. Whoever believes in him is not condemned, but whoever does not believe is condemned already, because he has not believed in the name of the only Son of God. And this is the judgment: the light has come into the world, and people loved the darkness rather than the light because their deeds were evil. For everyone who does wicked things hates the light and does not come to the light, lest his deeds should be exposed. (ESV)
 
@@ -618,8 +636,8 @@ Indeed, even after being born-again by God's grace, we are instructed to do God'
     railing for railing or blow for blow or cursing for cursing;
 
 -   **Journal <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-02 Wed 12:26&gt;</span></span>:** While a person can't "work their way to heaven on their own merit apart from Jesus' merit",
-    I think that a person comes to Jesus by practicing the truth, learning from Father God ([John 6:45](https://www.biblegateway.com/passage/?search=John%206%3A45&version=ESV), [John 5:46](https://www.biblegateway.com/passage/?search=John%205%3A46&version=ESV)),
-    and may also come to Jesus Christ doing the truth (**[John 1:23](https://www.biblegateway.com/passage/?search=John%201%3A23&version=ESV)**, **[John 5:42-47](https://www.biblegateway.com/passage/?search=John%205%3A42-47&version=ESV)**) which may involve doing deeds and observing commandments ([Acts 10:22](https://www.biblegateway.com/passage/?search=Acts%2010%3A22&version=ESV)),
+    I think that a person comes to Jesus by practicing the truth, learning from Father God (**[Matthew 21:24-32](https://www.biblegateway.com/passage/?search=Matthew%2021%3A24-32&version=ESV)**, **[John 5:42-47](https://www.biblegateway.com/passage/?search=John%205%3A42-47&version=ESV)**, [John 6:45](https://www.biblegateway.com/passage/?search=John%206%3A45&version=ESV)),
+    and may also come to Jesus Christ doing the truth (**[John 1:23](https://www.biblegateway.com/passage/?search=John%201%3A23&version=ESV)**, **[John 5:42-47](https://www.biblegateway.com/passage/?search=John%205%3A42-47&version=ESV)**) which may involve doing deeds and observing commandments ([Acts 10:22](https://www.biblegateway.com/passage/?search=Acts%2010%3A22&version=ESV), **[Job 1:1](https://www.biblegateway.com/passage/?search=Job%201%3A1&version=ESV)**),
     but upon encountering the Lord Jesus Christ must submit to God's righteousness
     and receive Jesus for who He is (the Christ, the Son of God, the Son of Man, God's only-begotten Son with whom He is pleased).
     Then Jesus Christ brings a person to Father God as they follow Jesus.
@@ -963,6 +981,8 @@ The hope, I believe, is that God will finish His work of sanctifying the person 
 
 > **[Hebrews 10:14-25](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A14-25&version=ESV)** - For by a single offering he has perfected for all time those who are being sanctified. And the Holy Spirit also bears witness to us; for after saying, This is the covenant that I will make with them after those days, declares the Lord: I will put my laws on their hearts, and write them on their minds, then he adds, I will remember their sins and their lawless deeds no more. Where there is forgiveness of these, there is no longer any offering for sin. Therefore, brothers, since we have confidence to enter the holy places by the blood of Jesus, by the new and living way that he opened for us through the curtain, that is, through his flesh, and since we have a great priest over the house of God, let us draw near with a true heart in full assurance of faith, with our hearts sprinkled clean from an evil conscience and our bodies washed with pure water. Let us hold fast the confession of our hope without wavering, for he who promised is faithful. And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near. (ESV)
 
+> **[Job 1:1](https://www.biblegateway.com/passage/?search=Job%201%3A1&version=ESV)** - [&#8203;<sup>1:1</sup>](Job 1:1 (ESV)) There was a man in the land of Uz whose name was Job, and that man was blameless and upright, one who feared God and turned away from evil. (ESV)
+
 -   **[youtube.com:  Walking in The Spirit {@ BrotherMikeMcGary } @time: 4 min 39 sec](https://youtube.com/watch?v=CPhngBNbw7I&t=279):** The kingdom of God is me putting myself
     under his rule doing what he tells us to
     do. If he says do not steal and I steal,
@@ -1009,6 +1029,8 @@ God makes a believer born-again at some point as they are believing, and this is
 God disciplines every son He receives:
 
 > **[Hebrews 12:3-11](https://www.biblegateway.com/passage/?search=Hebrews%2012%3A3-11&version=ESV)** - [&#8203;<sup>3</sup>](Hebrews 12:3 (ESV)) Consider him who endured from sinners such hostility against himself, so that you may not grow weary or fainthearted. [&#8203;<sup>4</sup>](Hebrews 12:4 (ESV)) In your struggle against sin you have not yet resisted to the point of shedding your blood. [&#8203;<sup>5</sup>](Hebrews 12:5 (ESV)) And have you forgotten the exhortation that addresses you as sons? My son, do not regard lightly the discipline of the Lord, nor be weary when reproved by him. [&#8203;<sup>6</sup>](Hebrews 12:6 (ESV)) For the Lord disciplines the one he loves, and chastises every son whom he receives. [&#8203;<sup>7</sup>](Hebrews 12:7 (ESV)) It is for discipline that you have to endure. God is treating you as sons. For what son is there whom his father does not discipline? [&#8203;<sup>8</sup>](Hebrews 12:8 (ESV)) If you are left without discipline, in which all have participated, then you are illegitimate children and not sons. [&#8203;<sup>9</sup>](Hebrews 12:9 (ESV)) Besides this, we have had earthly fathers who disciplined us and we respected them. Shall we not much more be subject to the Father of spirits and live? [&#8203;<sup>10</sup>](Hebrews 12:10 (ESV)) For they disciplined us for a short time as it seemed best to them, but he disciplines us for our good, that we may share his holiness. [&#8203;<sup>11</sup>](Hebrews 12:11 (ESV)) For the moment all discipline seems painful rather than pleasant, but later it yields the peaceful fruit of righteousness to those who have been trained by it. (ESV)
+
+> **[Proverbs 29:19](https://www.biblegateway.com/passage/?search=Proverbs%2029%3A19&version=ESV)** - By mere words a servant is not disciplined, for though he understands, he will not respond. (ESV)
 
 God disciplines us in advance so that we will not be condemned along with the world:
 
@@ -3972,9 +3994,11 @@ If someone believes that Jesus Christ is God (even God the Son) then that person
 
 I think that God gives a new heart that fears him (**[Ezekiel 36:25-28](https://www.biblegateway.com/passage/?search=Ezekiel%2036%3A25-28&version=ESV)**, **[Ezekiel 18:31](https://www.biblegateway.com/passage/?search=Ezekiel%2018%3A31&version=ESV)**) **then** circumcises it to love Him with our whole heart (**[Deuteronomy 30:6](https://www.biblegateway.com/passage/?search=Deuteronomy%2030%3A6&version=ESV)**). Such a heart is not deceitful desperately sick.
 
-This heart circumcision involves keeping His commandments (**[Romans 2:29](https://www.biblegateway.com/passage/?search=Romans%202%3A29&version=ESV)**, **[I Corinthians 7:19](https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A19&version=ESV)**) but the Christian way. Applying the commandment to honor one's father and mother, for example, is applied the 'Christian way' (**[I Peter 2:15-25](https://www.biblegateway.com/passage/?search=1%20Peter%202%3A15-25&version=ESV)**, **[Matthew 23:9](https://www.biblegateway.com/passage/?search=Matthew%2023%3A9&version=ESV)**, **[Luke 8:21](https://www.biblegateway.com/passage/?search=Luke%208%3A21&version=ESV)**, [John 19:27](https://www.biblegateway.com/passage/?search=John%2019%3A27&version=ESV)), honoring God (**[John 5:17-29](https://www.biblegateway.com/passage/?search=John%205%3A17-29&version=ESV)**) and our family in Christ. Likewise the commandment to rest on the Sabbath (**[Hebrews 4:8-10](https://www.biblegateway.com/passage/?search=Hebrews%204%3A8-10&version=ESV)**) is applied the 'Christian way'.
+This heart circumcision involves keeping His commandments (**[Proverbs 3:3](https://www.biblegateway.com/passage/?search=Proverbs%203%3A3&version=ESV)**, **[Romans 2:29](https://www.biblegateway.com/passage/?search=Romans%202%3A29&version=ESV)**, **[I Corinthians 7:19](https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A19&version=ESV)**) but the Christian way. Applying the commandment to honor one's father and mother, for example, is applied the 'Christian way' (**[I Peter 2:15-25](https://www.biblegateway.com/passage/?search=1%20Peter%202%3A15-25&version=ESV)**, **[Matthew 23:9](https://www.biblegateway.com/passage/?search=Matthew%2023%3A9&version=ESV)**, **[Luke 8:21](https://www.biblegateway.com/passage/?search=Luke%208%3A21&version=ESV)**, [John 19:27](https://www.biblegateway.com/passage/?search=John%2019%3A27&version=ESV)), honoring God (**[John 5:17-29](https://www.biblegateway.com/passage/?search=John%205%3A17-29&version=ESV)**) and our family in Christ. Likewise the commandment to rest on the Sabbath (**[Hebrews 4:8-10](https://www.biblegateway.com/passage/?search=Hebrews%204%3A8-10&version=ESV)**) is applied the 'Christian way'.
 
 > **[Malachi 1:6](https://www.biblegateway.com/passage/?search=Malachi%201%3A6&version=ESV)** - A son honors his father, and a servant his master. If then I am a father, where is my honor? And if I am a master, where is my fear? says the LORD of hosts to you, O priests, who despise my name. But you say, How have we despised your name? (ESV)
+
+> **[Proverbs 3:3](https://www.biblegateway.com/passage/?search=Proverbs%203%3A3&version=ESV)** - Let not steadfast love and faithfulness forsake you; bind them around your neck; write them on the tablet of your heart. (ESV)
 
 God 'circumcises' our heart to fulfill the Great commandments, so it by God's grace that we can love God from **all** our heart (**[Deuteronomy 30:6](https://www.biblegateway.com/passage/?search=Deuteronomy%2030%3A6&version=ESV)**).
 
@@ -7693,6 +7717,12 @@ The wicked and slothful servant was "unfaithful" to his master, and was afraid a
     
     > **[I John 4:21](https://www.biblegateway.com/passage/?search=1%20John%204%3A21&version=ESV)** - And this commandment we have from him: whoever loves God must also love his brother. (ESV)
 
+Similarly to how if one knows what good they ought to do and does not do it it is sin for them (**[James 2:14-17](https://www.biblegateway.com/passage/?search=James%202%3A14-17&version=ESV)**), if one knows what they ought to do in following Jesus and does it then they are blessed for having done it:
+
+> **[James 2:14-17](https://www.biblegateway.com/passage/?search=James%202%3A14-17&version=ESV)** - What good is it, my brothers, if someone says he has faith but does not have works? Can that faith save him? If a **brother or sister** is poorly clothed and lacking in daily food, and one of you says to them, Go in peace, be warmed and filled, without giving them the things needed for the body, what good is that? So also faith by itself, if it does not have works, is dead. (ESV)
+
+> **[John 13:14-17](https://www.biblegateway.com/passage/?search=John%2013%3A14-17&version=ESV)** - If I then, your Lord and Teacher, have washed your feet, you also ought to wash one another's feet. For I have given you an example, that you also should do just as I have done to you. Truly, truly, I say to you, a servant is not greater than his master, nor is a messenger greater than the one who sent him. If you know these things, blessed are you if you do them. (ESV)
+
 We are sanctified (cleaned up) as we have faith in Jesus Christ. We are sanctified as we resist doing evil. Having faith in Jesus Christ and resisting doing evil go hand-in-hand:
 
 > **[I Thessalonians 5:22-24](https://www.biblegateway.com/passage/?search=1%20Thessalonians%205%3A22-24&version=ESV)** - Abstain from every form of evil. Now may the God of peace himself sanctify you completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus Christ. He who calls you is faithful; he will surely do it. (ESV)
@@ -7702,8 +7732,6 @@ We are sanctified (cleaned up) as we have faith in Jesus Christ. We are sanctifi
 > **[Romans 14:23](https://www.biblegateway.com/passage/?search=Romans%2014%3A23&version=ESV)** - But whoever has doubts is condemned if he eats, because the eating is not from faith. For whatever does not proceed from faith is sin. (ESV)
 
 > **[Romans 3:28](https://www.biblegateway.com/passage/?search=Romans%203%3A28&version=ESV)** - For we hold that one is justified by faith apart from works of the law. (ESV)
-
-> **[James 2:14-17](https://www.biblegateway.com/passage/?search=James%202%3A14-17&version=ESV)** - What good is it, my brothers, if someone says he has faith but does not have works? Can that faith save him? If a **brother or sister** is poorly clothed and lacking in daily food, and one of you says to them, Go in peace, be warmed and filled, without giving them the things needed for the body, what good is that? So also faith by itself, if it does not have works, is dead. (ESV)
 
 > **[I John 1:7](https://www.biblegateway.com/passage/?search=1%20John%201%3A7&version=ESV)** - But if we walk in the light, as he is in the light, we have fellowship with one another, and the blood of Jesus his Son cleanses us from all sin. (ESV)
 
@@ -9772,6 +9800,12 @@ But "doing good to all" doesn't mean "love all people in the same way". Christia
 God's universal love for people is demonstrated in what He has done already in sending Jesus Christ. But God has also conditional love that does in fact depend on our heart posture towards God. But everyone is offered this conditional love but not everyone takes it. God offers all without partiality but with conditions His friendship and His eternal love, but by free choice some people reject God's offer by not meeting the conditions:
 
 > **[James 2:8-13](https://www.biblegateway.com/passage/?search=James%202%3A8-13&version=ESV)** - If you really fulfill the royal law according to the Scripture, You shall love your neighbor as yourself, you are doing well. But if you show partiality, you are committing sin and are convicted by the law as transgressors. For whoever keeps the whole law but fails in one point has become accountable for all of it. For he who said, Do not commit adultery, also said, Do not murder. If you do not commit adultery but do murder, you have become a transgressor of the law. So speak and so act as those who are to be judged under the law of liberty. For judgment is without mercy to one who has shown no mercy. Mercy triumphs over judgment. (ESV)
+
+There is a response involved because the gospel is obeyed. If the gospel must be obeyed then the gospel is also a commandment:
+
+> **[Romans 10:16](https://www.biblegateway.com/passage/?search=Romans%2010%3A16&version=ESV)** - But they have not all obeyed the gospel. For Isaiah says, Lord, who has believed what he has heard from us? (ESV)
+
+> **[Mark 1:14-15](https://www.biblegateway.com/passage/?search=Mark%201%3A14-15&version=ESV)** - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying, *“The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.”* (ESV)
 
 -   **[youtube.com:  R . C . Sproul | Who You ' re Saved From # rcsproul # hell # shorts {@ HEBREWMKJV }](https://www.youtube.com/shorts/4gxdb68f8oI):** Let me say it again.
     What we're saved from in biblical terms of salvation is God Himself.
@@ -20808,6 +20842,10 @@ No joke, we **must** take care of our family in Christ who are in need. It's man
 
 > **[I John 1:7](https://www.biblegateway.com/passage/?search=1%20John%201%3A7&version=ESV)** - But if we walk in the light, as he is in the light, we have fellowship with one another, and the blood of Jesus his Son cleanses us from all sin. (ESV)
 
+Similarly to how if one knows what good they ought to do and does not do it it is sin for them (**[James 2:14-17](https://www.biblegateway.com/passage/?search=James%202%3A14-17&version=ESV)**), if one knows what they ought to do in following Jesus and does it then they are blessed for having done it:
+
+> **[John 13:14-17](https://www.biblegateway.com/passage/?search=John%2013%3A14-17&version=ESV)** - If I then, your Lord and Teacher, have washed your feet, you also ought to wash one another's feet. For I have given you an example, that you also should do just as I have done to you. Truly, truly, I say to you, a servant is not greater than his master, nor is a messenger greater than the one who sent him. If you know these things, blessed are you if you do them. (ESV)
+
 We ought to be supporting one another walk in the truth and work for the truth:
 
 > **[III John 1:4-8](https://www.biblegateway.com/passage/?search=3%20John%201%3A4-8&version=ESV)** - I have no greater joy than to hear that my children are walking in the truth. Beloved, it is a faithful thing you do in all your efforts for these brothers, strangers as they are, who testified to your love before the church. You will do well to send them on their journey in a manner worthy of God. For they have gone out for the sake of the name, accepting nothing from the Gentiles. Therefore we ought to support people like these, that we may be fellow workers for the truth. (ESV)
@@ -21035,7 +21073,7 @@ Because justification by faith in the blood of Jesus is by grace, it's not on th
 
 > **[Romans 11:5-6](https://www.biblegateway.com/passage/?search=Romans%2011%3A5-6&version=ESV)** - So too at the present time there is a remnant, chosen by grace. But if it is by grace, it is no longer on the basis of works; otherwise grace would no longer be grace. (ESV)
 
-> **[Titus 3:4-7](https://www.biblegateway.com/passage/?search=Titus%203%3A4-7&version=ESV)** - But when the goodness and loving kindness (G5363 philanthrōpia; love of mankind) of God our Savior appeared (G2014 epephanē; appeared), he saved us, not because of works done by us in righteousness, but according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit, whom he poured out on us richly through Jesus Christ our Savior, so that being justified by his grace we might become heirs according to the hope of eternal life. (ESV)
+> **[Titus 3:4-7](https://www.biblegateway.com/passage/?search=Titus%203%3A4-7&version=ESV)** - But when the goodness and loving kindness [(G5363 philanthrōpia; love of mankind)](G5363) of God our Savior appeared [(G2014 epephanē; appeared)](G2014), he saved us, not because of works done by us in righteousness, but according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit, whom he poured out on us richly through Jesus Christ our Savior, so that being justified by his grace we might become heirs according to the hope of eternal life. (ESV)
 
 > **[1 Samuel 16:7](https://www.biblegateway.com/passage/?search=1%20Samuel%2016%3A7&version=ESV)** - But the LORD said to Samuel, Do not look on his appearance or on the height of his stature, because I have rejected him.  For the LORD sees not as man sees: man looks on the outward appearance, but the LORD looks on the heart.  (ESV)
 
@@ -24956,7 +24994,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org8bebcee) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org6da9ca3) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -32338,7 +32376,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org9b2e60c).
+I didn't know but it turned out to be the last day of my [sentence](#org8a4ebf2).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -39852,6 +39890,16 @@ The Gospel includes:
 
 > **[Romans 3:25](https://www.biblegateway.com/passage/?search=Romans%203%3A25&version=ESV)** - whom God put forward as a propitiation by his blood, to be received by faith. This was to show God's righteousness, because in his divine forbearance he had passed over former sins. (ESV)
 
+There is a response involved because the gospel is obeyed. If the gospel must be obeyed then the gospel is also a commandment:
+
+> **[Romans 10:16](https://www.biblegateway.com/passage/?search=Romans%2010%3A16&version=ESV)** - But they have not all obeyed the gospel. For Isaiah says, Lord, who has believed what he has heard from us? (ESV)
+
+> **[Mark 1:14-15](https://www.biblegateway.com/passage/?search=Mark%201%3A14-15&version=ESV)** - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying, *“The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.”* (ESV)
+
+If a person has the wrong response then they need to repent:
+
+> **[John 13:6-8](https://www.biblegateway.com/passage/?search=John%2013%3A6-8&version=ESV)** - He came to Simon Peter, who said to him, Lord, do you wash my feet? Jesus answered him, What I am doing you do not understand now, but afterward you will understand. Peter said to him, You shall never wash my feet. Jesus answered him, If I do not wash you, you have no share with me. (ESV)
+
 We get out of the way everything that is an obstacle to enjoying God when we are forgiven. AMEN:
 
 > **[Ephesians 1:7](https://www.biblegateway.com/passage/?search=Ephesians%201%3A7&version=ESV)** - In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace, (ESV)
@@ -44098,7 +44146,7 @@ We make the confession, but we must then take hold of it.
 
 Obedience to Jesus' commandments (repentance from sin):
 
-> **[Luke 24:46-47](https://www.biblegateway.com/passage/?search=Luke%2024%3A46-47&version=ESV)** - and said to them, Thus it is written, that the Christ should suffer and on the third day rise from the dead, and that **repentance** (G3341 metanoia) and **forgiveness** (G859 aphesis) of sins should be proclaimed in his name to all nations, beginning from Jerusalem.
+> **[Luke 24:46-47](https://www.biblegateway.com/passage/?search=Luke%2024%3A46-47&version=ESV)** - and said to them, Thus it is written, that the Christ should suffer and on the third day rise from the dead, and that **repentance** [(G3341 metanoia)](G3341) and **forgiveness** [(G859 aphesis)](G859) of sins should be proclaimed in his name to all nations, beginning from Jerusalem.
 
 Obedience to Jesus' commandments (becoming disciples, obeying Jesus' commandments):
 
@@ -44128,7 +44176,7 @@ Obedience to Jesus' commandments (trusting Jesus and being baptised):
 
 > **[Mark 16:15-18](https://www.biblegateway.com/passage/?search=Mark%2016%3A15-18&version=ESV)** - And he said to them, Go into all the world and proclaim the gospel to the whole creation. Whoever believes and is baptized will be saved, but whoever does not believe will be condemned. And these signs will accompany those who believe: in my name they will cast out demons; they will speak in new tongues; they will pick up serpents with their hands; and if they drink any deadly poison, it will not hurt them; they will lay their hands on the sick, and they will recover.
 
-After Peter had denied being Jesus' disciple 3 times (John 18:15-27) before Jesus' crucifixion, Jesus reintegrated Peter, asking him 3 times if he loved Him. Each time Peter affirmed that he agape-loved Jesus, Jesus gave him a commandment to feed His sheep. Instead of saying, "Peter, I gave you a chance and you failed me." Jesus lets Peter reaffirm His love for Him and gives Him another chance to willfully do His will. That's grace:
+After Peter had denied being Jesus' disciple 3 times ([John 18:15-27](https://www.biblegateway.com/passage/?search=John%2018%3A15-27&version=ESV)) before Jesus' crucifixion, Jesus reintegrated Peter, asking him 3 times if he loved Him. Each time Peter affirmed that he agape-loved Jesus, Jesus gave him a commandment to feed His sheep. Instead of saying, "Peter, I gave you a chance and you failed me." Jesus lets Peter reaffirm His love for Him and gives Him another chance to willfully do His will. That's grace:
 
 > **[John 21:15-17](https://www.biblegateway.com/passage/?search=John%2021%3A15-17&version=ESV)** - When they had finished breakfast, Jesus said to Simon Peter, Simon, son of John, do you love me more than these? He said to him, Yes, Lord; you know that I love you. He said to him, Feed my lambs. He said to him a second time, Simon, son of John, do you love me? He said to him, Yes, Lord; you know that I love you. He said to him, Tend my sheep. He said to him the third time, Simon, son of John, do you love me? Peter was grieved because he said to him the third time, Do you love me? and he said to him, Lord, you know everything; you know that I love you. Jesus said to him, Feed my sheep.
 
@@ -54190,7 +54238,7 @@ Jesus is our righteousness. Jesus is the Truth. Jesus is the Light. We must trus
 
 > **[Romans 6:19](https://www.biblegateway.com/passage/?search=Romans%206%3A19&version=ESV)** - I am speaking in human terms, because of your natural limitations. For just as you once presented your members as slaves to impurity and to lawlessness leading to more lawlessness, so now present your members as slaves to righteousness leading to sanctification. (ESV)
 
-> **[Luke 24:46-47](https://www.biblegateway.com/passage/?search=Luke%2024%3A46-47&version=ESV)** - and said to them, Thus it is written, that the Christ should suffer and on the third day rise from the dead, and that **repentance** (G3341 metanoia) and **forgiveness** (G859 aphesis) of sins should be proclaimed in his name to all nations, beginning from Jerusalem.
+> **[Luke 24:46-47](https://www.biblegateway.com/passage/?search=Luke%2024%3A46-47&version=ESV)** - and said to them, Thus it is written, that the Christ should suffer and on the third day rise from the dead, and that **repentance** [(G3341 metanoia)](G3341) and **forgiveness** [(G859 aphesis)](G859) of sins should be proclaimed in his name to all nations, beginning from Jerusalem.
 
 > **[Malachi 4:4-6](https://www.biblegateway.com/passage/?search=Malachi%204%3A4-6&version=ESV)** - Remember the law of my servant Moses, the statutes and rules that I commanded him at Horeb for all Israel. Behold, I will send you Elijah the prophet before the great and awesome day of the LORD comes. And he will turn the hearts of fathers to their children and the hearts of children to their fathers, lest I come and strike the land with a decree of utter destruction. (ESV)
 
@@ -55264,6 +55312,12 @@ The righteousness in the actual doing of the law (even doing it whilst not havin
 </table>
 
 -   **Quote from a friend:** "God's will is going to be done. If we don't resist it then it will be a blessing to us and if we resist it then it will be a curse to us."
+
+Similarly to how if one knows what good they ought to do and does not do it it is sin for them (**[James 2:14-17](https://www.biblegateway.com/passage/?search=James%202%3A14-17&version=ESV)**), if one knows what they ought to do in following Jesus and does it then they are blessed for having done it:
+
+> **[James 2:14-17](https://www.biblegateway.com/passage/?search=James%202%3A14-17&version=ESV)** - What good is it, my brothers, if someone says he has faith but does not have works? Can that faith save him? If a **brother or sister** is poorly clothed and lacking in daily food, and one of you says to them, Go in peace, be warmed and filled, without giving them the things needed for the body, what good is that? So also faith by itself, if it does not have works, is dead. (ESV)
+
+> **[John 13:14-17](https://www.biblegateway.com/passage/?search=John%2013%3A14-17&version=ESV)** - If I then, your Lord and Teacher, have washed your feet, you also ought to wash one another's feet. For I have given you an example, that you also should do just as I have done to you. Truly, truly, I say to you, a servant is not greater than his master, nor is a messenger greater than the one who sent him. If you know these things, blessed are you if you do them. (ESV)
 
 Without God, we can't bear fruit. Jesus Christ who is God is the one who builds His church:
 
@@ -60412,7 +60466,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org18c4de5)
+See: [33.4.1](#orgb78672a)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -84471,7 +84525,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org18c4de5)
+See: [33.4.1](#orgb78672a)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -87256,7 +87310,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org0261094) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org28feecd) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -96890,7 +96944,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org0261094) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org28feecd) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -98730,7 +98784,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org9f00dfc)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org64d7fac)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

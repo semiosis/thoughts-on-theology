@@ -145,6 +145,15 @@ that's exactly the way it is today.
   Romans 3:25 - whom God put forward as a propitiation by his blood, to be received by faith. This was to show
   God's righteousness, because in his divine forbearance he had passed over former sins. (ESV)
 
+The Gospel is Jesus Christ and His words and His deeds!
+
+  Mark 1:14-15 - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying,
+  “The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.” (ESV)
+
+Imitating God, imitating His love, we should bear with people in hope that they will repent and put their faith in
+Jesus. Jesus Christ says in Revelation, "I gave her time to repent." (Revelation of John 2:21) God giving us time
+to repent is grace.
+
 Real faith in God and in Jesus Christ His Son is receiving, believing, trusting Jesus and His words. If a person
 is doing that then they are obeying the Gospel of Jesus Christ:
 
@@ -170,6 +179,29 @@ is doing that then they are obeying the Gospel of Jesus Christ:
   shown myself to those who did not ask for me. But of Israel he says, All day long I have held out my hands to a
   disobedient and contrary people. (ESV)
 
+  I John 5:10-13 - Whoever believes (G4100 pisteuōn - is believing (verb)) in the Son of God has the testimony in
+  himself. Whoever does not believe God has made him a liar, because he has not believed in the testimony that God
+  has borne concerning his Son. And this is the testimony, that God gave us eternal life, and this life is in his
+  Son. Whoever has the Son has life; whoever does not have the Son of God does not have life. I write these things
+  to you who believe in the name of the Son of God that you may know that you have eternal life. (ESV)
+
+  Mark 9:7 - And a cloud overshadowed them, and a voice came out of the cloud, This is my beloved Son; listen to
+  him.
+
+  Luke 9:35 - And a voice came out of the cloud, saying, This is my Son, my Chosen One; listen to him!
+
+  John 1:12-13 - But to all who did receive him, who believed in his name, he gave the right to become children of
+  God, who were born, not of blood nor of the will of the flesh nor of the will of man, but of God. (ESV)
+
+  I John 3:21-24 - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask
+  we receive from him, because we keep his commandments and do what pleases him. And this is his commandment, that
+  we believe in the name of his Son Jesus Christ and love one another, just as he has commanded us. Whoever keeps
+  his commandments abides in him, and he in them. And by this we know that he abides in us, by the Spirit whom he
+  has given us. (ESV)
+
+  John 8:31-32 - So Jesus was saying to those Jews who had believed Him, “If you continue in My word, then you are
+  truly disciples of Mine; and you will know the truth, and the truth will make you free.” (NASB)
+
 youtube.com: What Is the Gospel ? The Royal Proclamation {@ preservedwordministries1270 } @time: 4 min 22 sec
 The gospel is the royal proclamation that the Rightful King, Jesus Christ, has come from heaven to establish God's
 sovereign kingdom right here and right now - and because He is King, every person is commanded to step down from
@@ -193,7 +225,10 @@ The trusting, believing, loving of the truth of Jesus Christ must continue:
 can be translated as "believing" / "trusting."
 
   I John 5:10-13 - Whoever believes (G4100 pisteuōn - is believing (verb)) in the Son of God has the testimony in
-  himself
+  himself. Whoever does not believe God has made him a liar, because he has not believed in the testimony that God
+  has borne concerning his Son. And this is the testimony, that God gave us eternal life, and this life is in his
+  Son. Whoever has the Son has life; whoever does not have the Son of God does not have life. I write these things
+  to you who believe in the name of the Son of God that you may know that you have eternal life. (ESV)
 
   John 3:13-20 - No one has ascended into heaven except he who descended from heaven, the Son of Man. And as Moses
   lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may
@@ -1118,11 +1153,11 @@ false witness; not rendering evil for evil or railing for railing or blow for bl
 Journal <2026-12-02 Wed 12:26>
 
 While a person can't "work their way to heaven on their own merit apart from Jesus' merit", I think that a person
-comes to Jesus by practicing the truth, learning from Father God (John 6:45, John 5:46), and may also come to
-Jesus Christ doing the truth (John 1:23, John 5:42-47) which may involve doing deeds and observing commandments
-(Acts 10:22), but upon encountering the Lord Jesus Christ must submit to God's righteousness and receive Jesus for
-who He is (the Christ, the Son of God, the Son of Man, God's only-begotten Son with whom He is pleased). Then
-Jesus Christ brings a person to Father God as they follow Jesus.
+comes to Jesus by practicing the truth, learning from Father God (Matthew 21:24-32, John 5:42-47, John 6:45), and
+may also come to Jesus Christ doing the truth (John 1:23, John 5:42-47) which may involve doing deeds and
+observing commandments (Acts 10:22, Job 1:1), but upon encountering the Lord Jesus Christ must submit to God's
+righteousness and receive Jesus for who He is (the Christ, the Son of God, the Son of Man, God's only-begotten Son
+with whom He is pleased). Then Jesus Christ brings a person to Father God as they follow Jesus.
 
 For a genuine faith in Jesus Christ as the Son of God, one would recognise that Jesus Christ practiced
 righteousness and is righteous. And for a genuine faith that He is the Christ, one would recognise that He will
@@ -1790,6 +1825,9 @@ faith in Jesus Christ and are abstaining from evil:
   to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but
   encouraging one another, and all the more as you see the Day drawing near. (ESV)
 
+  Job 1:1 - ^1:1 There was a man in the land of Uz whose name was Job, and that man was blameless and upright, one
+  who feared God and turned away from evil. (ESV)
+
 youtube.com: Walking in The Spirit {@ BrotherMikeMcGary } @time: 4 min 39 sec
 
 The kingdom of God is me putting myself under his rule doing what he tells us to do. If he says do not steal and I
@@ -1858,6 +1896,9 @@ God disciplines every son He receives:
   live? ^10 For they disciplined us for a short time as it seemed best to them, but he disciplines us for our
   good, that we may share his holiness. ^11 For the moment all discipline seems painful rather than pleasant, but
   later it yields the peaceful fruit of righteousness to those who have been trained by it. (ESV)
+
+  Proverbs 29:19 - By mere words a servant is not disciplined, for though he understands, he will not respond.
+  (ESV)
 
 God disciplines us in advance so that we will not be condemned along with the world:
 
@@ -6767,14 +6808,17 @@ righteousness; for he that hath love is far from all sin.
 I think that God gives a new heart that fears him (Ezekiel 36:25-28, Ezekiel 18:31) then circumcises it to love
 Him with our whole heart (Deuteronomy 30:6). Such a heart is not deceitful desperately sick.
 
-This heart circumcision involves keeping His commandments (Romans 2:29, I Corinthians 7:19) but the Christian way.
-Applying the commandment to honor one's father and mother, for example, is applied the 'Christian way' (I Peter
-2:15-25, Matthew 23:9, Luke 8:21, John 19:27), honoring God (John 5:17-29) and our family in Christ. Likewise the
-commandment to rest on the Sabbath (Hebrews 4:8-10) is applied the 'Christian way'.
+This heart circumcision involves keeping His commandments (Proverbs 3:3, Romans 2:29, I Corinthians 7:19) but the
+Christian way. Applying the commandment to honor one's father and mother, for example, is applied the 'Christian
+way' (I Peter 2:15-25, Matthew 23:9, Luke 8:21, John 19:27), honoring God (John 5:17-29) and our family in Christ.
+Likewise the commandment to rest on the Sabbath (Hebrews 4:8-10) is applied the 'Christian way'.
 
   Malachi 1:6 - A son honors his father, and a servant his master. If then I am a father, where is my honor? And
   if I am a master, where is my fear? says the LORD of hosts to you, O priests, who despise my name. But you say,
   How have we despised your name? (ESV)
+
+  Proverbs 3:3 - Let not steadfast love and faithfulness forsake you; bind them around your neck; write them on
+  the tablet of your heart. (ESV)
 
 God 'circumcises' our heart to fulfill the Great commandments, so it by God's grace that we can love God from all
 our heart (Deuteronomy 30:6).
@@ -11078,6 +11122,19 @@ Christians have a strong obligation, a strong duty to love one-another:
 
   I John 4:21 - And this commandment we have from him: whoever loves God must also love his brother. (ESV)
 
+Similarly to how if one knows what good they ought to do and does not do it it is sin for them (James 2:14-17), if
+one knows what they ought to do in following Jesus and does it then they are blessed for having done it:
+
+  James 2:14-17 - What good is it, my brothers, if someone says he has faith but does not have works? Can that
+  faith save him? If a brother or sister is poorly clothed and lacking in daily food, and one of you says to them,
+  Go in peace, be warmed and filled, without giving them the things needed for the body, what good is that? So
+  also faith by itself, if it does not have works, is dead. (ESV)
+
+  John 13:14-17 - If I then, your Lord and Teacher, have washed your feet, you also ought to wash one another's
+  feet. For I have given you an example, that you also should do just as I have done to you. Truly, truly, I say
+  to you, a servant is not greater than his master, nor is a messenger greater than the one who sent him. If you
+  know these things, blessed are you if you do them. (ESV)
+
 We are sanctified (cleaned up) as we have faith in Jesus Christ. We are sanctified as we resist doing evil. Having
 faith in Jesus Christ and resisting doing evil go hand-in-hand:
 
@@ -11098,11 +11155,6 @@ faith in Jesus Christ and resisting doing evil go hand-in-hand:
   whatever does not proceed from faith is sin. (ESV)
 
   Romans 3:28 - For we hold that one is justified by faith apart from works of the law. (ESV)
-
-  James 2:14-17 - What good is it, my brothers, if someone says he has faith but does not have works? Can that
-  faith save him? If a brother or sister is poorly clothed and lacking in daily food, and one of you says to them,
-  Go in peace, be warmed and filled, without giving them the things needed for the body, what good is that? So
-  also faith by itself, if it does not have works, is dead. (ESV)
 
   I John 1:7 - But if we walk in the light, as he is in the light, we have fellowship with one another, and the
   blood of Jesus his Son cleanses us from all sin. (ESV)
@@ -15463,6 +15515,15 @@ and His eternal love, but by free choice some people reject God's offer by not m
   he who said, Do not commit adultery, also said, Do not murder. If you do not commit adultery but do murder, you
   have become a transgressor of the law. So speak and so act as those who are to be judged under the law of
   liberty. For judgment is without mercy to one who has shown no mercy. Mercy triumphs over judgment. (ESV)
+
+There is a response involved because the gospel is obeyed. If the gospel must be obeyed then the gospel is also a
+commandment:
+
+  Romans 10:16 - But they have not all obeyed the gospel. For Isaiah says, Lord, who has believed what he has
+  heard from us? (ESV)
+
+  Mark 1:14-15 - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying,
+  “The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.” (ESV)
 
 youtube.com: R . C . Sproul | Who You ' re Saved From # rcsproul # hell # shorts {@ HEBREWMKJV }
 Let me say it again. What we're saved from in biblical terms of salvation is God Himself. God is the one who saves
@@ -33469,6 +33530,14 @@ doing it:
 
   I John 1:7 - But if we walk in the light, as he is in the light, we have fellowship with one another, and the
   blood of Jesus his Son cleanses us from all sin. (ESV)
+
+Similarly to how if one knows what good they ought to do and does not do it it is sin for them (James 2:14-17), if
+one knows what they ought to do in following Jesus and does it then they are blessed for having done it:
+
+  John 13:14-17 - If I then, your Lord and Teacher, have washed your feet, you also ought to wash one another's
+  feet. For I have given you an example, that you also should do just as I have done to you. Truly, truly, I say
+  to you, a servant is not greater than his master, nor is a messenger greater than the one who sent him. If you
+  know these things, blessed are you if you do them. (ESV)
 
 We ought to be supporting one another walk in the truth and work for the truth:
 
@@ -59732,6 +59801,21 @@ that's exactly the way it is today.
   Romans 3:25 - whom God put forward as a propitiation by his blood, to be received by faith. This was to show
   God's righteousness, because in his divine forbearance he had passed over former sins. (ESV)
 
+There is a response involved because the gospel is obeyed. If the gospel must be obeyed then the gospel is also a
+commandment:
+
+  Romans 10:16 - But they have not all obeyed the gospel. For Isaiah says, Lord, who has believed what he has
+  heard from us? (ESV)
+
+  Mark 1:14-15 - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying,
+  “The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.” (ESV)
+
+If a person has the wrong response then they need to repent:
+
+  John 13:6-8 - He came to Simon Peter, who said to him, Lord, do you wash my feet? Jesus answered him, What I am
+  doing you do not understand now, but afterward you will understand. Peter said to him, You shall never wash my
+  feet. Jesus answered him, If I do not wash you, you have no share with me. (ESV)
+
 We get out of the way everything that is an obstacle to enjoying God when we are forgiven. AMEN:
 
   Ephesians 1:7 - In him we have redemption through his blood, the forgiveness of our trespasses, according to the
@@ -81290,6 +81374,19 @@ covetousness. Apart from the law, sin lies dead. (ESV)
 Quote from a friend
 "God's will is going to be done. If we don't resist it then it will be a blessing to us and if we resist it then
 it will be a curse to us."
+
+Similarly to how if one knows what good they ought to do and does not do it it is sin for them (James 2:14-17), if
+one knows what they ought to do in following Jesus and does it then they are blessed for having done it:
+
+  James 2:14-17 - What good is it, my brothers, if someone says he has faith but does not have works? Can that
+  faith save him? If a brother or sister is poorly clothed and lacking in daily food, and one of you says to them,
+  Go in peace, be warmed and filled, without giving them the things needed for the body, what good is that? So
+  also faith by itself, if it does not have works, is dead. (ESV)
+
+  John 13:14-17 - If I then, your Lord and Teacher, have washed your feet, you also ought to wash one another's
+  feet. For I have given you an example, that you also should do just as I have done to you. Truly, truly, I say
+  to you, a servant is not greater than his master, nor is a messenger greater than the one who sent him. If you
+  know these things, blessed are you if you do them. (ESV)
 
 Without God, we can't bear fruit. Jesus Christ who is God is the one who builds His church:
 
@@ -149235,11 +149332,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-07 Mon 11:45
+Date: 2026-12-07 Mon 20:04
 
 Author: Shane Mulligan
 
-Created: 2026-12-07 Mon 11:47
+Created: 2026-12-07 Mon 20:32
 
 Validate
 
