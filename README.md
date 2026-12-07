@@ -112,12 +112,6 @@ Real faith in God and in Jesus Christ His Son is receiving, believing, trusting 
 
 > **[John 8:31-32](https://www.biblegateway.com/passage/?search=John%208%3A31-32&version=ESV)** - So Jesus was saying to those Jews who had believed Him, “If you continue in My word, then you are truly disciples of Mine; and you will know the truth, and the truth will make you free.” (NASB)
 
--   **[youtube.com:  What Is the Gospel ? The Royal Proclamation {@ preservedwordministries1270 } @time: 4 min 22 sec](https://youtube.com/watch?v=oFPQ6KUvIUI&t=262):** The gospel is the royal proclamation that the Rightful King, Jesus Christ, has come from heaven to establish God's sovereign kingdom right here and right now - and because He is King, every person is commanded to step down from ruling themselves, bow the knee in loyal obedience to Him, and be rescued out of the kingdom of darkness into His Kingdom.
-
-> **[Mark 1:14-15](https://www.biblegateway.com/passage/?search=Mark%201%3A14-15&version=ESV)** - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying, *“The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.”* (ESV)
-
-> **[Colossians 1:13](https://www.biblegateway.com/passage/?search=Colossians%201%3A13&version=ESV)** - He has delivered us from the domain of darkness and transferred us to the kingdom of his beloved Son, (ESV)
-
 The trusting, believing, loving of the truth of Jesus Christ must continue:
 
 > **[Proverbs 30:4](https://www.biblegateway.com/passage/?search=Proverbs%2030%3A4&version=ESV)** - Who has ascended to heaven and come down? Who has gathered the wind in his fists? Who has wrapped up the waters in a garment? Who has established all the ends of the earth? What is his name, and what is his son's name? Surely you know! (ESV)
@@ -300,6 +294,40 @@ We need to be doers of what Jesus Christ says here. Being led by the spirit and 
 A person is justified by the law of faith (what is in the heart) rather than by a law of works (i.e. inclusive of the successful carrying out of external actions in the world):
 
 > **[Romans 3:27-31](https://www.biblegateway.com/passage/?search=Romans%203%3A27-31&version=ESV)** - Then what becomes of our boasting? It is excluded. By what kind of law? By a law of works? No, but by the law of faith. For we hold that one is justified by faith apart from works of the law. Or is God the God of Jews only? Is he not the God of Gentiles also? Yes, of Gentiles also, since God is one. **He will justify the circumcised by faith and the uncircumcised through faith.** Do we then overthrow the law by this faith? By no means! On the contrary, we uphold the law. (ESV)
+
+The Kingdom of Christ and of God:
+
+> **[Matthew 6:31-33](https://www.biblegateway.com/passage/?search=Matthew%206%3A31-33&version=ESV)** - Therefore do not be anxious, saying, What shall we eat? or What shall we drink? or What shall we wear? For the Gentiles seek after all these things, and your heavenly Father knows that you need them all. **But seek first the kingdom of God and his righteousness,** and all these things will be added to you. (ESV)
+
+> **[Matthew 22:2](https://www.biblegateway.com/passage/?search=Matthew%2022%3A2&version=ESV)** - “The kingdom of heaven may be compared to a king who gave a wedding feast for his son, (ESV)
+
+God's Right Hand is righteous:
+
+> **[Isaiah 41:10](https://www.biblegateway.com/passage/?search=Isaiah%2041%3A10&version=ESV)** - fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, **I will uphold you with my righteous right hand.** (ESV)
+
+> **[Colossians 3:1](https://www.biblegateway.com/passage/?search=Colossians%203%3A1&version=ESV)** - If then you have been raised with Christ, seek the things that are above, where **Christ is, seated at the right hand of God.** (ESV)
+
+Jesus Christ is the righteousness that God has revealed who we must love first and foremost as Christians but loving Him includes loving His family and serving Him involves serving His family. No Christian can exceed God's righteousness and no Christian can take the place of Christ who is the head of His body the church (**[Colossians 1:15-18](https://www.biblegateway.com/passage/?search=Colossians%201%3A15-18&version=ESV)**). No messenger is greater than the one who sent them (**[John 13:12-16](https://www.biblegateway.com/passage/?search=John%2013%3A12-16&version=ESV)**):
+
+> **[Romans 3:23-26](https://www.biblegateway.com/passage/?search=Romans%203%3A23-26&version=ESV)** - for all have sinned and fall short of the glory of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward as a propitiation by his blood, to be received by faith. **This was to show God's righteousness, because in his divine forbearance he had passed over former sins. It was to show his righteousness at the present time, so that he might be just and the justifier of the one who has faith in Jesus.** (ESV)
+
+Jesus is the King of God's Kingdom:
+
+> **[Psalms 2:1-12](https://www.biblegateway.com/passage/?search=Psalms%202%3A1-12&version=ESV)** - [&#8203;<sup>2:1</sup>](Psalms 2:1 (NHEBJE)) Why do the nations rage, and the peoples plot a vain thing? [&#8203;<sup>2</sup>](Psalms 2:2 (NHEBJE)) The kings of the earth take a stand, and the rulers take counsel together, against Jehovah, and against his Anointed, saying, [&#8203;<sup>3</sup>](Psalms 2:3 (NHEBJE)) "Let's break their bonds apart, and cast their cords from us." [&#8203;<sup>4</sup>](Psalms 2:4 (NHEBJE)) He who sits in the heavens will laugh. The Lord will have them in derision. [&#8203;<sup>5</sup>](Psalms 2:5 (NHEBJE)) Then he will speak to them in his anger, and terrify them in his wrath: [&#8203;<sup>6</sup>](Psalms 2:6 (NHEBJE)) "Yet I have set my king on my holy hill of Zion." [&#8203;<sup>7</sup>](Psalms 2:7 (NHEBJE)) I will tell of the decree. Jehovah said to me, "You are my son. Today I have become your father. [&#8203;<sup>8</sup>](Psalms 2:8 (NHEBJE)) Ask of me, and I will give the nations for your inheritance, the uttermost parts of the earth for your possession. [&#8203;<sup>9</sup>](Psalms 2:9 (NHEBJE)) You shall rule them with a rod of iron. You shall dash them in pieces like a potter's vessel." [&#8203;<sup>10</sup>](Psalms 2:10 (NHEBJE)) Now therefore be wise, you kings. Be instructed, you judges of the earth. [&#8203;<sup>11</sup>](Psalms 2:11 (NHEBJE)) Serve Jehovah with fear, and rejoice with trembling. [&#8203;<sup>12</sup>](Psalms 2:12 (NHEBJE)) Kiss the son, lest he be angry, and you perish in the way, for his wrath will soon be kindled. Blessed are all those who take refuge in him. (NHEBJE)
+
+> **[Revelation of John 19:15-16](https://www.biblegateway.com/passage/?search=Revelation%2019%3A15-16&version=ESV)** - From his mouth comes a sharp sword with which to strike down the nations, and he will rule them with a rod of iron. He will tread the winepress of the fury of the wrath of God the Almighty. On his robe and on his thigh he has a name written, King of kings and Lord of lords. (ESV)
+
+> **[John 18:33-37](https://www.biblegateway.com/passage/?search=John%2018%3A33-37&version=ESV)** - So Pilate entered his headquarters again and called Jesus and said to him, Are you the King of the Jews? Jesus answered, Do you say this of your own accord, or did others say it to you about me? Pilate answered, Am I a Jew? Your own nation and the chief priests have delivered you over to me. What have you done? Jesus answered, My kingdom is not of this world. If my kingdom were of this world, my servants would have been fighting, that I might not be delivered over to the Jews. But my kingdom is not from the world. Then Pilate said to him, So you are a king? **Jesus answered, You say that I am a king. For this purpose I was born and for this purpose I have come into the world—to bear witness to the truth. Everyone who is of the truth listens to my voice.** (ESV)
+
+-   **[youtube.com:  What Is the Gospel ? The Royal Proclamation {@ preservedwordministries1270 } @time: 4 min 22 sec](https://youtube.com/watch?v=oFPQ6KUvIUI&t=262):** The gospel is the royal proclamation that the Rightful King, Jesus Christ, has come from heaven to establish God's sovereign kingdom right here and right now - and because He is King, every person is commanded to step down from ruling themselves, bow the knee in loyal obedience to Him, and be rescued out of the kingdom of darkness into His Kingdom.
+
+> **[John 14:1](https://www.biblegateway.com/passage/?search=John%2014%3A1&version=ESV)** - “Do not let your heart be troubled; believe in God, believe also in Me.
+
+> **[I John 3:23](https://www.biblegateway.com/passage/?search=1%20John%203%3A23&version=ESV)** - And this is his commandment, that we believe in the name of his Son Jesus Christ and love one another, just as he has commanded us. (ESV)
+
+> **[Mark 1:14-15](https://www.biblegateway.com/passage/?search=Mark%201%3A14-15&version=ESV)** - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying, *“The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.”* (ESV)
+
+> **[Colossians 1:13](https://www.biblegateway.com/passage/?search=Colossians%201%3A13&version=ESV)** - He has delivered us from the domain of darkness and transferred us to the kingdom of his beloved Son, (ESV)
 
 The faith which a person is justified by is counted distinctly from [&#8203;<sup>(G5565 chōris)</sup>](G5565) any corresponding external actions and distinctly from any corresponding law of works (**[Galatians 3:12](https://www.biblegateway.com/passage/?search=Galatians%203%3A12&version=ESV)**). The Old Covenant Law was pursued by some as though it was based on works and that is the problem:
 
@@ -24994,7 +25022,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org6da9ca3) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgef05ca8) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -32376,7 +32404,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org8a4ebf2).
+I didn't know but it turned out to be the last day of my [sentence](#orgb5bc501).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -60466,7 +60494,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#orgb78672a)
+See: [33.4.1](#orga9f3185)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -84525,7 +84553,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#orgb78672a)
+See: [33.4.1](#orga9f3185)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -87310,7 +87338,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org28feecd) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org84df1e2) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -96944,7 +96972,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org28feecd) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org84df1e2) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -98784,7 +98812,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org64d7fac)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org16aa47b)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

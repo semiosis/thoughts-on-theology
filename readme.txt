@@ -202,18 +202,6 @@ is doing that then they are obeying the Gospel of Jesus Christ:
   John 8:31-32 - So Jesus was saying to those Jews who had believed Him, “If you continue in My word, then you are
   truly disciples of Mine; and you will know the truth, and the truth will make you free.” (NASB)
 
-youtube.com: What Is the Gospel ? The Royal Proclamation {@ preservedwordministries1270 } @time: 4 min 22 sec
-The gospel is the royal proclamation that the Rightful King, Jesus Christ, has come from heaven to establish God's
-sovereign kingdom right here and right now - and because He is King, every person is commanded to step down from
-ruling themselves, bow the knee in loyal obedience to Him, and be rescued out of the kingdom of darkness into His
-Kingdom.
-
-  Mark 1:14-15 - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying,
-  “The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.” (ESV)
-
-  Colossians 1:13 - He has delivered us from the domain of darkness and transferred us to the kingdom of his
-  beloved Son, (ESV)
-
 The trusting, believing, loving of the truth of Jesus Christ must continue:
 
   Proverbs 30:4 - Who has ascended to heaven and come down? Who has gathered the wind in his fists? Who has
@@ -641,6 +629,76 @@ the successful carrying out of external actions in the world):
   God of Jews only? Is he not the God of Gentiles also? Yes, of Gentiles also, since God is one. He will justify
   the circumcised by faith and the uncircumcised through faith. Do we then overthrow the law by this faith? By no
   means! On the contrary, we uphold the law. (ESV)
+
+The Kingdom of Christ and of God:
+
+  Matthew 6:31-33 - Therefore do not be anxious, saying, What shall we eat? or What shall we drink? or What shall
+  we wear? For the Gentiles seek after all these things, and your heavenly Father knows that you need them all.
+  But seek first the kingdom of God and his righteousness, and all these things will be added to you. (ESV)
+
+  Matthew 22:2 - “The kingdom of heaven may be compared to a king who gave a wedding feast for his son, (ESV)
+
+God's Right Hand is righteous:
+
+  Isaiah 41:10 - fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will
+  help you, I will uphold you with my righteous right hand. (ESV)
+
+  Colossians 3:1 - If then you have been raised with Christ, seek the things that are above, where Christ is,
+  seated at the right hand of God. (ESV)
+
+Jesus Christ is the righteousness that God has revealed who we must love first and foremost as Christians but
+loving Him includes loving His family and serving Him involves serving His family. No Christian can exceed God's
+righteousness and no Christian can take the place of Christ who is the head of His body the church (Colossians
+1:15-18). No messenger is greater than the one who sent them (John 13:12-16):
+
+  Romans 3:23-26 - for all have sinned and fall short of the glory of God, and are justified by his grace as a
+  gift, through the redemption that is in Christ Jesus, whom God put forward as a propitiation by his blood, to be
+  received by faith. This was to show God's righteousness, because in his divine forbearance he had passed over
+  former sins. It was to show his righteousness at the present time, so that he might be just and the justifier of
+  the one who has faith in Jesus. (ESV)
+
+Jesus is the King of God's Kingdom:
+
+  Psalms 2:1-12 - ^2:1 Why do the nations rage, and the peoples plot a vain thing? ^2 The kings of the earth take
+  a stand, and the rulers take counsel together, against Jehovah, and against his Anointed, saying, ^3 "Let's
+  break their bonds apart, and cast their cords from us." ^4 He who sits in the heavens will laugh. The Lord will
+  have them in derision. ^5 Then he will speak to them in his anger, and terrify them in his wrath: ^6 "Yet I have
+  set my king on my holy hill of Zion." ^7 I will tell of the decree. Jehovah said to me, "You are my son. Today I
+  have become your father. ^8 Ask of me, and I will give the nations for your inheritance, the uttermost parts of
+  the earth for your possession. ^9 You shall rule them with a rod of iron. You shall dash them in pieces like a
+  potter's vessel." ^10 Now therefore be wise, you kings. Be instructed, you judges of the earth. ^11 Serve
+  Jehovah with fear, and rejoice with trembling. ^12 Kiss the son, lest he be angry, and you perish in the way,
+  for his wrath will soon be kindled. Blessed are all those who take refuge in him. (NHEBJE)
+
+  Revelation of John 19:15-16 - From his mouth comes a sharp sword with which to strike down the nations, and he
+  will rule them with a rod of iron. He will tread the winepress of the fury of the wrath of God the Almighty. On
+  his robe and on his thigh he has a name written, King of kings and Lord of lords. (ESV)
+
+  John 18:33-37 - So Pilate entered his headquarters again and called Jesus and said to him, Are you the King of
+  the Jews? Jesus answered, Do you say this of your own accord, or did others say it to you about me? Pilate
+  answered, Am I a Jew? Your own nation and the chief priests have delivered you over to me. What have you done?
+  Jesus answered, My kingdom is not of this world. If my kingdom were of this world, my servants would have been
+  fighting, that I might not be delivered over to the Jews. But my kingdom is not from the world. Then Pilate said
+  to him, So you are a king? Jesus answered, You say that I am a king. For this purpose I was born and for this
+  purpose I have come into the world—to bear witness to the truth. Everyone who is of the truth listens to my
+  voice. (ESV)
+
+youtube.com: What Is the Gospel ? The Royal Proclamation {@ preservedwordministries1270 } @time: 4 min 22 sec
+The gospel is the royal proclamation that the Rightful King, Jesus Christ, has come from heaven to establish God's
+sovereign kingdom right here and right now - and because He is King, every person is commanded to step down from
+ruling themselves, bow the knee in loyal obedience to Him, and be rescued out of the kingdom of darkness into His
+Kingdom.
+
+  John 14:1 - “Do not let your heart be troubled; believe in God, believe also in Me.
+
+  I John 3:23 - And this is his commandment, that we believe in the name of his Son Jesus Christ and love one
+  another, just as he has commanded us. (ESV)
+
+  Mark 1:14-15 - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying,
+  “The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.” (ESV)
+
+  Colossians 1:13 - He has delivered us from the domain of darkness and transferred us to the kingdom of his
+  beloved Son, (ESV)
 
 The faith which a person is justified by is counted distinctly from ^(G5565 chōris) any corresponding external
 actions and distinctly from any corresponding law of works (Galatians 3:12). The Old Covenant Law was pursued by
@@ -149332,11 +149390,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-07 Mon 20:04
+Date: 2026-12-07 Mon 23:43
 
 Author: Shane Mulligan
 
-Created: 2026-12-07 Mon 20:32
+Created: 2026-12-07 Mon 23:53
 
 Validate
 
