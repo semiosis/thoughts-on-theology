@@ -157,6 +157,10 @@ to repent is grace.
 Real faith in God and in Jesus Christ His Son is receiving, believing, trusting Jesus and His words. If a person
 is doing that then they are obeying the Gospel of Jesus Christ:
 
+  John 18:37 - Then Pilate said to him, So you are a king? Jesus answered, You say that I am a king. For this
+  purpose I was born and for this purpose I have come into the world—to bear witness to the truth. Everyone who is
+  of the truth listens to my voice. (ESV)
+
   John 5:24 - Truly, truly, I say to you, whoever hears my word and believes him who sent me has eternal life. He
   does not come into judgment, but has passed from death to life. (ESV)
 
@@ -221,7 +225,7 @@ can be translated as "believing" / "trusting."
   John 3:13-20 - No one has ascended into heaven except he who descended from heaven, the Son of Man. And as Moses
   lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may
   have eternal life. For God so loved the world, that he gave his only Son, that whoever believes (G4100 pisteuōn
-  - is believing (verb))] in him should not perish but have eternal life. For God did not send his Son into the
+  - is believing (verb)) in him should not perish but have eternal life. For God did not send his Son into the
   world to condemn the world, but in order that the world might be saved through him. Whoever believes in him is
   not condemned, but whoever does not believe is condemned already, because he has not believed in the name of the
   only Son of God. And this is the judgment: the light has come into the world, and people loved the darkness
@@ -801,6 +805,13 @@ forgiveness for past sins (Romans 4:6-8).
 For a person to be justified by 'faith alone' as some people affirm (not of our own works) person needs to have
 actually stopped working (i.e. resting, abstaining from working evil) at some point that God alone works (John
 6:28-29) in them, while they are acknowledging that they have been ungodly, yet still have faith in Jesus Christ.
+
+The prodigal son repented (changed his mind), recognised his history of evil deeds, stopped doing evil deeds and
+had the faith to still call his father 'father', yet considered himself unworthy to be call his son (Luke
+15:10-32) and asked his fathere to take him back. So consider the way a person by faith in Jesus Christ may
+similarly call upon God as their father, yet acknowledging that they have sinned, have stopped the lawlessness
+they were working and cry out to God for mercy (like the Israelites did in Judges 10:10-15).
+
 In other words, if somebody is saying to others "I'm justified by faith alone, not my own work, but Jesus' works
 only" while they are themselves actually "deeding" (rather than resting), or if they are still doing evil deeds
 (lying, stealing, lusting, etc.) , then that goes against Romans 4:5. A person has to have stopped working in
@@ -1474,12 +1485,81 @@ up to love in a complete way is the process of sanctification, and of course tha
 committing sin (Romans 13:8-10). God gives us a new heart, a heart of flesh and then circumcises it to love Him
 with our whole heart, writing His laws on our hearts, so that we have good desires in our heart, love God with all
 our heart and live. God's work of sanctification in us happens as we have faith in Jesus and take every thought
-captive for obedience to Him. If a person has obedience in their heart then they willingly obey. So I make a
-distinction between obedience and works. The two are not the same. Desires for other things compete with a
-person's faith. So we are instructed very sound advice to persevere, to not agape love money, the world's
-possessions, etc. etc. etc. If a person [presently] rejects Jesus then they are presently condemned [and they need
-to repent]. Faith and obedience to Jesus are sanctifying (salvific) and both depend on having a love for the
-truth. Obeying sin and distrust for Jesus, etc. is destructive.
+captive for obedience to Him:
+
+  II Corinthians 10:5-6 - We destroy arguments and every lofty opinion raised against the knowledge of God, and
+  take every thought captive to obey Christ, being ready to punish every disobedience, when your obedience is
+  complete. (ESV)
+
+If a person has obedience in their heart then they willingly obey. So I make a distinction between obedience and
+works. The two are not the same. Desires for other things compete with a person's faith. So we are instructed very
+sound advice to persevere, to not agape love money, the world's possessions, etc. etc. etc. If a person
+[presently] rejects Jesus then they are presently condemned [and they need to repent]. Faith and obedience to
+Jesus are sanctifying (salvific) and both depend on having a love for the truth. Obeying sin and distrust for
+Jesus, etc. is destructive.
+
+Walking as Jesus Christ walked, I do believe one would not be referring to the father of the flesh as their
+father. Jesus Christ referred to God as His father, and a Christian may be sure that they are "in Christ" if they
+are in reality walking as He walked. Jesus Christ instructed to call no man on earth "father":
+
+  I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
+  know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
+  in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
+  him ought to walk in the same way in which he walked. (ESV)
+
+The married man has divided interests (I Corinthians 7:28-35), and has worldly trouble (I Corinthians 7:24-31).
+And as Jesus explained with the parable of the sower, tribulation and distress on account of the word is the
+reason that some people fall away (Matthew 13:18-21). So I think that just because many people do not accept (John
+6:60) the commandment, that does not mean that Jesus didn't really mean it.
+
+I do believe that Jesus' commandments are all grace. Jesus' commandments are "life-giving". To keep such a
+commandment as to call no man on earth 'father' is to receive grace and come to know Jesus better.
+
+I do not know if the Apostle Paul might have made a concession (I Corinthians 7:1-13) anywhere for people to refer
+to call their previous father their father. I don't want to affirm that he has when I can't see firm evidence of
+it in Scripture. Paul did say that he is abiding by the law (commandments) of Christ. Despite huge amounts of
+pressure on me from peers who historically have evidently been not accepting of Jesus' commandment to call no man
+on earth 'father', I will still endeavour to keep the commandment, and I hope to God that He will pardon me (II
+Kings 5:17-19) for things such as might fill out some form, for example, (say from the government or an employer)
+which asks questions according to the flesh (which is not the real me). I don't want to have to assume that people
+are meaning "according to the flesh" when asking me questions such as "how many brothers do you have"? In reality,
+I have many brothers and sisters who are in Christ abiding in Jesus' commandments and I don't know the number of
+them but I believe that the number is so numerous it is like the number stars in the sky or the number of grains
+of sand on the seashore (Genesis 22:15-18).
+
+  I Corinthians 9:19-23 - For though I am free from all, I have made myself a servant to all, that I might win
+  more of them. To the Jews I became as a Jew, in order to win Jews. To those under the law I became as one under
+  the law (though not being myself under the law) that I might win those under the law. To those outside the law I
+  became as one outside the law (not being outside the law of God but under the law of ^(G1772 ennomos; lawful to,
+  law-abiding to, in the law of) Christ) that I might win those outside the law. To the weak I became weak, that I
+  might win the weak. I have become all things to all people, that by all means I might save some. I do it all for
+  the sake of the gospel, that I may share with them in its blessings. (ESV)
+
+I think it is possible for it to be sin to violate even the commandment to call no man on earth father when one is
+convicted in their heart that they should keep it for "whatever does not proceed from faith is sin":
+
+  Romans 14:23 - But whoever has doubts is condemned if he eats, because the eating is not from faith. For
+  whatever does not proceed from faith is sin. (ESV)
+
+It's necessary to walk by the spirit rather than walk according to the flesh in order to love in the truth, in
+order to fulfill the requirement of the law. And so the person who is born of God has many family members who are
+in Christ and doing the will of God, listening to Jesus' voice and believing His words:
+
+  John 3:13-20 - No one has ascended into heaven except he who descended from heaven, the Son of Man. And as Moses
+  lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may
+  have eternal life. For God so loved the world, that he gave his only Son, that whoever believes (G4100 pisteuōn
+  - is believing (verb)) in him should not perish but have eternal life. For God did not send his Son into the
+  world to condemn the world, but in order that the world might be saved through him. Whoever believes in him is
+  not condemned, but whoever does not believe is condemned already, because he has not believed in the name of the
+  only Son of God. And this is the judgment: the light has come into the world, and people loved the darkness
+  rather than the light because their deeds were evil. For everyone who does wicked things hates the light and
+  does not come to the light, lest his deeds should be exposed. (ESV)
+
+  Galatians 4:23 - But the son of the slave was born according to the flesh, while the son of the free woman was
+  born through promise. (ESV)
+
+  Romans 9:3 - For I could wish that I myself were accursed and cut off from Christ for the sake of my brothers,
+  my kinsmen according to the flesh. (ESV)
 
   II Timothy 2:5 - An athlete is not crowned unless he competes according to the rules. (ESV)
 
@@ -1487,6 +1567,26 @@ Now, if a person has faith in the word of God when reading from Hebrews 5:9 then
 is saved by obeying Jesus Christ:
 
   Hebrews 5:9 - And being made perfect, he became the source of eternal salvation to all who obey him, (ESV)
+
+Taking captive every thought for obedience to Christ is to do with sanctification and thus is to do with salvation
+(II Corinthians 10:5-6).
+
+A person with faith in Jesus who is taking captive every through for obedience to Christ coincides with Jesus
+bringing that person to Father God, though they are already reconciled to God through Jesus:
+
+  John 14:6 - Jesus said to him, I am the way, and the truth, and the life. No one comes to the Father except
+  through me. (ESV)
+
+  Romans 5:9-10 - Since, therefore, we have now been justified by his blood, much more shall we be saved by him
+  from the wrath of God. For if while we were enemies we were reconciled to God by the death of his Son, much
+  more, now that we are reconciled, shall we be saved by his life. (ESV)
+
+  II Corinthians 5:17-21 - Therefore, if anyone is in Christ, he is a new creation. The old has passed away;
+  behold, the new has come. All this is from God, who through Christ reconciled us to himself and gave us the
+  ministry of reconciliation; that is, in Christ God was reconciling the world to himself, not counting their
+  trespasses against them, and entrusting to us the message of reconciliation. Therefore, we are ambassadors for
+  Christ, God making his appeal through us. We implore you on behalf of Christ, be reconciled to God. For our sake
+  he made him to be sin who knew no sin, so that in him we might become the righteousness of God. (ESV)
 
 And if a person has faith in the word of God when reading from Acts 16:31 then they will believe that a person is
 saved by faith in Jesus Christ:
@@ -7365,10 +7465,52 @@ Someone who has true faith in Jesus Christ is somebody who loves the brethren (f
   brother is a murderer, and you know that no murderer has eternal life abiding in him. By this we know love, that
   he laid down his life for us, and we ought to lay down our lives for the brothers. (ESV)
 
+If a person doubts their own sonship (say, because they have sinned) but turns from that sin, and believes that
+Jesus Christ is God's Son with whom Father God is well pleased, loving and receiving Jesus, then I think that God
+welcomes that person back. Is it a sin to call someone on earth one's father? I think that it could be actually.
+To correctly abide by Jesus' commandment to call no man on earth father needs to be done by faith. It's a matter
+of faith in Jesus Christ rather than works. If a person has a loving faith in Jesus Christ then praise God and
+they can in confidence believe that their Dad is God the father of Jesus Christ:
+
+  I Timothy 1:18-19 - This charge I entrust to you, Timothy, my child, in accordance with the prophecies
+  previously made about you, that by them you may wage the good warfare, holding faith and a good conscience. By
+  rejecting this, some have made shipwreck of their faith, (ESV)
+
+  Luke 15:18-24 - I will arise and go to my father, and I will say to him, Father, I have sinned against heaven
+  and before you. I am no longer worthy to be called your son. Treat me as one of your hired servants. And he
+  arose and came to his father. But while he was still a long way off, his father saw him and felt compassion, and
+  ran and embraced him and kissed him. And the son said to him, Father, I have sinned against heaven and before
+  you. I am no longer worthy to be called your son. But the father said to his servants, Bring quickly the best
+  robe, and put it on him, and put a ring on his hand, and shoes on his feet. And bring the fattened calf and kill
+  it, and let us eat and celebrate. For this my son was dead, and is alive again; he was lost, and is found. And
+  they began to celebrate. (ESV)
+
+People took offence with Jesus over Him calling God His own father. Because of evil people it can be a challenge.
+But I think it's worth endeavouring to by a loving faith in Jesus Christ call no man on earth father. May God have
+mercy and pardon me if I stumble on this because of evil people trying to trap me through something like a census.
+Perhaps I might dare to write YHWH, Yahweh, or Jehovah (H3068 יהוה; Yhvh; Yahweh; N‑proper‑ms - Phonetic Spelling:
+(yeh-ho-vaw'), Jehovah, Yahweh) in such a form:
+
+  John 5:18 - This was why the Jews were seeking all the more to kill him, because not only was he breaking the
+  Sabbath, but he was even calling God his own Father, making himself equal with God. (ESV)
+
+  Hebrews 12:4-8 - In your struggle against sin you have not yet resisted to the point of shedding your blood. And
+  have you forgotten the exhortation that addresses you as sons? My son, do not regard lightly the discipline of
+  the Lord, nor be weary when reproved by him. For the Lord disciplines the one he loves, and chastises every son
+  whom he receives. It is for discipline that you have to endure. God is treating you as sons. For what son is
+  there whom his father does not discipline? If you are left without discipline, in which all have participated,
+  then you are illegitimate children and not sons. (ESV)
+
+  Didache Chapter 6 - See that no one causes you to err from this way of the Teaching, since apart from God it
+  teaches you. For if you are able to bear the entire yoke of the Lord, you will be perfect; but if you are not
+  able to do this, do what you are able.
+
 Jesus instructed His disciples to call no man on earth their "father". This instruction, therefore, is for the
 Christian. After all, Jesus' father was not Joseph and yet Jesus was able to keep the 5th commandment to honor
 father and mother, and Jesus said Himself that He honors His father, and says that His father is God. And Father
-God said that Jesus is His Son who He is well pleased with:
+God said that Jesus is His Son who He is well pleased with. Walking by the spirit, conscious of the truth, abiding
+in Jesus' teaching to call no man on earth 'father' for they have one father who is heaven, a person wouldn't be
+referring to somebody on earth:
 
   Matthew 23:1 - Then Jesus said to the crowds and to his disciples, (ESV)
 
@@ -7508,6 +7650,26 @@ financially by saying that all your resources are a corban or a gift to God but 
 help your parents as your parents would rather starve to death than steal from God. Then you keep those resources
 for your own benefit.
 
+It's necessary to walk by the spirit rather than walk according to the flesh in order to love in the truth, in
+order to fulfill the requirement of the law. And so the person who is born of God has many family members who are
+in Christ and doing the will of God, listening to Jesus' voice and believing His words:
+
+  John 3:13-20 - No one has ascended into heaven except he who descended from heaven, the Son of Man. And as Moses
+  lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may
+  have eternal life. For God so loved the world, that he gave his only Son, that whoever believes (G4100 pisteuōn
+  - is believing (verb)) in him should not perish but have eternal life. For God did not send his Son into the
+  world to condemn the world, but in order that the world might be saved through him. Whoever believes in him is
+  not condemned, but whoever does not believe is condemned already, because he has not believed in the name of the
+  only Son of God. And this is the judgment: the light has come into the world, and people loved the darkness
+  rather than the light because their deeds were evil. For everyone who does wicked things hates the light and
+  does not come to the light, lest his deeds should be exposed. (ESV)
+
+  Galatians 4:23 - But the son of the slave was born according to the flesh, while the son of the free woman was
+  born through promise. (ESV)
+
+  Romans 9:3 - For I could wish that I myself were accursed and cut off from Christ for the sake of my brothers,
+  my kinsmen according to the flesh. (ESV)
+
 The title of 'father' when ascribing it to a person as their own father belongs to God for the person who keeps
 Jesus' commandment to call no man on earth their father for they have one father who is in heaven.
 
@@ -7538,10 +7700,84 @@ Now a Christian is instructed by the Apostle Peter to honor all people 1 Peter 2
 commandment to call no man on earth father, is not against honoring one's previous parents because both Christ's
 commandment and the Apostle Peter's instruction are able to be kept at the same time.
 
-Now since these people who appear as my previous parents, are truly no longer my parents, then in understanding
-Jesus' teaching that anyone who comes to Him and does not hate their mother and father cannot be His disciple,
-it's correct to say that there is no need for me to hate these people who are not my parents if I am to come to
-Jesus Christ some more.
+In saying "my previous parents are truly no longer my parents" I am talking about those people who are the parents
+of my flesh. Now if either of them have a new self in Christ abiding in Jesus' commandments then those people I
+would refer to as being among my new family who are my mother, brothers and sisters in Christ.
+
+I am a new soul but inside old sinful flesh. I am not the sin in the flesh:
+
+  Romans 7:16-20 - Now if I do what I do not want, I agree with the law, that it is good. So now it is no longer I
+  who do it, but sin that dwells within me. For I know that nothing good dwells in me, that is, in my flesh. For I
+  have the desire to do what is right, but not the ability to carry it out. For I do not do the good I want, but
+  the evil I do not want is what I keep on doing. Now if I do what I do not want, it is no longer I who do it, but
+  sin that dwells within me. (ESV)
+
+But the previous parents, the parents of the meatsuit flesh (who I am not) are truly no longer my parents because
+I am not the meatsuit flesh, but I am rather the new soul from God and so God is the true Father of me, and I
+believe that by faith in Jesus, in God's word. God gave me this new soul which I have seen when I was born-again
+on 2 April 2022.
+
+  Hebrews 12:9 - Besides this, we have had earthly fathers who disciplined us and we respected them. Shall we not
+  much more be subject to the Father of spirits and live? (ESV)
+
+  Revelation of John 22:6 - And he said to me, “These words are trustworthy and true. And the Lord, the God of the
+  spirits of the prophets, has sent his angel to show his servants what must soon take place.” (ESV)
+
+  Numbers 27:16 - “Let the Lord, the God of the spirits of all flesh, appoint a man over the congregation (ESV)
+
+  Isaiah 42:5 - Thus says God, the Lord, who created the heavens and stretched them out, who spread out the earth
+  and what comes from it, who gives breath to the people on it and spirit to those who walk in it: (ESV)
+
+While a child might be saved in the household of their believing biological parents (Acts 16:31), there comes a
+time when they are no longer in that household under the person who used to be their father. Christ is the head of
+the man and the man is the head of his wife (if He has one):
+
+  Acts 16:31 - And they said, Believe in the Lord Jesus, and you will be saved, you and your household. (ESV)
+
+  Hebrews 12:9 - Besides this, we have had earthly fathers who disciplined us and we respected them. Shall we not
+  much more be subject to the Father of spirits and live? (ESV)
+
+  I John 5:20 - And we know that the Son of God has come and has given us understanding, so that we may know him
+  who is true; and we are in him who is true, in his Son Jesus Christ. He is the true God and eternal life. (ESV)
+
+  Ezekiel 18:20-24 - The soul who sins shall die. The son shall not suffer for the iniquity of the father, nor the
+  father suffer for the iniquity of the son. The righteousness of the righteous shall be upon himself, and the
+  wickedness of the wicked shall be upon himself. But if a wicked person turns away from all his sins that he has
+  committed and keeps all my statutes and does what is just and right, he shall surely live; he shall not die.
+  None of the transgressions that he has committed shall be remembered against him; for the righteousness that he
+  has done he shall live. Have I any pleasure in the death of the wicked, declares the Lord GOD, and not rather
+  that he should turn from his way and live? But when a righteous person turns away from his righteousness and
+  does injustice and does the same abominations that the wicked person does, shall he live? None of the righteous
+  deeds that he has done shall be remembered; for the treachery of which he is guilty and the sin he has
+  committed, for them he shall die. (ESV)
+
+  Matthew 19:4-9 - He answered, Have you not read that he who created them from the beginning made them male and
+  female, and said, Therefore a man shall leave his father and his mother and hold fast to his wife, and they
+  shall become one flesh? So they are no longer two but one flesh. What therefore God has joined together, let not
+  man separate. They said to him, Why then did Moses command one to give a certificate of divorce and to send her
+  away? He said to them, Because of your hardness of heart Moses allowed you to divorce your wives, but from the
+  beginning it was not so. And I say to you: whoever divorces his wife, except for sexual immorality, and marries
+  another, commits adultery. (ESV)
+
+  Psalms 27:10 - For my father and my mother have forsaken me, but the LORD will take me in. (ESV)
+
+  Luke 14:25-33 - Now great crowds accompanied him, and he turned and said to them, If anyone comes to me and does
+  not hate (miseo) his own father and mother and wife and children and brothers and sisters, yes, and even his own
+  life, he cannot be my disciple. Whoever does not bear his own cross and come after me cannot be my disciple. For
+  which of you, desiring to build a tower, does not first sit down and count the cost, whether he has enough to
+  complete it? Otherwise, when he has laid a foundation and is not able to finish, all who see it begin to mock
+  him, saying, This man began to build and was not able to finish. Or what king, going out to encounter another
+  king in war, will not sit down first and deliberate whether he is able with ten thousand to meet him who comes
+  against him with twenty thousand? And if not, while the other is yet a great way off, he sends a delegation and
+  asks for terms of peace. So therefore, any one of you who does not renounce all that he has cannot be my
+  disciple. (ESV)
+
+Man and woman, husband and wife are a single unit called Adam (Genesis 5:2 (INT)) and together they are no longer
+my parents.
+
+Now since these people who appear as my previous parents, then in understanding Jesus' teaching that anyone who
+comes to Him and does not hate their mother and father cannot be His disciple, it's correct to say that there is
+no need for me to hate these people who are not my parents if I am to come to Jesus Christ some more.
 
 The people they used to be were those who used to be my parents, and I hate my old life. I simply can't affirm
 that these people I formerly regarded as being my parents, are my parents anymore if I am to love them in reality
@@ -16172,6 +16408,18 @@ they call on God as Father, then they are legitimate children of God. But God di
   whom he receives. It is for discipline that you have to endure. God is treating you as sons. For what son is
   there whom his father does not discipline? If you are left without discipline, in which all have participated,
   then you are illegitimate children and not sons. (ESV)
+
+A son of God practices righteousness. Consider the prodigal son here has repented from sin, confessed he had
+sinned, and by faith has returned to his father. Yet believes he is unworthy to call him 'father':
+
+  Luke 15:18-24 - I will arise and go to my father, and I will say to him, Father, I have sinned against heaven
+  and before you. I am no longer worthy to be called your son. Treat me as one of your hired servants. And he
+  arose and came to his father. But while he was still a long way off, his father saw him and felt compassion, and
+  ran and embraced him and kissed him. And the son said to him, Father, I have sinned against heaven and before
+  you. I am no longer worthy to be called your son. But the father said to his servants, Bring quickly the best
+  robe, and put it on him, and put a ring on his hand, and shoes on his feet. And bring the fattened calf and kill
+  it, and let us eat and celebrate. For this my son was dead, and is alive again; he was lost, and is found. And
+  they began to celebrate. (ESV)
 
 I believe that what matters most in this instruction to call no man your father on earth, is the faith. So if it
 was an accident or "slip of the tongue" or "force of habit" that a person accidentally called their "previous
@@ -30455,7 +30703,8 @@ commandments is acceptable to Him, then we are also acceptable to Father God bec
 able to satisfy Father God's commandments perfectly:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law.
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
 youtube.com: Are Christians Under the Law? Don Carson Explains 1 Corinthians 9:19-23 {@thegospelcoalition} @time:
 5 min 15 sec
@@ -40924,7 +41173,8 @@ We're under the law (commandments) of Christ. Perhaps to distinguish this verse 
 written "law-abiding" to Christ's law, rather than "under":
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
 We're not anti-law (G459 anomos). We're not without law. We're not lawless. Rather, we're pro-Christ's law and
 we're law-abiding (G1772 ennomos) to Christ's law.
@@ -41433,14 +41683,49 @@ John 3:3-11), doing good deeds (III John 1:11).
   Numbers 21:9 - So Moses made a bronze serpent and set it on a pole. And if a serpent bit anyone, he would look
   at the bronze serpent and live. (ESV)
 
-  John 3:14-15 - And as Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that
-  whoever believes in him may have eternal life. (ESV)
-
   John 6:40 - For this is the will of my Father, that everyone who looks on the Son and believes in him should
   have eternal life, and I will raise him up on the last day. (ESV)
 
   III John 1:11 - Beloved, do not imitate evil but imitate good. Whoever does good is from God; whoever does evil
   has not seen God. (ESV)
+
+"Seeing" and "hearing" Jesus Christ must be united with faith. How can they believe in Him who they have not seen
+or heard (Romans 10:14-21)? Yet believing is also necessary (John 6:40). Also, it's a continued beholding and
+believing that is necessary. Faith must continue:
+
+  John 3:13-20 - No one has ascended into heaven except he who descended from heaven, the Son of Man. And as Moses
+  lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may
+  have eternal life. For God so loved the world, that he gave his only Son, that whoever believes (G4100 pisteuōn
+  - is believing (verb)) in him should not perish but have eternal life. For God did not send his Son into the
+  world to condemn the world, but in order that the world might be saved through him. Whoever believes in him is
+  not condemned, but whoever does not believe is condemned already, because he has not believed in the name of the
+  only Son of God. And this is the judgment: the light has come into the world, and people loved the darkness
+  rather than the light because their deeds were evil. For everyone who does wicked things hates the light and
+  does not come to the light, lest his deeds should be exposed. (ESV)
+
+  John 6:40 - For this is the will of my Father, that everyone who looks on ^(G2334 theōrōn; is beholding;
+  V-PPA-NMS) the Son and believes in him should have eternal life, and I will raise him up on the last day. (ESV)
+
+  Matthew 13:9-15 - ^9 He who has ears, let him hear.” ^10 Then the disciples came and said to him, “Why do you
+  speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
+  kingdom of heaven, but to them it has not been given. ^12 For to the one who has, more will be given, and he
+  will have an abundance, but from the one who has not, even what he has will be taken away. ^13 This is why I
+  speak to them in parables, because seeing they do not see, and hearing they do not hear, nor do they understand.
+  ^14 Indeed, in their case the prophecy of Isaiah is fulfilled that says: ‘You will indeed hear but never
+  understand, and you will indeed see but never perceive. ^15 For this people's heart has grown dull, and with
+  their ears they can barely hear, and their eyes they have closed, lest they should see with their eyes and hear
+  with their ears and understand with their heart and turn, and I would heal them.’ (ESV)
+
+  Romans 10:14-21 - But how are they to call on him in whom they have not believed? And how are they to believe in
+  him of whom they have never heard? And how are they to hear without someone preaching? And how are they to
+  preach unless they are sent? As it is written, How beautiful are the feet of those who preach the good news! But
+  they have not all obeyed the gospel. For Isaiah says, Lord, who has believed what he has heard from us? So faith
+  comes from hearing, and hearing through the word of Christ. But I ask, have they not heard? Indeed they have,
+  for Their voice has gone out to all the earth, and their words to the ends of the world. But I ask, did Israel
+  not understand? First Moses says, I will make you jealous of those who are not a nation; with a foolish nation I
+  will make you angry. Then Isaiah is so bold as to say, I have been found by those who did not seek me; I have
+  shown myself to those who did not ask for me. But of Israel he says, All day long I have held out my hands to a
+  disobedient and contrary people. (ESV)
 
 Paul clearly led people to be imitators of Christ for themself as he is an imitator of Christ, so Paul's followers
 should imitate him in imitating Christ:
@@ -41541,7 +41826,8 @@ If we love Jesus Christ and His word (John 14:21) then we will be law-abiding by
   by the law of faith. (ESV)
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
   Matthew 13:38-43 - The field is the world, and the good seed is the children of the kingdom. The weeds are the
   sons of the evil one, and the enemy who sowed them is the devil. The harvest is the close of the age, and the
@@ -42556,6 +42842,36 @@ God can harden or soften hearts, but so can people harden and soften their own h
   Israel. (ESV)
 
   Hebrews 3:8 - do not harden your hearts as in the rebellion, on the day of testing in the wilderness,
+
+If unwilling or without belief, then repent (change your mind) and believe and continue in Jesus' word. And hold
+it like the good soil:
+
+  Mark 1:14-15 - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying,
+  “The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.” (ESV)
+
+  Mark 4:9-12 - And he said, He who has ears to hear, let him hear. And when he was alone, those around him with
+  the twelve asked him about the parables. And he said to them, To you has been given the secret of the kingdom of
+  God, but for those outside everything is in parables, so that they may indeed see but not perceive, and may
+  indeed hear but not understand, lest they should turn and be forgiven. (ESV)
+
+  John 5:25 - Truly, truly, I say to you, an hour is coming, and is now here, when the dead will hear the voice of
+  the Son of God, and those who hear will live. (ESV)
+
+  I John 5:20 - And we know that the Son of God has come and has given us understanding, so that we may know him
+  who is true; and we are in him who is true, in his Son Jesus Christ. He is the true God and eternal life. (ESV)
+
+  John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
+  abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
+  you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
+  free. (ESV)
+
+  Luke 8:11-15 - Now the parable is this: The seed is the word of God. The ones along the path are those who have
+  heard. Then the devil comes and takes away the word from their hearts, so that they may not believe and be
+  saved. And the ones on the rock are those who, when they hear the word, receive it with joy. But these have no
+  root; they believe for a while, and in time of testing fall away. And as for what fell among the thorns, they
+  are those who hear, but as they go on their way they are choked by the cares and riches and pleasures of life,
+  and their fruit does not mature. As for that in the good soil, they are those who, hearing the word, hold it
+  fast in an honest and good heart, and bear fruit with patience. (ESV)
 
 Someone learning from Father God is coming to Jesus, and they will never hunger:
 
@@ -53288,7 +53604,8 @@ Christ's teachings:
 We're under the law (commandments) of Christ:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
 We can repent from sin as an act of obedient faith to God:
 
@@ -54366,7 +54683,8 @@ Christ's teachings:
 We're under the law (commandments) of Christ:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
 We rest in believing what Jesus has accomplished on our behalf, but our heart should have become obedient to
 Jesus.
@@ -55664,7 +55982,8 @@ calling:
 We love our neighbour the way Jesus commanded:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
   Galatians 6:2 - Bear one another's burdens, and so fulfill the law of Christ. (ESV)
 
@@ -58659,7 +58978,8 @@ Jesus helps us to overcome sin. Jesus delivers us from it:
 God's commandments through Jesus is within the Law of God:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
 3.22. God makes us born-again, so we can love Him, obediently
 
@@ -59747,7 +60067,8 @@ Christ's teachings:
 We're under the law (commandments) of Christ:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
   John 14:6 - Jesus said to him, I am the way, and the truth, and the life. No one comes to the Father except
   through me. (ESV)
@@ -64385,7 +64706,8 @@ We're under the law (commandments) of Christ. Perhaps to distinguish this verse 
 written "law-abiding" to Christ's law, rather than "under":
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
 We're not anti-law (G459 anomos). We're not without law. We're not lawless. Rather, we're pro-Christ's law and
 we're law-abiding (G1772 ennomos) to Christ's law.
@@ -68241,7 +68563,8 @@ Christ's teachings:
 We're under the law (commandments) of Christ:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
   Romans 8:13-25 - For if you live according to the flesh you will die, but if by the Spirit you put to death the
   deeds of the body, you will live. For all who are led by the Spirit of God are sons of God. For you did not
@@ -69499,7 +69822,8 @@ Christ's teachings:
 We're under the law (commandments) of Christ:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
 5.9.6. Believing Jesus
 
@@ -73410,7 +73734,8 @@ Christ's teachings:
 We're under the law (commandments) of Christ:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
 The Spirit was given after Jesus was glorified:
 
@@ -88909,7 +89234,8 @@ Christ's teachings:
 We're under the law (commandments) of Christ:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
 When we walk in trusting, believing, obedient faith, God works in us and to deliver us and makes our paths
 straight for us:
@@ -98984,7 +99310,8 @@ Christ's teachings:
 We're under the law (commandments) of Christ:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
 At the end of the day, it's all about trusting Jesus. So belief is the most important part of faith I think.
 
@@ -99284,7 +99611,8 @@ Christians comply with the law by faith, not works:
 God's commandments through Jesus is within the Law of God. Faith in Jesus is how we comply with the law of God:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
 Christians do not Judaize (Christians do not instruct Gentiles to conform to Judaism):
 
@@ -120075,7 +120403,8 @@ submitting to His righteousness.
 But the Mosaic law still exists.
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law.
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
   Galatians 6:2 - Bear one another's burdens, and so fulfill the law of Christ.
 
@@ -125215,7 +125544,8 @@ Christ's teachings:
 We're under the law (commandments) of Christ:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
 Don't think that obeying Jesus is submitting to slavery.
 
@@ -131398,7 +131728,8 @@ Christ's teachings:
 We're under the law (commandments) of Christ:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
   John 12:49-50 - For I have not spoken on my own authority, but the Father who sent me has himself given me a
   commandment—what to say and what to speak. And I know that his commandment is eternal life. What I say,
@@ -132978,7 +133309,8 @@ Christ's teachings:
 We're under the law (commandments) of Christ:
 
   I Corinthians 9:21 - To those outside the law I became as one outside the law (not being outside the law of God
-  but under the law (G1772 ennomos) of Christ) that I might win those outside the law. (ESV)
+  but under the law ^(G1772 ennomos; lawful to, law-abiding to, in the law of) of Christ) that I might win those
+  outside the law. (ESV)
 
 In Christ I am justified by His blood as I have placed by faith in Him and continue to trust Him and obey Him. He
 takes care of me.
@@ -137005,6 +137337,11 @@ resisting the devil. Bless you.
 
 Song
 youtube.com: Elvis Presley - Help me {With Lyrics}
+
+premierchristianity.com: The Christian Faith of Elvis Presley | Opinion | Premier Christianity
+He did not like being called ‘the King’ and would always correct people. One time when a group of girls stood up
+in a concert holding a banner saying, “Elvis, you’re the King”, he stopped singing and said: “No, honeys, there is
+only one king and that is Jesus Christ”.
 
 Well this morning <2024-06-23 Sun> I dreamed of rebuking evil spirits in Jesus' name and I remember even willing
 in my heart as I was sleeping to rebuke them in Jehovah's name too, and I believe it was the Holy Spirit fighting
@@ -149390,11 +149727,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-07 Mon 23:43
+Date: 2026-12-08 Tue 21:20
 
 Author: Shane Mulligan
 
-Created: 2026-12-07 Mon 23:53
+Created: 2026-12-08 Tue 21:25
 
 Validate
 
