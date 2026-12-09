@@ -240,6 +240,28 @@ can be translated as "believing" / "trusting."
   and their fruit does not mature. As for that in the good soil, they are those who, hearing the word, hold it
   fast in an honest and good heart, and bear fruit with patience. (ESV)
 
+And to remain abiding within Jesus Christ's teachings including His commandmnts must also continue:
+
+  II John 1:9 - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have God.
+  Whoever abides in the teaching has both the Father and the Son. (ESV)
+
+I think that if a person isn't believing then they need to simply repent (change their mind) and believe, and
+continue to believe and hold fast to the truth of God's word, treasuring God's word and trusting it in their heart
+heart and keep a trusting Jesus' words, continuing to abide in Jesus' word, and if they do so then they will be
+set free from sin and come to know in truth that Jesus was sent from God:
+
+  John 20:27-28 - Then he said to Thomas, “Put your finger here, and see my hands; and put out your hand, and
+  place it in my side. Do not disbelieve, but believe.” Thomas answered him, “My Lord and my God!” (ESV)
+
+  Mark 1:14-15 - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying,
+  “The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.” (ESV)
+
+  John 8:31-32 - So Jesus was saying to those Jews who had believed Him, “If you continue in My word, then you are
+  truly disciples of Mine; and you will know the truth, and the truth will make you free.” (NASB)
+
+  John 17:8 - For I have given them the words that you gave me, and they have received them and have come to know
+  in truth that I came from you; and they have believed that you sent me. (ESV)
+
 God helps us as we hold the faith (Jude 1:20-21, Ephesians 2:4-10, Matthew 19:25-26):
 
   Jude 1:20-21 - But you, beloved, build yourselves up in your most holy faith; pray in the Holy Spirit; keep
@@ -1863,6 +1885,9 @@ from His Father "do" what He commands. So there is a knowing that comes not just
 To properly understand God's word (which is important) I think involves actually heeding, applying, doing the word
 and not merely hearing:
 
+  Hebrews 4:2 - For good news came to us just as to them, but the message they heard did not benefit them, because
+  they were not united by faith with those who listened. (ESV)
+
   Luke 8:18 - Take care then how you hear, for to the one who has, more will be given, and from the one who has
   not, even what he thinks that he has will be taken away. (ESV)
 
@@ -2343,6 +2368,45 @@ Learning from Father God, coming to Jesus, is receiving the pure spiritual milk:
   basic principles of the oracles of God. You need milk, not solid food, for everyone who lives on milk is
   unskilled in the word of righteousness, since he is a child. But solid food is for the mature, for those who
   have their powers of discernment trained by constant practice to distinguish good from evil. (ESV)
+
+If someone is observing one of Jesus' commandments out of faith and were not conscious they are breaking some
+other commandment from Him then I'm quite sure that that person is still having faith, and it's the faith which a
+person has which God sees when He justifies the person by faith.
+
+  I Corinthians 4:3-4 - But to me it is a very small thing that I may be examined by you, or by any human court;
+  in fact, I do not even examine myself. For I am conscious of nothing against myself, yet I am not by this
+  acquitted; but the one who examines me is the Lord. (NASB)
+
+And while having faith a person is taught by God; taught to be obedient to other instructions and commands.
+
+The fact that law can be pursued by faith suggests that faith and law are words which mean two different things.
+Faith is the way in which other commandments should be pursued, even if said commandments do not contribute to
+what defines faith to be faith. Faith is commanded but this commandment to faith is special because it's the way
+other commandments must be pursued:
+
+  Romans 9:30-32 - What shall we say, then? That Gentiles who did not pursue righteousness have attained it, that
+  is, a righteousness that is by faith; but that Israel who pursued a law that would lead to righteousness did not
+  succeed in reaching that law. Why? Because they did not pursue it by faith, but as if it were based on works.
+  They have stumbled over the stumbling stone, (ESV)
+
+  Romans 14:23 - But whoever has doubts is condemned if he eats, because the eating is not from faith. For
+  whatever does not proceed from faith is sin. (ESV)
+
+  Hebrews 11:6 - And without faith it is impossible to please him, for whoever would draw near to God must believe
+  that he exists and that he rewards those who seek him. (ESV)
+
+God disciplines His children as He reproves them. God teaches His children to be more completely obedient to Him:
+
+  Hebrews 12:4-8 - In your struggle against sin you have not yet resisted to the point of shedding your blood. And
+  have you forgotten the exhortation that addresses you as sons? My son, do not regard lightly the discipline of
+  the Lord, nor be weary when reproved by him. For the Lord disciplines the one he loves, and chastises every son
+  whom he receives. It is for discipline that you have to endure. God is treating you as sons. For what son is
+  there whom his father does not discipline? If you are left without discipline, in which all have participated,
+  then you are illegitimate children and not sons. (ESV)
+
+  II Corinthians 10:5-6 - We destroy arguments and every lofty opinion raised against the knowledge of God, and
+  take every thought captive to obey Christ, being ready to punish every disobedience, when your obedience is
+  complete. (ESV)
 
 Whatever my thoughts on how salvation works, I believe that if a person has come around to having a genuine faith
 in Jesus Christ then they are not presently judged (John 3:16-21, Romans 14:18, II Timothy 3:7-8). But they must
@@ -4577,10 +4641,10 @@ good trees that bear good fruit for God:
   grow together until the harvest, and at harvest time I will tell the reapers, Gather the weeds first and bind
   them in bundles to be burned, but gather the wheat into my barn. (ESV)
 
-The disciples here could understand Jesus' parables, but those people of the crowd who could not understand the
-parables could not understand. The more we believe and understand, the more will be able to believe and
-understand. So we need to hold fast God's word, retain it, and persevere with it and rebuke and refute those who
-contradict it:
+The disciples here (Matthew 13:9-15) could understand Jesus' parables, but those people of the crowd who could not
+understand the parables could not understand. The more we believe and understand, the more will be able to believe
+and understand. So we need to hold fast God's word, retain it, and persevere with it and rebuke and refute those
+who contradict it:
 
   Matthew 13:9-15 - ^9 He who has ears, let him hear.” ^10 Then the disciples came and said to him, “Why do you
   speak to them in parables?” ^11 And he answered them, “To you it has been given to know the secrets of the
@@ -4591,6 +4655,9 @@ contradict it:
   understand, and you will indeed see but never perceive. ^15 For this people's heart has grown dull, and with
   their ears they can barely hear, and their eyes they have closed, lest they should see with their eyes and hear
   with their ears and understand with their heart and turn, and I would heal them.’ (ESV)
+
+  Hebrews 4:2 - For good news came to us just as to them, but the message they heard did not benefit them, because
+  they were not united by faith with those who listened. (ESV)
 
   Titus 1:9-14 - He must hold firm to the trustworthy word as taught, so that he may be able to give instruction
   in sound doctrine and also to rebuke those who contradict it. For there are many who are insubordinate, empty
@@ -4648,6 +4715,9 @@ hypocrites as they go, but actually doing the word in reality for God to see:
 
 Consider the importance of affirming, treasuring and trusting God's word and holding it fast until (and beyond)
 arrival at the knowledge of the truth:
+
+  Hebrews 4:2 - For good news came to us just as to them, but the message they heard did not benefit them, because
+  they were not united by faith with those who listened. (ESV)
 
   Luke 8:9-18 - And when his disciples asked him what this parable meant, he said, To you it has been given to
   know the secrets of the kingdom of God, but for others they are in parables, so that seeing they may not see,
@@ -6983,8 +7053,9 @@ our heart (Deuteronomy 30:6).
 
 God gives the grace to be saved while we were sinners, but the salvation which is inclusive of sanctification (II
 Thessalonians 2:10-13) still involves God working in us as we obey Christ (I Peter 1:22). We receive the salvation
-which is not a result of our former works. But the salvation when performed (worked out) involves carrying out
-deeds in obedience to Jesus Christ:
+which is not a result of our former works (II Timothy 1:7-10) but because of God's own purpose and grace.
+
+But the salvation when performed (worked out) involves carrying out deeds in obedience to Jesus Christ:
 
   Ephesians 2:4-10 - But God, being rich in mercy, because of the great love with which he loved us, even when we
   were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up
@@ -7733,6 +7804,14 @@ time when they are no longer in that household under the person who used to be t
 the man and the man is the head of his wife (if He has one):
 
   Acts 16:31 - And they said, Believe in the Lord Jesus, and you will be saved, you and your household. (ESV)
+
+  I Corinthians 7:12-16 - To the rest I say (I, not the Lord) that if any brother has a wife who is an unbeliever,
+  and she consents to live with him, he should not divorce her. If any woman has a husband who is an unbeliever,
+  and he consents to live with her, she should not divorce him. For the unbelieving husband is made holy because
+  of his wife, and the unbelieving wife is made holy because of her husband. Otherwise your children would be
+  unclean, but as it is, they are holy. But if the unbelieving partner separates, let it be so. In such cases the
+  brother or sister is not enslaved. God has called you to peace. Wife, how do you know whether you will save your
+  husband? Husband, how do you know whether you will save your wife? (ESV)
 
   Hebrews 12:9 - Besides this, we have had earthly fathers who disciplined us and we respected them. Shall we not
   much more be subject to the Father of spirits and live? (ESV)
@@ -8758,6 +8837,9 @@ So as we go on as believers, we must hold fast to what is true (retaining the wo
 
 To properly understand God's word (which is important) I think involves actually heeding, applying, doing the word
 and not merely hearing:
+
+  Hebrews 4:2 - For good news came to us just as to them, but the message they heard did not benefit them, because
+  they were not united by faith with those who listened. (ESV)
 
   Luke 8:18 - Take care then how you hear, for to the one who has, more will be given, and from the one who has
   not, even what he thinks that he has will be taken away. (ESV)
@@ -19499,6 +19581,14 @@ Another argument to be made is that it was Mary who was "born of God" rather tha
 7:17-23) in whom Holy Spirit had conceived Jesus. The Mary who is "born of God from the word of God" together with
 Holy Spirit conceieved Jesus (Let's call that Theory B, my present favourite theory).
 
+  I Corinthians 7:12-16 - To the rest I say (I, not the Lord) that if any brother has a wife who is an unbeliever,
+  and she consents to live with him, he should not divorce her. If any woman has a husband who is an unbeliever,
+  and he consents to live with her, she should not divorce him. For the unbelieving husband is made holy because
+  of his wife, and the unbelieving wife is made holy because of her husband. Otherwise your children would be
+  unclean, but as it is, they are holy. But if the unbelieving partner separates, let it be so. In such cases the
+  brother or sister is not enslaved. God has called you to peace. Wife, how do you know whether you will save your
+  husband? Husband, how do you know whether you will save your wife? (ESV)
+
 So for Theory A, all those who were born according to the spirit (Galatians 4:28-29) from Abraham to Mary, Jesus
 would have "taken on their sin" when taking on their humanity, because I am of the pursuasion that Mary had flesh
 with indwelling sin in it, and that Jesus inherited flesh nature from Mary when the Word of God became flesh when
@@ -26781,6 +26871,9 @@ contradict it:
   their ears they can barely hear, and their eyes they have closed, lest they should see with their eyes and hear
   with their ears and understand with their heart and turn, and I would heal them.’ (ESV)
 
+  Hebrews 4:2 - For good news came to us just as to them, but the message they heard did not benefit them, because
+  they were not united by faith with those who listened. (ESV)
+
   Titus 1:9-14 - He must hold firm to the trustworthy word as taught, so that he may be able to give instruction
   in sound doctrine and also to rebuke those who contradict it. For there are many who are insubordinate, empty
   talkers and deceivers, especially those of the circumcision party. They must be silenced, since they are
@@ -31508,6 +31601,31 @@ confessing Jesus:
   not remain in darkness. (ESV)
 
   Psalms 56:11 - in God I trust; I shall not be afraid. What can man do to me? (ESV)
+
+God sees the thoughts and intentions of the heart, all hearts. God knows what's in every man's heart, and the
+motives behind every deed. And nothing is hidden that will not be made manifest, and nothing secret that will not
+be known and come to light. We should not be hasty to judge and take matters into our own hands, but leave it for
+God to avenge, judge, commend faith, disclose, and reward:
+
+  I Corinthians 4:3-5 - But with me it is a very small thing that I should be judged by you or by any human court.
+  In fact, I do not even judge myself. I am not aware of anything against myself, but I am not thereby acquitted.
+  It is the Lord who judges me. Therefore do not pronounce judgment before the time, before the Lord comes, who
+  will bring to light the things now hidden in darkness and will disclose the purposes of the heart. Then each one
+  will receive his commendation from God. (ESV)
+
+  Luke 8:9-18 - And when his disciples asked him what this parable meant, he said, To you it has been given to
+  know the secrets of the kingdom of God, but for others they are in parables, so that seeing they may not see,
+  and hearing they may not understand. Now the parable is this: The seed is the word of God. The ones along the
+  path are those who have heard. Then the devil comes and takes away the word from their hearts, so that they may
+  not believe and be saved. And the ones on the rock are those who, when they hear the word, receive it with joy.
+  But these have no root; they believe for a while, and in time of testing fall away. And as for what fell among
+  the thorns, they are those who hear, but as they go on their way they are choked by the cares and riches and
+  pleasures of life, and their fruit does not mature. As for that in the good soil, they are those who, hearing
+  the word, hold it fast in an honest and good heart, and bear fruit with patience. , No one after lighting a lamp
+  covers it with a jar or puts it under a bed, but puts it on a stand, so that those who enter may see the light.
+  For nothing is hidden that will not be made manifest, nor is anything secret that will not be known and come to
+  light. Take care then how you hear, for to the one who has, more will be given, and from the one who has not,
+  even what he thinks that he has will be taken away. (ESV)
 
 If you are believing in your heart that God raised Jesus Christ from the dead and confessing that Jesus is Lord
 then you will be saved. God sees your heart and you have a relationship with God through Jesus Christ.
@@ -41727,6 +41845,9 @@ believing that is necessary. Faith must continue:
   shown myself to those who did not ask for me. But of Israel he says, All day long I have held out my hands to a
   disobedient and contrary people. (ESV)
 
+  Hebrews 4:2 - For good news came to us just as to them, but the message they heard did not benefit them, because
+  they were not united by faith with those who listened. (ESV)
+
 Paul clearly led people to be imitators of Christ for themself as he is an imitator of Christ, so Paul's followers
 should imitate him in imitating Christ:
 
@@ -45511,6 +45632,25 @@ As you can see, the disciples still generally followed the commandment to rest o
 
   Luke 23:56 - Then they returned and prepared spices and ointments. On the Sabbath they rested according to the
   commandment. (ESV)
+
+  Isaiah 56:2 - Blessed is the man who does this, and the son of man who holds it fast,who keeps the Sabbath, not
+  profaning it, and keeps his hand from doing any evil. (ESV)
+
+  Nehemiah 13:15-22 - In those days I saw in Judah people treading winepresses on the Sabbath, and bringing in
+  heaps of grain and loading them on donkeys, and also wine, grapes, figs, and all kinds of loads, which they
+  brought into Jerusalem on the Sabbath day. And I warned them on the day when they sold food. Tyrians also, who
+  lived in the city, brought in fish and all kinds of goods and sold them on the Sabbath to the people of Judah,
+  in Jerusalem itself! Then I confronted the nobles of Judah and said to them, What is this evil thing that you
+  are doing, profaning the Sabbath day? Did not your fathers act in this way, and did not our God bring all this
+  disaster on us and on this city? Now you are bringing more wrath on Israel by profaning the Sabbath. As soon as
+  it began to grow dark at the gates of Jerusalem before the Sabbath, I commanded that the doors should be shut
+  and gave orders that they should not be opened until after the Sabbath. And I stationed some of my servants at
+  the gates, that no load might be brought in on the Sabbath day. Then the merchants and sellers of all kinds of
+  wares lodged outside Jerusalem once or twice. But I warned them and said to them, Why do you lodge outside the
+  wall? If you do so again, I will lay hands on you. From that time on they did not come on the Sabbath. Then I
+  commanded the Levites that they should purify themselves and come and guard the gates, to keep the Sabbath day
+  holy. Remember this also in my favor, O my God, and spare me according to the greatness of your steadfast love.
+  (ESV)
 
 But Jesus is lord of the Sabbath:
 
@@ -137026,6 +137166,31 @@ head. This daily bombardment of demonic dreams, and visions is very demoralizing
 "defilement" often because of anxiety, and when I don't keep perspective (i.e. when I fail to praise God through
 trial). I believe that I will be totally healed.
 
+How it feels is as though a spirit pushs upon my body/soul inducing sensations that I can't control (into my lips,
+and groin area).
+
+  I Corinthians 7:4 - For the wife does not have authority over her own body, but the husband does. Likewise the
+  husband does not have authority over his own body, but the wife does. (ESV)
+
+It's obvious to me that there is a strange thing happening with my soul that feels like a spirit spouse. But
+whatever is going on, I'm rather concerned about it. I do not have a wife. And I feel physically damaged presently
+by what has been going on.
+
+I rebuke whatever it is in Jesus Christ's name. I rebuke it in the name of Yeshua who is the Christ, the Son of
+God. I rebuke it in Yeshua's name and in the name of YHWH I rebuke it.
+
+I Corinthians 7:4 applies for a real husband and wife. Jesus has the authority to make that stuff stop. In
+endeavouring to maintain a good conscience and do right by others, I reneged on a marriage proposal which was a
+painful decision. I not only told a court judge but I let people know that I made a vow to God regarding it. But
+to add insult to injury, I've subsequently been denied rest, employment, etc. I feel as though I have a physical
+injury as a result of the "spiritual" attacks. I'm in actual physical pain now because of it. Why have been
+assailed by this stuff and for such a long time?
+
+  Matthew 28:18-20 - And Jesus came and said to them, All authority in heaven and on earth has been given to me.
+  Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of
+  the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to
+  the end of the age. (ESV)
+
 youtube.com: Called to Be Saints | Charles Spurgeon | Devotional | Morning & Evening: Daily Readings
 All are "saints" whom God has called by His grace and sanctified by His Spirit; but we are apt to look upon the
 apostles in the New Testament as extraordinary beings, scarcely subject to the same weaknesses and temptations as
@@ -149283,6 +149448,13 @@ A person is saved not because of their former works, but they are saved into doi
   doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship,
   created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. (ESV)
 
+  II Timothy 1:7-10 - for God gave us a spirit not of fear but of power and love and self-control. Therefore do
+  not be ashamed of the testimony about our Lord, nor of me his prisoner, but share in suffering for the gospel by
+  the power of God, who saved us and called us to a holy calling, not because of our works but because of his own
+  purpose and grace, which he gave us in Christ Jesus before the ages began, and which now has been manifested
+  through the appearing of our Savior Christ Jesus, who abolished death and brought life and immortality to light
+  through the gospel, (ESV)
+
 The salvation which has been bought by Jesus is still to be performed by the person who is being saved. I think of
 it like a package which Jesus Christ has bought which results in a person who is zealous for good deeds.
 
@@ -149727,11 +149899,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-08 Tue 21:20
+Date: 2026-12-10 Thu 01:00
 
 Author: Shane Mulligan
 
-Created: 2026-12-08 Tue 21:25
+Created: 2026-12-10 Thu 01:06
 
 Validate
 
