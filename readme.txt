@@ -23761,11 +23761,32 @@ G225 alḗtheia
   John 14:6 - Jesus said to him, I am the way, and the truth ^(G225 alētheia), and the life. No one comes to the
   Father except through me. (ESV)
 
+Faith needs to be in the truth. Saving faith needs to be in the person and words of Jesus Christ:
+
+• youtube.com: Damnable Heresy | Jack Hibbs # faith {@ ObeyHisWord }
+
+When I use the word "heresy", I mean it to mean "contrary to word of God".
+
 Heresy is self-destructive. There is a dangerous heresy that says it's wrong (i.e. it's not relying on faith alone
-in Christ alone) to believe that "we must continue in faith in Jesus rejecting sin for salvation". I think this
-anti-sanctification heresy goes hand in hand with prophesying lying dreams and visions and also with preaching
-that God's love is totally unconditional and that "God wouldn't change a thing about you" and that a person is not
-saved by obeying Jesus, nor by loving Jesus:
+in Christ alone) to believe that "we must continue in faith in Jesus rejecting sin for salvation", where the word
+of God says otherwise.
+
+  Luke 8:15 - As for that in the good soil, they are those who, hearing the word, hold it fast in an honest and
+  good heart, and bear fruit with patience. (ESV)
+
+  Hebrews 10:34-39 - For you had compassion on those in prison, and you joyfully accepted the plundering of your
+  property, since you knew that you yourselves had a better possession and an abiding one. Therefore do not throw
+  away your confidence, which has a great reward. For you have need of endurance, so that when you have done the
+  will of God you may receive what is promised. For, Yet a little while, and the coming one will come and will not
+  delay; but my righteous one shall live by faith, and if he shrinks back, my soul has no pleasure in him. But we
+  are not of those who shrink back and are destroyed, but of those who have faith and preserve their souls. (ESV)
+
+  II John 1:9 - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have God.
+  Whoever abides in the teaching has both the Father and the Son. (ESV)
+
+I think this anti-sanctification heresy goes hand in hand with prophesying lying dreams and visions and also with
+preaching that God's love is totally unconditional and that "God wouldn't change a thing about you" and that a
+person is not saved by obeying Jesus, nor by loving Jesus:
 
   II Peter 2:1 - But false prophets also arose among the people, just as there will be false teachers among you,
   who will secretly bring in destructive heresies, even denying the Master who bought them, bringing upon
@@ -45896,10 +45917,11 @@ I'm trying to get clearer on this. Please feel free to discuss it with me.
 Almost all of verses are taken from the ESV (English Standard Version) bible with the odd NASB (New American
 Standard Bible), KJV (King James Version), and BSB (Berean Study Bible) used here and there.
 
-I have also used the original Hebrew and Greek from the Interlinear Bible on Biblehub.com a couple of times.
+I have made use of Biblehub.com to study the original Hebrew and Greek, and have made use of the Interlinear Bible
+on Biblehub.com.
 
-By default I will use the ESV and where it is not from the ESV, I have almost certainly marked it with the
-alternative version used.
+By default I have been using the ESV and where it is not from the ESV, I have endeavoured to mark with the
+alternative version used as I go along.
 
 youtube.com: Frank Turek & David Wood Respond to KJV Only Position {@ CrossExamined } @time: 3 min 7 sec
 There are things in the King James that if you read it with current English usage, you'll get the opposite idea of
@@ -56936,29 +56958,35 @@ other translations, although I think we have to be careful.
       the righteousness of Him because of the forbearance of the having taken place beforehand sins in the
       forbearance - of God (Interlinear)
 
- | 3739       4388         3588    2316  2435           1223    3588    4102
- | hon        proetheto    ho      Theos hilastērion    dia     tēs     pisteōs
- | ὃν         προέθετο     ὁ       Θεὸς  ἱλαστήριον  ,  διὰ     [τῆς]   πίστεως
- | whom       set forth as  -      God   a propitiation through  -      faith
- | RelPro-AMS V-AIM-3S     Art-NMS N-NMS N-ANS          Prep    Art-GFS N-GFS
- |
- | 1722 3588    846       129       1519 1732            3588    1343
- | en   tō      autou     haimati   eis  endeixin        tēs     dikaiosynēs
- | ἐν   τῷ      αὐτοῦ     αἵματι  , εἰς  ἔνδειξιν        τῆς     δικαιοσύνης
- |  in    -      His       blood     for  a showing forth of the  righteousness
- |  Prep Art-DNS PPro-GM3S N-DNS     Prep N-AFS           Art-GFS N-GFS
- | 
- |  846       1223       3588    3929        3588    4266
- |  autou     dia        tēn     paresin     tōn     progegonotōn
- |  αὐτοῦ  ,  διὰ        τὴν     πάρεσιν     τῶν     προγεγονότων
- |  of Him    because of the     forbearance of the  having taken place beforehand
- |  PPro-GM3S Prep       Art-AFS N-AFS       Art-GNP V-RPA-GNP
- | 
- |  265             1722 3588    463         3588    2316
- |  hamartēmatōn    en   tē      anochē      tou     Theou
- |  ἁμαρτημάτων   — ἐν   τῇ      ἀνοχῇ       τοῦ     Θεοῦ  ;
- |  sins            in   the     forbearance  -      of God
- |  N-GNP           Prep Art-DFS N-DFS       Art-GMS N-GMS
+Romans 3:25 (Interlinear)
+
+──────────────────────────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration      Greek                Translation            Grammar
+──────────────────────────────────────────────────────────────────────────────────────────
+G3739         hon              ὃν              whom                           RelPro-AMS
+G4388         proetheto        προέθετο        set forth as                   V-AIM-3S
+G3588         ho               ὁ               -                              Art-NMS
+G2316         Theos            Θεὸς            God                            N-NMS
+G2435         hilastērion      ἱλαστήριον ,    a propitiation                 N-ANS
+G1223         dia              διὰ             through                        Prep
+G3588         tēs              [τῆς]           -                              Art-GFS
+G4102         pisteōs          πίστεως         faith                          N-GFS
+G1722         en               ἐν              in                             Prep
+G3588         tō               τῷ              the                            Art-DNS
+G846          autou            αὐτοῦ           of him                         PPro-GM3S
+G129          haimati          αἵματι ,        blood                          N-DNS
+G1519         eis              εἰς             for                            Prep
+G1732         endeixin         ἔνδειξιν        a showing forth                N-AFS
+G3588         tēs              τῆς             of the                         Art-GFS
+G1343         dikaiosynēs      δικαιοσύνης     righteousness                  N-GFS
+G846          autou            αὐτοῦ ,         of him                         PPro-GM3S
+G1223         dia              διὰ             because of                     Prep
+G3588         tēn              τὴν             the                            Art-AFS
+G3929         paresin          πάρεσιν         forbearance                    N-AFS
+G3588         tōn              τῶν             of the                         Art-GNP
+G4266         progegonotōn     προγεγονότων    having taken place beforehand  V-RPA-GNP
+G265          hamartēmatōn     ἁμαρτημάτων --  sins                           N-GNP
+──────────────────────────────────────────────────────────────────────────────────────────
 
 3.17.8. Salvation is by faith and patience
 
@@ -57130,23 +57158,30 @@ Obey the Truth means obey Jesus:
   Romans 10:5 - Moses for writes - [of] the righteousness that [is] of the law that The having done these things
   man will live by them (Interlinear)
 
- | 3475   1063 1125     3754 3588     1343          3588      1537
- | Mōusēs gar  graphei  hoti tēn      dikaiosynēn   tēn       ek
- | Μωϋσῆς γὰρ  γράφει   ὅτι  τὴν      δικαιοσύνην   τὴν       ἐκ
- | Moses  for  writes    -   [of] the righteousness that [is] of
- | N-NMS  Conj V-PIA-3S Conj Art-AFS  N-AFS         Art-AFS   Prep
- |
- | 3588    3551    3754  3588    4160        846          444
- | tou     nomou   hoti  Ho      poiēsas     auta         anthrōpos
- | ‹τοῦ›   νόμου , [ὅτι] Ὁ       ποιήσας     [αὐτὰ]       ἄνθρωπος  ,
- |  the     law     that  The     having done these things man
- |  Art-GMS N-GMS   Conj  Art-NMS V-APA-NMS   PPro-AN3P    N-NMS
- | 
- |  2198      1722 846
- |  zēsetai   en   autē
- |  ζήσεται   ἐν   αὐτῇ  .
- |  will live by   them
- |  V-FIM-3S  Prep PPro-DF3S
+Romans 10:5 (Interlinear)
+
+─────────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration     Greek       Translation      Grammar
+─────────────────────────────────────────────────────────────────────────
+G3475         Mōusēs           Μωϋσῆς       Moses             N-NMS
+G1063         gar              γὰρ          indeed            Conj
+G1125         graphei          γράφει       writes            V-PIA-3S
+G3754         hoti             ὅτι          That              Conj
+G3588         tēn              τὴν          [of] the          Art-AFS
+G1343         dikaiosynēn      δικαιοσύνην  righteousness     N-AFS
+G3588         tēn              τὴν          that [is]         Art-AFS
+G1537         ek               ἐκ           of                Prep
+G3588         tou              ‹τοῦ›        the               Art-GMS
+G3551         nomou            νόμου ,      law               N-GMS
+G3754         hoti             [ὅτι]        That              Conj
+G3588         ho               ὁ            the               Art-NMS
+G4160         poiēsas          ποιήσας      having practiced  V-APA-NMS
+G846          auta             [αὐτὰ]       it                PPro-AN3P
+G444          anthrōpos        ἄνθρωπος ,   man               N-NMS
+G2198         zēsetai          ζήσεται      will live         V-FIM-3S
+G1722         en               ἐν           by                Prep
+G846          autē             αὐτῇ .       righteousness     PPro-DF3S
+─────────────────────────────────────────────────────────────────────────
 
 Paul links actively believing (trusting) in Jesus Himself to trusting in His blood:
 
@@ -57190,35 +57225,35 @@ resurrection):
   parasin, overlooking, passing over) of the having taken place beforehand sins in the forbearance ^(G463 anoché,
   patience, tolerance) - of God (Interlinear)
 
- | 3739       4388         3588    2316  2435           1223
- | hon        proetheto    ho      Theos hilastērion    dia
- | ὃν         προέθετο     ὁ       Θεὸς  ἱλαστήριον  ,  διὰ
- | whom       set forth as  -      God   a propitiation through
- | RelPro-AMS V-AIM-3S     Art-NMS N-NMS N-ANS          Prep
- |
- | 3588    4102    1722 3588    846       129       1519
- | tēs     pisteōs en   tō      autou     haimati   eis
- | [τῆς]   πίστεως ἐν   τῷ      αὐτοῦ     αἵματι  , εἰς
- |   -      faith   in    -      His       blood     for
- |  Art-GFS N-GFS   Prep Art-DNS PPro-GM3S N-DNS     Prep
- | 
- |  1732            3588    1343          846       1223
- |  endeixin        tēs     dikaiosynēs   autou     dia
- |  ἔνδειξιν        τῆς     δικαιοσύνης   αὐτοῦ  ,  διὰ
- |  a showing forth of the  righteousness of Him    because of
- |  N-AFS           Art-GFS N-GFS         PPro-GM3S Prep
- | 
- |  3588    3929        3588    4266
- |  tēn     paresin     tōn     progegonotōn
- |  τὴν     πάρεσιν     τῶν     προγεγονότων
- |  the     forbearance of the  having taken place beforehand
- |  Art-AFS N-AFS       Art-GNP V-RPA-GNP
- | 
- |  265            1722 3588    463         3588    2316
- |  hamartēmatōn   en   tē      anochē      tou     Theou
- |  ἁμαρτημάτων  — ἐν   τῇ      ἀνοχῇ       τοῦ     Θεοῦ  ;
- |  sins           in   the     forbearance  -      of God
- |  N-GNP          Prep Art-DFS N-DFS       Art-GMS N-GMS
+Romans 3:25 (Interlinear)
+
+──────────────────────────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration      Greek                Translation            Grammar
+──────────────────────────────────────────────────────────────────────────────────────────
+G3739         hon              ὃν              whom                           RelPro-AMS
+G4388         proetheto        προέθετο        set forth as                   V-AIM-3S
+G3588         ho               ὁ               -                              Art-NMS
+G2316         Theos            Θεὸς            God                            N-NMS
+G2435         hilastērion      ἱλαστήριον ,    a propitiation                 N-ANS
+G1223         dia              διὰ             through                        Prep
+G3588         tēs              [τῆς]           -                              Art-GFS
+G4102         pisteōs          πίστεως         faith                          N-GFS
+G1722         en               ἐν              in                             Prep
+G3588         tō               τῷ              the                            Art-DNS
+G846          autou            αὐτοῦ           of him                         PPro-GM3S
+G129          haimati          αἵματι ,        blood                          N-DNS
+G1519         eis              εἰς             for                            Prep
+G1732         endeixin         ἔνδειξιν        a showing forth                N-AFS
+G3588         tēs              τῆς             of the                         Art-GFS
+G1343         dikaiosynēs      δικαιοσύνης     righteousness                  N-GFS
+G846          autou            αὐτοῦ ,         of him                         PPro-GM3S
+G1223         dia              διὰ             because of                     Prep
+G3588         tēn              τὴν             the                            Art-AFS
+G3929         paresin          πάρεσιν         forbearance                    N-AFS
+G3588         tōn              τῶν             of the                         Art-GNP
+G4266         progegonotōn     προγεγονότων    having taken place beforehand  V-RPA-GNP
+G265          hamartēmatōn     ἁμαρτημάτων --  sins                           N-GNP
+──────────────────────────────────────────────────────────────────────────────────────────
 
 3.17.10. Encouragement from the Bible
 
@@ -57938,23 +57973,28 @@ speaking the same thing as Jesus and the Apostles, then great. But if they are p
 from sin" then they are not speaking the same gospel, they're not speaking the same thing as Jesus and the
 Apostles.
 
- | 235  2532 1437 1473     2228 32       1537   3772
- | Alla kai  ean  hēmeis   ē    angelos  ex     ouranou
- | Ἀλλὰ καὶ  ἐὰν  ἡμεῖς    ἢ    ἄγγελος  ἐξ     οὐρανοῦ
- | But  even if   we       or   an angel out of heaven
- | Conj Conj Conj PPro-N1P Conj N-NMS    Prep   N-GMS
- |
- | 2097                   4771     3844        3739
- | euangelizētai          hymin    par’        ho
- | εὐαγγελίζηται*         ὑμῖν     παρ’        ὃ
- |  should preach a gospel to you   contrary to what
- |  V-PSM-3S               PPro-D2P Prep        RelPro-ANS
- | 
- |  2097            4771     331      1510
- |  euēngelisametha hymin    anathema estō
- |  εὐηγγελισάμεθα  ὑμῖν  ,  ἀνάθεμα  ἔστω  !
- |  we proclaimed   to you   accursed let him be
- |  V-AIM-1P        PPro-D2P N-NNS    V-PMA-3S
+Galatians 1:8 (Interlinear)
+
+───────────────────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration      Greek            Translation         Grammar
+───────────────────────────────────────────────────────────────────────────────────
+G235          alla             ἀλλὰ            but                     Conj
+G2532         kai              καὶ             even                    Conj
+G1437         ean              ἐὰν             if                      Conj
+G1473         hēmeis           ἡμεῖς ,         we                      PPro-N1P
+G2228         ē                ἢ               or                      Conj
+G32           angelos          ἄγγελος         an angel                N-NMS
+G1537         ex               ἐξ              out of                  Prep
+G3772         ouranou          οὐρανοῦ ,       heaven                  N-GMS
+G2097         euangelizētai    εὐαγγελίζηται*  should preach a gospel  V-PSM-3S
+G4771         hymin            ὑμῖν            to you                  PPro-D2P
+G3844         par’             παρ’            contrary to             Prep
+G3739         ho               ὃ               what                    RelPro-ANS
+G2097         euēngelisametha  εὐηγγελισάμεθα  we proclaimed           V-AIM-1P
+G4771         hymin            ὑμῖν ,          to you                  PPro-D2P
+G331          anathema         ἀνάθεμα         accursed                N-NNS
+G1510         estō             ἔστω !          let him be              V-PMA-3S
+───────────────────────────────────────────────────────────────────────────────────
 
   Revelation of John 17:5-6 - And on her forehead was written a name of mystery: Babylon the great, mother of
   prostitutes and of earth's abominations. And I saw the woman, drunk with the blood of the saints, the blood of
@@ -71901,21 +71941,87 @@ God's will to receive it.
   Revelation of John 22:3 - No longer will there be anything accursed, but the throne of God and of the Lamb will
   be in it, and his servants will worship him. (ESV)
 
-I Peter 1:14-19 - As obedient children, do not be conformed to the passions of your former ignorance, but as he
-who called you is holy, you also be holy in all your conduct, since it is written, You shall be holy, for I am
-holy. And if you call on him as Father who judges impartially according to each one's deeds, conduct yourselves
-with fear throughout the time of your exile, knowing that you were ransomed from the futile ways inherited from
-your forefathers, not with perishable things such as silver or gold, but with the precious blood of Christ, like
-that of a lamb without blemish or spot. (ESV)
+  I Peter 1:14-19 - As obedient children, do not be conformed to the passions of your former ignorance, but as he
+  who called you is holy, you also be holy in all your conduct, since it is written, You shall be holy, for I am
+  holy. And if you call on him as Father who judges impartially according to each one's deeds, conduct yourselves
+  with fear throughout the time of your exile, knowing that you were ransomed from the futile ways inherited from
+  your forefathers, not with perishable things such as silver or gold, but with the precious blood of Christ, like
+  that of a lamb without blemish or spot. (ESV)
+
+Being "child-like" implies that one takes after who begat them:
+
+  Ephesians 4:24 - and to put on the new self, created after the likeness of God in true righteousness and
+  holiness. (ESV)
+
+  Genesis 5:3 - When Adam had lived 130 years, he fathered a son in his own likeness, after his image, and named
+  him Seth. (ESV)
+
+Child-like faith receives from the one who begat them, and they receive them though love, acceptance and
+imitation:
+
+  Luke 18:16-22 - But Jesus called them to him, saying, Let the children come to me, and do not hinder them, for
+  to such belongs the kingdom of God. Truly, I say to you, whoever does not receive the kingdom of God like a
+  child shall not enter it. And a ruler asked him, Good Teacher, what must I do to inherit eternal life? And Jesus
+  said to him, Why do you call me good? No one is good except God alone. You know the commandments: Do not commit
+  adultery, Do not murder, Do not steal, Do not bear false witness, Honor your father and mother. And he said, All
+  these I have kept from my youth. When Jesus heard this, he said to him, One thing you still lack. Sell all that
+  you have and distribute to the poor, and you will have treasure in heaven; and come, follow me.
+
+  Ephesians 5:1 - Therefore be imitators of God, as beloved children. (ESV)
+
+  Mark 9:37 - Whoever receives one such child in my name receives me, and whoever receives me, receives not me but
+  him who sent me. (ESV)
+
+  John 12:44-50 - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me.
+  And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me
+  may not remain in darkness. If anyone hears my words and does not keep them, I do not judge him; for I did not
+  come to judge the world but to save the world. The one who rejects me and does not receive my words has a judge;
+  the word that I have spoken will judge him on the last day. For I have not spoken on my own authority, but the
+  Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his
+  commandment is eternal life. What I say, therefore, I say as the Father has told me. (ESV)
+
+Faith is cooperative, I believe, in the sense that it prioritises God's sovereign will above one's own will and
+desires to do God's word. A believer's will can be God's will but a believer who is being taught and/or reproved
+by God might be incorrectly willing things happen which are not a part of God's plan. But faith does involve a
+willingness to "receive" and "accept" God's will above one's own will, so a submission and coming into loyal
+alignment to God's will, rather than to oppose God's will:
+
+  John 13:8 - Peter said to him, You shall never wash my feet. Jesus answered him, If I do not wash you, you have
+  no share with me. (ESV)
+
+  Luke 22:41-42 - And he withdrew from them about a stone's throw, and knelt down and prayed, saying, Father, if
+  you are willing, remove this cup from me. Nevertheless, not my will, but yours, be done. (ESV)
+
+  Mark 9:40 - For the one who is not against us is for us. (ESV)
+
+  John 7:17 - If anyone's will is to do God's will, he will know whether the teaching is from God or whether I am
+  speaking on my own authority. (ESV)
+
+  John 8:43-47 - Why do you not understand what I say? It is because you cannot bear to hear my word. You are of
+  your father the devil, and your will is to do your father's desires. He was a murderer from the beginning, and
+  has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out of his own
+  character, for he is a liar and the father of lies. But because I tell the truth, you do not believe me. Which
+  one of you convicts me of sin? If I tell the truth, why do you not believe me? Whoever is of God hears the words
+  of God. The reason why you do not hear them is that you are not of God. (ESV)
 
 I believe that becoming the righteousness of God is cooperative when we begin trusting God through trusting Jesus
 and as we continue walking by faith, submitting to the righteousness of God (Jesus' righteousness), being found in
 Jesus and continuing to be found in Jesus, trusting in Him and not denying Him, letting Jesus wash us, and work in
-us and we working out our own salvation, transform us and purify us as we cleanse ourselves while trusting in Him,
-and that a childlike trust in Jesus (a believing and obedient trust), following Jesus, walking in faith, and
-behaving as one of God's children, following Jesus our Lord and Saviour is how we receive and walk into the
-kingdom which is given to us and that walking in a childlike faith in Jesus is how we have the righteousness that
-is by faith.
+us as we work out our own salvation receiving and being corrected by the discipline of God and obeying Jesus more
+completly, God transforming us and purifying us as we cleanse ourselves while trusting in Him, and that a
+childlike trust in Jesus (a believing and obedient trust), following Jesus, walking in faith, and behaving as one
+of God's children, following Jesus our Lord and Saviour is how we receive and walk into the kingdom which is given
+to us and that walking in a childlike faith in Jesus is how we have the righteousness that is by faith.
+
+Taking every thought captive to obey Christ, abstaining from committing sin, and being ready to punish every
+disobedience all involve a conscious submission to the will of God. That's to do with salvation. But be careful to
+not conflate obedience with "works" for obedience and works are two different concepts:
+
+  II Corinthians 10:5-6 - We destroy arguments and every lofty opinion raised against the knowledge of God, and
+  take every thought captive to obey Christ, being ready to punish every disobedience, when your obedience is
+  complete. (ESV)
+
+  Hebrews 5:9 - And being made perfect, he became the source of eternal salvation to all who obey him,
 
 I believe we have righteousness because we are found in Him, and He is our High Priest and or Lord and King, and
 Saviour. Living by faith is a lifestyle to be found in Jesus and that's how we have righteousness from Him,
@@ -149899,11 +150005,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-10 Thu 01:00
+Date: 2026-12-10 Thu 10:35
 
 Author: Shane Mulligan
 
-Created: 2026-12-10 Thu 01:06
+Created: 2026-12-10 Thu 10:41
 
 Validate
 
