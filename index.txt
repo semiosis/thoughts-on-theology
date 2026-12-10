@@ -51377,6 +51377,15 @@ when they blow themselves up along with the infidels. This is a very, very pagan
 • different God, a different Christ a different gospel different Source material and you got a false
 religion.
 • Joseph Smith is a false prophet.
+• youtube.com: Why I can ' t accept Joseph Smith as a prophet # mormon # lds # josephsmith # bible {@
+SeanMcDowell }
+• Joseph Smith in a nutshell, I guess:
+• II Timothy 3:6-9 - For among them are those who creep into households and capture weak
+women, burdened with sins and led astray by various passions, always learning and never
+able to arrive at a knowledge of the truth. Just as Jannes and Jambres opposed Moses, so
+these men also oppose the truth, men corrupted in mind and disqualified regarding the
+faith. But they will not get very far, for their folly will be plain to all, as was that
+of those two men. (ESV)
 • youtube.com: These Mormon Missionaries Weren ' t Prepared for This Question {@ TheAdelaideChristian }
 • On 7 April 1844 Joseph Smith spoke evil of God when he said (url), "God himself was once as we are
 now, and is an exalted man, and sits enthroned in yonder heavens! …for I am going to tell you how
@@ -150162,7 +150171,7 @@ Date: 2026-12-10 Thu 17:33
 
 Author: Shane Mulligan
 
-Created: 2026-12-10 Thu 17:36
+Created: 2026-12-10 Thu 18:04
 
 Validate
 
