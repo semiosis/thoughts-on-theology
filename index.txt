@@ -955,8 +955,10 @@ commandments (I John 3:3-11, I John 2:3-6):
   say to you, as you did it to one of the least of these my brothers, you did it to me. (ESV)
 
 Knowing the fear of God (II Corinthians 5:9-12), it's very important to warn the wicked that they must repent away
-from walking in sinful desire and into having love love for God with faith in Jesus Christ, and when we instruct
-so it must be without hypocrisy (Romans 2:1-13):
+from walking in sinful desire and into having genuine love for God with faith in Jesus Christ, and when we
+instruct so it must be without hypocrisy (Romans 2:1-13):
+
+  Romans 12:9 - Let love be genuine. Abhor what is evil; hold fast to what is good. (ESV)
 
   Eze 33:8-9 - If I say to the wicked, O wicked one, you shall surely die, and you do not speak to warn the wicked
   to turn from his way, that wicked person shall die in his iniquity, but his blood I will require at your hand.
@@ -150279,11 +150281,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-11 Fri 10:55
+Date: 2026-12-11 Fri 11:32
 
 Author: Shane Mulligan
 
-Created: 2026-12-11 Fri 10:58
+Created: 2026-12-11 Fri 11:35
 
 Validate
 
