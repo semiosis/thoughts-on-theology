@@ -12499,6 +12499,103 @@ we need to be born-again in order to be able to do this successfully and perpetu
   Romans 14:23 - But whoever has doubts is condemned if he eats, because the eating is not from faith. For
   whatever does not proceed from faith is sin. (ESV)
 
+Analogy
+Trying to maintain flight in the Birdman competition reminds me of trying to practice righteousness before getting
+born-again because a person who has not been born-again can't sustain practicing righteousness perpetually.
+
+Upon coming to Jesus Christ, a person must also receive Jesus (or they stumble on the cornerstone), and receiving
+Jesus they would be convicted of their own sin because Jesus Christ is God's righteousness revealed in the perfect
+man. And the perfect law of God judges those who have transgressed the law, and the wages of sin is death. Jesus
+Christ and His words is the gospel. If a person looks upon Jesus but does not believe in Him then they are not
+saved. But if a person looks upon Jesus and believes in Him then they are saved. Jesus Christ and His words must
+be received, believed in, trusted, loved and that faith must continue. And a genuine agape love hates evil:
+
+  John 8:34-35,36,42,51 - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to
+  sin. The slave does not remain in the house forever; the son remains forever. So if the Son sets you free, you
+  will be free indeed. Jesus said to them, If God were your Father, you would love me, for I came from God and I
+  am here. I came not of my own accord, but he sent me. Truly, truly, I say to you, if anyone keeps my word, he
+  will never see death. (ESV)
+
+  Hebrews 4:2 - For good news came to us just as to them, but the message they heard did not benefit them, because
+  they were not united by faith with those who listened. (ESV)
+
+  Luke 18:18-27 - ^18 And a ruler asked him, Good Teacher, what must I do to inherit eternal life? ^19 And Jesus
+  said to him, Why do you call me good? No one is good except God alone. ^20 You know the commandments: Do not
+  commit adultery, Do not murder, Do not steal, Do not bear false witness, Honor your father and mother. ^21 And
+  he said, All these I have kept from my youth. ^22 When Jesus heard this, he said to him, One thing you still
+  lack. Sell all that you have and distribute to the poor, and you will have treasure in heaven; and come, follow
+  me. ^23 But when he heard these things, he became very sad, for he was extremely rich. ^24 Jesus, looking at him
+  with sadness, said, How difficult it is for those who have wealth to enter the kingdom of God! ^25 For it is
+  easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God. ^26
+  Those who heard it said, Then who can be saved? ^27 But he said, What is impossible with men is possible with
+  God. (ESV)
+
+Keeping God's commandments if pursued by faith is wonderful and such a person comes to Jesus and would love Jesus
+if their faith is sincere!
+
+  I John 2:4-6 - Whoever says I know him but does not keep his commandments is a liar, and the truth is not in
+  him, but whoever keeps his word, in him truly the love of God is perfected. By this we may be sure that we are
+  in him: whoever says he abides in him ought to walk in the same way in which he walked. (ESV)
+
+  Romans 3:28 - For we hold that one is justified by faith apart from works ^(G2041 ergōn; works) of the law
+  ^(G3551 nomou; of the Law). (ESV)
+
+  Romans 9:30-32 - What shall we say, then? That Gentiles who did not pursue righteousness have attained it, that
+  is, a righteousness that is by faith; but that Israel who pursued a law that would lead to righteousness did not
+  succeed in reaching that law. Why? Because they did not pursue it by faith, but as if it were based on works.
+  They have stumbled over the stumbling stone, (ESV)
+
+If a person was pursuing the law by works (the successful carrying out of their deeds physically in the world)
+rather than by faith (by loving and trusting the truth) then they would not accept the completed work of Jesus
+Christ as being sufficient to have faith in for justification:
+
+  I Peter 2:6-8 - For it stands in Scripture: Behold, I am laying in Zion a stone, a cornerstone chosen and
+  precious, and whoever believes in him will not be put to shame. So the honor is for you who believe, but for
+  those who do not believe, The stone that the builders rejected has become the cornerstone, and A stone of
+  stumbling, and a rock of offense. They stumble because they disobey the word, as they were destined to do. (ESV)
+
+Those doing the truth come to Jesus Christ:
+
+  John 3:19-21 - And this is the judgment: the light has come into the world, and people loved the darkness rather
+  than the light because their deeds were evil. For everyone who does wicked things hates the light and does not
+  come to the light, lest his deeds should be exposed. But whoever does what is true comes to the light, so that
+  it may be clearly seen that his deeds have been carried out in God. (ESV)
+
+But all have sinned and fallen short of the glory of God. A person believing God is convicted by the Law of God as
+having transgressed the Law. And sin kills the person:
+
+  Romans 7:9-13 - I was once alive apart from the law, but when the commandment came, sin came alive and I died.
+  The very commandment that promised life proved to be death to me. For sin, seizing an opportunity through the
+  commandment, deceived me and through it killed me. So the law is holy, and the commandment is holy and righteous
+  and good. Did that which is good, then, bring death to me? By no means! It was sin, producing death in me
+  through what is good, in order that sin might be shown to be sin, and through the commandment might become
+  sinful beyond measure. (ESV)
+
+Jesus Christ must be received and not rejected. Otherwise they stumble on the cornerstone and are condemned for
+disbelieving in Jesus. But a believer in Jesus Christ who dies gets born-again (John 11:25-27):
+
+  Mark 10:17-23 - And as he was setting out on his journey, a man ran up and knelt before him and asked him, Good
+  Teacher, what must I do to inherit eternal life? And Jesus said to him, Why do you call me good? No one is good
+  except God alone. You know the commandments: Do not murder, Do not commit adultery, Do not steal, Do not bear
+  false witness, Do not defraud, Honor your father and mother. And he said to him, Teacher, all these I have kept
+  from my youth. And Jesus, looking at him, loved him, and said to him, You lack one thing: go, sell all that you
+  have and give to the poor, and you will have treasure in heaven; and come, follow me. Disheartened by the
+  saying, he went away sorrowful, for he had great possessions. And Jesus looked around and said to his disciples,
+  How difficult it will be for those who have wealth to enter the kingdom of God! (ESV)
+
+  John 3:18 - Whoever believes in him is not condemned ^(G2919 krinetai: is judged V-PIM/P-3S), but whoever does
+  not believe is condemned already ^(G2919 kekritai: has been judged V-RIM/P-3S), because he has not believed in
+  the name of the only Son of God. (ESV)
+
+A believer in Jesus Christ who dies is set free from sin. Through faith in Jesus christ a person is saved in order
+to practice righteousness perpetually. The person who is born-again must go on as a believer in Jesus, loving the
+truth of God, having faith in Him:
+
+  John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
+  believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
+  the world. (ESV)
+
 To be "in Christ", a person needs to have the spirit of Jesus living inside of them through faith. So that person
 must have faith in Jesus Christ:
 
@@ -116221,10 +116318,45 @@ fact that we are permitted to defend ourselves does not necessarily mean we must
 God’s heart through reading His Word and relying on “the wisdom that comes from heaven” (James 3:17) will help us
 know how to best respond in situations that might call for self-defense.
 
-Think about appropriate penalties. Ideally, a thief would make full restitution rather than be executed. In the
-the situation of the thief breaking in at night, self-defence was involved because the thief breaking in at night
-posed a danger. The thief shouldn't have been there, and the other person defended the household, but the loss of
-life is not ideal:
+To have the love of God completed in oneself, a person must loves their enemies and do good to those who do evil
+to them, "turning the other cheek" for example (rather than retaliate), but to not retaliate in such a situation
+is really regarding personal injury where the injury is simply to oneself. The person who meant evil, in seeing
+the other person not retaliate might then question, "Why do you not retaliate?" The expression of love may be what
+brings that violet person to repentance away from sin and into faith in Jesus.
+
+But law-enforcement, civil justice, protecting others in your care from harm is a different matter:
+
+  Romans 12:17-21,13:1-10 - Repay no one evil for evil, but give thought to do what is honorable in the sight of
+  all. If possible, so far as it depends on you, live peaceably with all. Beloved, never avenge yourselves, but
+  leave it to the wrath of God, for it is written, Vengeance is mine, I will repay, says the Lord. To the
+  contrary, if your enemy is hungry, feed him; if he is thirsty, give him something to drink; for by so doing you
+  will heap burning coals on his head. Do not be overcome by evil, but overcome evil with good. Let every person
+  be subject to the governing authorities. For there is no authority except from God, and those that exist have
+  been instituted by God. Therefore whoever resists the authorities resists what God has appointed, and those who
+  resist will incur judgment. For rulers are not a terror to good conduct, but to bad. Would you have no fear of
+  the one who is in authority? Then do what is good, and you will receive his approval, for he is God's servant
+  for your good. But if you do wrong, be afraid, for he does not bear the sword in vain. For he is the servant of
+  God, an avenger who carries out God's wrath on the wrongdoer. Therefore one must be in subjection, not only to
+  avoid God's wrath but also for the sake of conscience. For the same reason you also pay taxes, for the
+  authorities are ministers of God, attending to this very thing. Pay to all what is owed to them: taxes to whom
+  taxes are owed, revenue to whom revenue is owed, respect to whom respect is owed, honor to whom honor is owed.
+  Owe no one anything, except to love each other, for the one who loves another has fulfilled the law. The
+  commandments, You shall not commit adultery, You shall not murder, You shall not steal, You shall not covet, and
+  any other commandment, are summed up in this word: You shall love your neighbor as yourself. Love does no wrong
+  to a neighbor; therefore love is the fulfilling of the law. (ESV)
+
+The Christian who has no need to fear death, should really refuse to harm others in imitation of Jesus. The
+believer in Jesus has hope for eternal life, they have everything they need, having Jesus Christ the Son of God,
+having God the Father and the Son. There is really simply no need to "get justice" for oneself in this life since
+the believer has found eternal life. With eternal perspective in mind, the Christian should be aiming to as much
+as possible show the love of God to others, being the salt and light of the world, that others might be moved and
+come to faith, and the Christian should have not fear of what man can do to them if they are acting in faith out
+of love for God doing what is right.
+
+Also, regarding civil justice, consider appropriate penalties. Ideally, a thief would make full restitution rather
+than be executed. In the the situation of the thief breaking in at night, self-defence was involved because the
+thief breaking in at night posed a danger. The thief shouldn't have been there, and the other person defended the
+household, but the loss of life is not ideal:
 
   Exodus 22:2-3 - If a thief is caught breaking in and is beaten to death, no one shall be guilty of bloodshed.
   But if it happens after sunrise, there is guilt for his bloodshed. A thief must make full restitution; if he has
@@ -150005,11 +150137,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-10 Thu 10:35
+Date: 2026-12-10 Thu 15:23
 
 Author: Shane Mulligan
 
-Created: 2026-12-10 Thu 10:41
+Created: 2026-12-10 Thu 15:46
 
 Validate
 
