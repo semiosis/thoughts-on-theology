@@ -12501,7 +12501,10 @@ we need to be born-again in order to be able to do this successfully and perpetu
 
 Analogy
 Trying to maintain flight in the Birdman competition reminds me of trying to practice righteousness before getting
-born-again because a person who has not been born-again can't sustain practicing righteousness perpetually.
+born-again because a person who has not been born-again can't sustain practicing righteousness perpetually. And
+also must be able to recognise that they also bring with them a history of evil deeds. They might give alms every
+now and then to the one who asks, or they might have stopped practicing some sinful habit, and such behaviour
+could be regarded as "doing the truth", and this "doing of the truth" would lead a person to Jesus (John 3:19-21).
 
 Upon coming to Jesus Christ, a person must also receive Jesus (or they stumble on the cornerstone), and receiving
 Jesus they would be convicted of their own sin because Jesus Christ is God's righteousness revealed in the perfect
@@ -12545,16 +12548,18 @@ if their faith is sincere!
   succeed in reaching that law. Why? Because they did not pursue it by faith, but as if it were based on works.
   They have stumbled over the stumbling stone, (ESV)
 
-If a person was pursuing the law by works (the successful carrying out of their deeds physically in the world)
-rather than by faith (by loving and trusting the truth) then they would not accept the completed work of Jesus
-Christ as being sufficient to have faith in for justification:
+If a person was pursuing the law by works (requiring the successful carrying out of their deeds physically in the
+world) rather than by faith (by loving and trusting the truth of God in their heart) then they would not accept
+the completed work of Jesus Christ as being sufficient for them to have justification through faitth in Jesus. But
+to be in a state of justification a person only needs faith in Jesus. A person is justified by faith in Jesus
+Christ:
 
   I Peter 2:6-8 - For it stands in Scripture: Behold, I am laying in Zion a stone, a cornerstone chosen and
   precious, and whoever believes in him will not be put to shame. So the honor is for you who believe, but for
   those who do not believe, The stone that the builders rejected has become the cornerstone, and A stone of
   stumbling, and a rock of offense. They stumble because they disobey the word, as they were destined to do. (ESV)
 
-Those doing the truth come to Jesus Christ:
+Those doing the truth (from faith in the truth, from the love of God) come to Jesus Christ:
 
   John 3:19-21 - And this is the judgment: the light has come into the world, and people loved the darkness rather
   than the light because their deeds were evil. For everyone who does wicked things hates the light and does not
@@ -12562,7 +12567,7 @@ Those doing the truth come to Jesus Christ:
   it may be clearly seen that his deeds have been carried out in God. (ESV)
 
 But all have sinned and fallen short of the glory of God. A person believing God is convicted by the Law of God as
-having transgressed the Law. And sin kills the person:
+having transgressed the Law because they believe the law and it accuses them. And sin kills the person:
 
   Romans 7:9-13 - I was once alive apart from the law, but when the commandment came, sin came alive and I died.
   The very commandment that promised life proved to be death to me. For sin, seizing an opportunity through the
@@ -116318,11 +116323,12 @@ fact that we are permitted to defend ourselves does not necessarily mean we must
 God’s heart through reading His Word and relying on “the wisdom that comes from heaven” (James 3:17) will help us
 know how to best respond in situations that might call for self-defense.
 
-To have the love of God completed in oneself, a person must loves their enemies and do good to those who do evil
-to them, "turning the other cheek" for example (rather than retaliate), but to not retaliate in such a situation
-is really regarding personal injury where the injury is simply to oneself. The person who meant evil, in seeing
-the other person not retaliate might then question, "Why do you not retaliate?" The expression of love may be what
-brings that violet person to repentance away from sin and into faith in Jesus.
+To have the love of God completed in oneself, a person must be one who loves their enemies and does or would do
+good to those who do evil to them, "turning the other cheek" for example (rather than retaliate), but to not
+retaliate in such a situation is really regarding personal injury where the injury is simply to oneself. It is
+primarily a matter of what is in the heart, though, rather than of having done some work. The person who meant
+evil to another, in seeing their victim not retaliate might then question, "Why do they not retaliate?" The
+expression of love may be what brings the evil person to repentance away from sin and into faith in Jesus.
 
 But law-enforcement, civil justice, protecting others in your care from harm is a different matter:
 
@@ -150137,11 +150143,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-10 Thu 15:23
+Date: 2026-12-10 Thu 16:28
 
 Author: Shane Mulligan
 
-Created: 2026-12-10 Thu 15:46
+Created: 2026-12-10 Thu 16:32
 
 Validate
 

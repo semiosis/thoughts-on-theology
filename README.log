@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.14159265-2.6-0.99999 (TeX Live 2019/dev/Debian) (preloaded format=xelatex 2023.12.17)  10 DEC 2026 16:01
+This is XeTeX, Version 3.14159265-2.6-0.99999 (TeX Live 2019/dev/Debian) (preloaded format=xelatex 2023.12.17)  10 DEC 2026 16:47
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -4635,7 +4635,7 @@ Overfull \hbox (12.76611pt too wide) in paragraph at lines 32682--32690
 
 [758] [759] [760]
 
-LaTeX Warning: Hyper reference `sec:org66f5e86' on page 761 undefined on input 
+LaTeX Warning: Hyper reference `sec:org05d63c4' on page 761 undefined on input 
 line 33076.
 
 [761] [762] [763] [764] [765] [766]
@@ -5976,7 +5976,7 @@ Overfull \hbox (92.7463pt too wide) in paragraph at lines 41278--41281
 
 [944]
 
-LaTeX Warning: Hyper reference `sec:org31bd72e' on page 945 undefined on input 
+LaTeX Warning: Hyper reference `sec:orgd4e79ee' on page 945 undefined on input 
 line 41345.
 
 [945]
@@ -9794,7 +9794,7 @@ Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no υ in font [lmroman10-regular]:mapping=tex-text;!
  [1671] [1672]
 
-LaTeX Warning: Reference `sec:orgdcd8071' on page 1673 undefined on input line 
+LaTeX Warning: Reference `sec:org0be7128' on page 1673 undefined on input line 
 77259.
 
 [1673] [1674]
@@ -11653,18 +11653,18 @@ Overfull \hbox (57.33768pt too wide) in paragraph at lines 101971--101972
 []
  []
 
-[2176] [2177] [2178] [2179] [2180] [2181] [2182]
+[2176] [2177] [2178] [2179] [2180] [2181] [2182] [2183]
 Overfull \hbox (94.38881pt too wide) in paragraph at lines 102219--102243
 []
  []
 
-[2183] [2184] [2185] [2186] [2187] [2188] [2189] [2190] [2191] [2192] [2193]
-[2194] [2195] [2196]
+[2184] [2185] [2186] [2187] [2188] [2189] [2190] [2191] [2192] [2193] [2194]
+[2195] [2196] [2197]
 Overfull \hbox (281.67024pt too wide) in paragraph at lines 102834--102840
 []
  []
 
-[2197] [2198]
+[2198] [2199]
 Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ז in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no כ in font [lmroman10-regular]:mapping=tex-text;!
@@ -11714,19 +11714,19 @@ Missing character: There is no א in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ם in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ׃ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ס in font [lmroman10-regular]:mapping=tex-text;!
- [2199]
+
 Overfull \hbox (45.00432pt too wide) in paragraph at lines 102963--102978
 []
  []
 
-[2200] [2201] [2202] [2203] [2204]
+[2200] [2201] [2202] [2203] [2204] [2205]
 Overfull \hbox (21.60612pt too wide) in paragraph at lines 103246--103247
 [][]$[][][][][] [] [] [] [][][] [] [][][][][][][] [] [][][] [] [][][] [] [][][]
 [][][][][][][][][][][] [] [][][][][] [] [] [] [][][][][][][][][] [] [][][][][][
 ] [] [][] [] [][][][][] [] [][][][][][][][][][][][][][][][][][][]$[] 
  []
 
-[2205] [2206] [2207] [2208] [2209]
+[2206] [2207] [2208] [2209]
 Overfull \hbox (0.85379pt too wide) in paragraph at lines 103489--103490
 [][]\TU/lmr/bx/n/10.95 Matthew 23:10[] \TU/lmr/m/n/10.95 - Neither be called in
 structors, for \TU/lmr/bx/n/10.95 you have one instructor (G2519. kathégétés),
@@ -11813,13 +11813,13 @@ Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ῷ in font [lmroman10-regular]:mapping=tex-text;!
- [2215]
+ [2215] [2216]
 Overfull \hbox (0.2287pt too wide) in paragraph at lines 103806--103809
 []\TU/lmr/m/n/10.95 I however say to you Love (G25 agapate) - (G3588 tous) enem
 ies (G2190 echthrous)
  []
 
-[2216] [2217] [2218] [2219]
+[2217] [2218] [2219]
 Missing character: There is no δ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no κ in font [lmroman10-regular]:mapping=tex-text;!
@@ -12081,7 +12081,7 @@ Overfull \hbox (3.58658pt too wide) in paragraph at lines 107349--107350
 
 [2288] [2289]
 
-LaTeX Warning: Reference `sec:orgdcd8071' on page 2290 undefined on input line 
+LaTeX Warning: Reference `sec:org0be7128' on page 2290 undefined on input line 
 107473.
 
 [2290]
@@ -12317,7 +12317,7 @@ Overfull \hbox (111.21167pt too wide) in paragraph at lines 111021--111024
 
 [2360] [2361] [2362] [2363] [2364]
 
-LaTeX Warning: Hyper reference `sec:org062fc7d' on page 2365 undefined on input
+LaTeX Warning: Hyper reference `sec:orge0c825f' on page 2365 undefined on input
  line 111315.
 
 
@@ -13403,7 +13403,7 @@ Overfull \hbox (20.4654pt too wide) in paragraph at lines 122741--122742
 
 [2585] [2586] [2587] [2588] [2589] [2590] [2591]
 
-LaTeX Warning: Hyper reference `sec:org062fc7d' on page 2592 undefined on input
+LaTeX Warning: Hyper reference `sec:orge0c825f' on page 2592 undefined on input
  line 122958.
 
 [2592] [2593] [2594]
@@ -13753,7 +13753,7 @@ Overfull \hbox (10.50821pt too wide) in paragraph at lines 124677--124684
 
 [2630] [2631]
 
-LaTeX Warning: Hyper reference `sec:orgd5ed72b' on page 2632 undefined on input
+LaTeX Warning: Hyper reference `sec:orgb75a86f' on page 2632 undefined on input
  line 124768.
 
 
@@ -14057,7 +14057,7 @@ Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 132050.
 Here is how much of TeX's memory you used:
  11420 strings out of 494868
  161827 string characters out of 6175714
- 261308 words of memory out of 5000000
+ 262308 words of memory out of 5000000
  15246 multiletter control sequences out of 15000+600000
  10427 words of font info for 56 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
