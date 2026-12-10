@@ -413,6 +413,8 @@ In other words, if somebody is saying to others "I'm justified by faith alone, n
 
 > **[Matthew 7:23](https://www.biblegateway.com/passage/?search=Matthew%207%3A23&version=ESV)** - And then will I declare to them, I never knew you; depart from me, you workers of lawlessness. (ESV)
 
+> **[Isaiah 55:6-7](https://www.biblegateway.com/passage/?search=Isaiah%2055%3A6-7&version=ESV)** - Seek the Lord while he may be found; call upon him while he is near; let the wicked forsake his way, and the unrighteous man his thoughts; let him return to the Lord, that he may have compassion on him, and to our God, for he will abundantly pardon. (ESV)
+
 This "faith apart from works" is what so-called "justification by faith 'alone'" (i.e. what the Apostle Paul speaks of) is based on, I think, (**[Romans 3:21,9:31,10:4-10](https://www.biblegateway.com/passage/?search=Romans%203%3A21%2C9%3A31%2C10%3A4-10&version=ESV)**), rather than what an antinomian / disobedient / faithless person might think faith alone is.
 
 Also, this "faith apart from works" is "obedient" to the gospel of the Lord Jesus Christ. It's obedient to God (**[Acts 5:32](https://www.biblegateway.com/passage/?search=Acts%205%3A32&version=ESV)**), and abiding by the law of faith  (**[John 14:15](https://www.biblegateway.com/passage/?search=John%2014%3A15&version=ESV)**) by faith in Christ Jesus, and is obeying God's gospel (**[Romans 10:14-21](https://www.biblegateway.com/passage/?search=Romans%2010%3A14-21&version=ESV)**).
@@ -8394,7 +8396,9 @@ And God justifies even the ungodly if they have faith in Jesus Christ. But I bel
     
     > **[Luke 18:18-27](https://www.biblegateway.com/passage/?search=Luke%2018%3A18-27&version=ESV)** - [&#8203;<sup>18</sup>](Luke 18:18 (ESV)) And a ruler asked him, Good Teacher, what must I do to inherit eternal life? [&#8203;<sup>19</sup>](Luke 18:19 (ESV)) And Jesus said to him, Why do you call me good? No one is good except God alone. [&#8203;<sup>20</sup>](Luke 18:20 (ESV)) You know the commandments: Do not commit adultery, Do not murder, Do not steal, Do not bear false witness, Honor your father and mother. [&#8203;<sup>21</sup>](Luke 18:21 (ESV)) And he said, All these I have kept from my youth. [&#8203;<sup>22</sup>](Luke 18:22 (ESV)) When Jesus heard this, he said to him, One thing you still lack. Sell all that you have and distribute to the poor, and you will have treasure in heaven; and come, follow me. [&#8203;<sup>23</sup>](Luke 18:23 (ESV)) But when he heard these things, he became very sad, for he was extremely rich. [&#8203;<sup>24</sup>](Luke 18:24 (ESV)) Jesus, looking at him with sadness, said, How difficult it is for those who have wealth to enter the kingdom of God! [&#8203;<sup>25</sup>](Luke 18:25 (ESV)) For it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God. [&#8203;<sup>26</sup>](Luke 18:26 (ESV)) Those who heard it said, Then who can be saved? [&#8203;<sup>27</sup>](Luke 18:27 (ESV)) But he said, What is impossible with men is possible with God. (ESV)
     
-    Keeping God's commandments if pursued by faith is wonderful and such a person comes to Jesus and would love Jesus if their faith is sincere!
+    Keeping God's commandments if pursued by faith is wonderful and such a person comes to Jesus and would love Jesus if their faith is real!
+    
+    > **[John 5:42-47](https://www.biblegateway.com/passage/?search=John%205%3A42-47&version=ESV)** - But I know that you do not have the love of God within you. I have come in my Father's name, and you do not receive me. If another comes in his own name, you will receive him. How can you believe, when you receive glory from one another and do not seek the glory that comes from the only God? Do not think that I will accuse you to the Father. There is one who accuses you: Moses, on whom you have set your hope. If you believed Moses, you would believe me; for he wrote of me. But if you do not believe his writings, how will you believe my words? (ESV)
     
     > **[I John 2:4-6](https://www.biblegateway.com/passage/?search=1%20John%202%3A4-6&version=ESV)** - Whoever says I know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word, in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in him ought to walk in the same way in which he walked. (ESV)
     
@@ -8402,9 +8406,11 @@ And God justifies even the ungodly if they have faith in Jesus Christ. But I bel
     
     > **[Romans 9:30-32](https://www.biblegateway.com/passage/?search=Romans%209%3A30-32&version=ESV)** - What shall we say, then? That Gentiles who did not pursue righteousness have attained it, that is, a righteousness that is by faith; but that Israel who pursued a law that would lead to righteousness did not succeed in reaching that law. Why? Because they did not pursue it by faith, but as if it were based on works. They have stumbled over the stumbling stone, (ESV)
     
-    If a person was pursuing the law by works (requiring the successful carrying out of their deeds physically in the world) rather than by faith (by loving and trusting the truth of God in their heart) then they would not accept the completed work of Jesus Christ as being sufficient for them to have justification through faitth in Jesus. But to be in a state of justification a person only needs faith in Jesus. A person is justified by faith in Jesus Christ:
+    If a person was pursuing the law by works (requiring the successful carrying out of their deeds physically in the world) rather than by faith (by loving and trusting the truth of God in their heart) then they would not accept the completed work of Jesus Christ as being sufficient for them to have justification through faith in Jesus, because the Messiah saves His people from their sins (**[Isaiah 53:5](https://www.biblegateway.com/passage/?search=Isaiah%2053%3A5&version=ESV)**, **[Matthew 1:20-25](https://www.biblegateway.com/passage/?search=Matthew%201%3A20-25&version=ESV)**, **[Luke 24:1-7](https://www.biblegateway.com/passage/?search=Luke%2024%3A1-7&version=ESV)**). But to be in a state of justification a person only needs faith in Jesus. A person is justified by faith in Jesus Christ, a faith that loves God and receives God's word, and as such will go on to do Jesus' deeds:
     
     > **[I Peter 2:6-8](https://www.biblegateway.com/passage/?search=1%20Peter%202%3A6-8&version=ESV)** - For it stands in Scripture: Behold, I am laying in Zion a stone, a cornerstone chosen and precious, and whoever believes in him will not be put to shame. So the honor is for you who believe, but for those who do not believe, The stone that the builders rejected has become the cornerstone, and A stone of stumbling, and a rock of offense. They stumble because they disobey the word, as they were destined to do. (ESV)
+    
+    > **[Isaiah 53:5](https://www.biblegateway.com/passage/?search=Isaiah%2053%3A5&version=ESV)** -  But he was wounded for our transgressions; he was crushed for our iniquities; upon him was the chastisement that brought us peace, and with his stripes we are healed.  (ESV)
     
     Those doing the truth (from faith in the truth, from the love of God) come to Jesus Christ:
     
@@ -25241,7 +25247,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org7963268) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org894909a) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -32651,7 +32657,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org36dc5a5).
+I didn't know but it turned out to be the last day of my [sentence](#org935354a).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -61511,7 +61517,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org0656944)
+See: [33.4.1](#org3548e4c)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -85584,7 +85590,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org0656944)
+See: [33.4.1](#org3548e4c)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -88369,7 +88375,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org564d893) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org881592f) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -98022,7 +98028,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org564d893) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org881592f) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -99862,7 +99868,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orga126592)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgfba831c)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

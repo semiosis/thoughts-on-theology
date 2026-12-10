@@ -863,6 +863,10 @@ actuality, while still holding faith, so doing so obediently, not resting, say, 
   Matthew 7:23 - And then will I declare to them, I never knew you; depart from me, you workers of lawlessness.
   (ESV)
 
+  Isaiah 55:6-7 - Seek the Lord while he may be found; call upon him while he is near; let the wicked forsake his
+  way, and the unrighteous man his thoughts; let him return to the Lord, that he may have compassion on him, and
+  to our God, for he will abundantly pardon. (ESV)
+
 This "faith apart from works" is what so-called "justification by faith 'alone'" (i.e. what the Apostle Paul
 speaks of) is based on, I think, (Romans 3:21,9:31,10:4-10), rather than what an antinomian / disobedient /
 faithless person might think faith alone is.
@@ -12534,7 +12538,14 @@ be received, believed in, trusted, loved and that faith must continue. And a gen
   God. (ESV)
 
 Keeping God's commandments if pursued by faith is wonderful and such a person comes to Jesus and would love Jesus
-if their faith is sincere!
+if their faith is real!
+
+  John 5:42-47 - But I know that you do not have the love of God within you. I have come in my Father's name, and
+  you do not receive me. If another comes in his own name, you will receive him. How can you believe, when you
+  receive glory from one another and do not seek the glory that comes from the only God? Do not think that I will
+  accuse you to the Father. There is one who accuses you: Moses, on whom you have set your hope. If you believed
+  Moses, you would believe me; for he wrote of me. But if you do not believe his writings, how will you believe my
+  words? (ESV)
 
   I John 2:4-6 - Whoever says I know him but does not keep his commandments is a liar, and the truth is not in
   him, but whoever keeps his word, in him truly the love of God is perfected. By this we may be sure that we are
@@ -12550,14 +12561,18 @@ if their faith is sincere!
 
 If a person was pursuing the law by works (requiring the successful carrying out of their deeds physically in the
 world) rather than by faith (by loving and trusting the truth of God in their heart) then they would not accept
-the completed work of Jesus Christ as being sufficient for them to have justification through faitth in Jesus. But
-to be in a state of justification a person only needs faith in Jesus. A person is justified by faith in Jesus
-Christ:
+the completed work of Jesus Christ as being sufficient for them to have justification through faith in Jesus,
+because the Messiah saves His people from their sins (Isaiah 53:5, Matthew 1:20-25, Luke 24:1-7). But to be in a
+state of justification a person only needs faith in Jesus. A person is justified by faith in Jesus Christ, a faith
+that loves God and receives God's word, and as such will go on to do Jesus' deeds:
 
   I Peter 2:6-8 - For it stands in Scripture: Behold, I am laying in Zion a stone, a cornerstone chosen and
   precious, and whoever believes in him will not be put to shame. So the honor is for you who believe, but for
   those who do not believe, The stone that the builders rejected has become the cornerstone, and A stone of
   stumbling, and a rock of offense. They stumble because they disobey the word, as they were destined to do. (ESV)
+
+  Isaiah 53:5 - But he was wounded for our transgressions; he was crushed for our iniquities; upon him was the
+  chastisement that brought us peace, and with his stripes we are healed. (ESV)
 
 Those doing the truth (from faith in the truth, from the love of God) come to Jesus Christ:
 
@@ -150143,11 +150158,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-10 Thu 16:28
+Date: 2026-12-10 Thu 17:33
 
 Author: Shane Mulligan
 
-Created: 2026-12-10 Thu 16:32
+Created: 2026-12-10 Thu 17:36
 
 Validate
 
