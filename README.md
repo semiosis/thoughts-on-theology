@@ -449,7 +449,25 @@ A person is saved by Jesus out from practicing wickedness (wickedness which whic
 
 > **[Matthew 25:31-40](https://www.biblegateway.com/passage/?search=Matthew%2025%3A31-40&version=ESV)** - When the Son of Man comes in his glory, and all the angels with him, then he will sit on his glorious throne. Before him will be gathered all the nations, and he will separate people one from another as a shepherd separates the sheep from the goats. And he will place the sheep on his right, but the goats on the left. Then the King will say to those on his right, Come, you who are blessed by my Father, inherit the kingdom prepared for you from the foundation of the world. For I was hungry and you gave me food, I was thirsty and you gave me drink, I was a stranger and you welcomed me, I was naked and you clothed me, I was sick and you visited me, I was in prison and you came to me. Then the righteous will answer him, saying, Lord, when did we see you hungry and feed you, or thirsty and give you drink? And when did we see you a stranger and welcome you, or naked and clothe you? And when did we see you sick or in prison and visit you? And the King will answer them, Truly, I say to you, as you did it to one of the least of these my brothers, you did it to me. (ESV)
 
-A person needs regeneration (to be born-again) in order to <ins>maintain</ins> faith (i.e. to be set free from committing sin):
+Knowing the fear of God (**[II Corinthians 5:9-12](https://www.biblegateway.com/passage/?search=2%20Corinthians%205%3A9-12&version=ESV)**), it's very important to warn the wicked that they must repent away from walking in sinful desire and into having love love for God with faith in Jesus Christ, and when we instruct so it must be without hypocrisy (**[Romans 2:1-13](https://www.biblegateway.com/passage/?search=Romans%202%3A1-13&version=ESV)**):
+
+> **[Eze 33:8-9](https://www.biblegateway.com/passage/?search=Eze%20%22%22%2033%3A8-9&version=ESV)** - If I say to the wicked, O wicked one, you shall surely die, and you do not speak to warn the wicked to turn from his way, that wicked person shall die in his iniquity, but his blood I will require at your hand. But if you warn the wicked to turn from his way, and he does not turn from his way, that person shall die in his iniquity, but you will have delivered your soul. (ESV)
+
+> **[James 5:19-20](https://www.biblegateway.com/passage/?search=James%205%3A19-20&version=ESV)** - My brothers, if anyone among you wanders from the truth and someone brings him back, let him know that whoever brings back a sinner from his wandering will save his soul from death and will cover a multitude of sins. (ESV)
+
+> **[I John 5:16-17](https://www.biblegateway.com/passage/?search=1%20John%205%3A16-17&version=ESV)** - If anyone sees his brother committing a sin not leading to death, he shall ask, and God will give him life—to those who commit sins that do not lead to death. There is sin that leads to death; I do not say that one should pray for that. All wrongdoing is sin, but there is sin that does not lead to death. (ESV)
+
+> **[Luke 6:42](https://www.biblegateway.com/passage/?search=Luke%206%3A42&version=ESV)** - How can you say to your brother, Brother, let me take out the speck that is in your eye, when you yourself do not see the log that is in your own eye? You hypocrite, first take the log out of your own eye, and then you will see clearly to take out the speck that is in your brother's eye. (ESV)
+
+> **[Proverbs 11:19](https://www.biblegateway.com/passage/?search=Proverbs%2011%3A19&version=ESV)** - Whoever is steadfast in righteousness will live, but he who pursues evil will die. (ESV)
+
+I've identified at least two conditions for entering the Kingdom of God. One is to be doing the will of God, and the other is to be born again of the spirit:
+
+> **[Matthew 7:21](https://www.biblegateway.com/passage/?search=Matthew%207%3A21&version=ESV)** - Not everyone who says to me, Lord, Lord, will enter the kingdom of heaven, but the one who does the will of my Father who is in heaven. (ESV)
+
+> **[John 3:3-8](https://www.biblegateway.com/passage/?search=John%203%3A3-8&version=ESV)** - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God. Nicodemus said to him, How can a man be born when he is old? Can he enter a second time into his mother's womb and be born? Jesus answered, Truly, truly, I say to you, unless one is born of water and the Spirit, he cannot enter the kingdom of God. That which is born of the flesh is flesh, and that which is born of the Spirit is spirit. Do not marvel that I said to you, You must be born again. The wind blows where it wishes, and you hear its sound, but **you do not know where it comes from or where it goes.** So it is with everyone who is **born of the Spirit.** (ESV)
+
+A person needs regeneration (to be born-again) in order to <ins>maintain</ins> faith (i.e. to be set free from committing sin), but still need to continue walking by faith in the truth in order to enter the Kingdom of God:
 
 > **[John 8:31-32](https://www.biblegateway.com/passage/?search=John%208%3A31-32&version=ESV)** - So Jesus said to the Jews who had believed [&#8203;<sup>(G4100 pepisteukotas; having believed)</sup>](G4100) in him, **If** you abide [&#8203;<sup>(G3306 meinēte; remain, abide, stay, continue, dwell, endure)</sup>](G3306) in my word, you are truly my disciples, and you will know the truth [&#8203;<sup>(G225 alētheia; truth, reality; i.e. walking in reality)</sup>](G225), and the truth will set you free. (ESV)
 
@@ -8406,6 +8424,12 @@ And God justifies even the ungodly if they have faith in Jesus Christ. But I bel
     > **[II Thessalonians 3:2](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A2&version=ESV)** - and that we may be delivered from wicked and evil men. For not all have faith. (ESV)
     
     > **[Romans 14:23](https://www.biblegateway.com/passage/?search=Romans%2014%3A23&version=ESV)** - But whoever has doubts is condemned if he eats, because the eating is not from faith. For whatever does not proceed from faith is sin. (ESV)
+    
+    I've identified at least two conditions for entering the Kingdom of God. One is to be doing the will of God, and the other is to be born again of the spirit:
+    
+    > **[Matthew 7:21](https://www.biblegateway.com/passage/?search=Matthew%207%3A21&version=ESV)** - Not everyone who says to me, Lord, Lord, will enter the kingdom of heaven, but the one who does the will of my Father who is in heaven. (ESV)
+    
+    > **[John 3:3-8](https://www.biblegateway.com/passage/?search=John%203%3A3-8&version=ESV)** - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God. Nicodemus said to him, How can a man be born when he is old? Can he enter a second time into his mother's womb and be born? Jesus answered, Truly, truly, I say to you, unless one is born of water and the Spirit, he cannot enter the kingdom of God. That which is born of the flesh is flesh, and that which is born of the Spirit is spirit. Do not marvel that I said to you, You must be born again. The wind blows where it wishes, and you hear its sound, but **you do not know where it comes from or where it goes.** So it is with everyone who is **born of the Spirit.** (ESV)
     
     -   **Analogy:** Trying to maintain flight in the [Birdman competition](https://www.youtube.com/watch?v=JNMgeE90q7c) reminds me of trying to practice righteousness before getting born-again because a person who has not been born-again can't sustain practicing righteousness perpetually. And also must be able to recognise that they also bring with them a history of evil deeds. They might give alms every now and then to the one who asks, or they might have stopped practicing some sinful habit, and such behaviour could be regarded as "doing the truth", and this "doing of the truth" would lead a person to Jesus (**[John 3:19-21](https://www.biblegateway.com/passage/?search=John%203%3A19-21&version=ESV)**).
     
@@ -25268,7 +25292,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgd804ce3) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgc5a9219) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -28305,19 +28329,21 @@ Not the Pope as head of the man, but Christ Himself as head of the man.
 
 ### 1689 Baptist confession of faith: Chapter 1
 
-     1  Paragraph 10
-     2  
-     3  The supreme judge, by which all controversies
-     4  of religion are to be determined, and all
-     5  decrees of councils, opinions of ancient
-     6  writers, doctrines of men, and private
-     7  spirits, are to be examined, and in whose
-     8  sentence we are to rest, can be no other but
-     9  the Holy Scripture delivered by the Spirit,
-    10  into which Scripture so delivered, our faith
-    11  is finally resolved
-    12  
-    13  21 Matt. 22:29, 31, 32; Eph. 2:20; Acts 28:23
+<p class="verse">
+*Paragraph 10*<br />
+<br />
+The supreme judge, by which all controversies<br />
+of religion are to be determined, and all<br />
+decrees of councils, opinions of ancient<br />
+writers, doctrines of men, and private<br />
+spirits, are to be examined, and in whose<br />
+sentence we are to rest, can be no other but<br />
+the Holy Scripture delivered by the Spirit,<br />
+into which Scripture so delivered, our faith<br />
+is finally resolved<br />
+<br />
+- [Matt 22:29,31,32](https://www.biblegateway.com/passage/?search=Matthew%2022%3A29%2C31%2C32&version=ESV); [Eph 2:20](https://www.biblegateway.com/passage/?search=Ephesians%202%3A20&version=ESV); [Acts 28:23](https://www.biblegateway.com/passage/?search=Acts%2028%3A23&version=ESV)<br />
+</p>
 
 AMEN!!
 
@@ -28404,7 +28430,7 @@ spiritual good accompanying salvation; *4* so as<br />
 a natural man, being altogether averse from<br />
 that good, and dead in sin, *5* is not able by<br />
 his own strength to convert himself, or to<br />
-prepare himself thereunto.6<br />
+prepare himself thereunto. *6*<br />
 <br />
 - [Rom 5:6,8:7](https://www.biblegateway.com/passage/?search=Romans%205%3A6%2C8%3A7&version=ESV)<br />
 - [Eph 2:1,5](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1%2C5&version=ESV)<br />
@@ -28512,18 +28538,21 @@ Also, I think that Q&A 133 could more greatly emphasise that we should [covet Go
 
 > **[Colossians 3:5](https://www.biblegateway.com/passage/?search=Colossians%203%3A5&version=ESV)** - Put to death therefore what is earthly in you: sexual immorality, impurity, passion, evil desire, and covetousness, which is idolatry. (ESV)
 
-     1  Lord’s Day 44
-     2  Q&A 113
-     3  Q. What is the aim of the tenth commandment?
-     4  A. That not even the slightest desire or thought
-     5     contrary to any one of God’s commandments
-     6     should ever arise in our hearts.
-     7  
-     8     Rather, with all our hearts
-     9     we should always hate sin
-    10     and take pleasure in whatever is right.
-    11  
-    12  1 Ps. 19:7-14; 139:23-24; Rom 7:7-8
+\#+BEGIN\_VERSE
+  Lord’s Day 44
+  Q&A 113
+  Q. What is the aim of the tenth commandment?
+  A. That not even the slightest desire or thought
+     contrary to any one of God’s commandments
+     should ever arise in our hearts.
+
+Rather, with all our hearts
+we should always hate sin
+and take pleasure in whatever is right.
+
+-   Ps. 19:7-14; 139:23-24; Rom 7:7-8
+
+\#+END\_SRC
 
 I may use the catechism to make adjustments to my theology document if I find errors in my understanding.
 
@@ -32680,7 +32709,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org8e954c9).
+I didn't know but it turned out to be the last day of my [sentence](#org4f476ec).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -34707,35 +34736,247 @@ I find both of these helpful:
 
 I think this verse could likely mean that the person who is born of God has the power to not sin, as opposed to "never sins", but I'd have to research that. I think it also means we are brought to no longer sin, but rather to be doing the will of God, just as Christ is without sin:
 
-     1  3956    3588    1080             1537 3588
-     2  Pas     ho      gegennēmenos     ek   tou
-     3  Πᾶς     ὁ       γεγεννημένος     ἐκ   τοῦ
-     4  Anyone   -      having been born of    -
-     5  Adj-NMS Art-NMS V-RPM/P-NMS      Prep Art-GMS
-     6  
-     7  2316    266       3756 4160      3754    4690
-     8  Theou   hamartian ou   poiei     hoti    sperma
-     9  Θεοῦ  , ἁμαρτίαν  οὐ   ποιεῖ  ,  ὅτι     σπέρμα
-    10  God     sin       not  practices because seed
-    11  N-GMS   N-AFS     Adv  V-PIA-3S  Conj    N-NNS
-    12  
-    13  846       1722 846       3306     2532 3756
-    14  autou     en   autō      menei    kai  ou
-    15  αὐτοῦ     ἐν   αὐτῷ      μένει  , καὶ  οὐ
-    16  of Him    in   him       abides   and  not
-    17  PPro-GM3S Prep PPro-DM3S V-PIA-3S Conj Adv
-    18  
-    19  1410       264                 3754
-    20  dynatai    hamartanein         hoti
-    21  δύναται    ἁμαρτάνειν  ,       ὅτι
-    22  he is able to continue sinning because
-    23  V-PIM/P-3S V-PNA               Conj
-    24  
-    25  1537 3588    2316  1080
-    26  ek   tou     Theou gegennētai
-    27  ἐκ   τοῦ     Θεοῦ  γεγέννηται  .
-    28  of   mfs -   God   he has been born
-    29  Prep Art-GMS N-GMS V-RIM/P-3S
+-   **[I John 3:9](https://biblehub.com/interlinear/1_john/3-9.htm) (Interlinear):** <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+    
+    
+    <colgroup>
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    </colgroup>
+    <thead>
+    <tr>
+    <th scope="col" class="org-left">Strongs Code</th>
+    <th scope="col" class="org-left">Transliteration</th>
+    <th scope="col" class="org-left">Greek</th>
+    <th scope="col" class="org-left">Translation</th>
+    <th scope="col" class="org-left">Grammar</th>
+    </tr>
+    </thead>
+    
+    <tbody>
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3956/kjv/tr/0-1/">G3956</a></td>
+    <td class="org-left">Pas</td>
+    <td class="org-left">Πᾶς</td>
+    <td class="org-left">Anyone</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/adj-nms.htm">Adj-NMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">ho</td>
+    <td class="org-left">ὁ</td>
+    <td class="org-left">-</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-nms.htm">Art-NMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1080/kjv/tr/0-1/">G1080</a></td>
+    <td class="org-left">gegennēmenos</td>
+    <td class="org-left">γεγεννημένος</td>
+    <td class="org-left">having been born</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-rpm%2Fp-nms.htm">V-RPM/P-NMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1537/kjv/tr/0-1/">G1537</a></td>
+    <td class="org-left">ek</td>
+    <td class="org-left">ἐκ</td>
+    <td class="org-left">of</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">tou</td>
+    <td class="org-left">τοῦ</td>
+    <td class="org-left">-</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-gms.htm">Art-GMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2316/kjv/tr/0-1/">G2316</a></td>
+    <td class="org-left">Theou</td>
+    <td class="org-left">Θεοῦ ,</td>
+    <td class="org-left">God</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-gms.htm">N-GMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g266/kjv/tr/0-1/">G266</a></td>
+    <td class="org-left">hamartian</td>
+    <td class="org-left">ἁμαρτίαν</td>
+    <td class="org-left">sin</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-afs.htm">N-AFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3756/kjv/tr/0-1/">G3756</a></td>
+    <td class="org-left">ou</td>
+    <td class="org-left">οὐ</td>
+    <td class="org-left">not</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/adv.htm">Adv</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g4160/kjv/tr/0-1/">G4160</a></td>
+    <td class="org-left">poiei</td>
+    <td class="org-left">ποιεῖ ,</td>
+    <td class="org-left">practices</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-pia-3s.htm">V-PIA-3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3754/kjv/tr/0-1/">G3754</a></td>
+    <td class="org-left">hoti</td>
+    <td class="org-left">ὅτι</td>
+    <td class="org-left">because</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g4690/kjv/tr/0-1/">G4690</a></td>
+    <td class="org-left">sperma</td>
+    <td class="org-left">σπέρμα</td>
+    <td class="org-left">seed</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-nns.htm">N-NNS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g846/kjv/tr/0-1/">G846</a></td>
+    <td class="org-left">autou</td>
+    <td class="org-left">αὐτοῦ</td>
+    <td class="org-left">of Him</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/ppro-gm3s.htm">PPro-GM3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1722/kjv/tr/0-1/">G1722</a></td>
+    <td class="org-left">en</td>
+    <td class="org-left">ἐν</td>
+    <td class="org-left">in</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g846/kjv/tr/0-1/">G846</a></td>
+    <td class="org-left">autō</td>
+    <td class="org-left">αὐτῷ</td>
+    <td class="org-left">him</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/ppro-dm3s.htm">PPro-DM3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3306/kjv/tr/0-1/">G3306</a></td>
+    <td class="org-left">menei</td>
+    <td class="org-left">μένει ,</td>
+    <td class="org-left">abides</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-pia-3s.htm">V-PIA-3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2532/kjv/tr/0-1/">G2532</a></td>
+    <td class="org-left">kai</td>
+    <td class="org-left">καὶ</td>
+    <td class="org-left">and</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3756/kjv/tr/0-1/">G3756</a></td>
+    <td class="org-left">ou</td>
+    <td class="org-left">οὐ</td>
+    <td class="org-left">not</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/adv.htm">Adv</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1410/kjv/tr/0-1/">G1410</a></td>
+    <td class="org-left">dynatai</td>
+    <td class="org-left">δύναται</td>
+    <td class="org-left">he is able</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-pim/p-3s.htm">V-PIM/P-3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g264/kjv/tr/0-1/">G264</a></td>
+    <td class="org-left">hamartanein</td>
+    <td class="org-left">ἁμαρτάνειν ,</td>
+    <td class="org-left">to continue sinning</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-pna.htm">V-PNA</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3754/kjv/tr/0-1/">G3754</a></td>
+    <td class="org-left">hoti</td>
+    <td class="org-left">ὅτι</td>
+    <td class="org-left">because</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1537/kjv/tr/0-1/">G1537</a></td>
+    <td class="org-left">ek</td>
+    <td class="org-left">ἐκ</td>
+    <td class="org-left">of</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">tou</td>
+    <td class="org-left">τοῦ</td>
+    <td class="org-left">-</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-gms.htm">Art-GMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2316/kjv/tr/0-1/">G2316</a></td>
+    <td class="org-left">Theou</td>
+    <td class="org-left">Θεοῦ</td>
+    <td class="org-left">God</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-gms.htm">N-GMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1080/kjv/tr/0-1/">G1080</a></td>
+    <td class="org-left">gegennētai</td>
+    <td class="org-left">γεγέννηται .</td>
+    <td class="org-left">he has been born</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-rim%2Fp-3s.htm">V-RIM/P-3S</a></td>
+    </tr>
+    </tbody>
+    </table>
 
 > **[I Peter 4:1-5](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A1-5&version=ESV)** - <ins>Since therefore Christ suffered in the flesh, arm yourselves with the same way of thinking, for **whoever has suffered in the flesh has ceased from sin**, so as to live for the rest of the time in the flesh no longer for human passions but for the will of God</ins>. The time that is past suffices for doing what the Gentiles want to do, living in sensuality, passions, drunkenness, orgies, drinking parties, and lawless idolatry. With respect to this they are surprised when you do not join them in the same flood of debauchery, and they malign you; but they will give account to him who is ready to judge the living and the dead. (ESV)
 
@@ -44395,31 +44636,33 @@ Last month the Vatican put out another article:
 
 -   **[vatican.va en.html: Antiqua et nova. Note AI and Our Relationship with God](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html):** 
 
-     1  104. Technology offers remarkable tools to oversee and develop the world’s
-     2  resources. However, in some cases, humanity is increasingly ceding control of
-     3  these resources to machines. Within some circles of scientists and futurists,
-     4  there is optimism about the potential of artificial general intelligence
-     5  (AGI), a hypothetical form of AI that would match or surpass human
-     6  intelligence and bring about unimaginable advancements. Some even speculate
-     7  that AGI could achieve superhuman capabilities. At the same time, as society
-     8  drifts away from a connection with the transcendent, some are tempted to turn
-     9  to AI in search of meaning or fulfillment—longings that can only be truly
-    10  satisfied in communion with God.[194]
-    11  
-    12  105. However, the presumption of substituting God for an artifact of human
-    13  making is idolatry, a practice Scripture explicitly warns against (e.g., Ex.
-    14  20:4; Ex. 32:1-5; Ex. 34:17). Moreover, AI may prove even more seductive than
-    15  traditional idols for, unlike idols that “have mouths but do not speak; eyes,
-    16  but do not see; ears, but do not hear” (Ps. 115:5-6), AI can “speak,” or at
-    17  least gives the illusion of doing so (cf. Rev. 13:15). Yet, it is vital to
-    18  remember that AI is but a pale reflection of humanity—it is crafted by human
-    19  minds, trained on human-generated material, responsive to human input, and
-    20  sustained through human labor. AI cannot possess many of the capabilities
-    21  specific to human life, and it is also fallible. By turning to AI as a
-    22  perceived “Other” greater than itself, with which to share existence and
-    23  responsibilities, humanity risks creating a substitute for God. However, it
-    24  is not AI that is ultimately deified and worshipped, but humanity
-    25  itself—which, in this way, becomes enslaved to its own work.[195]
+<p class="verse">
+**104.** Technology offers remarkable tools to oversee and develop the world’s<br />
+resources. However, in some cases, humanity is increasingly ceding control of<br />
+these resources to machines. Within some circles of scientists and futurists,<br />
+there is optimism about the potential of artificial general intelligence<br />
+(AGI), a hypothetical form of AI that would match or surpass human<br />
+intelligence and bring about unimaginable advancements. Some even speculate<br />
+that AGI could achieve superhuman capabilities. At the same time, as society<br />
+drifts away from a connection with the transcendent, some are tempted to turn<br />
+to AI in search of meaning or fulfillment—longings that can only be truly<br />
+satisfied in communion with God.<br />
+<br />
+**105.** However, the presumption of substituting God for an artifact of human<br />
+making is idolatry, a practice Scripture explicitly warns against (e.g., [Ex 20:4](https://www.biblegateway.com/passage/?search=Exodus%2020%3A4&version=ESV); [Ex 32:1-5](https://www.biblegateway.com/passage/?search=Exodus%2032%3A1-5&version=ESV); [Ex 34:17](https://www.biblegateway.com/passage/?search=Exodus%2034%3A17&version=ESV)).<br />
+Moreover, AI may prove even more seductive than<br />
+traditional idols for, unlike idols that “have mouths but do not speak; eyes,<br />
+but do not see; ears, but do not hear” ([Ps 115:5-6](https://www.biblegateway.com/passage/?search=Psalms%20115%3A5-6&version=ESV)), AI can “speak,” or at<br />
+least gives the illusion of doing so (cf. [Rev 13:15](https://www.biblegateway.com/passage/?search=Revelation%2013%3A15&version=ESV)). Yet, it is vital to<br />
+remember that AI is but a pale reflection of humanity—it is crafted by human<br />
+minds, trained on human-generated material, responsive to human input, and<br />
+sustained through human labor. AI cannot possess many of the capabilities<br />
+specific to human life, and it is also fallible. By turning to AI as a<br />
+perceived “Other” greater than itself, with which to share existence and<br />
+responsibilities, humanity risks creating a substitute for God. However, it<br />
+is not AI that is ultimately deified and worshipped, but humanity<br />
+itself—which, in this way, becomes enslaved to its own work.<br />
+</p>
 
 An excerpt from John Piper on his take:
 
@@ -61543,7 +61786,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org4de3a70)
+See: [33.4.1](#orgc36daaf)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -85618,7 +85861,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org4de3a70)
+See: [33.4.1](#orgc36daaf)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -88403,7 +88646,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org02df70a) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#orgd115176) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -98062,7 +98305,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org02df70a) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#orgd115176) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -99902,7 +100145,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org0cd0bfe)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org08d301c)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

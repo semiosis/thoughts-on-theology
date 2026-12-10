@@ -954,8 +954,45 @@ commandments (I John 3:3-11, I John 2:3-6):
   and clothe you? And when did we see you sick or in prison and visit you? And the King will answer them, Truly, I
   say to you, as you did it to one of the least of these my brothers, you did it to me. (ESV)
 
+Knowing the fear of God (II Corinthians 5:9-12), it's very important to warn the wicked that they must repent away
+from walking in sinful desire and into having love love for God with faith in Jesus Christ, and when we instruct
+so it must be without hypocrisy (Romans 2:1-13):
+
+  Eze 33:8-9 - If I say to the wicked, O wicked one, you shall surely die, and you do not speak to warn the wicked
+  to turn from his way, that wicked person shall die in his iniquity, but his blood I will require at your hand.
+  But if you warn the wicked to turn from his way, and he does not turn from his way, that person shall die in his
+  iniquity, but you will have delivered your soul. (ESV)
+
+  James 5:19-20 - My brothers, if anyone among you wanders from the truth and someone brings him back, let him
+  know that whoever brings back a sinner from his wandering will save his soul from death and will cover a
+  multitude of sins. (ESV)
+
+  I John 5:16-17 - If anyone sees his brother committing a sin not leading to death, he shall ask, and God will
+  give him life—to those who commit sins that do not lead to death. There is sin that leads to death; I do not say
+  that one should pray for that. All wrongdoing is sin, but there is sin that does not lead to death. (ESV)
+
+  Luke 6:42 - How can you say to your brother, Brother, let me take out the speck that is in your eye, when you
+  yourself do not see the log that is in your own eye? You hypocrite, first take the log out of your own eye, and
+  then you will see clearly to take out the speck that is in your brother's eye. (ESV)
+
+  Proverbs 11:19 - Whoever is steadfast in righteousness will live, but he who pursues evil will die. (ESV)
+
+I've identified at least two conditions for entering the Kingdom of God. One is to be doing the will of God, and
+the other is to be born again of the spirit:
+
+  Matthew 7:21 - Not everyone who says to me, Lord, Lord, will enter the kingdom of heaven, but the one who does
+  the will of my Father who is in heaven. (ESV)
+
+  John 3:3-8 - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom
+  of God. Nicodemus said to him, How can a man be born when he is old? Can he enter a second time into his
+  mother's womb and be born? Jesus answered, Truly, truly, I say to you, unless one is born of water and the
+  Spirit, he cannot enter the kingdom of God. That which is born of the flesh is flesh, and that which is born of
+  the Spirit is spirit. Do not marvel that I said to you, You must be born again. The wind blows where it wishes,
+  and you hear its sound, but you do not know where it comes from or where it goes. So it is with everyone who is
+  born of the Spirit. (ESV)
+
 A person needs regeneration (to be born-again) in order to maintain faith (i.e. to be set free from committing
-sin):
+sin), but still need to continue walking by faith in the truth in order to enter the Kingdom of God:
 
   John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
   abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
@@ -12542,6 +12579,20 @@ we need to be born-again in order to be able to do this successfully and perpetu
 
   Romans 14:23 - But whoever has doubts is condemned if he eats, because the eating is not from faith. For
   whatever does not proceed from faith is sin. (ESV)
+
+I've identified at least two conditions for entering the Kingdom of God. One is to be doing the will of God, and
+the other is to be born again of the spirit:
+
+  Matthew 7:21 - Not everyone who says to me, Lord, Lord, will enter the kingdom of heaven, but the one who does
+  the will of my Father who is in heaven. (ESV)
+
+  John 3:3-8 - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom
+  of God. Nicodemus said to him, How can a man be born when he is old? Can he enter a second time into his
+  mother's womb and be born? Jesus answered, Truly, truly, I say to you, unless one is born of water and the
+  Spirit, he cannot enter the kingdom of God. That which is born of the flesh is flesh, and that which is born of
+  the Spirit is spirit. Do not marvel that I said to you, You must be born again. The wind blows where it wishes,
+  and you hear its sound, but you do not know where it comes from or where it goes. So it is with everyone who is
+  born of the Spirit. (ESV)
 
 Analogy
 Trying to maintain flight in the Birdman competition reminds me of trying to practice righteousness before getting
@@ -45705,19 +45756,19 @@ https://www.the1689confession.com/
 
 1.8.1. 1689 Baptist confession of faith: Chapter 1
 
- | Paragraph 10
- |
- | The supreme judge, by which all controversies
- | of religion are to be determined, and all
- | decrees of councils, opinions of ancient
- | writers, doctrines of men, and private
- | spirits, are to be examined, and in whose
- | sentence we are to rest, can be no other but
- | the Holy Scripture delivered by the Spirit,
- |  into which Scripture so delivered, our faith
- |  is finally resolved
- | 
- |  21 Matt. 22:29, 31, 32; Eph. 2:20; Acts 28:23
+Paragraph 10
+
+The supreme judge, by which all controversies
+of religion are to be determined, and all
+decrees of councils, opinions of ancient
+writers, doctrines of men, and private
+spirits, are to be examined, and in whose
+sentence we are to rest, can be no other but
+the Holy Scripture delivered by the Spirit,
+into which Scripture so delivered, our faith
+is finally resolved
+
+- Matt 22:29,31,32; Eph 2:20; Acts 28:23
 
 AMEN!!
 
@@ -45865,7 +45916,7 @@ spiritual good accompanying salvation; 4 so as
 a natural man, being altogether averse from
 that good, and dead in sin, 5 is not able by
 his own strength to convert himself, or to
-prepare himself thereunto.6
+prepare himself thereunto. 6
 
 - Rom 5:6,8:7
 - Eph 2:1,5
@@ -46047,18 +46098,14 @@ treasure, our Pearl of Great Price:
   Colossians 3:5 - Put to death therefore what is earthly in you: sexual immorality, impurity, passion, evil
   desire, and covetousness, which is idolatry. (ESV)
 
- | Lord’s Day 44
- | Q&A 113
- | Q. What is the aim of the tenth commandment?
- | A. That not even the slightest desire or thought
- |    contrary to any one of God’s commandments
- |    should ever arise in our hearts.
- |
- |    Rather, with all our hearts
- |    we should always hate sin
- |     and take pleasure in whatever is right.
- | 
- |  1 Ps. 19:7-14; 139:23-24; Rom 7:7-8
+#+BEGIN_VERSE Lord’s Day 44 Q&A 113 Q. What is the aim of the tenth commandment? A. That not even the slightest
+desire or thought contrary to any one of God’s commandments should ever arise in our hearts.
+
+Rather, with all our hearts we should always hate sin and take pleasure in whatever is right.
+
+• Ps. 19:7-14; 139:23-24; Rom 7:7-8
+
+#+END_SRC
 
 I may use the catechism to make adjustments to my theology document if I find errors in my understanding.
 
@@ -53078,35 +53125,36 @@ I think this verse could likely mean that the person who is born of God has the 
 "never sins", but I'd have to research that. I think it also means we are brought to no longer sin, but rather to
 be doing the will of God, just as Christ is without sin:
 
- | 3956    3588    1080             1537 3588
- | Pas     ho      gegennēmenos     ek   tou
- | Πᾶς     ὁ       γεγεννημένος     ἐκ   τοῦ
- | Anyone   -      having been born of    -
- | Adj-NMS Art-NMS V-RPM/P-NMS      Prep Art-GMS
- |
- | 2316    266       3756 4160      3754    4690
- | Theou   hamartian ou   poiei     hoti    sperma
- | Θεοῦ  , ἁμαρτίαν  οὐ   ποιεῖ  ,  ὅτι     σπέρμα
- |  God     sin       not  practices because seed
- |  N-GMS   N-AFS     Adv  V-PIA-3S  Conj    N-NNS
- | 
- |  846       1722 846       3306     2532 3756
- |  autou     en   autō      menei    kai  ou
- |  αὐτοῦ     ἐν   αὐτῷ      μένει  , καὶ  οὐ
- |  of Him    in   him       abides   and  not
- |  PPro-GM3S Prep PPro-DM3S V-PIA-3S Conj Adv
- | 
- |  1410       264                 3754
- |  dynatai    hamartanein         hoti
- |  δύναται    ἁμαρτάνειν  ,       ὅτι
- |  he is able to continue sinning because
- |  V-PIM/P-3S V-PNA               Conj
- | 
- |  1537 3588    2316  1080
- |  ek   tou     Theou gegennētai
- |  ἐκ   τοῦ     Θεοῦ  γεγέννηται  .
- |  of   mfs -   God   he has been born
- |  Prep Art-GMS N-GMS V-RIM/P-3S
+I John 3:9 (Interlinear)
+
+───────────────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration     Greek          Translation        Grammar
+───────────────────────────────────────────────────────────────────────────────
+G3956         Pas              Πᾶς           Anyone               Adj-NMS
+G3588         ho               ὁ             -                    Art-NMS
+G1080         gegennēmenos     γεγεννημένος  having been born     V-RPM/P-NMS
+G1537         ek               ἐκ            of                   Prep
+G3588         tou              τοῦ           -                    Art-GMS
+G2316         Theou            Θεοῦ ,        God                  N-GMS
+G266          hamartian        ἁμαρτίαν      sin                  N-AFS
+G3756         ou               οὐ            not                  Adv
+G4160         poiei            ποιεῖ ,       practices            V-PIA-3S
+G3754         hoti             ὅτι           because              Conj
+G4690         sperma           σπέρμα        seed                 N-NNS
+G846          autou            αὐτοῦ         of Him               PPro-GM3S
+G1722         en               ἐν            in                   Prep
+G846          autō             αὐτῷ          him                  PPro-DM3S
+G3306         menei            μένει ,       abides               V-PIA-3S
+G2532         kai              καὶ           and                  Conj
+G3756         ou               οὐ            not                  Adv
+G1410         dynatai          δύναται       he is able           V-PIM/P-3S
+G264          hamartanein      ἁμαρτάνειν ,  to continue sinning  V-PNA
+G3754         hoti             ὅτι           because              Conj
+G1537         ek               ἐκ            of                   Prep
+G3588         tou              τοῦ           -                    Art-GMS
+G2316         Theou            Θεοῦ          God                  N-GMS
+G1080         gegennētai       γεγέννηται .  he has been born     V-RIM/P-3S
+───────────────────────────────────────────────────────────────────────────────
 
   I Peter 4:1-5 - Since therefore Christ suffered in the flesh, arm yourselves with the same way of thinking, for
   whoever has suffered in the flesh has ceased from sin, so as to live for the rest of the time in the flesh no
@@ -65602,31 +65650,31 @@ Last month the Vatican put out another article:
 
 vatican.va en.html: Antiqua et nova. Note AI and Our Relationship with God
 
- | 104. Technology offers remarkable tools to oversee and develop the world’s
- | resources. However, in some cases, humanity is increasingly ceding control of
- | these resources to machines. Within some circles of scientists and futurists,
- | there is optimism about the potential of artificial general intelligence
- | (AGI), a hypothetical form of AI that would match or surpass human
- | intelligence and bring about unimaginable advancements. Some even speculate
- | that AGI could achieve superhuman capabilities. At the same time, as society
- | drifts away from a connection with the transcendent, some are tempted to turn
- | to AI in search of meaning or fulfillment—longings that can only be truly
- |  satisfied in communion with God.[194]
- | 
- |  105. However, the presumption of substituting God for an artifact of human
- |  making is idolatry, a practice Scripture explicitly warns against (e.g., Ex.
- |  20:4; Ex. 32:1-5; Ex. 34:17). Moreover, AI may prove even more seductive than
- |  traditional idols for, unlike idols that “have mouths but do not speak; eyes,
- |  but do not see; ears, but do not hear” (Ps. 115:5-6), AI can “speak,” or at
- |  least gives the illusion of doing so (cf. Rev. 13:15). Yet, it is vital to
- |  remember that AI is but a pale reflection of humanity—it is crafted by human
- |  minds, trained on human-generated material, responsive to human input, and
- |  sustained through human labor. AI cannot possess many of the capabilities
- |  specific to human life, and it is also fallible. By turning to AI as a
- |  perceived “Other” greater than itself, with which to share existence and
- |  responsibilities, humanity risks creating a substitute for God. However, it
- |  is not AI that is ultimately deified and worshipped, but humanity
- |  itself—which, in this way, becomes enslaved to its own work.[195]
+104. Technology offers remarkable tools to oversee and develop the world’s
+resources. However, in some cases, humanity is increasingly ceding control of
+these resources to machines. Within some circles of scientists and futurists,
+there is optimism about the potential of artificial general intelligence
+(AGI), a hypothetical form of AI that would match or surpass human
+intelligence and bring about unimaginable advancements. Some even speculate
+that AGI could achieve superhuman capabilities. At the same time, as society
+drifts away from a connection with the transcendent, some are tempted to turn
+to AI in search of meaning or fulfillment—longings that can only be truly
+satisfied in communion with God.
+
+105. However, the presumption of substituting God for an artifact of human
+making is idolatry, a practice Scripture explicitly warns against (e.g., Ex 20:4; Ex 32:1-5; Ex 34:17).
+Moreover, AI may prove even more seductive than
+traditional idols for, unlike idols that “have mouths but do not speak; eyes,
+but do not see; ears, but do not hear” (Ps 115:5-6), AI can “speak,” or at
+least gives the illusion of doing so (cf. Rev 13:15). Yet, it is vital to
+remember that AI is but a pale reflection of humanity—it is crafted by human
+minds, trained on human-generated material, responsive to human input, and
+sustained through human labor. AI cannot possess many of the capabilities
+specific to human life, and it is also fallible. By turning to AI as a
+perceived “Other” greater than itself, with which to share existence and
+responsibilities, humanity risks creating a substitute for God. However, it
+is not AI that is ultimately deified and worshipped, but humanity
+itself—which, in this way, becomes enslaved to its own work.
 
 An excerpt from John Piper on his take:
 
@@ -150231,11 +150279,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-11 Fri 09:28
+Date: 2026-12-11 Fri 10:55
 
 Author: Shane Mulligan
 
-Created: 2026-12-11 Fri 10:01
+Created: 2026-12-11 Fri 10:58
 
 Validate
 
