@@ -375,7 +375,7 @@ This latter state of not working, yet having faith, is important for justificati
 
 It's imperative, no matter how much we've been attempting to work for God, that we accept the free gift from God, and that does require at least some point at which we have rested/abstained from working while holding faith in Jesus Christ while ceasing from working altogether. In holding faith in Jesus while abstaining from working in a legitimate way (i.e. in a way that is *obedient* to God as opposed to abstaining from working in a way that is committing sin as a "sin of omission" - see **[James 4:17](https://www.biblegateway.com/passage/?search=James%204%3A17&version=ESV)**, **[Matthew 25:41-46](https://www.biblegateway.com/passage/?search=Matthew%2025%3A41-46&version=ESV)**), while acknowledging their ungodliness (their sin) one receives the gift of righteousness.
 
-> **[Isaiah 56:2](https://www.biblegateway.com/passage/?search=Isaiah%2056%3A2&version=ESV)** - Blessed is the man who does this, and the son of man who holds it fast,who keeps the Sabbath, not profaning it, and keeps his hand from doing any evil. (ESV)
+> **[Isaiah 56:2](https://www.biblegateway.com/passage/?search=Isaiah%2056%3A2&version=ESV)** - Blessed is the man who does this, and the son of man who holds it fast, who keeps the Sabbath, not profaning it, and keeps his hand from doing any evil.”/ (ESV)
 
 > **[Matthew 12:11-13](https://www.biblegateway.com/passage/?search=Matthew%2012%3A11-13&version=ESV)** - He said to them, Which one of you who has a sheep, if it falls into a pit on the Sabbath, will not take hold of it and lift it out? Of how much more value is a man than a sheep! So it is lawful to do good on the Sabbath. Then he said to the man, Stretch out your hand. And the man stretched it out, and it was restored, healthy like the other. (ESV)
 
@@ -399,9 +399,9 @@ And a cessation from working alongside the faith described in **[Romans 4:5](htt
 
 For a person to be justified by 'faith alone' as some people affirm (not of our own works) person needs to have actually stopped working (i.e. resting, abstaining from working evil) at some point that God alone works (**[John 6:28-29](https://www.biblegateway.com/passage/?search=John%206%3A28-29&version=ESV)**) in them, while they are acknowledging that they have been ungodly, yet still have faith in Jesus Christ.
 
-The prodigal son repented (changed his mind), recognised his history of evil deeds, stopped doing evil deeds and had the faith to still call his father 'father', yet considered himself unworthy to be call his son (**[Luke 15:10-32](https://www.biblegateway.com/passage/?search=Luke%2015%3A10-32&version=ESV)**) and asked his fathere to take him back. So consider the way a person by faith in Jesus Christ may similarly call upon God as their father, yet acknowledging that they have sinned, have stopped the lawlessness they were working and cry out to God for mercy (like the Israelites did in **[Judges 10:10-15](https://www.biblegateway.com/passage/?search=Judges%2010%3A10-15&version=ESV)**).
+The prodigal son repented (changed his mind), recognised his history of evil deeds, stopped doing evil deeds and had the faith to still call his father 'father', yet considered himself unworthy to be call his son (**[Luke 15:10-32](https://www.biblegateway.com/passage/?search=Luke%2015%3A10-32&version=ESV)**) and asked his father to take him back. So consider the way a person by faith in Jesus Christ may similarly call upon God as their father, yet acknowledging that they have sinned, have stopped the lawlessness they were working and cry out to God for mercy (like the Israelites did in **[Judges 10:10-15](https://www.biblegateway.com/passage/?search=Judges%2010%3A10-15&version=ESV)**).
 
-In other words, if somebody is saying to others "I'm justified by faith alone, not my own work, but Jesus' works only" while they are themselves actually "deeding" (rather than resting), or if they are still doing evil deeds (lying, stealing, lusting, etc.) , then that goes against **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)**. A person has to have stopped working in actuality, while still holding faith, so doing so obediently, not resting, say, with a sin of omission:
+In other words, if somebody is saying to others "I'm justified by faith alone, not my own work, but Jesus' works only" while they are themselves actually "deeding" (rather than resting), or if they are still doing evil deeds (lying, stealing, lusting, etc.), then that goes against **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)**. A person has to have stopped working in actuality, while still holding faith, so doing so obediently, not resting, say, with a sin of omission:
 
 > **[I Peter 4:1-3](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A1-3&version=ESV)** - Since therefore Christ suffered in the flesh, arm yourselves with the same way of thinking, for whoever has suffered in the flesh has **ceased from sin**, so as to live for the rest of the time in the flesh no longer for human passions but for the will of God. The time that is past suffices for doing what the Gentiles want to do, living in sensuality, passions, drunkenness, orgies, drinking parties, and lawless idolatry. (ESV)
 
@@ -1277,12 +1277,33 @@ Learning from Father God, coming to Jesus, is receiving the pure spiritual milk:
 
 > **[Hebrews 5:12-14](https://www.biblegateway.com/passage/?search=Hebrews%205%3A12-14&version=ESV)** - For though by this time you ought to be teachers, you need someone to teach you again the basic principles of the oracles of God. You need milk, not solid food, for everyone who lives on milk is unskilled in the word of righteousness, since he is a child. But solid food is for the mature, for those who have their powers of discernment trained by constant practice to distinguish good from evil. (ESV)
 
-If someone is observing one of Jesus' commandments out of faith and were not conscious they are breaking some other commandment from Him then
-I'm quite sure that that person is still having faith, and it's the faith which a person has which God sees when He justifies the person by faith.
+God welcomes even the one who is weak in faith:
+
+> **[Romans 14:1-3](https://www.biblegateway.com/passage/?search=Romans%2014%3A1-3&version=ESV)** - As for the one who is weak in faith, welcome him, but not to quarrel over opinions. One person believes he may eat anything, while the weak person eats only vegetables. Let not the one who eats despise the one who abstains, and let not the one who abstains pass judgment on the one who eats, for God has welcomed him. (ESV)
+
+God disciplines a believer into keeping His commands soundly:
+
+> **[Proverbs 10:17](https://www.biblegateway.com/passage/?search=Proverbs%2010%3A17&version=ESV)** - Whoever heeds instruction is on the path to life, but he who rejects reproof leads others astray. (ESV)
+
+> **[I John 3:21-22](https://www.biblegateway.com/passage/?search=1%20John%203%3A21-22&version=ESV)** - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask we receive from him, because **we keep his commandments and do what pleases him**. (ESV)
+
+A person can only see in part and still not in the fullness of the truth, but disciplined into holiness, into walking as Jesus Himself walked keeping God's commandments which are applicable to us, and a person is instructed to punish every disobedience:
+
+> **[I Corinthians 11:29-32](https://www.biblegateway.com/passage/?search=1%20Corinthians%2011%3A29-32&version=ESV)** - For anyone who eats and drinks without discerning the body eats and drinks judgment on himself. That is why many of you are weak and ill, and some have died. But **if we judged ourselves truly, we would not be judged**. But **when we are judged by the Lord, we are disciplined so that we may not be condemned along with the world**. (ESV)
+
+> **[I Corinthians 13:12](https://www.biblegateway.com/passage/?search=1%20Corinthians%2013%3A12&version=ESV)** - For now we see in a mirror dimly, but then face to face. Now I know in part; then I shall know fully, even as I have been fully known. (ESV)
+
+> **[II Corinthians 10:5-6](https://www.biblegateway.com/passage/?search=2%20Corinthians%2010%3A5-6&version=ESV)** - We destroy arguments and every lofty opinion raised against the knowledge of God, and take every thought captive to obey Christ, being ready to punish every disobedience, when your obedience is complete. (ESV)
+
+> **[I John 2:3-6](https://www.biblegateway.com/passage/?search=1%20John%202%3A3-6&version=ESV)** - And by this we know that we have come to know him, if we keep his commandments. Whoever says I know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word, in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in him ought to walk in the same way in which he walked. (ESV)
+
+If someone is observing one of Jesus' commandments out of faith, even simply believing in His name and were not conscious they are breaking some other commandment from God then I'm quite sure that that person is still having faith, and it's the faith in Jesus which a person has which Father God sees when He justifies the person by faith:
 
 > **[I Corinthians 4:3-4](https://www.biblegateway.com/passage/?search=1%20Corinthians%204%3A3-4&version=ESV)** - But to me it is a very small thing that I may be examined by you, or by any human court; in fact, I do not even examine myself. For I am conscious of nothing against myself, yet I am not by this acquitted; but the one who examines me is the Lord. (NASB)
 
-And while having faith a person is taught by God; taught to be obedient to other instructions and commands.
+And while having faith a person is taught by God; taught to be obedient to other instructions and commands that are important for the Christian to walk in in order to have confidence for the day of judgment.
+
+> **[I John 4:17](https://www.biblegateway.com/passage/?search=1%20John%204%3A17&version=ESV)** - By this is love perfected with us, so that we may have confidence for the day of judgment, because as he is so also are we in this world. (ESV)
 
 The fact that law can be *pursued* by faith suggests that faith and law are words which mean two different things.
 Faith is the way in which other commandments should be pursued, even if said commandments do not contribute to what defines faith to be faith.
@@ -25247,7 +25268,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org7151d21) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgd804ce3) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -28351,7 +28372,7 @@ As you can see, the disciples still generally followed the commandment to rest o
 
 > **[Luke 23:56](https://www.biblegateway.com/passage/?search=Luke%2023%3A56&version=ESV)** - Then they returned and prepared spices and ointments. On the Sabbath they rested according to the commandment. (ESV)
 
-> **[Isaiah 56:2](https://www.biblegateway.com/passage/?search=Isaiah%2056%3A2&version=ESV)** - Blessed is the man who does this, and the son of man who holds it fast,who keeps the Sabbath, not profaning it, and keeps his hand from doing any evil. (ESV)
+> **[Isaiah 56:2](https://www.biblegateway.com/passage/?search=Isaiah%2056%3A2&version=ESV)** - Blessed is the man who does this, and the son of man who holds it fast, who keeps the Sabbath, not profaning it, and keeps his hand from doing any evil.”/ (ESV)
 
 > **[Nehemiah 13:15-22](https://www.biblegateway.com/passage/?search=Nehemiah%2013%3A15-22&version=ESV)** - In those days I saw in Judah people treading winepresses on the Sabbath, and bringing in heaps of grain and loading them on donkeys, and also wine, grapes, figs, and all kinds of loads, which they brought into Jerusalem on the Sabbath day. And I warned them on the day when they sold food. Tyrians also, who lived in the city, brought in fish and all kinds of goods and sold them on the Sabbath to the people of Judah, in Jerusalem itself! Then I confronted the nobles of Judah and said to them, What is this evil thing that you are doing, profaning the Sabbath day? Did not your fathers act in this way, and did not our God bring all this disaster on us and on this city? Now you are bringing more wrath on Israel by profaning the Sabbath. As soon as it began to grow dark at the gates of Jerusalem before the Sabbath, I commanded that the doors should be shut and gave orders that they should not be opened until after the Sabbath. And I stationed some of my servants at the gates, that no load might be brought in on the Sabbath day. Then the merchants and sellers of all kinds of wares lodged outside Jerusalem once or twice. But I warned them and said to them, Why do you lodge outside the wall? If you do so again, I will lay hands on you. From that time on they did not come on the Sabbath. Then I commanded the Levites that they should purify themselves and come and guard the gates, to keep the Sabbath day holy. Remember this also in my favor, O my God, and spare me according to the greatness of your steadfast love. (ESV)
 
@@ -28374,19 +28395,21 @@ Jesus will serve His servants who are awake:
 
 ### Notes for Chapter 9, paragraph 3
 
-     1  Paragraph 3
-     2  
-     3  Man, by his fall into a state of sin, has
-     4  wholly lost all ability of will to any
-     5  spiritual good accompanying salvation;4 so as
-     6  a natural man, being altogether averse from
-     7  that good, and dead in sin,5 is not able by
-     8  his own strength to convert himself, or to
-     9  prepare himself thereunto.6
-    10  
-    11  4 Rom. 5:6, 8:7
-    12  5 Eph. 2:1,5
-    13  6 Titus 3:3–5; John 6:44
+<p class="verse">
+*Paragraph 3*<br />
+<br />
+Man, by his fall into a state of sin, has<br />
+wholly lost all ability of will to any<br />
+spiritual good accompanying salvation; *4* so as<br />
+a natural man, being altogether averse from<br />
+that good, and dead in sin, *5* is not able by<br />
+his own strength to convert himself, or to<br />
+prepare himself thereunto.6<br />
+<br />
+- [Rom 5:6,8:7](https://www.biblegateway.com/passage/?search=Romans%205%3A6%2C8%3A7&version=ESV)<br />
+- [Eph 2:1,5](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1%2C5&version=ESV)<br />
+- [Titus 3:3-5](https://www.biblegateway.com/passage/?search=Titus%203%3A3-5&version=ESV); [John 6:44](https://www.biblegateway.com/passage/?search=John%206%3A44&version=ESV)<br />
+</p>
 
 I don't **entirely** agree with this paragraph saying all ability of will is lost (I could be wrong). Rather, I think that without God's help in sending us Jesus to make atonement for sin, even if we willed to do things which are part of God's will for us, such as being freed from our sin, it's not possible.
 Without the shedding of blood there is no remission of sin. I do believe that without God's assistance in drawing us to Jesus, it is impossible for us to be saved. And I believe that without Jesus' help, it's impossible for us to be sanctified and brought to Father God.
@@ -32657,7 +32680,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#orge0fc061).
+I didn't know but it turned out to be the last day of my [sentence](#org8e954c9).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -61520,7 +61543,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org2eb8263)
+See: [33.4.1](#org4de3a70)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -68747,6 +68770,8 @@ Jesus' disciples were obediently serving Jesus and while they were doing what Je
 > **[Luke 10:8](https://www.biblegateway.com/passage/?search=Luke%2010%3A8&version=ESV)** - Whenever you enter a town and they receive you, eat what is set before you. (ESV)
 
 > **[I Corinthians 6:12](https://www.biblegateway.com/passage/?search=1%20Corinthians%206%3A12&version=ESV)** - All things are lawful **for me**, but not all things are helpful. All things are lawful **for me**, but I will not be enslaved by anything. (ESV)
+
+> **[I Corinthians 10:27-29](https://www.biblegateway.com/passage/?search=1%20Corinthians%2010%3A27-29&version=ESV)** - If one of the unbelievers invites you to dinner and you are disposed to go, eat whatever is set before you without raising any question on the ground of conscience. But if someone says to you, This has been offered in sacrifice, then do not eat it, for the sake of the one who informed you, and for the sake of conscience— I do not mean your conscience, but his. For why should my liberty be determined by someone else's conscience? (ESV)
 
 > **[Romans 14:17-22](https://www.biblegateway.com/passage/?search=Romans%2014%3A17-22&version=ESV)** - For **the kingdom of God** is not a matter of eating and drinking but of **righteousness and peace and joy in the Holy Spirit**. Whoever thus **serves Christ** is <ins>acceptable to God</ins> and approved by men. So then let us pursue what makes for **peace and for mutual upbuilding**. *Do not, for the sake of food, destroy the work of God.* Everything is indeed clean, but it is wrong for anyone to make another stumble by what he eats. **It is good not to** eat meat or drink wine or **do anything that causes your brother to stumble**. <ins>The faith that you have, keep between yourself and God.</ins> **Blessed is the one who has no reason to pass judgment on himself for what he approves.** (ESV)
 
@@ -85593,7 +85618,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org2eb8263)
+See: [33.4.1](#org4de3a70)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -88378,7 +88403,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#orga720dbe) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org02df70a) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -90552,9 +90577,15 @@ And absolutely do not bear grudges against those who are in Christ:
 > **[Luke 9:60](https://www.biblegateway.com/passage/?search=Luke%209%3A60&version=ESV)** - And Jesus said to him, Leave the dead to bury their own dead. But as for you, **go and proclaim the kingdom of God**. (ESV)
 
 
-### 
+### Eat what is set before you given some situational conditions
 
-> **[Luke 10:2-11](https://www.biblegateway.com/passage/?search=Luke%2010%3A2-11&version=ESV)** - And he said to them, The harvest is plentiful, but the laborers are few. Therefore pray earnestly to the Lord of the harvest to send out laborers into his harvest. Go your way; behold, I am sending you out as lambs in the midst of wolves. Carry no moneybag, no knapsack, no sandals, and greet no one on the road. Whatever house you enter, first say, Peace be to this house! And if a son of peace is there, your peace will rest upon him. But if not, it will return to you. And remain in the same house, eating and drinking what they provide, for the laborer deserves his wages. Do not go from house to house. Whenever you enter a town and they receive you, eat what is set before you. Heal the sick in it and say to them, The kingdom of God has come near to you. But whenever you enter a town and they do not receive you, go into its streets and say, Even the dust of your town that clings to our feet we wipe off against you. Nevertheless know this, that the kingdom of God has come near. (ESV)
+When sharing the gospel with unbelievers who invite you to dinner and you are disposed to go, eat what is set before you as long as they have not said to you that the food has been offered in sacrifice.
+
+> **[Luke 10:2-11](https://www.biblegateway.com/passage/?search=Luke%2010%3A2-11&version=ESV)** - <ins>And he said to them,</ins> “The harvest is plentiful, but the laborers are few. Therefore pray earnestly to the Lord of the harvest to send out laborers into his harvest. Go your way; behold, I am sending you out as lambs in the midst of wolves. Carry no moneybag, no knapsack, no sandals, and greet no one on the road. Whatever house you enter, first say, *‘Peace be to this house!’* And if a son of peace is there, your peace will rest upon him. But if not, it will return to you. And remain in the same house, eating and drinking what they provide, for the laborer deserves his wages. Do not go from house to house. Whenever you enter a town and they receive you, eat what is set before you. Heal the sick in it and say to them, *‘The kingdom of God has come near to you.’* But whenever you enter a town and they do not receive you, go into its streets and say, *‘Even the dust of your town that clings to our feet we wipe off against you. Nevertheless know this, that the kingdom of God has come near.’* (ESV)
+
+> **[I Corinthians 10:27-33](https://www.biblegateway.com/passage/?search=1%20Corinthians%2010%3A27-33&version=ESV)** - If one of the unbelievers invites you to dinner and you are disposed to go, eat whatever is set before you without raising any question on the ground of conscience. But if someone says to you, *“This has been offered in sacrifice,”* then do not eat it, for the sake of the one who informed you, and for the sake of conscience— I do not mean your conscience, but his. For why should my liberty be determined by someone else's conscience? If I partake with thankfulness, why am I denounced because of that for which I give thanks? So, whether you eat or drink, or whatever you do, do all to the glory of God. Give no offense to Jews or to Greeks or to the church of God, just as I try to please everyone in everything I do, not seeking my own advantage, but that of many, that they may be saved. (ESV)
+
+> **[Mark 16:15-18](https://www.biblegateway.com/passage/?search=Mark%2016%3A15-18&version=ESV)** - And he said to them, Go into all the world and proclaim the gospel to the whole creation. Whoever believes and is baptized will be saved, but whoever does not believe will be condemned. And these signs will accompany those who believe: in my name they will cast out demons; they will speak in new tongues; they will pick up serpents with their hands; and **if they drink any deadly poison, it will not hurt them;** they will lay their hands on the sick, and they will recover.
 
 
 ### 
@@ -98031,7 +98062,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#orga720dbe) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org02df70a) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -99871,7 +99902,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org84f509f)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org0cd0bfe)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

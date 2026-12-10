@@ -783,8 +783,8 @@ legitimate way (i.e. in a way that is obedient to God as opposed to abstaining f
 committing sin as a "sin of omission" - see James 4:17, Matthew 25:41-46), while acknowledging their ungodliness
 (their sin) one receives the gift of righteousness.
 
-  Isaiah 56:2 - Blessed is the man who does this, and the son of man who holds it fast,who keeps the Sabbath, not
-  profaning it, and keeps his hand from doing any evil. (ESV)
+  Isaiah 56:2 - Blessed is the man who does this, and the son of man who holds it fast, who keeps the Sabbath, not
+  profaning it, and keeps his hand from doing any evil.”/ (ESV)
 
   Matthew 12:11-13 - He said to them, Which one of you who has a sheep, if it falls into a pit on the Sabbath,
   will not take hold of it and lift it out? Of how much more value is a man than a sheep! So it is lawful to do
@@ -830,13 +830,13 @@ actually stopped working (i.e. resting, abstaining from working evil) at some po
 
 The prodigal son repented (changed his mind), recognised his history of evil deeds, stopped doing evil deeds and
 had the faith to still call his father 'father', yet considered himself unworthy to be call his son (Luke
-15:10-32) and asked his fathere to take him back. So consider the way a person by faith in Jesus Christ may
+15:10-32) and asked his father to take him back. So consider the way a person by faith in Jesus Christ may
 similarly call upon God as their father, yet acknowledging that they have sinned, have stopped the lawlessness
 they were working and cry out to God for mercy (like the Israelites did in Judges 10:10-15).
 
 In other words, if somebody is saying to others "I'm justified by faith alone, not my own work, but Jesus' works
 only" while they are themselves actually "deeding" (rather than resting), or if they are still doing evil deeds
-(lying, stealing, lusting, etc.) , then that goes against Romans 4:5. A person has to have stopped working in
+(lying, stealing, lusting, etc.), then that goes against Romans 4:5. A person has to have stopped working in
 actuality, while still holding faith, so doing so obediently, not resting, say, with a sin of omission:
 
   I Peter 4:1-3 - Since therefore Christ suffered in the flesh, arm yourselves with the same way of thinking, for
@@ -2373,15 +2373,55 @@ Learning from Father God, coming to Jesus, is receiving the pure spiritual milk:
   unskilled in the word of righteousness, since he is a child. But solid food is for the mature, for those who
   have their powers of discernment trained by constant practice to distinguish good from evil. (ESV)
 
-If someone is observing one of Jesus' commandments out of faith and were not conscious they are breaking some
-other commandment from Him then I'm quite sure that that person is still having faith, and it's the faith which a
-person has which God sees when He justifies the person by faith.
+God welcomes even the one who is weak in faith:
+
+  Romans 14:1-3 - As for the one who is weak in faith, welcome him, but not to quarrel over opinions. One person
+  believes he may eat anything, while the weak person eats only vegetables. Let not the one who eats despise the
+  one who abstains, and let not the one who abstains pass judgment on the one who eats, for God has welcomed him.
+  (ESV)
+
+God disciplines a believer into keeping His commands soundly:
+
+  Proverbs 10:17 - Whoever heeds instruction is on the path to life, but he who rejects reproof leads others
+  astray. (ESV)
+
+  I John 3:21-22 - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask
+  we receive from him, because we keep his commandments and do what pleases him. (ESV)
+
+A person can only see in part and still not in the fullness of the truth, but disciplined into holiness, into
+walking as Jesus Himself walked keeping God's commandments which are applicable to us, and a person is instructed
+to punish every disobedience:
+
+  I Corinthians 11:29-32 - For anyone who eats and drinks without discerning the body eats and drinks judgment on
+  himself. That is why many of you are weak and ill, and some have died. But if we judged ourselves truly, we
+  would not be judged. But when we are judged by the Lord, we are disciplined so that we may not be condemned
+  along with the world. (ESV)
+
+  I Corinthians 13:12 - For now we see in a mirror dimly, but then face to face. Now I know in part; then I shall
+  know fully, even as I have been fully known. (ESV)
+
+  II Corinthians 10:5-6 - We destroy arguments and every lofty opinion raised against the knowledge of God, and
+  take every thought captive to obey Christ, being ready to punish every disobedience, when your obedience is
+  complete. (ESV)
+
+  I John 2:3-6 - And by this we know that we have come to know him, if we keep his commandments. Whoever says I
+  know him but does not keep his commandments is a liar, and the truth is not in him, but whoever keeps his word,
+  in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
+  him ought to walk in the same way in which he walked. (ESV)
+
+If someone is observing one of Jesus' commandments out of faith, even simply believing in His name and were not
+conscious they are breaking some other commandment from God then I'm quite sure that that person is still having
+faith, and it's the faith in Jesus which a person has which Father God sees when He justifies the person by faith:
 
   I Corinthians 4:3-4 - But to me it is a very small thing that I may be examined by you, or by any human court;
   in fact, I do not even examine myself. For I am conscious of nothing against myself, yet I am not by this
   acquitted; but the one who examines me is the Lord. (NASB)
 
-And while having faith a person is taught by God; taught to be obedient to other instructions and commands.
+And while having faith a person is taught by God; taught to be obedient to other instructions and commands that
+are important for the Christian to walk in in order to have confidence for the day of judgment.
+
+  I John 4:17 - By this is love perfected with us, so that we may have confidence for the day of judgment, because
+  as he is so also are we in this world. (ESV)
 
 The fact that law can be pursued by faith suggests that faith and law are words which mean two different things.
 Faith is the way in which other commandments should be pursued, even if said commandments do not contribute to
@@ -45771,8 +45811,8 @@ As you can see, the disciples still generally followed the commandment to rest o
   Luke 23:56 - Then they returned and prepared spices and ointments. On the Sabbath they rested according to the
   commandment. (ESV)
 
-  Isaiah 56:2 - Blessed is the man who does this, and the son of man who holds it fast,who keeps the Sabbath, not
-  profaning it, and keeps his hand from doing any evil. (ESV)
+  Isaiah 56:2 - Blessed is the man who does this, and the son of man who holds it fast, who keeps the Sabbath, not
+  profaning it, and keeps his hand from doing any evil.”/ (ESV)
 
   Nehemiah 13:15-22 - In those days I saw in Judah people treading winepresses on the Sabbath, and bringing in
   heaps of grain and loading them on donkeys, and also wine, grapes, figs, and all kinds of loads, which they
@@ -45817,19 +45857,19 @@ Jesus will serve His servants who are awake:
 
 1.8.3. Notes for Chapter 9, paragraph 3
 
- | Paragraph 3
- |
- | Man, by his fall into a state of sin, has
- | wholly lost all ability of will to any
- | spiritual good accompanying salvation;4 so as
- | a natural man, being altogether averse from
- | that good, and dead in sin,5 is not able by
- | his own strength to convert himself, or to
- | prepare himself thereunto.6
- | 
- |  4 Rom. 5:6, 8:7
- |  5 Eph. 2:1,5
- |  6 Titus 3:3–5; John 6:44
+Paragraph 3
+
+Man, by his fall into a state of sin, has
+wholly lost all ability of will to any
+spiritual good accompanying salvation; 4 so as
+a natural man, being altogether averse from
+that good, and dead in sin, 5 is not able by
+his own strength to convert himself, or to
+prepare himself thereunto.6
+
+- Rom 5:6,8:7
+- Eph 2:1,5
+- Titus 3:3-5; John 6:44
 
 I don't entirely agree with this paragraph saying all ability of will is lost (I could be wrong). Rather, I think
 that without God's help in sending us Jesus to make atonement for sin, even if we willed to do things which are
@@ -99870,6 +99910,12 @@ applies. We live in faith as we are serving Jesus:
   I Corinthians 6:12 - All things are lawful for me, but not all things are helpful. All things are lawful for me,
   but I will not be enslaved by anything. (ESV)
 
+  I Corinthians 10:27-29 - If one of the unbelievers invites you to dinner and you are disposed to go, eat
+  whatever is set before you without raising any question on the ground of conscience. But if someone says to you,
+  This has been offered in sacrifice, then do not eat it, for the sake of the one who informed you, and for the
+  sake of conscience— I do not mean your conscience, but his. For why should my liberty be determined by someone
+  else's conscience? (ESV)
+
   Romans 14:17-22 - For the kingdom of God is not a matter of eating and drinking but of righteousness and peace
   and joy in the Holy Spirit. Whoever thus serves Christ is acceptable to God and approved by men. So then let us
   pursue what makes for peace and for mutual upbuilding. Do not, for the sake of food, destroy the work of God.
@@ -129305,18 +129351,36 @@ And absolutely do not bear grudges against those who are in Christ:
   Luke 9:60 - And Jesus said to him, Leave the dead to bury their own dead. But as for you, go and proclaim the
   kingdom of God. (ESV)
 
-62.3.20.
+62.3.20. Eat what is set before you given some situational conditions
 
-  Luke 10:2-11 - And he said to them, The harvest is plentiful, but the laborers are few. Therefore pray earnestly
-  to the Lord of the harvest to send out laborers into his harvest. Go your way; behold, I am sending you out as
-  lambs in the midst of wolves. Carry no moneybag, no knapsack, no sandals, and greet no one on the road. Whatever
-  house you enter, first say, Peace be to this house! And if a son of peace is there, your peace will rest upon
-  him. But if not, it will return to you. And remain in the same house, eating and drinking what they provide, for
-  the laborer deserves his wages. Do not go from house to house. Whenever you enter a town and they receive you,
-  eat what is set before you. Heal the sick in it and say to them, The kingdom of God has come near to you. But
-  whenever you enter a town and they do not receive you, go into its streets and say, Even the dust of your town
-  that clings to our feet we wipe off against you. Nevertheless know this, that the kingdom of God has come near.
-  (ESV)
+When sharing the gospel with unbelievers who invite you to dinner and you are disposed to go, eat what is set
+before you as long as they have not said to you that the food has been offered in sacrifice.
+
+  Luke 10:2-11 - And he said to them, “The harvest is plentiful, but the laborers are few. Therefore pray
+  earnestly to the Lord of the harvest to send out laborers into his harvest. Go your way; behold, I am sending
+  you out as lambs in the midst of wolves. Carry no moneybag, no knapsack, no sandals, and greet no one on the
+  road. Whatever house you enter, first say, ‘Peace be to this house!’ And if a son of peace is there, your peace
+  will rest upon him. But if not, it will return to you. And remain in the same house, eating and drinking what
+  they provide, for the laborer deserves his wages. Do not go from house to house. Whenever you enter a town and
+  they receive you, eat what is set before you. Heal the sick in it and say to them, ‘The kingdom of God has come
+  near to you.’ But whenever you enter a town and they do not receive you, go into its streets and say, ‘Even the
+  dust of your town that clings to our feet we wipe off against you. Nevertheless know this, that the kingdom of
+  God has come near.’ (ESV)
+
+  I Corinthians 10:27-33 - If one of the unbelievers invites you to dinner and you are disposed to go, eat
+  whatever is set before you without raising any question on the ground of conscience. But if someone says to you,
+  “This has been offered in sacrifice,” then do not eat it, for the sake of the one who informed you, and for the
+  sake of conscience— I do not mean your conscience, but his. For why should my liberty be determined by someone
+  else's conscience? If I partake with thankfulness, why am I denounced because of that for which I give thanks?
+  So, whether you eat or drink, or whatever you do, do all to the glory of God. Give no offense to Jews or to
+  Greeks or to the church of God, just as I try to please everyone in everything I do, not seeking my own
+  advantage, but that of many, that they may be saved. (ESV)
+
+  Mark 16:15-18 - And he said to them, Go into all the world and proclaim the gospel to the whole creation.
+  Whoever believes and is baptized will be saved, but whoever does not believe will be condemned. And these signs
+  will accompany those who believe: in my name they will cast out demons; they will speak in new tongues; they
+  will pick up serpents with their hands; and if they drink any deadly poison, it will not hurt them; they will
+  lay their hands on the sick, and they will recover.
 
 62.3.21.
 
@@ -150167,11 +150231,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-10 Thu 17:33
+Date: 2026-12-11 Fri 09:28
 
 Author: Shane Mulligan
 
-Created: 2026-12-10 Thu 18:04
+Created: 2026-12-11 Fri 10:01
 
 Validate
 
