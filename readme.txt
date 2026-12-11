@@ -2294,6 +2294,20 @@ Faith begets joy and peace, and this joy and peace begets hope:
   brotherly love, love one another earnestly from a pure heart, since you have been born again, not of perishable
   seed but of imperishable, through the living and abiding word of God; (ESV)
 
+God gives us a new spirit to help us to understand the things freely given us by God. And this person with this
+new Spirit from God, like the prophet Daniel (Daniel 4:8), or like the Apostle Paul (I Corinthians 2:12-16) is
+taught by the Spirit, the spirit interpreting spiritual truths to them. All people are spiritual beings in some
+sense, but in this case I think that the verse in saying "spiritual" is talking about those who are "living by and
+walking by the spirit". The natural, carnal mind does not accept the things of the Spirit of God, though. It's not
+really possible to understand spiritual truths with natural, carnal reasoning:
+
+  I Corinthians 2:12-16 - Now we have received not the spirit of the world, but the Spirit who is from God, that
+  we might understand the things freely given us by God. And we impart this in words not taught by human wisdom
+  but taught by the Spirit, interpreting spiritual truths to those who are spiritual. The natural person does not
+  accept the things of the Spirit of God, for they are folly to him, and he is not able to understand them because
+  they are spiritually discerned. The spiritual person judges all things, but is himself to be judged by no one.
+  For who has understood the mind of the Lord so as to instruct him? But we have the mind of Christ. (ESV)
+
 God is the source of lasting hope.
 
 Agape love (for the truth) entails faith (in the truth) and entails hope in the truth, and so somebody who agape
@@ -46100,14 +46114,19 @@ treasure, our Pearl of Great Price:
   Colossians 3:5 - Put to death therefore what is earthly in you: sexual immorality, impurity, passion, evil
   desire, and covetousness, which is idolatry. (ESV)
 
-#+BEGIN_VERSE Lord’s Day 44 Q&A 113 Q. What is the aim of the tenth commandment? A. That not even the slightest
-desire or thought contrary to any one of God’s commandments should ever arise in our hearts.
+Lord’s Day 44
 
-Rather, with all our hearts we should always hate sin and take pleasure in whatever is right.
+Q&A 113
+Q. What is the aim of the tenth commandment?
+A. That not even the slightest desire or thought
+   contrary to any one of God’s commandments
+   should ever arise in our hearts.
 
-• Ps. 19:7-14; 139:23-24; Rom 7:7-8
+   Rather, with all our hearts
+   we should always hate sin
+   and take pleasure in whatever is right.
 
-#+END_SRC
+- Ps 19:7-14; Ps 139:23-24; Rom 7:7-8
 
 I may use the catechism to make adjustments to my theology document if I find errors in my understanding.
 
@@ -150281,11 +150300,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-11 Fri 11:32
+Date: 2026-12-11 Fri 16:11
 
 Author: Shane Mulligan
 
-Created: 2026-12-11 Fri 11:35
+Created: 2026-12-11 Fri 16:43
 
 Validate
 
