@@ -236,8 +236,6 @@ We receive grace from God which is the mercy we receive that leads to eternal li
 
 > **[Jude 1:20-21](https://www.biblegateway.com/passage/?search=Jude%201%3A20-21&version=ESV)** - But you, beloved, build yourselves up in your most holy faith; pray in the Holy Spirit; **keep yourselves in the love of God, waiting for the mercy of our Lord Jesus Christ that leads to eternal life.** (ESV)
 
-> **[Jude 1:20-21](https://www.biblegateway.com/passage/?search=Jude%201%3A20-21&version=ESV)** - But you, beloved, build yourselves up in your most holy faith; pray in the Holy Spirit; keep yourselves in the love of God, waiting for the mercy of our Lord Jesus Christ that leads to eternal life. (ESV)
-
 > **[Ephesians 2:4-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A4-10&version=ESV)** - But God, being rich in mercy, because of the great love with which he loved us, <ins>even when we were dead in our trespasses, **made us alive together** with Christ—by grace you have been saved—</ins> and raised us up with him and <ins>seated us with him in the heavenly places in Christ Jesus</ins>, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. For **we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.** (ESV)
 
 > **[Matthew 19:25-26](https://www.biblegateway.com/passage/?search=Matthew%2019%3A25-26&version=ESV)** - When the disciples heard this, they were greatly astonished, saying, Who then can be saved? But Jesus looked at them and said, With man this is impossible, but with God all things are possible. (ESV)
@@ -399,7 +397,7 @@ And a cessation from working alongside the faith described in **[Romans 4:5](htt
 
 For a person to be justified by 'faith alone' as some people affirm (not of our own works) person needs to have actually stopped working (i.e. resting, abstaining from working evil) at some point that God alone works (**[John 6:28-29](https://www.biblegateway.com/passage/?search=John%206%3A28-29&version=ESV)**) in them, while they are acknowledging that they have been ungodly, yet still have faith in Jesus Christ.
 
-The prodigal son repented (changed his mind), recognised his history of evil deeds, stopped doing evil deeds and had the faith to still call his father 'father', yet considered himself unworthy to be call his son (**[Luke 15:10-32](https://www.biblegateway.com/passage/?search=Luke%2015%3A10-32&version=ESV)**) and asked his father to take him back. So consider the way a person by faith in Jesus Christ may similarly call upon God as their father, yet acknowledging that they have sinned, have stopped the lawlessness they were working and cry out to God for mercy (like the Israelites did in **[Judges 10:10-15](https://www.biblegateway.com/passage/?search=Judges%2010%3A10-15&version=ESV)**).
+The prodigal son repented (changed his mind), recognised his history of evil deeds, stopped doing evil deeds and had the faith to still call his father 'father', yet considered himself unworthy to be called his son (**[Luke 15:10-32](https://www.biblegateway.com/passage/?search=Luke%2015%3A10-32&version=ESV)**) and asked his father to take him back. So consider the way a person by faith in Jesus Christ may similarly call upon God as their father, yet acknowledging that they have sinned, have stopped the lawlessness they were working and cry out to God for mercy (like the Israelites did in **[Judges 10:10-15](https://www.biblegateway.com/passage/?search=Judges%2010%3A10-15&version=ESV)**).
 
 In other words, if somebody is saying to others "I'm justified by faith alone, not my own work, but Jesus' works only" while they are themselves actually "deeding" (rather than resting), or if they are still doing evil deeds (lying, stealing, lusting, etc.), then that goes against **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)**. A person has to have stopped working in actuality, while still holding faith, so doing so obediently, not resting, say, with a sin of omission:
 
@@ -1533,6 +1531,14 @@ But as long as a person is able to be saved and brought back to faith in God, Go
 > **[Luke 22:31-32](https://www.biblegateway.com/passage/?search=Luke%2022%3A31-32&version=ESV)** - Simon, Simon, behold, Satan demanded to have you, that he might sift you like wheat, but I have prayed for you that your faith may not fail. And when you have turned again, strengthen your brothers. (ESV)
 
 > **[Luke 15:18-24](https://www.biblegateway.com/passage/?search=Luke%2015%3A18-24&version=ESV)** - I will arise and go to my father, and I will say to him, Father, I have sinned against heaven and before you. I am no longer worthy to be called your son. Treat me as one of your hired servants. And he arose and came to his father. But while he was still a long way off, his father saw him and felt compassion, and ran and embraced him and kissed him. And the son said to him, Father, I have sinned against heaven and before you. I am no longer worthy to be called your son. But the father said to his servants, Bring quickly the best robe, and put it on him, and put a ring on his hand, and shoes on his feet. And bring the fattened calf and kill it, and let us eat and celebrate. For this my son was dead, and is alive again; he was lost, and is found. And they began to celebrate. (ESV)
+
+If God has loved a person with an everlasting love then He remains faithful to receive them again after they sin so long as they repent from it and return to Him (like the father in the parable of the prodigal son in **[Luke 15:10-32](https://www.biblegateway.com/passage/?search=Luke%2015%3A10-32&version=ESV)**):
+
+> **[Jeremiah 31:3](https://www.biblegateway.com/passage/?search=Jeremiah%2031%3A3&version=ESV)** - the LORD appeared to him from far away. **I have loved you with an everlasting love; therefore I have continued my faithfulness to you.** (ESV)
+
+> **[II Timothy 2:12-13](https://www.biblegateway.com/passage/?search=2%20Timothy%202%3A12-13&version=ESV)** - if we endure, we will also reign with him; if we deny him, he also will deny us; if we are faithless, he remains faithful— for he cannot deny himself. (ESV)
+
+> **[Isaiah 54:5-8](https://www.biblegateway.com/passage/?search=Isaiah%2054%3A5-8&version=ESV)** - For your Maker is your husband, the LORD of hosts is his name; and the Holy One of Israel is your Redeemer, the God of the whole earth he is called. For the LORD has called you like a wife deserted and grieved in spirit, like a wife of youth when she is cast off, says your God. For a brief moment I deserted you, but with great compassion I will gather you. In overflowing anger for a moment I hid my face from you, but with everlasting love I will have compassion on you, says the LORD, your Redeemer. (ESV)
 
 A person can't just appeal to God for mercy to only go back to sinning, and think they still have justification (**[Ezekiel 18:20-24](https://www.biblegateway.com/passage/?search=Ezekiel%2018%3A20-24&version=ESV)**, **[II Chronicles 7:14](https://www.biblegateway.com/passage/?search=2%20Chronicles%207%3A14&version=ESV)**). A deed is some outward action coming from a heart attitude. Evil deeds come from a lack of faith:
 
@@ -8149,6 +8155,12 @@ And God justifies even the ungodly if they have faith in Jesus Christ. But I bel
     
     Being born-again, they are a new spirit (redeemed spirit) but inside old flesh that still has indwelling sin, and they await the redemption of their body (**[Romans 8:23-25](https://www.biblegateway.com/passage/?search=Romans%208%3A23-25&version=ESV)**).
     
+    The sinful old flesh is not who I truly am. But the person born-of God is raised with Christ:
+    
+    > **[Colossians 2:11-12](https://www.biblegateway.com/passage/?search=Colossians%202%3A11-12&version=ESV)** - **In him also you were circumcised with a circumcision made without hands, by putting off the body of the flesh, by the circumcision of Christ,** having been buried with him in baptism, in which you <ins>were also raised with him through faith in the powerful working of God, who raised him from the dead.</ins> (ESV)
+    
+    > **[Romans 7:16-20](https://www.biblegateway.com/passage/?search=Romans%207%3A16-20&version=ESV)** - Now if I do what I do not want, I agree with the law, that it is good. **So now it is no longer I who do it, but sin that dwells within me. For I know that nothing good dwells in me, that is, in my flesh.** For I have the desire to do what is right, but not the ability to carry it out. For I do not do the good I want, but the evil I do not want is what I keep on doing. Now **if I do what I do not want, it is no longer I who do it, but sin that dwells within me.** (ESV)
+    
     I guess that after getting born-again of the spirit there is still a battle with the old flesh.
     Before getting born-again, there is no clear conflict as the person is a child of wrath by nature.
     Getting born-again, a person has died and been set free (acquitted) from sin.
@@ -12149,7 +12161,7 @@ The Apostle Paul evidently was not a spiritual father to Andronicus and Junia as
     
     > **[Luke 18:16-22](https://www.biblegateway.com/passage/?search=Luke%2018%3A16-22&version=ESV)** - But Jesus called them to him, saying, Let the children come to me, and do not hinder them, for to such belongs the kingdom of God. Truly, I say to you, whoever does not **receive the kingdom of God like a child** shall not enter it. And a ruler asked him, Good Teacher, what must I do to inherit eternal life? And Jesus said to him, Why do you call me good? No one is good except God alone. You know the commandments: Do not commit adultery, Do not murder, Do not steal, Do not bear false witness, Honor your father and mother. And he said, All these I have kept from my youth. When Jesus heard this, he said to him, One thing you still lack. Sell all that you have and distribute to the poor, and you will have treasure in heaven; and come, follow me.
     
-    If someone appears to be referring to earthly family, even apparently unbelieving family with the words "father", "mother", "brother", "sister", "son", "daughter" etc. then I believe that John 12:44-50 applies in that there is no need to judge other people for not doing what Jesus Christ has instructed but that this instruction would judge them on the last day.
+    If someone appears to be referring to earthly family, even apparently unbelieving family with the words "father", "mother", "brother", "sister", "son", "daughter" etc. then I believe that [John 12:44-50](https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV) applies in that there is no need to judge other people for not doing what Jesus Christ has instructed but that this instruction would judge them on the last day.
     
     > **[John 12:44-50](https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV)** - [&#8203;<sup>44</sup>](John 12:44 (ESV)) And Jesus cried out and said, “Whoever believes in me, believes not in me but in him who sent me. [&#8203;<sup>45</sup>](John 12:45 (ESV)) And whoever sees me sees him who sent me. [&#8203;<sup>46</sup>](John 12:46 (ESV)) I have come into the world as light, so that whoever believes in me may not remain in darkness. [&#8203;<sup>47</sup>](John 12:47 (ESV)) If anyone hears my words and does not keep them, I do not judge him; for I did not come to judge the world but to save the world. [&#8203;<sup>48</sup>](John 12:48 (ESV)) The one who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last day. [&#8203;<sup>49</sup>](John 12:49 (ESV)) For I have not spoken on my own authority, but the Father who sent me has himself given me a commandment—what to say and what to speak. [&#8203;<sup>50</sup>](John 12:50 (ESV)) And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me.” (ESV)
     
@@ -12213,6 +12225,10 @@ The Apostle Paul evidently was not a spiritual father to Andronicus and Junia as
     It's correct to call Jesus Christ by Father God's name also.
     I think of Yahweh/Jehovah/Yehovah as a surname belonging to God, rather than being exclusive to the Father.
     The True God is the God of Abraham and of Isaac and of Jacob.
+    
+    Jesus Christ is Yahweh.
+    
+    -   **[biblehub.com: Strong's Hebrew: H1121  בֵּן { ben } &#x2013; Son , descendant , child](https://biblehub.com/hebrew/1121.htm):** 1. a son (as a builder of the family name), in the widest sense (of literal and figurative relationship, including grandson, subject, nation, quality or condition, etc., (like H0001 H0251, etc.))
     
     The natural man does not understand the things of the spirit. So out of love for Jesus who has commanded us to stop calling any man on earth one's "father". we do indeed stop calling one's previous father "father" and at the same time begin calling God our father, and in doing this it seems to spark offence from anyone who is thinking/walking/talking by the flesh (the natural man) who hears us call God our father while insisting that we no longer have a father on earth.
     
@@ -25298,7 +25314,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgc8cf4af) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org6a911ee) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -32715,7 +32731,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org07aa2a1).
+I didn't know but it turned out to be the last day of my [sentence](#org3b7bf43).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -61792,7 +61808,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org2f50d1d)
+See: [33.4.1](#org32b83a7)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -63773,6 +63789,8 @@ Surely those who are against Jesus Christ are not true children of Abraham:
 > **[John 8:39-42](https://www.biblegateway.com/passage/?search=John%208%3A39-42&version=ESV)** - They answered him, Abraham is our father. Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, but now you seek to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. You are doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even God. Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own accord, but he sent me. (ESV)
 
 > **[Luke 11:23](https://www.biblegateway.com/passage/?search=Luke%2011%3A23&version=ESV)** - Whoever is not with me is against me, and whoever does not gather with me scatters. (ESV)
+
+> **[John 3:31-36](https://www.biblegateway.com/passage/?search=John%203%3A31-36&version=ESV)** - He who comes from above is above all. He who is of the earth belongs to the earth and speaks in an earthly way. He who comes from heaven is above all. He bears witness to what he has seen and heard, yet no one receives his testimony. Whoever receives his testimony sets his seal to this, that God is true. For he whom God has sent utters the words of God, for he gives the Spirit without measure. The Father loves the Son and has given all things into his hand. Whoever believes in the Son has eternal life; whoever does not obey the Son shall not see life, but the wrath of God remains on him. (ESV)
 
 However, to the unbelieving Israel of the flesh who are under the Mosaic Law and hardened against believing in Jesus Christ, (Yeshua), these verses apply. I still think that "the state of Israel" is a separate entity altogether. Jews who are under the Mosaic Law are Israel of the flesh - that's who Paul's talking about here who are hardened against the gospel, the Israel of the flesh who are under the Law of Moses:
 
@@ -77280,6 +77298,8 @@ Make the correct confession. We must be **for** Christ Jesus, not against Him:
 
 > **[Matthew 12:24-37](https://www.biblegateway.com/passage/?search=Matthew%2012%3A24-37&version=ESV)** - But when the Pharisees heard it, they said, It is only by Beelzebul, the prince of demons, that this man casts out demons. Knowing their thoughts, he said to them, Every kingdom divided against itself is laid waste, and no city or house divided against itself will stand. And if Satan casts out Satan, he is divided against himself. How then will his kingdom stand? And if I cast out demons by Beelzebul, by whom do your sons cast them out? Therefore they will be your judges. But if it is by the Spirit of God that I cast out demons, then the **kingdom of God** has come upon you. Or how can someone enter a strong man's house and plunder his goods, unless he first binds the strong man? Then indeed he may plunder his house. Whoever is not with me is against me, and whoever does not gather with me scatters. Therefore I tell you, every sin and blasphemy will be forgiven people, but the blasphemy against the Spirit will not be forgiven. And whoever speaks a word against the Son of Man will be forgiven, but whoever speaks against the Holy Spirit will not be forgiven, either in this age or in the age to come. Either make the tree good and its fruit good, or make the tree bad and its fruit bad, for the tree is known by its fruit. You brood of vipers! How can you speak good, when you are evil? For out of the abundance of the heart the mouth speaks. The good person out of his good treasure brings forth good, and the evil person out of his evil treasure brings forth evil. I tell you, on the day of judgment people will give account for every careless word they speak, for by your words you will be justified, and by your words you will be condemned. (ESV)
 
+> **[John 3:31-36](https://www.biblegateway.com/passage/?search=John%203%3A31-36&version=ESV)** - He who comes from above is above all. He who is of the earth belongs to the earth and speaks in an earthly way. He who comes from heaven is above all. He bears witness to what he has seen and heard, yet no one receives his testimony. Whoever receives his testimony sets his seal to this, that God is true. For he whom God has sent utters the words of God, for he gives the Spirit without measure. The Father loves the Son and has given all things into his hand. Whoever believes in the Son has eternal life; whoever does not obey the Son shall not see life, but the wrath of God remains on him. (ESV)
+
 By the grace of God, we are saved from idolatry, to serve God through serving Jesus:
 
 > **[Matthew 19:22-26](https://www.biblegateway.com/passage/?search=Matthew%2019%3A22-26&version=ESV)** - When the young man heard this he went away sorrowful, for he had great possessions. And Jesus said to his disciples, Truly, I say to you, only with difficulty will a rich person enter the kingdom of heaven. Again I tell you, it is easier for a camel to go through the eye of a needle than for a rich person to enter the **kingdom of God**. When the disciples heard this, they were greatly astonished, saying, Who then can be saved? But Jesus looked at them and said, With man this is impossible, but with God all things are possible. (ESV)
@@ -85867,7 +85887,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org2f50d1d)
+See: [33.4.1](#org32b83a7)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -88652,7 +88672,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#orgc367a80) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org3abcfc1) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -98311,7 +98331,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#orgc367a80) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org3abcfc1) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -100151,7 +100171,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgb6498d2)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org0c83190)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
@@ -102175,6 +102195,8 @@ So when Jesus is "against" someone, Jesus isn't casting out "Himself". Jesus isn
 > **[Revelation of John 3:1-3](https://www.biblegateway.com/passage/?search=Revelation%203%3A1-3&version=ESV)** - And to the angel of the church in Sardis write: The words of him who has the seven spirits of God and the seven stars. I know your works. You have the reputation of being alive, but you are dead. Wake up, and strengthen what remains and is about to die, for I have not found your works complete in the sight of my God. Remember, then, what you received and heard. Keep it, and repent. If you will not wake up, I will come like a thief, and you will not know at what hour I will come against you. (ESV)
 
 > **[Matthew 12:30](https://www.biblegateway.com/passage/?search=Matthew%2012%3A30&version=ESV)** - Whoever is not with me is against me, and whoever does not gather with me scatters. (ESV)
+
+> **[John 3:31-36](https://www.biblegateway.com/passage/?search=John%203%3A31-36&version=ESV)** - He who comes from above is above all. He who is of the earth belongs to the earth and speaks in an earthly way. He who comes from heaven is above all. He bears witness to what he has seen and heard, yet no one receives his testimony. Whoever receives his testimony sets his seal to this, that God is true. For he whom God has sent utters the words of God, for he gives the Spirit without measure. The Father loves the Son and has given all things into his hand. Whoever believes in the Son has eternal life; whoever does not obey the Son shall not see life, but the wrath of God remains on him. (ESV)
 
 We need to be trusting and obeying Jesus directly.
 He's got to be our **Only** Lord ([Jude 1:4](https://www.biblegateway.com/passage/?search=Jude%201%3A4&version=ESV)) and Master ([Jude 1:4](https://www.biblegateway.com/passage/?search=Jude%201%3A4&version=ESV)) and Teacher (Matthew 23:8) and Saviour (I Corinthians 1:13).

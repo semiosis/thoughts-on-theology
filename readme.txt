@@ -471,9 +471,6 @@ grace when I was born-again:
   Jude 1:20-21 - But you, beloved, build yourselves up in your most holy faith; pray in the Holy Spirit; keep
   yourselves in the love of God, waiting for the mercy of our Lord Jesus Christ that leads to eternal life. (ESV)
 
-  Jude 1:20-21 - But you, beloved, build yourselves up in your most holy faith; pray in the Holy Spirit; keep
-  yourselves in the love of God, waiting for the mercy of our Lord Jesus Christ that leads to eternal life. (ESV)
-
   Ephesians 2:4-10 - But God, being rich in mercy, because of the great love with which he loved us, even when we
   were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up
   with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show
@@ -829,7 +826,7 @@ actually stopped working (i.e. resting, abstaining from working evil) at some po
 6:28-29) in them, while they are acknowledging that they have been ungodly, yet still have faith in Jesus Christ.
 
 The prodigal son repented (changed his mind), recognised his history of evil deeds, stopped doing evil deeds and
-had the faith to still call his father 'father', yet considered himself unworthy to be call his son (Luke
+had the faith to still call his father 'father', yet considered himself unworthy to be called his son (Luke
 15:10-32) and asked his father to take him back. So consider the way a person by faith in Jesus Christ may
 similarly call upon God as their father, yet acknowledging that they have sinned, have stopped the lawlessness
 they were working and cry out to God for mercy (like the Israelites did in Judges 10:10-15).
@@ -2886,6 +2883,22 @@ are cleaned up through sanctification. But they must continue in faith. Their fa
   robe, and put it on him, and put a ring on his hand, and shoes on his feet. And bring the fattened calf and kill
   it, and let us eat and celebrate. For this my son was dead, and is alive again; he was lost, and is found. And
   they began to celebrate. (ESV)
+
+If God has loved a person with an everlasting love then He remains faithful to receive them again after they sin
+so long as they repent from it and return to Him (like the father in the parable of the prodigal son in Luke
+15:10-32):
+
+  Jeremiah 31:3 - the LORD appeared to him from far away. I have loved you with an everlasting love; therefore I
+  have continued my faithfulness to you. (ESV)
+
+  II Timothy 2:12-13 - if we endure, we will also reign with him; if we deny him, he also will deny us; if we are
+  faithless, he remains faithful— for he cannot deny himself. (ESV)
+
+  Isaiah 54:5-8 - For your Maker is your husband, the LORD of hosts is his name; and the Holy One of Israel is
+  your Redeemer, the God of the whole earth he is called. For the LORD has called you like a wife deserted and
+  grieved in spirit, like a wife of youth when she is cast off, says your God. For a brief moment I deserted you,
+  but with great compassion I will gather you. In overflowing anger for a moment I hid my face from you, but with
+  everlasting love I will have compassion on you, says the LORD, your Redeemer. (ESV)
 
 A person can't just appeal to God for mercy to only go back to sinning, and think they still have justification
 (Ezekiel 18:20-24, II Chronicles 7:14). A deed is some outward action coming from a heart attitude. Evil deeds
@@ -11996,6 +12009,18 @@ born-again of the spirit, we should walk by the spirit as we live by the spirit.
 Being born-again, they are a new spirit (redeemed spirit) but inside old flesh that still has indwelling sin, and
 they await the redemption of their body (Romans 8:23-25).
 
+The sinful old flesh is not who I truly am. But the person born-of God is raised with Christ:
+
+  Colossians 2:11-12 - In him also you were circumcised with a circumcision made without hands, by putting off the
+  body of the flesh, by the circumcision of Christ, having been buried with him in baptism, in which you were also
+  raised with him through faith in the powerful working of God, who raised him from the dead. (ESV)
+
+  Romans 7:16-20 - Now if I do what I do not want, I agree with the law, that it is good. So now it is no longer I
+  who do it, but sin that dwells within me. For I know that nothing good dwells in me, that is, in my flesh. For I
+  have the desire to do what is right, but not the ability to carry it out. For I do not do the good I want, but
+  the evil I do not want is what I keep on doing. Now if I do what I do not want, it is no longer I who do it, but
+  sin that dwells within me. (ESV)
+
 I guess that after getting born-again of the spirit there is still a battle with the old flesh. Before getting
 born-again, there is no clear conflict as the person is a child of wrath by nature. Getting born-again, a person
 has died and been set free (acquitted) from sin. After getting born-again, the sinful flesh rebels against the
@@ -19648,6 +19673,12 @@ God's name Yahweh (Jehovah/Yehovah/YHWH) is God's name thoughout all generations
 Father and to the Son and to the Holy Spirit of God. It's correct to call Jesus Christ by Father God's name also.
 I think of Yahweh/Jehovah/Yehovah as a surname belonging to God, rather than being exclusive to the Father. The
 True God is the God of Abraham and of Isaac and of Jacob.
+
+Jesus Christ is Yahweh.
+
+biblehub.com: Strong's Hebrew: H1121 בן { ben } – Son , descendant , child
+1. a son (as a builder of the family name), in the widest sense (of literal and figurative relationship, including
+grandson, subject, nation, quality or condition, etc., (like H0001 H0251, etc.))
 
 The natural man does not understand the things of the spirit. So out of love for Jesus who has commanded us to
 stop calling any man on earth one's "father". we do indeed stop calling one's previous father "father" and at the
@@ -92032,6 +92063,13 @@ Surely those who are against Jesus Christ are not true children of Abraham:
 
   Luke 11:23 - Whoever is not with me is against me, and whoever does not gather with me scatters. (ESV)
 
+  John 3:31-36 - He who comes from above is above all. He who is of the earth belongs to the earth and speaks in
+  an earthly way. He who comes from heaven is above all. He bears witness to what he has seen and heard, yet no
+  one receives his testimony. Whoever receives his testimony sets his seal to this, that God is true. For he whom
+  God has sent utters the words of God, for he gives the Spirit without measure. The Father loves the Son and has
+  given all things into his hand. Whoever believes in the Son has eternal life; whoever does not obey the Son
+  shall not see life, but the wrath of God remains on him. (ESV)
+
 However, to the unbelieving Israel of the flesh who are under the Mosaic Law and hardened against believing in
 Jesus Christ, (Yeshua), these verses apply. I still think that "the state of Israel" is a separate entity
 altogether. Jews who are under the Mosaic Law are Israel of the flesh - that's who Paul's talking about here who
@@ -109868,6 +109906,13 @@ Make the correct confession. We must be for Christ Jesus, not against Him:
   evil person out of his evil treasure brings forth evil. I tell you, on the day of judgment people will give
   account for every careless word they speak, for by your words you will be justified, and by your words you will
   be condemned. (ESV)
+
+  John 3:31-36 - He who comes from above is above all. He who is of the earth belongs to the earth and speaks in
+  an earthly way. He who comes from heaven is above all. He bears witness to what he has seen and heard, yet no
+  one receives his testimony. Whoever receives his testimony sets his seal to this, that God is true. For he whom
+  God has sent utters the words of God, for he gives the Spirit without measure. The Father loves the Son and has
+  given all things into his hand. Whoever believes in the Son has eternal life; whoever does not obey the Son
+  shall not see life, but the wrath of God remains on him. (ESV)
 
 By the grace of God, we are saved from idolatry, to serve God through serving Jesus:
 
@@ -144821,6 +144866,13 @@ isn't against Himself.
 
   Matthew 12:30 - Whoever is not with me is against me, and whoever does not gather with me scatters. (ESV)
 
+  John 3:31-36 - He who comes from above is above all. He who is of the earth belongs to the earth and speaks in
+  an earthly way. He who comes from heaven is above all. He bears witness to what he has seen and heard, yet no
+  one receives his testimony. Whoever receives his testimony sets his seal to this, that God is true. For he whom
+  God has sent utters the words of God, for he gives the Spirit without measure. The Father loves the Son and has
+  given all things into his hand. Whoever believes in the Son has eternal life; whoever does not obey the Son
+  shall not see life, but the wrath of God remains on him. (ESV)
+
 We need to be trusting and obeying Jesus directly. He's got to be our Only Lord (Jude 1:4) and Master (Jude 1:4)
 and Teacher (Matthew 23:8) and Saviour (I Corinthians 1:13).
 
@@ -150300,11 +150352,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-11 Fri 16:11
+Date: 2026-12-12 Sat 17:09
 
 Author: Shane Mulligan
 
-Created: 2026-12-11 Fri 16:43
+Created: 2026-12-12 Sat 17:16
 
 Validate
 
