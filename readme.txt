@@ -49,6 +49,8 @@ us into Christ (I Corinthians 1:30) but we must remain in Him (John 15:1-6):
   the Father; and I lay down my life for the sheep. And I have other sheep that are not of this fold. I must bring
   them also, and they will listen to my voice. So there will be one flock, one shepherd. (ESV)
 
+  Nahum 1:7 - Good is Jehovah for a strong place in a day of distress. And He knoweth those trusting in Him. (YLT)
+
   John 6:45 - It is written in the Prophets, And they will all be taught by God. Everyone who has heard and
   learned from the Father comes to me— (ESV)
 
@@ -357,6 +359,116 @@ continue on in the teaching of Christ:
 
   John 8:12 - Again Jesus spoke to them, saying, I am the light of the world. Whoever follows me will not walk in
   darkness, but will have the light of life. (ESV)
+
+Jesus Christ has said that whoever is believing in Him, though they die, yet they will live. I believe this
+applies to when a person is born-again. I believe it also applies to a believer who has "fallen asleep" (I
+Thessalonians 4:13-18, Luke 8:52), or in other words who by the appearance of their earthly flesh have died but
+who are actually not dead:
+
+  Luke 8:52 - And all were weeping and mourning for her, but he said, “Do not weep, for she is not dead but
+  sleeping.” (ESV)
+
+  John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
+  believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
+  the world. (ESV)
+
+  John 3:3-10 - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom
+  of God. Nicodemus said to him, How can a man be born when he is old? Can he enter a second time into his
+  mother's womb and be born? Jesus answered, Truly, truly, I say to you, unless one is born of water and the
+  Spirit, he cannot enter the kingdom of God. That which is born of the flesh is flesh, and that which is born of
+  the Spirit is spirit. Do not marvel that I said to you, You must be born again. The wind blows where it wishes,
+  and you hear its sound, but you do not know where it comes from or where it goes. So it is with everyone who is
+  born of the Spirit. Nicodemus said to him, How can these things be? Jesus answered him, Are you the teacher of
+  Israel and yet you do not understand these things? (ESV)
+
+When a person is born-again, though they have died (Colossians 3:1-10) they still do not taste/see death. They are
+reborn:
+
+[[https://www.biblegateway.com/passage/?search=John%208%3A51&version=ESV][John 8:51]] (Interlinear)
+
+───────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration    Greek    Translation    Grammar
+───────────────────────────────────────────────────────────────────
+G281          amēn             ἀμὴν       Truly         Heb
+G281          amēn             ἀμὴν       truly         Heb
+G3004         legō             λέγω       I say         V-PIA-1S
+G4771         hymin            ὑμῖν ,     to you        PPro-D2P
+G1437         ean              ἐάν        If            Conj
+G5100         tis              τις        anyone        IPro-NMS
+G3588         ton              τὸν        -             Art-AMS
+G1699         emon             ἐμὸν       my            PPro-AM1S
+G3056         logon            λόγον      word          N-AMS
+G5083         tērēsē           τηρήσῃ ,   keeps         V-ASA-3S
+G2288         thanaton         θάνατον    death         N-AMS
+G3756         ou               οὐ         never         Adv
+G3361         mē               μὴ         not           Adv
+G2334         theōrēsē         θεωρήσῃ ,  shall he see  V-ASA-3S
+G1519         eis              εἰς        to            Prep
+G3588         ton              τὸν        the           Art-AMS
+G165          aiōna            αἰῶνα .    age           N-AMS
+───────────────────────────────────────────────────────────────────
+
+I think that it is then implied thtat some of these standing around Jesus in Luke 9:27 would be "born-again". If
+they were not born-again then they wouldn't be able to see the Kingdom of God:
+
+  Luke 9:27 - But I tell you truly, there are some standing here who will not taste death until they see the
+  kingdom of God. (ESV)
+
+What I mean is, a person who is believing in Jesus, although they die, they will yet live (i.e. get born-again).
+What does the faith which preceeds being born-again then look like? I think it looks like "continuing in Jesus'
+word."
+
+  John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
+  abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
+  you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
+  free. (ESV)
+
+A person needs to continue in Jesus' word… and they will know the truth and the truth will set them free from
+committing sin. It's possible that the believing of God's word in connection with being convicted of sin because
+all have sinned, a believer dies and because they were also believing in Jesus Christ, they get born-again.
+
+But since faith depends on a love for the truth, then how much love for God is required? A person's love for God
+would accept the truth that they have sinned and God has loved them first.
+
+  I John 4:10 - In this is love, not that we have loved God but that he loved us and sent his Son to be the
+  propitiation for our sins. (ESV)
+
+I think that having love for God is important in order to have a genuine faith and for it to be a genuine faith
+would be in agreement that they have sinned (have a history of sinning).
+
+  John 5:42-47 - But I know that you do not have the love of God within you. I have come in my Father's name, and
+  you do not receive me. If another comes in his own name, you will receive him. How can you believe, when you
+  receive glory from one another and do not seek the glory that comes from the only God? Do not think that I will
+  accuse you to the Father. There is one who accuses you: Moses, on whom you have set your hope. If you believed
+  Moses, you would believe me; for he wrote of me. But if you do not believe his writings, how will you believe my
+  words? (ESV)
+
+So before being born-again, a person would have faith enough to abide (remain) in Jesus' word, holding fast to His
+words:
+
+  John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
+  abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
+  you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
+  free. (ESV)
+
+With a love for the truth, a person would be holding fast to God's word and trusting that God's word is true, even
+when it brings them to the place of recognising that they have sinned and the wages for that sin is death, and
+that they need need Jesus Christ and them accepting and receiving and believing in Jesus Christ and His word.
+
+  Romans 7:9 - I was once alive apart from the law, but when the commandment came, sin came alive and I died.
+  (ESV)
+
+And since God gives a new spirit and heart and circumcises the heart so that a person will love Him and live, I
+think that saving faith even after having come to receive Jesus Christ and even after being born-again also
+continues to have the love of God completed in them.
+
+I think that saving faith even after having come to receive Jesus Christ also continues to have the love of God
+completed in them:
+
+  I John 4:16-17 - So we have come to know and to believe the love that God has for us. God is love, and whoever
+  abides in love abides in God, and God abides in him. By this is love perfected with us, so that we may have
+  confidence for the day of judgment, because as he is so also are we in this world. (ESV)
 
 Following Jesus, a person would be loving their family in Christ:
 
@@ -668,6 +780,15 @@ God's Right Hand is righteous:
 
   Colossians 3:1 - If then you have been raised with Christ, seek the things that are above, where Christ is,
   seated at the right hand of God. (ESV)
+
+  Acts 17:30-31 - The times of ignorance God overlooked, but now he commands all people everywhere to repent,
+  because he has fixed a day on which he will judge the world in righteousness by a man whom he has appointed; and
+  of this he has given assurance to all by raising him from the dead. (ESV)
+
+  Psalms 98:1-3 - Oh sing to the LORD a new song, for he has done marvelous things! His right hand and his holy
+  arm have worked salvation for him. A Psalm. The LORD has made known his salvation; he has revealed his
+  righteousness in the sight of the nations. He has remembered his steadfast love and faithfulness to the house of
+  Israel. All the ends of the earth have seen the salvation of our God. (ESV)
 
 Jesus Christ is the righteousness that God has revealed who we must love first and foremost as Christians but
 loving Him includes loving His family and serving Him involves serving His family. No Christian can exceed God's
@@ -1433,6 +1554,11 @@ faith in His Son and to love one another as commanded:
   Acts 17:30-31 - The times of ignorance God overlooked, but now he commands all people everywhere to repent,
   because he has fixed a day on which he will judge the world in righteousness by a man whom he has appointed; and
   of this he has given assurance to all by raising him from the dead. (ESV)
+
+  Psalms 98:1-3 - Oh sing to the LORD a new song, for he has done marvelous things! His right hand and his holy
+  arm have worked salvation for him. A Psalm. The LORD has made known his salvation; he has revealed his
+  righteousness in the sight of the nations. He has remembered his steadfast love and faithfulness to the house of
+  Israel. All the ends of the earth have seen the salvation of our God. (ESV)
 
   I John 3:23 - And this is his commandment, that we believe in the name of his Son Jesus Christ and love one
   another, just as he has commanded us. (ESV)
@@ -2273,6 +2399,10 @@ Agape love entails and begets faith and hope:
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
 
+• Polycarp 3:3 [3:2 the faith given to you] which is the mother of us all, while hope followeth after and love
+goeth before – love toward God and Christ and toward our neighbor. For if any man be occupied with these, he
+hath fulfilled the commandment of righteousness; for he that hath love is far from all sin.
+
 The fruit of the Spirit is the fruit of believing:
 
   Romans 15:13 - May the God of hope fill you with all joy and peace in believing, so that by the power of the
@@ -2541,6 +2671,23 @@ ungodly and it's coming for all the ungodly (Romans 1:18-25):
 
   II Peter 3:7 - But by the same word the heavens and earth that now exist are stored up for fire, being kept
   until the day of judgment and destruction of the ungodly. (ESV)
+
+  Zephaniah 1:14-18 - 14 The great day of the Lord is near, near and hastening fast; the sound of the day of the
+  Lord is bitter; the mighty man cries aloud there. 15 A day of wrath is that day, a day of distress and anguish,
+  a day of ruin and devastation, a day of darkness and gloom, a day of clouds and thick darkness, 16 a day of
+  trumpet blast and battle cry against the fortified cities and against the lofty battlements. 17 I will bring
+  distress on mankind, so that they shall walk like the blind, because they have sinned against the Lord; their
+  blood shall be poured out like dust, and their flesh like dung. 18 Neither their silver nor their gold shall be
+  able to deliver them on the day of the wrath of the Lord. In the fire of his jealousy, all the earth shall be
+  consumed; for a full and sudden end he will make of all the inhabitants of the earth. (ESV)
+
+  Jude 1:14-18 - It was also about these that Enoch, the seventh from Adam, prophesied, saying, Behold, the Lord
+  came with ten thousands of his holy ones, to execute judgment on all and to convict all the ungodly of all their
+  deeds of ungodliness that they have committed in such an ungodly way, and of all the harsh things that ungodly
+  sinners have spoken against him. These are grumblers, malcontents, following their own sinful desires; they are
+  loud-mouthed boasters, showing favoritism to gain advantage. But you must remember, beloved, the predictions of
+  the apostles of our Lord Jesus Christ. They said to you, In the last time there will be scoffers, following
+  their own ungodly passions. (ESV)
 
 Like a person who goes bankrupt would be forced to stop trading (think Spirit Airlines forced to stop flying their
 planes), receiving the free gift (Mark 8:37) of righteousness, does necessitate a cessation of work at some point
@@ -6997,6 +7144,15 @@ God's Right Hand is righteous:
   Colossians 3:1 - If then you have been raised with Christ, seek the things that are above, where Christ is,
   seated at the right hand of God. (ESV)
 
+  Acts 17:30-31 - The times of ignorance God overlooked, but now he commands all people everywhere to repent,
+  because he has fixed a day on which he will judge the world in righteousness by a man whom he has appointed; and
+  of this he has given assurance to all by raising him from the dead. (ESV)
+
+  Psalms 98:1-3 - Oh sing to the LORD a new song, for he has done marvelous things! His right hand and his holy
+  arm have worked salvation for him. A Psalm. The LORD has made known his salvation; he has revealed his
+  righteousness in the sight of the nations. He has remembered his steadfast love and faithfulness to the house of
+  Israel. All the ends of the earth have seen the salvation of our God. (ESV)
+
 Jesus Christ is the righteousness that God has revealed who we must love first and foremost as Christians but
 loving Him includes loving His family and serving Him involves serving His family. No Christian can exceed God's
 righteousness and no Christian can take the place of Christ who is the head of His body the church (Colossians
@@ -9169,6 +9325,15 @@ God's Right Hand is righteous:
 
   Colossians 3:1 - If then you have been raised with Christ, seek the things that are above, where Christ is,
   seated at the right hand of God. (ESV)
+
+  Acts 17:30-31 - The times of ignorance God overlooked, but now he commands all people everywhere to repent,
+  because he has fixed a day on which he will judge the world in righteousness by a man whom he has appointed; and
+  of this he has given assurance to all by raising him from the dead. (ESV)
+
+  Psalms 98:1-3 - Oh sing to the LORD a new song, for he has done marvelous things! His right hand and his holy
+  arm have worked salvation for him. A Psalm. The LORD has made known his salvation; he has revealed his
+  righteousness in the sight of the nations. He has remembered his steadfast love and faithfulness to the house of
+  Israel. All the ends of the earth have seen the salvation of our God. (ESV)
 
 We "pursue" Jesus:
 
@@ -27184,6 +27349,10 @@ So we should be walking in obedience to Jesus to be ready for the day of the Lor
   having put on the breastplate of faith and love, and for a helmet the hope of salvation. For God has not
   destined us for wrath, but to obtain salvation through our Lord Jesus Christ, who died for us so that whether we
   are awake or asleep we might live with him. (ESV)
+
+  Zephaniah 1:2-3 - “I will utterly sweep away everything from the face of the earth,” declares the Lord. “I will
+  sweep away man and beast; I will sweep away the birds of the heavens and the fish of the sea, and the rubble
+  with the wicked. I will cut off mankind from the face of the earth,” declares the Lord. (ESV)
 
 We're disciplined in advance which means we're given the opportunity to get ready before comes judgement day, and
 what we need on judgement day is a love of the truth in our hearts rather than ^(G3123 mallon) a love of sin.
@@ -51278,6 +51447,9 @@ very well easily been going on for
 
   Proverbs 20:27 - The spirit of man is the lamp of the LORD, searching all his innermost parts. (ESV)
 
+  Zephaniah 1:12 - At that time I will search Jerusalem with lamps, and I will punish the men who are complacent,
+  those who say in their hearts, The LORD will not do good, nor will he do ill. (ESV)
+
 This explanation seems correct:
 
 youtube.com: The difference between being born again and receiving the Holy Spirit ? {@CWOWI}
@@ -51989,6 +52161,9 @@ continuing on in Christ, we are still walking in the truth, in the light, in the
   obsolete. And what is becoming obsolete and growing old is ready to vanish away.
 
   Proverbs 20:27 - The spirit of man is the lamp of the LORD, searching all his innermost parts. (ESV)
+
+  Zephaniah 1:12 - At that time I will search Jerusalem with lamps, and I will punish the men who are complacent,
+  those who say in their hearts, The LORD will not do good, nor will he do ill. (ESV)
 
 We must not only confess sin but forsake it, as in, not continue committing it. Jesus' blood washes our sins away,
 grants a clean conscience and takes the power of it away which helps us to not sin anymore. And we need to not go
@@ -150352,11 +150527,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-12 Sat 17:09
+Date: 2026-12-14 Mon 11:49
 
 Author: Shane Mulligan
 
-Created: 2026-12-12 Sat 17:16
+Created: 2026-12-14 Mon 12:01
 
 Validate
 
