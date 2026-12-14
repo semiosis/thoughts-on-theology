@@ -152,7 +152,10 @@ Faith without love for the truth is evil (**[Luke 6:45](https://www.biblegateway
 Love for good produces good and love for evil produces evil (**[Luke 6:45](https://www.biblegateway.com/passage/?search=Luke%206%3A45&version=ESV)**).
 Works without faith are evil and sinful (**[Romans 14:23](https://www.biblegateway.com/passage/?search=Romans%2014%3A23&version=ESV)**).
 Works without obedience are evil and slothful (**[Matthew 25:24-30](https://www.biblegateway.com/passage/?search=Matthew%2025%3A24-30&version=ESV)**, **[Titus 1:9-16](https://www.biblegateway.com/passage/?search=Titus%201%3A9-16&version=ESV)**).
-As a body without spirit is inanimate, faith without deeds is inanimate, as in "non-impactful" (**[James 2:26](https://www.biblegateway.com/passage/?search=James%202%3A26&version=ESV)**) because faith is the heart attitudes but the deeds are actions done with that faith, though I'd still say that it is practically impossible to not have deeds (whether good or evil), and so the real question is, "With what faith are one's deeds being done? Faith in the truth or faith in lies?" And another question is "Who is doing the deeds? (a) God working as one obediently abstains from working? (**[Romans 4:4-6](https://www.biblegateway.com/passage/?search=Romans%204%3A4-6&version=ESV)**), or b) oneself working deeds that are being wrought in God? (**[John 3:21](https://www.biblegateway.com/passage/?search=John%203%3A21&version=ESV)**)" Faith in lies is like doubting the truth (**[II Thessalonians 2:9-12](https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A9-12&version=ESV)**, **[Jeremiah 29:31](https://www.biblegateway.com/passage/?search=Jeremiah%2029%3A31&version=ESV)**, **[Jeremiah 28:15](https://www.biblegateway.com/passage/?search=Jeremiah%2028%3A15&version=ESV)**, **[Isaiah 42:17](https://www.biblegateway.com/passage/?search=Isaiah%2042%3A17&version=ESV)**, **[Habakkuk 2:18](https://www.biblegateway.com/passage/?search=Habakkuk%202%3A18&version=ESV)**, **[Luke 8:12](https://www.biblegateway.com/passage/?search=Luke%208%3A12&version=ESV)**, **[John 8:43-47](https://www.biblegateway.com/passage/?search=John%208%3A43-47&version=ESV)**).
+
+As a body without spirit is inanimate, faith without deeds is inanimate, as in "non-impactful" (**[James 2:26](https://www.biblegateway.com/passage/?search=James%202%3A26&version=ESV)**) because faith is the heart attitudes but the deeds are actions done with that faith, though I'd still say that it is practically impossible to not have deeds (whether good or evil), and so the real question is, "With what faith are one's deeds being done? Faith in the truth or faith in lies?" And another question is "Who is doing the deeds? (a) God working as one obediently abstains from working? (**[Romans 4:4-6](https://www.biblegateway.com/passage/?search=Romans%204%3A4-6&version=ESV)**), or b) oneself working deeds that are being wrought in God? (**[John 3:21](https://www.biblegateway.com/passage/?search=John%203%3A21&version=ESV)**)"
+
+Faith in lies is like doubting the truth (**[II Thessalonians 2:9-12](https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A9-12&version=ESV)**, **[Jeremiah 29:31](https://www.biblegateway.com/passage/?search=Jeremiah%2029%3A31&version=ESV)**, **[Jeremiah 28:15](https://www.biblegateway.com/passage/?search=Jeremiah%2028%3A15&version=ESV)**, **[Isaiah 42:17](https://www.biblegateway.com/passage/?search=Isaiah%2042%3A17&version=ESV)**, **[Habakkuk 2:18](https://www.biblegateway.com/passage/?search=Habakkuk%202%3A18&version=ESV)**, **[Luke 8:12](https://www.biblegateway.com/passage/?search=Luke%208%3A12&version=ESV)**, **[John 8:43-47](https://www.biblegateway.com/passage/?search=John%208%3A43-47&version=ESV)**).
 Sin doesn't necessitate external action in order to be committed because sin can be committed in the heart (**[Matthew 5:28](https://www.biblegateway.com/passage/?search=Matthew%205%3A28&version=ESV)**), which is precisely why we are in need of the atoning work of Jesus Christ (**[Hebrews 10:4](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A4&version=ESV)**) to be received by faith in Jesus Christ (**[Romans 3:23-26](https://www.biblegateway.com/passage/?search=Romans%203%3A23-26&version=ESV)**).
 A person is blessed if they have faith accompanied by deeds (**[James 1:21-25](https://www.biblegateway.com/passage/?search=James%201%3A21-25&version=ESV)**).
 Speaking the truth, even regarding sin is important (**[Ephesians 4:20-32](https://www.biblegateway.com/passage/?search=Ephesians%204%3A20-32&version=ESV)**).
@@ -597,17 +600,26 @@ The faith which a person is justified by is counted distinctly from [&#8203;<sup
 
 Faith 'alone' [&#8203;<sup>(G3440 monon; only)</sup>](G3440) which the Apostle James speaks of (**[James 2:22-24](https://www.biblegateway.com/passage/?search=James%202%3A22-24&version=ESV)**), is not precisely the same thing as faith 'apart from' [&#8203;<sup>(G5565 chōris)</sup>](G5565) works which the Apostle Paul speaks of (**[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)**).
 
-The Apostle Paul speaks of faith while "not working" (doing deeds), and so faith while "resting" (for example, in faith keeping the Sabbath command to rest).
+Faith 'alone' [&#8203;<sup>(G3440 monon; only)</sup>](G3440) is without any associated external action. As James mentions, such faith is dead/inanimate.
+
+Faith 'apart from' [&#8203;<sup>(G5565 chōris)</sup>](G5565) works is what is in the heart of the believer as counted distinctly from any associated external action. Faith in Jesus surely is not contrary to obedience to Jesus. When understood correctly I do not think it's possible to have one without the other:
+
+> **[Galatians 3:5-7](https://www.biblegateway.com/passage/?search=Galatians%203%3A5-7&version=ESV)** - Does he who supplies the Spirit to you and works miracles among you do so by works of the law, or by hearing with faith— just as Abraham believed God, and it was counted to him as righteousness? Know then that it is those of faith who are the sons of Abraham. (ESV)
+
+> **[Philippians 2:12-16](https://www.biblegateway.com/passage/?search=Philippians%202%3A12-16&version=ESV)** - Therefore, my beloved, as you have always obeyed, so now, not only as in my presence but much more in my absence, work out your own salvation with fear and trembling, for **it is God who works in you,** both to will and to work for his good pleasure. Do all things without grumbling or questioning, that you may be blameless and innocent, children of God without blemish in the midst of a crooked and twisted generation, among whom you shine as lights in the world, holding fast to the word of life, so that in the day of Christ I may be proud that I did not run in vain or labor in vain. (ESV)
+
+The Apostle Paul speaks of faith while "not working" (doing deeds), and so faith while "resting" (for example, in faith keeping the Sabbath command to rest without committing 'sin of omission', so a legitimate resting). To have truly stopped working it's important to be abstaining from committing sin.
 
 Even when a person is resting in faith, God is working (**[John 6:28-29](https://www.biblegateway.com/passage/?search=John%206%3A28-29&version=ESV)**), so long as that resting is truly done in faith (rather than, for example, a sin of omission" - see **[James 4:17](https://www.biblegateway.com/passage/?search=James%204%3A17&version=ESV)**, **[Matthew 25:41-46](https://www.biblegateway.com/passage/?search=Matthew%2025%3A41-46&version=ESV)**).
 
-So therefore, faith while resting from working is not alone because God still works.
+So therefore, faith while resting from working is not alone [&#8203;<sup>(G3440 monon; only)</sup>](G3440) because God still works.
 
 > **[John 6:28-29](https://www.biblegateway.com/passage/?search=John%206%3A28-29&version=ESV)** - Then they said to him, <ins>What must we do, to be doing the works of God?</ins> Jesus answered them, This is the work of God, that **you believe ([G4100 pisteuo](https://www.blueletterbible.org/lexicon/g4100/kjv/tr/0-1/)) in him whom he has sent.** (ESV)
 
-So it's not accurate to take **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)** and say this "faith without working" is faith that's alone without works.
+So it's not accurate to take **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)** and say this "faith without working" is faith that's alone without works (**[John 5:17-18](https://www.biblegateway.com/passage/?search=John%205%3A17-18&version=ESV)**) altogether.
 
 To make things confusing, people often talk about how a person is justified by "faith alone" while referring to Paul's writings.
+
 But Paul doesn't talk about faith alone [&#8203;<sup>(G3440 monon; only)</sup>](G3440). Rather, Paul talks about faith "apart from" [&#8203;<sup>(G5565 chōris)</sup>](G5565) works.
 
 Faith "apart from" [&#8203;<sup>(G5565 chōris)</sup>](G5565) works is what is in the heart counted distinctly from any corresponding works (for example, faith working through love producing good deeds while abiding in Jesus Christ), or faith "apart from" works would be while having "ceased" working (**[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)**, **[Romans 6:22-23; i.e. the free gift](https://www.biblegateway.com/passage/?search=Romans%206%3A22-23&version=NASB)**), and God still working (**[John 6:28-29](https://www.biblegateway.com/passage/?search=John%206%3A28-29&version=ESV)**).
@@ -617,7 +629,7 @@ This latter state of not working, yet having faith, is important for justificati
 
 It's imperative, no matter how much we've been attempting to work for God, that we accept the free gift from God, and that does require at least some point at which we have rested/abstained from working while holding faith in Jesus Christ while ceasing from working altogether. In holding faith in Jesus while abstaining from working in a legitimate way (i.e. in a way that is *obedient* to God as opposed to abstaining from working in a way that is committing sin as a "sin of omission" - see **[James 4:17](https://www.biblegateway.com/passage/?search=James%204%3A17&version=ESV)**, **[Matthew 25:41-46](https://www.biblegateway.com/passage/?search=Matthew%2025%3A41-46&version=ESV)**), while acknowledging their ungodliness (their sin) one receives the gift of righteousness.
 
-> **[Isaiah 56:2](https://www.biblegateway.com/passage/?search=Isaiah%2056%3A2&version=ESV)** - Blessed is the man who does this, and the son of man who holds it fast, who keeps the Sabbath, not profaning it, and keeps his hand from doing any evil.”/ (ESV)
+> **[Isaiah 56:2](https://www.biblegateway.com/passage/?search=Isaiah%2056%3A2&version=ESV)** - Blessed is the man who does this, and the son of man who holds it fast, who keeps the Sabbath, not profaning it, and keeps his hand from doing any evil.” (ESV)
 
 > **[Matthew 12:11-13](https://www.biblegateway.com/passage/?search=Matthew%2012%3A11-13&version=ESV)** - He said to them, Which one of you who has a sheep, if it falls into a pit on the Sabbath, will not take hold of it and lift it out? Of how much more value is a man than a sheep! So it is lawful to do good on the Sabbath. Then he said to the man, Stretch out your hand. And the man stretched it out, and it was restored, healthy like the other. (ESV)
 
@@ -635,7 +647,7 @@ But a third state to be in is 'faith without working' [&#8203;<sup>(G2038 ergazo
 
 Being cleansed from sin involves a cessation of committing sin (**[I Peter 4:1-3](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A1-3&version=ESV)**, **[Ephesians 5:1-21](https://www.biblegateway.com/passage/?search=Ephesians%205%3A1-21&version=ESV)**, **[I John 1:7](https://www.biblegateway.com/passage/?search=1%20John%201%3A7&version=ESV)**). To decide, "I will not steal" is to decide to "not work lawlessness".
 
-Keeping a commandment to "not do" something (such as to "not steal") does not mean "working".
+Keeping a commandment to "not deed" something (such as to "not steal") does not mean "working".
 
 And a cessation from working alongside the faith described in **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)** is necessary to receive the blessing of forgiveness for past sins (**[Romans 4:6-8](https://www.biblegateway.com/passage/?search=Romans%204%3A6-8&version=ESV)**).
 
@@ -1466,6 +1478,8 @@ Agape love entails and begets faith and hope:
     if any man be occupied with these, he hath fulfilled the commandment
     of righteousness; for he that hath love is far from all sin.
 
+> **[I John 1:7,2:10](https://www.biblegateway.com/passage/?search=1%20John%201%3A7%2C2%3A10&version=ESV)** - But if we walk in the light, as he is in the light, we have fellowship with one another, and the blood of Jesus his Son cleanses us from all sin. Whoever loves his brother abides in the light, and in him there is no cause for stumbling. (ESV)
+
 The fruit of the Spirit is the fruit of believing:
 
 > **[Romans 15:13](https://www.biblegateway.com/passage/?search=Romans%2015%3A13&version=ESV)** - May the God of hope fill you with all joy and peace in believing, so that by the power of the Holy Spirit you may abound in hope. (ESV)
@@ -1503,6 +1517,8 @@ If we are occupied with love towards God and our neighbour as commanded, by fait
     **love goeth before** &#x2013; <ins>love toward God and Christ and toward our neighbor.</ins> For
     if any man be occupied with these, he hath fulfilled the commandment
     of righteousness; for he that hath love is far from all sin.
+
+> **[I John 1:7,2:10](https://www.biblegateway.com/passage/?search=1%20John%201%3A7%2C2%3A10&version=ESV)** - But if we walk in the light, as he is in the light, we have fellowship with one another, and the blood of Jesus his Son cleanses us from all sin. Whoever loves his brother abides in the light, and in him there is no cause for stumbling. (ESV)
 
 > **[II Thessalonians 1:3](https://www.biblegateway.com/passage/?search=2%20Thessalonians%201%3A3&version=ESV)** - We ought always to give thanks to God for you, brothers, as is right, because your faith is growing abundantly, and the love of every one of you for one another is increasing. (ESV)
 
@@ -1707,7 +1723,7 @@ Yet even resting in faith, God is working through them, because the person still
 
 Being cleansed from sin involves a cessation of committing sin (**[I Peter 4:1-3](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A1-3&version=ESV)**, **[Ephesians 5:1-21](https://www.biblegateway.com/passage/?search=Ephesians%205%3A1-21&version=ESV)**, **[I John 1:7](https://www.biblegateway.com/passage/?search=1%20John%201%3A7&version=ESV)**). To decide, "I will not steal" is to decide to "not work lawlessness".
 
-Keeping a commandment to "not do" something (such as to "not steal") does not mean "working".
+Keeping a commandment to "not deed" something (such as to "not steal") does not mean "working".
 
 And a cessation from working alongside the faith described in **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)** is necessary to receive the blessing of forgiveness for past sins (**[Romans 4:6-8](https://www.biblegateway.com/passage/?search=Romans%204%3A6-8&version=ESV)**).
 
@@ -2576,6 +2592,8 @@ So I'll attempt to articulate this clearly in one sentence: While a person is no
     if any man be occupied with these, he hath fulfilled the commandment
     of righteousness; for he that hath love is far from all sin.
 
+> **[I John 1:7,2:10](https://www.biblegateway.com/passage/?search=1%20John%201%3A7%2C2%3A10&version=ESV)** - But if we walk in the light, as he is in the light, we have fellowship with one another, and the blood of Jesus his Son cleanses us from all sin. Whoever loves his brother abides in the light, and in him there is no cause for stumbling. (ESV)
+
 > **[John 3:19-21](https://www.biblegateway.com/passage/?search=John%203%3A19-21&version=ESV)** - And this is the judgment: the light has come into the world, and people loved the darkness rather than the light because their deeds were evil. For everyone who does wicked things hates the light and does not come to the light, lest his deeds should be exposed. But whoever does what is true comes to the light, so that it may be clearly seen that his deeds have been carried out in God. (ESV)
 
 Continuing on in the faith soundly involves abiding in the sound doctrine of Jesus Christ (**[II John 1:1-11](https://www.biblegateway.com/passage/?search=2%20John%201%3A1-11&version=ESV)**) which includes walking according to Jesus' commandments (**[I John 3:23-24](https://www.biblegateway.com/passage/?search=1%20John%203%3A23-24&version=ESV)**). Though God will have mercy on those He has mercy. But we want to have confidence for the day of judgement so we should be walking in godliness holding our faith in Jesus so that the deeds that we do, coming from faith, are good deeds (**[John 14:12](https://www.biblegateway.com/passage/?search=John%2014%3A12&version=ESV)**, **[John 3:17-21](https://www.biblegateway.com/passage/?search=John%203%3A17-21&version=ESV)**, **[I John 2:3-6](https://www.biblegateway.com/passage/?search=1%20John%202%3A3-6&version=ESV)**):
@@ -3181,7 +3199,7 @@ Yet I believe it's really God's role, and His judgement, rather than one's own r
 > **[II Corinthians 10:18](https://www.biblegateway.com/passage/?search=2%20Corinthians%2010%3A18&version=ESV)** - For it is not the one who commends himself who is approved, but the one whom the Lord commends. (ESV)
 
 Talking about the idealistic born-again Christian who is born of God and practicing righteousness, without commending oneself, it is actually true that the true believer born-of-God, even in their sinful flesh, is not a sinner, because someone who is born-of-God and believing is practicing righteousness and walking by faith.
-One might still call themself a sinner (**[I Timothy 1:15](https://www.biblegateway.com/passage/?search=1%20Timothy%201%3A15&version=ESV)**), but God is the Supreme Judge of that.
+One might still call themself a sinner (**[I Timothy 1:15](https://www.biblegateway.com/passage/?search=1%20Timothy%201%3A15&version=ESV)**), but God is the Supreme Judge of that (**[I Corinthians 4:3-5](https://www.biblegateway.com/passage/?search=1%20Corinthians%204%3A3-5&version=ESV)**).
 
 While in the flesh (**[Romans 7:16-20](https://www.biblegateway.com/passage/?search=Romans%207%3A16-20&version=ESV)**) there is a struggle with the flesh, but we still do need to be/become the one who is born of God, and so we should certainly strive to do this, abstaining from sin, overcomig evil with good, loving as commanded, abiding in the teaching of and about Jesus Christ.
 As a believer is holding their faith in Jesus Christ, coming to Jesus, they are retaining God's word, God's seed, and they will at some point (**[John 11:25-27](https://www.biblegateway.com/passage/?search=John%2011%3A25-27&version=ESV)**) die and be born-again while they are believing and become the new person who has been born of the seed of the word of God. The good seed are the children of the Kingdom of God and the good plants which came from the good seed are the oaks of righteousness (**[Isaiah 61:3](https://biblehub.com/interlinear/isaiah/61-3.htm)**) who have been created in Christ Jesus for good works (**[Ephesians 2:1-10](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-10&version=ESV)**) and need to be bearers of good fruit. The seed needs to die (**[I Corinthians 15:36](https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A36&version=ESV)**), a believer needs to get born-again at some point that they may bear fruit for God:
@@ -25595,7 +25613,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org1d32a17) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orga0e3e8f) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -28701,7 +28719,7 @@ As you can see, the disciples still generally followed the commandment to rest o
 
 > **[Luke 23:56](https://www.biblegateway.com/passage/?search=Luke%2023%3A56&version=ESV)** - Then they returned and prepared spices and ointments. On the Sabbath they rested according to the commandment. (ESV)
 
-> **[Isaiah 56:2](https://www.biblegateway.com/passage/?search=Isaiah%2056%3A2&version=ESV)** - Blessed is the man who does this, and the son of man who holds it fast, who keeps the Sabbath, not profaning it, and keeps his hand from doing any evil.”/ (ESV)
+> **[Isaiah 56:2](https://www.biblegateway.com/passage/?search=Isaiah%2056%3A2&version=ESV)** - Blessed is the man who does this, and the son of man who holds it fast, who keeps the Sabbath, not profaning it, and keeps his hand from doing any evil.” (ESV)
 
 > **[Nehemiah 13:15-22](https://www.biblegateway.com/passage/?search=Nehemiah%2013%3A15-22&version=ESV)** - In those days I saw in Judah people treading winepresses on the Sabbath, and bringing in heaps of grain and loading them on donkeys, and also wine, grapes, figs, and all kinds of loads, which they brought into Jerusalem on the Sabbath day. And I warned them on the day when they sold food. Tyrians also, who lived in the city, brought in fish and all kinds of goods and sold them on the Sabbath to the people of Judah, in Jerusalem itself! Then I confronted the nobles of Judah and said to them, What is this evil thing that you are doing, profaning the Sabbath day? Did not your fathers act in this way, and did not our God bring all this disaster on us and on this city? Now you are bringing more wrath on Israel by profaning the Sabbath. As soon as it began to grow dark at the gates of Jerusalem before the Sabbath, I commanded that the doors should be shut and gave orders that they should not be opened until after the Sabbath. And I stationed some of my servants at the gates, that no load might be brought in on the Sabbath day. Then the merchants and sellers of all kinds of wares lodged outside Jerusalem once or twice. But I warned them and said to them, Why do you lodge outside the wall? If you do so again, I will lay hands on you. From that time on they did not come on the Sabbath. Then I commanded the Levites that they should purify themselves and come and guard the gates, to keep the Sabbath day holy. Remember this also in my favor, O my God, and spare me according to the greatness of your steadfast love. (ESV)
 
@@ -33012,7 +33030,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#orgcc29ac4).
+I didn't know but it turned out to be the last day of my [sentence](#orge81d934).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -60696,7 +60714,7 @@ The cessation of working/deeding [&#8203;<sup>(G2038 ergazomenō; working)</sup>
 
 Being cleansed from sin involves a cessation of committing sin (**[I Peter 4:1-3](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A1-3&version=ESV)**, **[Ephesians 5:1-21](https://www.biblegateway.com/passage/?search=Ephesians%205%3A1-21&version=ESV)**, **[I John 1:7](https://www.biblegateway.com/passage/?search=1%20John%201%3A7&version=ESV)**). To decide, "I will not steal" is to decide to "not work lawlessness".
 
-Keeping a commandment to "not do" something (such as to "not steal") does not mean "working".
+Keeping a commandment to "not deed" something (such as to "not steal") does not mean "working".
 
 And a cessation from working alongside the faith described in **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)** is necessary to receive the blessing of forgiveness for past sins (**[Romans 4:6-8](https://www.biblegateway.com/passage/?search=Romans%204%3A6-8&version=ESV)**).
 
@@ -60857,7 +60875,9 @@ Yet even resting in faith, God is working, because the person still has faith:
 
 > **[John 6:28-29](https://www.biblegateway.com/passage/?search=John%206%3A28-29&version=ESV)** - Then they said to him, <ins>What must we do, to be doing the works of God?</ins> Jesus answered them, This is the work of God, that **you believe ([G4100 pisteuo](https://www.blueletterbible.org/lexicon/g4100/kjv/tr/0-1/)) in him whom he has sent.** (ESV)
 
-As a body without spirit is inanimate, faith without deeds is inanimate, as in "non-impactful" (**[James 2:26](https://www.biblegateway.com/passage/?search=James%202%3A26&version=ESV)**) because faith is the heart attitudes but the deeds are actions done with that faith, though I'd still say that it is practically impossible to not have deeds (whether good or evil), and so the real question is, "With what faith are one's deeds being done? Faith in the truth or faith in lies?" And another question is "Who is doing the deeds? (a) God working as one obediently abstains from working? (**[Romans 4:4-6](https://www.biblegateway.com/passage/?search=Romans%204%3A4-6&version=ESV)**), or b) oneself working deeds that are being wrought in God? (**[John 3:21](https://www.biblegateway.com/passage/?search=John%203%3A21&version=ESV)**)" Faith in lies is like doubting the truth (**[II Thessalonians 2:9-12](https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A9-12&version=ESV)**, **[Jeremiah 29:31](https://www.biblegateway.com/passage/?search=Jeremiah%2029%3A31&version=ESV)**, **[Jeremiah 28:15](https://www.biblegateway.com/passage/?search=Jeremiah%2028%3A15&version=ESV)**, **[Isaiah 42:17](https://www.biblegateway.com/passage/?search=Isaiah%2042%3A17&version=ESV)**, **[Habakkuk 2:18](https://www.biblegateway.com/passage/?search=Habakkuk%202%3A18&version=ESV)**, **[Luke 8:12](https://www.biblegateway.com/passage/?search=Luke%208%3A12&version=ESV)**, **[John 8:43-47](https://www.biblegateway.com/passage/?search=John%208%3A43-47&version=ESV)**).
+As a body without spirit is inanimate, faith without deeds is inanimate, as in "non-impactful" (**[James 2:26](https://www.biblegateway.com/passage/?search=James%202%3A26&version=ESV)**) because faith is the heart attitudes but the deeds are actions done with that faith, though I'd still say that it is practically impossible to not have deeds (whether good or evil), and so the real question is, "With what faith are one's deeds being done? Faith in the truth or faith in lies?" And another question is "Who is doing the deeds? (a) God working as one obediently abstains from working? (**[Romans 4:4-6](https://www.biblegateway.com/passage/?search=Romans%204%3A4-6&version=ESV)**), or b) oneself working deeds that are being wrought in God? (**[John 3:21](https://www.biblegateway.com/passage/?search=John%203%3A21&version=ESV)**)"
+
+Faith in lies is like doubting the truth (**[II Thessalonians 2:9-12](https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A9-12&version=ESV)**, **[Jeremiah 29:31](https://www.biblegateway.com/passage/?search=Jeremiah%2029%3A31&version=ESV)**, **[Jeremiah 28:15](https://www.biblegateway.com/passage/?search=Jeremiah%2028%3A15&version=ESV)**, **[Isaiah 42:17](https://www.biblegateway.com/passage/?search=Isaiah%2042%3A17&version=ESV)**, **[Habakkuk 2:18](https://www.biblegateway.com/passage/?search=Habakkuk%202%3A18&version=ESV)**, **[Luke 8:12](https://www.biblegateway.com/passage/?search=Luke%208%3A12&version=ESV)**, **[John 8:43-47](https://www.biblegateway.com/passage/?search=John%208%3A43-47&version=ESV)**).
 
 It **is** possible to have faith without working:
 
@@ -61025,14 +61045,24 @@ This is very clearly not implying that a person doesn't have corresponding works
 
 Faith 'alone' [&#8203;<sup>(G3440 monon; only)</sup>](G3440) which the Apostle James speaks of (**[James 2:22-24](https://www.biblegateway.com/passage/?search=James%202%3A22-24&version=ESV)**), is not precisely the same thing as faith 'apart from' [&#8203;<sup>(G5565 chōris)</sup>](G5565) works which the Apostle Paul speaks of (**[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)**).
 
-The Apostle Paul speaks of faith while "not working" (doing deeds), and so faith while "resting" (for example, in faith keeping the Sabbath command to rest).
+Faith 'alone' [&#8203;<sup>(G3440 monon; only)</sup>](G3440) is without any associated external action. As James mentions, such faith is dead/inanimate.
+
+Faith 'apart from' [&#8203;<sup>(G5565 chōris)</sup>](G5565) works is what is in the heart of the believer as counted distinctly from any associated external action. Faith in Jesus surely is not contrary to obedience to Jesus. When understood correctly I do not think it's possible to have one without the other:
+
+> **[Galatians 3:5-7](https://www.biblegateway.com/passage/?search=Galatians%203%3A5-7&version=ESV)** - Does he who supplies the Spirit to you and works miracles among you do so by works of the law, or by hearing with faith— just as Abraham believed God, and it was counted to him as righteousness? Know then that it is those of faith who are the sons of Abraham. (ESV)
+
+> **[Philippians 2:12-16](https://www.biblegateway.com/passage/?search=Philippians%202%3A12-16&version=ESV)** - Therefore, my beloved, as you have always obeyed, so now, not only as in my presence but much more in my absence, work out your own salvation with fear and trembling, for **it is God who works in you,** both to will and to work for his good pleasure. Do all things without grumbling or questioning, that you may be blameless and innocent, children of God without blemish in the midst of a crooked and twisted generation, among whom you shine as lights in the world, holding fast to the word of life, so that in the day of Christ I may be proud that I did not run in vain or labor in vain. (ESV)
+
+The Apostle Paul speaks of faith while "not working" (doing deeds), and so faith while "resting" (for example, in faith keeping the Sabbath command to rest without committing 'sin of omission', so a legitimate resting). To have truly stopped working it's important to be abstaining from committing sin.
 
 Even when a person is resting in faith, God is working (**[John 6:28-29](https://www.biblegateway.com/passage/?search=John%206%3A28-29&version=ESV)**), so long as that resting is truly done in faith (rather than, for example, a "sin of omission" - see **[James 4:17](https://www.biblegateway.com/passage/?search=James%204%3A17&version=ESV)**).
 
 So therefore, faith while resting from working is not alone because God still works.
-So it's not accurate to take **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)** and say this "faith without working" is faith that's alone without works.
+
+So it's not accurate to take **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)** and say this "faith without working" is faith that's alone without works (**[John 5:17-18](https://www.biblegateway.com/passage/?search=John%205%3A17-18&version=ESV)**) altogether.
 
 To make things confusing, people often talk about how a person is justified by "faith alone" while referring to Paul's writings.
+
 But Paul doesn't talk about faith alone [&#8203;<sup>(G3440 monon; only)</sup>](G3440). Rather, Paul talks about faith "apart from" [&#8203;<sup>(G5565 chōris)</sup>](G5565) works.
 
 Faith "apart from" [&#8203;<sup>(G5565 chōris)</sup>](G5565) works is what is in the heart counted distinctly from any corresponding works (for example, faith working through love producing good deeds while abiding in Jesus Christ), or faith "apart from" works would be while having "ceased" working (**[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)**, **[Romans 6:22-23; i.e. the free gift](https://www.biblegateway.com/passage/?search=Romans%206%3A22-23&version=NASB)**), and God still working (**[John 6:28-29](https://www.biblegateway.com/passage/?search=John%206%3A28-29&version=ESV)**).
@@ -61050,7 +61080,7 @@ But a third state to be in is 'faith without working' [&#8203;<sup>(G2038 ergazo
 
 Being cleansed from sin involves a cessation of committing sin (**[I Peter 4:1-3](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A1-3&version=ESV)**, **[Ephesians 5:1-21](https://www.biblegateway.com/passage/?search=Ephesians%205%3A1-21&version=ESV)**, **[I John 1:7](https://www.biblegateway.com/passage/?search=1%20John%201%3A7&version=ESV)**). To decide, "I will not steal" is to decide to "not work lawlessness".
 
-Keeping a commandment to "not do" something (such as to "not steal") does not mean "working".
+Keeping a commandment to "not deed" something (such as to "not steal") does not mean "working".
 
 And a cessation from working alongside the faith described in **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)** is necessary to receive the blessing of forgiveness for past sins (**[Romans 4:6-8](https://www.biblegateway.com/passage/?search=Romans%204%3A6-8&version=ESV)**).
 
@@ -62139,7 +62169,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#orgcb4517d)
+See: [33.4.1](#orge31a529)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -86218,7 +86248,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#orgcb4517d)
+See: [33.4.1](#orge31a529)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -89003,7 +89033,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org72912ef) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org9c0f3c4) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -98662,7 +98692,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org72912ef) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org9c0f3c4) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -100502,7 +100532,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org5abdc71)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org9022d67)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

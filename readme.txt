@@ -273,25 +273,29 @@ Obedience without love for the truth is feigned (Psalms 81:12-15). Obedience wit
 14:23). Faith without love for the truth is evil (Luke 6:45), demonic (James 2:19, Matthew 8:29) and accursed (I
 Corinthians 16:22). Love for good produces good and love for evil produces evil (Luke 6:45). Works without faith
 are evil and sinful (Romans 14:23). Works without obedience are evil and slothful (Matthew 25:24-30, Titus
-1:9-16). As a body without spirit is inanimate, faith without deeds is inanimate, as in "non-impactful" (James
-2:26) because faith is the heart attitudes but the deeds are actions done with that faith, though I'd still say
-that it is practically impossible to not have deeds (whether good or evil), and so the real question is, "With
-what faith are one's deeds being done? Faith in the truth or faith in lies?" And another question is "Who is doing
-the deeds? (a) God working as one obediently abstains from working? (Romans 4:4-6), or b) oneself working deeds
-that are being wrought in God? (John 3:21)" Faith in lies is like doubting the truth (II Thessalonians 2:9-12,
-Jeremiah 29:31, Jeremiah 28:15, Isaiah 42:17, Habakkuk 2:18, Luke 8:12, John 8:43-47). Sin doesn't necessitate
-external action in order to be committed because sin can be committed in the heart (Matthew 5:28), which is
-precisely why we are in need of the atoning work of Jesus Christ (Hebrews 10:4) to be received by faith in Jesus
-Christ (Romans 3:23-26). A person is blessed if they have faith accompanied by deeds (James 1:21-25). Speaking the
-truth, even regarding sin is important (Ephesians 4:20-32). It's also correct to separate from people who love
-evil while professing to be family to a Christian (I Corinthians 5:9-13) but we have to be careful to not judge on
-matters that are not truly sinful (Romans 14:3, Romans 14:23). But there certainly are sinful behaviours that
-qualify one believer to judge or separate from another (I Timothy 1:8-11). Substance abuse is one such thing (I
-Corinthians 5:9-13), but some things in moderation could be OK (Titus 2:1-8). Truth without grace is judgemental,
-but truth with grace is truthful while patient (John 12:44-50), even though real grace is given to someone so that
-they may be sanctified by the truth (Titus 2:11-14) but "having grace" such as "time to repent" (Revelation of
-John 2:21, Revelation of John 16:8-11) could mean simply that a person is not yet in hell and so grace doesn't
-mean "saved" necessarily. Without repentance (i.e. without a change of mind), there is no salvation (Luke 13:3).
+1:9-16).
+
+As a body without spirit is inanimate, faith without deeds is inanimate, as in "non-impactful" (James 2:26)
+because faith is the heart attitudes but the deeds are actions done with that faith, though I'd still say that it
+is practically impossible to not have deeds (whether good or evil), and so the real question is, "With what faith
+are one's deeds being done? Faith in the truth or faith in lies?" And another question is "Who is doing the deeds?
+(a) God working as one obediently abstains from working? (Romans 4:4-6), or b) oneself working deeds that are
+being wrought in God? (John 3:21)"
+
+Faith in lies is like doubting the truth (II Thessalonians 2:9-12, Jeremiah 29:31, Jeremiah 28:15, Isaiah 42:17,
+Habakkuk 2:18, Luke 8:12, John 8:43-47). Sin doesn't necessitate external action in order to be committed because
+sin can be committed in the heart (Matthew 5:28), which is precisely why we are in need of the atoning work of
+Jesus Christ (Hebrews 10:4) to be received by faith in Jesus Christ (Romans 3:23-26). A person is blessed if they
+have faith accompanied by deeds (James 1:21-25). Speaking the truth, even regarding sin is important (Ephesians
+4:20-32). It's also correct to separate from people who love evil while professing to be family to a Christian (I
+Corinthians 5:9-13) but we have to be careful to not judge on matters that are not truly sinful (Romans 14:3,
+Romans 14:23). But there certainly are sinful behaviours that qualify one believer to judge or separate from
+another (I Timothy 1:8-11). Substance abuse is one such thing (I Corinthians 5:9-13), but some things in
+moderation could be OK (Titus 2:1-8). Truth without grace is judgemental, but truth with grace is truthful while
+patient (John 12:44-50), even though real grace is given to someone so that they may be sanctified by the truth
+(Titus 2:11-14) but "having grace" such as "time to repent" (Revelation of John 2:21, Revelation of John 16:8-11)
+could mean simply that a person is not yet in hell and so grace doesn't mean "saved" necessarily. Without
+repentance (i.e. without a change of mind), there is no salvation (Luke 13:3).
 
 Truth is convicting (John 16:8-9). Grace without the truth that convicts is not true grace because both grace and
 truth have come through Jesus Christ (John 1:14, John 14:6). Real love loves the truth and hates evil (Romans
@@ -901,22 +905,44 @@ some as though it was based on works and that is the problem:
 Faith 'alone' ^(G3440 monon; only) which the Apostle James speaks of (James 2:22-24), is not precisely the same
 thing as faith 'apart from' ^(G5565 chōris) works which the Apostle Paul speaks of (Romans 4:5).
 
+Faith 'alone' ^(G3440 monon; only) is without any associated external action. As James mentions, such faith is
+dead/inanimate.
+
+Faith 'apart from' ^(G5565 chōris) works is what is in the heart of the believer as counted distinctly from any
+associated external action. Faith in Jesus surely is not contrary to obedience to Jesus. When understood correctly
+I do not think it's possible to have one without the other:
+
+  Galatians 3:5-7 - Does he who supplies the Spirit to you and works miracles among you do so by works of the law,
+  or by hearing with faith— just as Abraham believed God, and it was counted to him as righteousness? Know then
+  that it is those of faith who are the sons of Abraham. (ESV)
+
+  Philippians 2:12-16 - Therefore, my beloved, as you have always obeyed, so now, not only as in my presence but
+  much more in my absence, work out your own salvation with fear and trembling, for it is God who works in you,
+  both to will and to work for his good pleasure. Do all things without grumbling or questioning, that you may be
+  blameless and innocent, children of God without blemish in the midst of a crooked and twisted generation, among
+  whom you shine as lights in the world, holding fast to the word of life, so that in the day of Christ I may be
+  proud that I did not run in vain or labor in vain. (ESV)
+
 The Apostle Paul speaks of faith while "not working" (doing deeds), and so faith while "resting" (for example, in
-faith keeping the Sabbath command to rest).
+faith keeping the Sabbath command to rest without committing 'sin of omission', so a legitimate resting). To have
+truly stopped working it's important to be abstaining from committing sin.
 
 Even when a person is resting in faith, God is working (John 6:28-29), so long as that resting is truly done in
 faith (rather than, for example, a sin of omission" - see James 4:17, Matthew 25:41-46).
 
-So therefore, faith while resting from working is not alone because God still works.
+So therefore, faith while resting from working is not alone ^(G3440 monon; only) because God still works.
 
   John 6:28-29 - Then they said to him, What must we do, to be doing the works of God? Jesus answered them, This
   is the work of God, that you believe (G4100 pisteuo) in him whom he has sent. (ESV)
 
-So it's not accurate to take Romans 4:5 and say this "faith without working" is faith that's alone without works.
+So it's not accurate to take Romans 4:5 and say this "faith without working" is faith that's alone without works
+(John 5:17-18) altogether.
 
 To make things confusing, people often talk about how a person is justified by "faith alone" while referring to
-Paul's writings. But Paul doesn't talk about faith alone ^(G3440 monon; only). Rather, Paul talks about faith
-"apart from" ^(G5565 chōris) works.
+Paul's writings.
+
+But Paul doesn't talk about faith alone ^(G3440 monon; only). Rather, Paul talks about faith "apart from" ^(G5565
+chōris) works.
 
 Faith "apart from" ^(G5565 chōris) works is what is in the heart counted distinctly from any corresponding works
 (for example, faith working through love producing good deeds while abiding in Jesus Christ), or faith "apart
@@ -936,7 +962,7 @@ committing sin as a "sin of omission" - see James 4:17, Matthew 25:41-46), while
 (their sin) one receives the gift of righteousness.
 
   Isaiah 56:2 - Blessed is the man who does this, and the son of man who holds it fast, who keeps the Sabbath, not
-  profaning it, and keeps his hand from doing any evil.”/ (ESV)
+  profaning it, and keeps his hand from doing any evil.” (ESV)
 
   Matthew 12:11-13 - He said to them, Which one of you who has a sheep, if it falls into a pit on the Sabbath,
   will not take hold of it and lift it out? Of how much more value is a man than a sheep! So it is lawful to do
@@ -971,7 +997,7 @@ conviction in faith, and do so as unto the Lord.
 Being cleansed from sin involves a cessation of committing sin (I Peter 4:1-3, Ephesians 5:1-21, I John 1:7). To
 decide, "I will not steal" is to decide to "not work lawlessness".
 
-Keeping a commandment to "not do" something (such as to "not steal") does not mean "working".
+Keeping a commandment to "not deed" something (such as to "not steal") does not mean "working".
 
 And a cessation from working alongside the faith described in Romans 4:5 is necessary to receive the blessing of
 forgiveness for past sins (Romans 4:6-8).
@@ -2437,6 +2463,10 @@ Agape love entails and begets faith and hope:
 goeth before – love toward God and Christ and toward our neighbor. For if any man be occupied with these, he
 hath fulfilled the commandment of righteousness; for he that hath love is far from all sin.
 
+  I John 1:7,2:10 - But if we walk in the light, as he is in the light, we have fellowship with one another, and
+  the blood of Jesus his Son cleanses us from all sin. Whoever loves his brother abides in the light, and in him
+  there is no cause for stumbling. (ESV)
+
 The fruit of the Spirit is the fruit of believing:
 
   Romans 15:13 - May the God of hope fill you with all joy and peace in believing, so that by the power of the
@@ -2503,6 +2533,10 @@ have fulfilled the commandment of righteousness and are not "under the law":
 • Polycarp 3:3 [3:2 the faith given to you] which is the mother of us all, while hope followeth after and love
 goeth before – love toward God and Christ and toward our neighbor. For if any man be occupied with these, he
 hath fulfilled the commandment of righteousness; for he that hath love is far from all sin.
+
+  I John 1:7,2:10 - But if we walk in the light, as he is in the light, we have fellowship with one another, and
+  the blood of Jesus his Son cleanses us from all sin. Whoever loves his brother abides in the light, and in him
+  there is no cause for stumbling. (ESV)
 
   II Thessalonians 1:3 - We ought always to give thanks to God for you, brothers, as is right, because your faith
   is growing abundantly, and the love of every one of you for one another is increasing. (ESV)
@@ -2851,7 +2885,7 @@ Yet even resting in faith, God is working through them, because the person still
 Being cleansed from sin involves a cessation of committing sin (I Peter 4:1-3, Ephesians 5:1-21, I John 1:7). To
 decide, "I will not steal" is to decide to "not work lawlessness".
 
-Keeping a commandment to "not do" something (such as to "not steal") does not mean "working".
+Keeping a commandment to "not deed" something (such as to "not steal") does not mean "working".
 
 And a cessation from working alongside the faith described in Romans 4:5 is necessary to receive the blessing of
 forgiveness for past sins (Romans 4:6-8).
@@ -3717,6 +3751,10 @@ day of wrath coming for those who are not sanctified into loving their neighbour
 • Polycarp 3:3 [3:2 the faith given to you] which is the mother of us all, while hope followeth after and love
 goeth before – love toward God and Christ and toward our neighbor. For if any man be occupied with these, he
 hath fulfilled the commandment of righteousness; for he that hath love is far from all sin.
+
+  I John 1:7,2:10 - But if we walk in the light, as he is in the light, we have fellowship with one another, and
+  the blood of Jesus his Son cleanses us from all sin. Whoever loves his brother abides in the light, and in him
+  there is no cause for stumbling. (ESV)
 
   John 3:19-21 - And this is the judgment: the light has come into the world, and people loved the darkness rather
   than the light because their deeds were evil. For everyone who does wicked things hates the light and does not
@@ -5099,7 +5137,7 @@ if a person is truly a sinner by their nature:
 Talking about the idealistic born-again Christian who is born of God and practicing righteousness, without
 commending oneself, it is actually true that the true believer born-of-God, even in their sinful flesh, is not a
 sinner, because someone who is born-of-God and believing is practicing righteousness and walking by faith. One
-might still call themself a sinner (I Timothy 1:15), but God is the Supreme Judge of that.
+might still call themself a sinner (I Timothy 1:15), but God is the Supreme Judge of that (I Corinthians 4:3-5).
 
 While in the flesh (Romans 7:16-20) there is a struggle with the flesh, but we still do need to be/become the one
 who is born of God, and so we should certainly strive to do this, abstaining from sin, overcomig evil with good,
@@ -46143,7 +46181,7 @@ As you can see, the disciples still generally followed the commandment to rest o
   commandment. (ESV)
 
   Isaiah 56:2 - Blessed is the man who does this, and the son of man who holds it fast, who keeps the Sabbath, not
-  profaning it, and keeps his hand from doing any evil.”/ (ESV)
+  profaning it, and keeps his hand from doing any evil.” (ESV)
 
   Nehemiah 13:15-22 - In those days I saw in Judah people treading winepresses on the Sabbath, and bringing in
   heaps of grain and loading them on donkeys, and also wine, grapes, figs, and all kinds of loads, which they
@@ -87913,7 +87951,7 @@ thelei) to work ^(G2038 ergazesthai) neither let him eat
 Being cleansed from sin involves a cessation of committing sin (I Peter 4:1-3, Ephesians 5:1-21, I John 1:7). To
 decide, "I will not steal" is to decide to "not work lawlessness".
 
-Keeping a commandment to "not do" something (such as to "not steal") does not mean "working".
+Keeping a commandment to "not deed" something (such as to "not steal") does not mean "working".
 
 And a cessation from working alongside the faith described in Romans 4:5 is necessary to receive the blessing of
 forgiveness for past sins (Romans 4:6-8).
@@ -88205,8 +88243,10 @@ because faith is the heart attitudes but the deeds are actions done with that fa
 is practically impossible to not have deeds (whether good or evil), and so the real question is, "With what faith
 are one's deeds being done? Faith in the truth or faith in lies?" And another question is "Who is doing the deeds?
 (a) God working as one obediently abstains from working? (Romans 4:4-6), or b) oneself working deeds that are
-being wrought in God? (John 3:21)" Faith in lies is like doubting the truth (II Thessalonians 2:9-12, Jeremiah
-29:31, Jeremiah 28:15, Isaiah 42:17, Habakkuk 2:18, Luke 8:12, John 8:43-47).
+being wrought in God? (John 3:21)"
+
+Faith in lies is like doubting the truth (II Thessalonians 2:9-12, Jeremiah 29:31, Jeremiah 28:15, Isaiah 42:17,
+Habakkuk 2:18, Luke 8:12, John 8:43-47).
 
 It is possible to have faith without working:
 
@@ -88511,18 +88551,41 @@ action or law:
 Faith 'alone' ^(G3440 monon; only) which the Apostle James speaks of (James 2:22-24), is not precisely the same
 thing as faith 'apart from' ^(G5565 chōris) works which the Apostle Paul speaks of (Romans 4:5).
 
+Faith 'alone' ^(G3440 monon; only) is without any associated external action. As James mentions, such faith is
+dead/inanimate.
+
+Faith 'apart from' ^(G5565 chōris) works is what is in the heart of the believer as counted distinctly from any
+associated external action. Faith in Jesus surely is not contrary to obedience to Jesus. When understood correctly
+I do not think it's possible to have one without the other:
+
+  Galatians 3:5-7 - Does he who supplies the Spirit to you and works miracles among you do so by works of the law,
+  or by hearing with faith— just as Abraham believed God, and it was counted to him as righteousness? Know then
+  that it is those of faith who are the sons of Abraham. (ESV)
+
+  Philippians 2:12-16 - Therefore, my beloved, as you have always obeyed, so now, not only as in my presence but
+  much more in my absence, work out your own salvation with fear and trembling, for it is God who works in you,
+  both to will and to work for his good pleasure. Do all things without grumbling or questioning, that you may be
+  blameless and innocent, children of God without blemish in the midst of a crooked and twisted generation, among
+  whom you shine as lights in the world, holding fast to the word of life, so that in the day of Christ I may be
+  proud that I did not run in vain or labor in vain. (ESV)
+
 The Apostle Paul speaks of faith while "not working" (doing deeds), and so faith while "resting" (for example, in
-faith keeping the Sabbath command to rest).
+faith keeping the Sabbath command to rest without committing 'sin of omission', so a legitimate resting). To have
+truly stopped working it's important to be abstaining from committing sin.
 
 Even when a person is resting in faith, God is working (John 6:28-29), so long as that resting is truly done in
 faith (rather than, for example, a "sin of omission" - see James 4:17).
 
-So therefore, faith while resting from working is not alone because God still works. So it's not accurate to take
-Romans 4:5 and say this "faith without working" is faith that's alone without works.
+So therefore, faith while resting from working is not alone because God still works.
+
+So it's not accurate to take Romans 4:5 and say this "faith without working" is faith that's alone without works
+(John 5:17-18) altogether.
 
 To make things confusing, people often talk about how a person is justified by "faith alone" while referring to
-Paul's writings. But Paul doesn't talk about faith alone ^(G3440 monon; only). Rather, Paul talks about faith
-"apart from" ^(G5565 chōris) works.
+Paul's writings.
+
+But Paul doesn't talk about faith alone ^(G3440 monon; only). Rather, Paul talks about faith "apart from" ^(G5565
+chōris) works.
 
 Faith "apart from" ^(G5565 chōris) works is what is in the heart counted distinctly from any corresponding works
 (for example, faith working through love producing good deeds while abiding in Jesus Christ), or faith "apart
@@ -88559,7 +88622,7 @@ faith in Jesus Christ while resting/abstaining from working so as to not commit 
 Being cleansed from sin involves a cessation of committing sin (I Peter 4:1-3, Ephesians 5:1-21, I John 1:7). To
 decide, "I will not steal" is to decide to "not work lawlessness".
 
-Keeping a commandment to "not do" something (such as to "not steal") does not mean "working".
+Keeping a commandment to "not deed" something (such as to "not steal") does not mean "working".
 
 And a cessation from working alongside the faith described in Romans 4:5 is necessary to receive the blessing of
 forgiveness for past sins (Romans 4:6-8).
@@ -150732,11 +150795,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-14 Mon 21:16
+Date: 2026-12-15 Tue 06:38
 
 Author: Shane Mulligan
 
-Created: 2026-12-14 Mon 22:16
+Created: 2026-12-15 Tue 06:43
 
 Validate
 
