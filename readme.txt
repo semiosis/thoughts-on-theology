@@ -2181,8 +2181,7 @@ by God:
   “Your sins are forgiven.” ^49 Then those who were at table with him began to say among themselves, “Who is this,
   who even forgives sins?” ^50 And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
 
-The Law points out sin, and for those who by walking by the flesh are "under the law" (Galatians 5:18), the law
-should convict them of sin:
+The Law points out sin, and those who are by walking by the flesh are "under the law" (Galatians 5:18):
 
   Romans 7:7 - What then shall we say? That the law is sin? By no means! Yet if it had not been for the law, I
   would not have known sin. I would not have known what it is to covet if the law had not said, You shall not
@@ -2190,6 +2189,26 @@ should convict them of sin:
 
   James 2:9 - But if you show partiality, you are committing sin and are convicted by the law as transgressors.
   (ESV)
+
+The Law should be used to convict the listener of sin:
+
+  I Timothy 1:8-11 - Now we know that the law is good, if one uses it lawfully, understanding this, that the law
+  is not laid down for the just but for the lawless and disobedient, for the ungodly and sinners, for the unholy
+  and profane, for those who strike their fathers and mothers, for murderers, the sexually immoral, men who
+  practice homosexuality, enslavers, liars, perjurers, and whatever else is contrary to sound doctrine, in
+  accordance with the glorious gospel of the blessed God with which I have been entrusted. (ESV)
+
+Walking righteously and by faith certainly does involve practicing righteousness, doing good rather than evil:
+
+  Romans 2:9-16 - There will be tribulation and distress for every human being who does evil, the Jew first and
+  also the Greek, but glory and honor and peace for everyone who does good, the Jew first and also the Greek. For
+  God shows no partiality. For all who have sinned without the law will also perish without the law, and all who
+  have sinned under the law will be judged by the law. For it is not the hearers of the law who are righteous
+  before God, but the doers of the law who will be justified. For when Gentiles, who do not have the law, by
+  nature do what the law requires, they are a law to themselves, even though they do not have the law. They show
+  that the work of the law is written on their hearts, while their conscience also bears witness, and their
+  conflicting thoughts accuse or even excuse them on that day when, according to my gospel, God judges the secrets
+  of men by Christ Jesus. (ESV)
 
 Those who are "under the law" will be judged by the law, but there is no law against the fruit of the Spirit
 (Galatians 5:18-25):
@@ -22690,6 +22709,68 @@ The "Law" and the "works of the Law" can in part be described like this:
 • And the Law points to Jesus who is without sin.
 • The "works of the Law" would then involve going about doing things without bearing false witness
 • One does deeds without lying.
+
+Being cleansed from sin involves a cessation of committing sin (I Peter 4:1-3, Ephesians 5:1-21, I John 1:7). To
+decide, "I will not steal" is to decide to "not work lawlessness".
+
+Keeping a commandment to "not deed" something (such as to "not steal") does not mean "working".
+
+And a cessation from working alongside the faith described in Romans 4:5 is necessary to receive the blessing of
+forgiveness for past sins (Romans 4:6-8).
+
+  Romans 4:3-8 - For what does the Scripture say? Abraham believed God, and it was counted to him as
+  righteousness. Now to the one who works, his wages are not counted as a gift but as his due. And to the one who
+  does not work but trusts him who justifies the ungodly, his faith is counted as righteousness, just as David
+  also speaks of the blessing of the one to whom God counts righteousness apart from works: Blessed are those
+  whose lawless deeds are forgiven, and whose sins are covered; blessed is the man against whom the Lord will not
+  count his sin. (ESV)
+
+For a person to be justified by 'faith alone' as some people affirm (not of our own works) person needs to have
+actually stopped working (i.e. resting, abstaining from working evil) at some point that God alone works (John
+6:28-29) in them, while they are acknowledging that they have been ungodly, yet still have faith in Jesus Christ.
+
+Jesus is the "telos" of the Law of God:
+
+  Romans 10:3-11 - ^3 For, being ignorant of the righteousness that comes from God, and seeking to establish their
+  own, they did not submit to God's righteousness. ^4 For Christ is the end ^(G5056 telos) of the law for
+  righteousness to everyone who believes. ^5 For Moses writes about the righteousness that is based on the law,
+  that the person who does ^(G4160 poiēsas; having done / having practiced) the commandments shall live by them.
+  ^6 But the righteousness based on faith says, “Do not say in your heart, ‘Who will ascend into heaven?’” (that
+  is, to bring Christ down) ^7 or “‘Who will descend into the abyss?’” (that is, to bring Christ up from the
+  dead). ^8 But what does it say? “The word is near you, in your mouth and in your heart” (that is, the word of
+  faith that we proclaim); ^9 because, if you confess ^(G3670 homologēsēs; from homologeó: To confess, to
+  acknowledge, to agree) with your mouth that Jesus is Lord and believe in your heart that God raised him from the
+  dead, you will be saved. ^10 For with the heart one believes and is justified, and with the mouth one confesses
+  and is saved. ^11 For the Scripture says, “Everyone who believes in him will not be put to shame.” (ESV)
+
+It's certainly correct to be obedient to God to observe His moral law and endeavour to keep His precepts. But Law
+should still convict the believer in Jesus Christ of having a history of committing sin. But while sin empowered
+by the Law does kill a person, when a believer dies they get born-again. And a born-again believer is then able by
+God's power to keep the requirement of the Law:
+
+  John 5:42-47 - But I know that you do not have the love of God within you. I have come in my Father's name, and
+  you do not receive me. If another comes in his own name, you will receive him. How can you believe, when you
+  receive glory from one another and do not seek the glory that comes from the only God? Do not think that I will
+  accuse you to the Father. There is one who accuses you: Moses, on whom you have set your hope. If you believed
+  Moses, you would believe me; for he wrote of me. But if you do not believe his writings, how will you believe my
+  words? (ESV)
+
+What does Jesus mean here by "tasting/seeing death" (John 8:51-52)? A believer can die (John 11:25-27), evidently,
+but they are reborn spiritually through the death and resurrection of Jesus Christ. Sin empowered by the law kills
+a believer in Jesus but because they believe in Him then they don't stay dead. Jesus Christ tasted death for all:
+
+  Hebrews 2:9 - But we see him who for a little while was made lower than the angels, namely Jesus, crowned with
+  glory and honor because of the suffering of death, so that by the grace of God he might taste (G1089 geusētai)
+  death (G2288 thanatou) for everyone. (ESV)
+
+  Luke 9:27 - But I tell you truly, there are some standing here who will not taste (G1089 geusētai) death (G2288
+  thanatou) until they see the kingdom of God. (ESV)
+
+  John 8:52 - ^52 The Jews said to him, “Now we know that you have a demon! Abraham died, as did the prophets, yet
+  you say, ‘If anyone keeps my word, he will never taste (G1089 geusētai) death (G2288 thanatou).’ (ESV)
+
+  I Corinthians 15:55-56 - O death, where is your victory? O death, where is your sting? The sting of death is
+  sin, and the power of sin is the law. (ESV)
 
 The law still does its work:
 
@@ -150717,7 +150798,7 @@ gladness. I do not know what to do, but my eyes are on you.
   Israel invade when they came from the land of Egypt, and whom they avoided and did not destroy— ^11 behold, they
   reward us by coming to drive us out of your possession, which you have given us to inherit. ^12 O our God, will
   you not execute judgment on them? For we are powerless against this great horde that is coming against us. We do
-  not know what to do, but our eyes are on you.”/ (ESV)
+  not know what to do, but our eyes are on you.” (ESV)
 
 78.5. Prayer of thanks
 
@@ -150795,11 +150876,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-15 Tue 06:38
+Date: 2026-12-15 Tue 07:49
 
 Author: Shane Mulligan
 
-Created: 2026-12-15 Tue 06:43
+Created: 2026-12-15 Tue 07:51
 
 Validate
 
