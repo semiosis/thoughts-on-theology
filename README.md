@@ -552,6 +552,18 @@ A person is justified by the law of faith (what is in the heart) rather than by 
 
 > **[Romans 3:27-31](https://www.biblegateway.com/passage/?search=Romans%203%3A27-31&version=ESV)** - Then what becomes of our boasting? It is excluded. By what kind of law? By a law of works? No, but by the law of faith. For we hold that one is justified by faith apart from works of the law. Or is God the God of Jews only? Is he not the God of Gentiles also? Yes, of Gentiles also, since God is one. **He will justify the circumcised by faith and the uncircumcised through faith.** Do we then overthrow the law by this faith? By no means! On the contrary, we uphold the law. (ESV)
 
+While abstaining from committing sin (abstaining from working lawlessness) I do believe is necessary in order to have forgiveness for past sins through faith in Jesus (**[Romans 4:3-8](https://www.biblegateway.com/passage/?search=Romans%204%3A3-8&version=ESV)**), this is a "resting" faith; It's not the "deeds" of the law (i.e. deeds done without committing sin) that factors in to having forgiveness for past sins, but, rather, it's only the faith.
+
+When God says "does what is just and right" in **[Ezekiel 18:20-24](https://www.biblegateway.com/passage/?search=Ezekiel%2018%3A20-24&version=ESV)**, I believe that it's talking about the doing of **faith** 'apart from' [&#8203;<sup>(G5565 chōris)</sup>](G5565) works.
+
+If a person thinks that they are justified by the "work" of doing deeds while "maintaining not committing sin", then they are still endeavouring to establish their own righteousness apart from God's righteousness.
+
+To be saved and to have access to the propitiation for sin one needs to accept Jesus Christ, having faith in Him, rather than reject Him. And it's all Jesus' work:
+
+> **[Galatians 3:5-7](https://www.biblegateway.com/passage/?search=Galatians%203%3A5-7&version=ESV)** - Does he who supplies the Spirit to you and works miracles among you do so by works of the law, or by hearing with faith— just as Abraham believed God, and it was counted to him as righteousness? Know then that it is those of faith who are the sons of Abraham. (ESV)
+
+> **[Romans 3:4,20,26-28,31](https://www.biblegateway.com/passage/?search=Romans%203%3A4%2C20%2C26-28%2C31&version=ESV)** - By no means! Let God be true though every one were a liar, as it is written, That you may be justified in your words, and prevail when you are judged. For by works of the law no human being will be justified in his sight, since through the law comes knowledge of sin. It was to show his righteousness at the present time, so that he might be just and the justifier of the one who has faith in Jesus. Then what becomes of our boasting? It is excluded. By what kind of law? By a law of works? No, but by the law of faith. For we hold that one is justified by faith apart from works of the law. Do we then overthrow the law by this faith? By no means! On the contrary, we uphold the law. (ESV)
+
 The Kingdom of Christ and of God:
 
 > **[Matthew 6:31-33](https://www.biblegateway.com/passage/?search=Matthew%206%3A31-33&version=ESV)** - Therefore do not be anxious, saying, What shall we eat? or What shall we drink? or What shall we wear? For the Gentiles seek after all these things, and your heavenly Father knows that you need them all. **But seek first the kingdom of God and his righteousness,** and all these things will be added to you. (ESV)
@@ -14218,6 +14230,18 @@ The "Law" and the "works of the Law" can in part be described like this:
 -   The "works of the Law" would then involve going about doing things without bearing false witness
     -   One does deeds without lying.
 
+While abstaining from committing sin (abstaining from working lawlessness) I do believe is necessary in order to have forgiveness for past sins through faith in Jesus (**[Romans 4:3-8](https://www.biblegateway.com/passage/?search=Romans%204%3A3-8&version=ESV)**), this is a "resting" faith; It's not the "deeds" of the law (i.e. deeds done without committing sin) that factors in to having forgiveness for past sins, but, rather, it's only the faith.
+
+When God says "does what is just and right" in **[Ezekiel 18:20-24](https://www.biblegateway.com/passage/?search=Ezekiel%2018%3A20-24&version=ESV)**, I believe that it's talking about the doing of **faith** 'apart from' [&#8203;<sup>(G5565 chōris)</sup>](G5565) works.
+
+If a person thinks that they are justified by the "work" of doing deeds while "maintaining not committing sin", then they are still endeavouring to establish their own righteousness apart from God's righteousness.
+
+To be saved and to have access to the propitiation for sin one needs to accept Jesus Christ, having faith in Him, rather than reject Him. And it's all Jesus' work:
+
+> **[Galatians 3:5-7](https://www.biblegateway.com/passage/?search=Galatians%203%3A5-7&version=ESV)** - Does he who supplies the Spirit to you and works miracles among you do so by works of the law, or by hearing with faith— just as Abraham believed God, and it was counted to him as righteousness? Know then that it is those of faith who are the sons of Abraham. (ESV)
+
+> **[Romans 3:4,20,26-28,31](https://www.biblegateway.com/passage/?search=Romans%203%3A4%2C20%2C26-28%2C31&version=ESV)** - By no means! Let God be true though every one were a liar, as it is written, That you may be justified in your words, and prevail when you are judged. For by works of the law no human being will be justified in his sight, since through the law comes knowledge of sin. It was to show his righteousness at the present time, so that he might be just and the justifier of the one who has faith in Jesus. Then what becomes of our boasting? It is excluded. By what kind of law? By a law of works? No, but by the law of faith. For we hold that one is justified by faith apart from works of the law. Do we then overthrow the law by this faith? By no means! On the contrary, we uphold the law. (ESV)
+
 Being cleansed from sin involves a cessation of committing sin (**[I Peter 4:1-3](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A1-3&version=ESV)**, **[Ephesians 5:1-21](https://www.biblegateway.com/passage/?search=Ephesians%205%3A1-21&version=ESV)**, **[I John 1:7](https://www.biblegateway.com/passage/?search=1%20John%201%3A7&version=ESV)**). To decide, "I will not steal" is to decide to "not work lawlessness".
 
 Keeping a commandment to "not deed" something (such as to "not steal") does not mean "working".
@@ -16229,7 +16253,7 @@ Justification is a matter of the heart. Whoever has true faith in Jesus Christ i
 
 > **[Romans 10:10](https://www.biblegateway.com/passage/?search=Romans%2010%3A10&version=ESV)** - For with the heart one believes and is justified, and with the mouth one confesses and is saved. (ESV)
 
-Ephesians 2:8-9 mentions "not a result of works", it's talking about "work that you've done" to "earn something from God" on the merits of what you've accomplished. But the salvation is received by faith in Jesus Christ, not on the basis of your own personal achievements/accomplishments but on the basis of faith in the Lord Jesus Christ who is the perfect man, who God rose from the dead and declared to be His Son. When we agree-with, trust-in, love Jesus Christ in the heart, then we can have this righteousness that is independent of our works:
+[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV) mentions "not a result of works", it's talking about "work that you've done" to "earn something from God" on the merits of what you've accomplished. But the salvation is received by faith in Jesus Christ, not on the basis of your own personal achievements/accomplishments but on the basis of faith in the Lord Jesus Christ who is the perfect man, who God rose from the dead and declared to be His Son. When we agree-with, trust-in, love Jesus Christ in the heart, then we can have this righteousness that is independent of our works:
 
 > **[Ephesians 2:8-9](https://www.biblegateway.com/passage/?search=Ephesians%202%3A8-9&version=ESV)** - For by grace you have been saved through faith. And **this is not your own doing; it is the gift of God, not a result of works,** so that no one may boast. (ESV)
 
@@ -25657,7 +25681,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org5365f6f) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org9463e38) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -33074,7 +33098,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org023781b).
+I didn't know but it turned out to be the last day of my [sentence](#org385f9c0).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -62213,7 +62237,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org8b5f344)
+See: [33.4.1](#org1a7df78)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -86292,7 +86316,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org8b5f344)
+See: [33.4.1](#org1a7df78)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -89077,7 +89101,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org045c748) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org755b07c) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -98736,7 +98760,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org045c748) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org755b07c) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -100576,7 +100600,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org32f7fdb)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org60d0c17)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

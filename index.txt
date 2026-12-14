@@ -803,6 +803,32 @@ the successful carrying out of external actions in the world):
   the circumcised by faith and the uncircumcised through faith. Do we then overthrow the law by this faith? By no
   means! On the contrary, we uphold the law. (ESV)
 
+While abstaining from committing sin (abstaining from working lawlessness) I do believe is necessary in order to
+have forgiveness for past sins through faith in Jesus (Romans 4:3-8), this is a "resting" faith; It's not the
+"deeds" of the law (i.e. deeds done without committing sin) that factors in to having forgiveness for past sins,
+but, rather, it's only the faith.
+
+When God says "does what is just and right" in Ezekiel 18:20-24, I believe that it's talking about the doing of
+faith 'apart from' ^(G5565 chōris) works.
+
+If a person thinks that they are justified by the "work" of doing deeds while "maintaining not committing sin",
+then they are still endeavouring to establish their own righteousness apart from God's righteousness.
+
+To be saved and to have access to the propitiation for sin one needs to accept Jesus Christ, having faith in Him,
+rather than reject Him. And it's all Jesus' work:
+
+  Galatians 3:5-7 - Does he who supplies the Spirit to you and works miracles among you do so by works of the law,
+  or by hearing with faith— just as Abraham believed God, and it was counted to him as righteousness? Know then
+  that it is those of faith who are the sons of Abraham. (ESV)
+
+  Romans 3:4,20,26-28,31 - By no means! Let God be true though every one were a liar, as it is written, That you
+  may be justified in your words, and prevail when you are judged. For by works of the law no human being will be
+  justified in his sight, since through the law comes knowledge of sin. It was to show his righteousness at the
+  present time, so that he might be just and the justifier of the one who has faith in Jesus. Then what becomes of
+  our boasting? It is excluded. By what kind of law? By a law of works? No, but by the law of faith. For we hold
+  that one is justified by faith apart from works of the law. Do we then overthrow the law by this faith? By no
+  means! On the contrary, we uphold the law. (ESV)
+
 The Kingdom of Christ and of God:
 
   Matthew 6:31-33 - Therefore do not be anxious, saying, What shall we eat? or What shall we drink? or What shall
@@ -22713,6 +22739,32 @@ The "Law" and the "works of the Law" can in part be described like this:
 • And the Law points to Jesus who is without sin.
 • The "works of the Law" would then involve going about doing things without bearing false witness
 • One does deeds without lying.
+
+While abstaining from committing sin (abstaining from working lawlessness) I do believe is necessary in order to
+have forgiveness for past sins through faith in Jesus (Romans 4:3-8), this is a "resting" faith; It's not the
+"deeds" of the law (i.e. deeds done without committing sin) that factors in to having forgiveness for past sins,
+but, rather, it's only the faith.
+
+When God says "does what is just and right" in Ezekiel 18:20-24, I believe that it's talking about the doing of
+faith 'apart from' ^(G5565 chōris) works.
+
+If a person thinks that they are justified by the "work" of doing deeds while "maintaining not committing sin",
+then they are still endeavouring to establish their own righteousness apart from God's righteousness.
+
+To be saved and to have access to the propitiation for sin one needs to accept Jesus Christ, having faith in Him,
+rather than reject Him. And it's all Jesus' work:
+
+  Galatians 3:5-7 - Does he who supplies the Spirit to you and works miracles among you do so by works of the law,
+  or by hearing with faith— just as Abraham believed God, and it was counted to him as righteousness? Know then
+  that it is those of faith who are the sons of Abraham. (ESV)
+
+  Romans 3:4,20,26-28,31 - By no means! Let God be true though every one were a liar, as it is written, That you
+  may be justified in your words, and prevail when you are judged. For by works of the law no human being will be
+  justified in his sight, since through the law comes knowledge of sin. It was to show his righteousness at the
+  present time, so that he might be just and the justifier of the one who has faith in Jesus. Then what becomes of
+  our boasting? It is excluded. By what kind of law? By a law of works? No, but by the law of faith. For we hold
+  that one is justified by faith apart from works of the law. Do we then overthrow the law by this faith? By no
+  means! On the contrary, we uphold the law. (ESV)
 
 Being cleansed from sin involves a cessation of committing sin (I Peter 4:1-3, Ephesians 5:1-21, I John 1:7). To
 decide, "I will not steal" is to decide to "not work lawlessness".
@@ -150896,11 +150948,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-15 Tue 08:24
+Date: 2026-12-15 Tue 09:19
 
 Author: Shane Mulligan
 
-Created: 2026-12-15 Tue 08:33
+Created: 2026-12-15 Tue 09:23
 
 Validate
 
