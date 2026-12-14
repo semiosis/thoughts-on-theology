@@ -20291,6 +20291,10 @@ immaculate conception of Jesus:
   The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to
   be born will be called holy—the Son of God. (ESV)
 
+But I do not affirm the Roman Catholic dotrine of the immaculate conception of Mary as I believe they understand
+it. That Mary's flesh was sinless from her conception from her human father and mother is untrue and a mere human
+invention (unless the 'conception of Mary' being affirmed is when she was born-again, born of God).
+
 The Apostle's Creed affirms that Jesus was conceived by Holy Spirit and that looks to be backed up by Matthew
 1:20. But I think it's not possible to avoid that both Holy Spirit and Mary conceived, because of these verses:
 
@@ -22743,10 +22747,23 @@ Jesus is the "telos" of the Law of God:
   dead, you will be saved. ^10 For with the heart one believes and is justified, and with the mouth one confesses
   and is saved. ^11 For the Scripture says, “Everyone who believes in him will not be put to shame.” (ESV)
 
-It's certainly correct to be obedient to God to observe His moral law and endeavour to keep His precepts. But Law
-should still convict the believer in Jesus Christ of having a history of committing sin. But while sin empowered
-by the Law does kill a person, when a believer dies they get born-again. And a born-again believer is then able by
-God's power to keep the requirement of the Law:
+It's certainly correct to be obedient to God to observe His moral law and endeavour to keep His precepts, and it's
+certainly right to instruct a person to do so.
+
+  Mark 10:17-21 - And as he was setting out on his journey, a man ran up and knelt before him and asked him, Good
+  Teacher, what must I do to inherit eternal life? And Jesus said to him, Why do you call me good? No one is good
+  except God alone. You know the commandments: Do not murder, Do not commit adultery, Do not steal, Do not bear
+  false witness, Do not defraud, Honor your father and mother. And he said to him, Teacher, all these I have kept
+  from my youth. And Jesus, looking at him, loved him, and said to him, You lack one thing: go, sell all that you
+  have and give to the poor, and you will have treasure in heaven; and come, follow me.
+
+But Law should still convict the believer in Jesus Christ of having a history of committing sin (John 5:42-47).
+But while sin empowered by the Law does kill a person, when a believer dies they get born-again. And a born-again
+believer is then able by God's power to keep the requirement of the Law. But the requirement of the law a
+Christian endeavours to fulfill as the love of God is completed in them isn't the completion of the "works of the
+Law" but is, rather, a matter of the heart. A law-abiding (I Corinthians 9:19-23, Matthew 13:38-43) person has the
+correct intentions (Hebrews 4:7-12), obedience (Romans 16:19-20, I Peter 1:22-25), faith (Romans 10:3-11), love in
+their heart (Luke 10:25-37), so somebody with the right heart would still endeavour to love in truth and in deed:
 
   John 5:42-47 - But I know that you do not have the love of God within you. I have come in my Father's name, and
   you do not receive me. If another comes in his own name, you will receive him. How can you believe, when you
@@ -22754,6 +22771,9 @@ God's power to keep the requirement of the Law:
   accuse you to the Father. There is one who accuses you: Moses, on whom you have set your hope. If you believed
   Moses, you would believe me; for he wrote of me. But if you do not believe his writings, how will you believe my
   words? (ESV)
+
+  I John 3:18-19 - Little children, let us not love in word or talk but in deed and in truth. By this we shall
+  know that we are of the truth and reassure our heart before him; (ESV)
 
 What does Jesus mean here by "tasting/seeing death" (John 8:51-52)? A believer can die (John 11:25-27), evidently,
 but they are reborn spiritually through the death and resurrection of Jesus Christ. Sin empowered by the law kills
@@ -150876,11 +150896,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-15 Tue 07:49
+Date: 2026-12-15 Tue 08:24
 
 Author: Shane Mulligan
 
-Created: 2026-12-15 Tue 07:51
+Created: 2026-12-15 Tue 08:33
 
 Validate
 
