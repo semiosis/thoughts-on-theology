@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.14159265-2.6-0.99999 (TeX Live 2019/dev/Debian) (preloaded format=xelatex 2023.12.17)  14 DEC 2026 13:00
+This is XeTeX, Version 3.14159265-2.6-0.99999 (TeX Live 2019/dev/Debian) (preloaded format=xelatex 2023.12.17)  14 DEC 2026 13:21
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -502,12 +502,7 @@ Missing character: There is no ἰ in font [lmroman10-regular]:mapping=tex-text;
 Missing character: There is no ῶ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
-
-Overfull \hbox (63.53171pt too wide) in paragraph at lines 377--398
- [] 
- []
-
-[8] [9]
+ [8] [9]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
@@ -4725,7 +4720,7 @@ Overfull \hbox (12.76611pt too wide) in paragraph at lines 32951--32959
 
 [763] [764] [765]
 
-LaTeX Warning: Hyper reference `sec:org08a6e7c' on page 766 undefined on input 
+LaTeX Warning: Hyper reference `sec:org426b696' on page 766 undefined on input 
 line 33345.
 
 [766] [767] [768] [769] [770] [771] [772]
@@ -6066,7 +6061,7 @@ Overfull \hbox (92.7463pt too wide) in paragraph at lines 41548--41551
 
 [950]
 
-LaTeX Warning: Hyper reference `sec:orge6d3844' on page 951 undefined on input 
+LaTeX Warning: Hyper reference `sec:org0b1a527' on page 951 undefined on input 
 line 41615.
 
 [951]
@@ -9895,7 +9890,7 @@ Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no υ in font [lmroman10-regular]:mapping=tex-text;!
  [1677] [1678]
 
-LaTeX Warning: Reference `sec:org77673da' on page 1679 undefined on input line 
+LaTeX Warning: Reference `sec:org8c554cb' on page 1679 undefined on input line 
 77545.
 
 [1679] [1680]
@@ -12182,7 +12177,7 @@ Overfull \hbox (3.58658pt too wide) in paragraph at lines 107647--107648
 
 [2295] [2296]
 
-LaTeX Warning: Reference `sec:org77673da' on page 2297 undefined on input line 
+LaTeX Warning: Reference `sec:org8c554cb' on page 2297 undefined on input line 
 107771.
 
 [2297]
@@ -12418,7 +12413,7 @@ Overfull \hbox (111.21167pt too wide) in paragraph at lines 111319--111322
 
 [2367] [2368] [2369] [2370] [2371]
 
-LaTeX Warning: Hyper reference `sec:org25ba879' on page 2372 undefined on input
+LaTeX Warning: Hyper reference `sec:org7827b0d' on page 2372 undefined on input
  line 111613.
 
 
@@ -13504,7 +13499,7 @@ Overfull \hbox (20.4654pt too wide) in paragraph at lines 123050--123051
 
 [2593] [2594] [2595] [2596] [2597] [2598] [2599]
 
-LaTeX Warning: Hyper reference `sec:org25ba879' on page 2600 undefined on input
+LaTeX Warning: Hyper reference `sec:org7827b0d' on page 2600 undefined on input
  line 123267.
 
 [2600] [2601] [2602]
@@ -13854,7 +13849,7 @@ Overfull \hbox (10.50821pt too wide) in paragraph at lines 124986--124993
 
 [2638] [2639]
 
-LaTeX Warning: Hyper reference `sec:org31c4edc' on page 2640 undefined on input
+LaTeX Warning: Hyper reference `sec:org6a66752' on page 2640 undefined on input
  line 125077.
 
 
@@ -14158,7 +14153,7 @@ Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 132363.
 Here is how much of TeX's memory you used:
  11420 strings out of 494868
  161827 string characters out of 6175714
- 265227 words of memory out of 5000000
+ 264227 words of memory out of 5000000
  15246 multiletter control sequences out of 15000+600000
  10427 words of font info for 56 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191

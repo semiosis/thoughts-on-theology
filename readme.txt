@@ -385,7 +385,7 @@ who are actually not dead:
 When a person is born-again, though they have died (Colossians 3:1-10) they still do not taste/see death. They are
 reborn spiritually:
 
-[[https://www.biblegateway.com/passage/?search=John%208%3A51&version=ESV][John 8:51]] (Interlinear)
+John 8:51 (Interlinear)
 
 ───────────────────────────────────────────────────────────────────
 Strongs Code  Transliteration    Greek    Translation    Grammar
@@ -150529,7 +150529,7 @@ Date: 2026-12-14 Mon 11:49
 
 Author: Shane Mulligan
 
-Created: 2026-12-14 Mon 12:43
+Created: 2026-12-14 Mon 13:09
 
 Validate
 
