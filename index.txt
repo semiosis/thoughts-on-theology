@@ -383,7 +383,7 @@ who are actually not dead:
   Israel and yet you do not understand these things? (ESV)
 
 When a person is born-again, though they have died (Colossians 3:1-10) they still do not taste/see death. They are
-reborn:
+reborn spiritually:
 
 [[https://www.biblegateway.com/passage/?search=John%208%3A51&version=ESV][John 8:51]] (Interlinear)
 
@@ -409,22 +409,21 @@ G3588         ton              τὸν        the           Art-AMS
 G165          aiōna            αἰῶνα .    age           N-AMS
 ───────────────────────────────────────────────────────────────────
 
-I think that it is then implied thtat some of these standing around Jesus in Luke 9:27 would be "born-again". If
+I think that it is then implied that some of these standing around Jesus in Luke 9:27 would be "born-again". If
 they were not born-again then they wouldn't be able to see the Kingdom of God:
 
   Luke 9:27 - But I tell you truly, there are some standing here who will not taste death until they see the
   kingdom of God. (ESV)
 
-What I mean is, a person who is believing in Jesus, although they die, they will yet live (i.e. get born-again).
-What does the faith which preceeds being born-again then look like? I think it looks like "continuing in Jesus'
-word."
+So a person who is believing in Jesus, although they die, they will yet live (i.e. get born-again). What does the
+faith which preceeds being born-again then look like? I think it looks like "continuing in Jesus' word."
 
   John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
   abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
   you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
   free. (ESV)
 
-A person needs to continue in Jesus' word… and they will know the truth and the truth will set them free from
+A person needs to continue in Jesus' word and they will know the truth and the truth will set them free from
 committing sin. It's possible that the believing of God's word in connection with being convicted of sin because
 all have sinned, a believer dies and because they were also believing in Jesus Christ, they get born-again.
 
@@ -454,17 +453,16 @@ words:
 
 With a love for the truth, a person would be holding fast to God's word and trusting that God's word is true, even
 when it brings them to the place of recognising that they have sinned and the wages for that sin is death, and
-that they need need Jesus Christ and them accepting and receiving and believing in Jesus Christ and His word.
+that they need Jesus Christ and His atoning blood. A person with the love of God in them must continue to accept,
+receive and trust in Jesus as they continue believing in Jesus Christ and His word because real faith in the truth
+loves, believes, receives and trusts the truth:
 
   Romans 7:9 - I was once alive apart from the law, but when the commandment came, sin came alive and I died.
   (ESV)
 
 And since God gives a new spirit and heart and circumcises the heart so that a person will love Him and live, I
-think that saving faith even after having come to receive Jesus Christ and even after being born-again also
-continues to have the love of God completed in them.
-
-I think that saving faith even after having come to receive Jesus Christ also continues to have the love of God
-completed in them:
+think that saving faith even after having come initially to receive Jesus Christ and even after being born-again
+also continues to have the love of God completed in them:
 
   I John 4:16-17 - So we have come to know and to believe the love that God has for us. God is love, and whoever
   abides in love abides in God, and God abides in him. By this is love perfected with us, so that we may have
@@ -150531,7 +150529,7 @@ Date: 2026-12-14 Mon 11:49
 
 Author: Shane Mulligan
 
-Created: 2026-12-14 Mon 12:01
+Created: 2026-12-14 Mon 12:43
 
 Validate
 
