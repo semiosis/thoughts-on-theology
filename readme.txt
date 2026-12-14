@@ -382,8 +382,45 @@ who are actually not dead:
   born of the Spirit. Nicodemus said to him, How can these things be? Jesus answered him, Are you the teacher of
   Israel and yet you do not understand these things? (ESV)
 
-When a person is born-again, though they have died (Colossians 3:1-10) they still do not taste/see death. They are
-reborn spiritually:
+What does Jesus mean here by "tasting/seeing death" (John 8:51-52)? A believer can die (John 11:25-27), evidently,
+but they are reborn spiritually through the death and resurrection of Jesus Christ. Sin empowered by the law kills
+a believer in Jesus but because they believe in Him then they don't stay dead. Jesus Christ tasted death for all:
+
+  Hebrews 2:9 - But we see him who for a little while was made lower than the angels, namely Jesus, crowned with
+  glory and honor because of the suffering of death, so that by the grace of God he might taste (G1089 geusētai)
+  death (G2288 thanatou) for everyone. (ESV)
+
+  Luke 9:27 - But I tell you truly, there are some standing here who will not taste (G1089 geusētai) death (G2288
+  thanatou) until they see the kingdom of God. (ESV)
+
+  John 8:52 - ^52 The Jews said to him, /“Now we know that you have a demon! Abraham died, as did the prophets,
+  yet you say, ‘If anyone keeps my word, he will never taste (G1089 geusētai) death [[G2288][(G2288 thanatou)].’
+  (ESV)
+
+  I Corinthians 15:55-56 - O death, where is your victory? O death, where is your sting? The sting of death is
+  sin, and the power of sin is the law. (ESV)
+
+A person is saved through faith in Jesus Christ and this means that they have become lovingly, trutingly obedient
+to Him:
+
+  Romans 6:6-11,17-18,20-22 - We know that our old self was crucified with him in order that the body of sin might
+  be brought to nothing, so that we would no longer be enslaved to sin. For one who has died has been set free
+  from sin. Now if we have died with Christ, we believe that we will also live with him. We know that Christ being
+  raised from the dead will never die again; death no longer has dominion over him. For the death he died he died
+  to sin, once for all, but the life he lives he lives to God. So you also must consider yourselves dead to sin
+  and alive to God in Christ Jesus. But thanks be to God, that you who were once slaves of sin have become
+  obedient from the heart to the standard of teaching to which you were committed, and, having been set free from
+  sin, have become slaves of righteousness. When you were slaves of sin, you were free in regard to righteousness.
+  But what fruit were you getting at that time from the things of which you are now ashamed? The end of those
+  things is death. But now that you have been set free from sin and have become slaves of God, the fruit you get
+  leads to sanctification and its end, eternal life. (ESV)
+
+When a person is born-again, their old self has died (Colossians 3:1-10), their flesh is dead (Romans 8:10) and
+they have a new spirit. So spiritually their old self to which the flesh belongs has died, and they are the new
+spirit which for the time being is still in the old flesh. When Jesus talks about how some will "not taste death"
+until the have seen the Kingdom of God (Luke 9:27), I think that considering someone needs to be born-again in
+order to see the Kingdom of God, Jesus could have been saying that some standing there would be born-again, have
+their old self die) and see the Kingdom of God at the moment of being born-again:
 
 John 8:51 (Interlinear)
 
@@ -2551,6 +2588,9 @@ Learning from Father God, coming to Jesus, is receiving the pure spiritual milk:
   unskilled in the word of righteousness, since he is a child. But solid food is for the mature, for those who
   have their powers of discernment trained by constant practice to distinguish good from evil. (ESV)
 
+  II Timothy 2:15 - be diligent to present thyself approved to God–a workman irreproachable, rightly dividing the
+  word of the truth; (YLT)
+
 God welcomes even the one who is weak in faith:
 
   Romans 14:1-3 - As for the one who is weak in faith, welcome him, but not to quarrel over opinions. One person
@@ -2670,12 +2710,12 @@ ungodly and it's coming for all the ungodly (Romans 1:18-25):
   II Peter 3:7 - But by the same word the heavens and earth that now exist are stored up for fire, being kept
   until the day of judgment and destruction of the ungodly. (ESV)
 
-  Zephaniah 1:14-18 - 14 The great day of the Lord is near, near and hastening fast; the sound of the day of the
-  Lord is bitter; the mighty man cries aloud there. 15 A day of wrath is that day, a day of distress and anguish,
-  a day of ruin and devastation, a day of darkness and gloom, a day of clouds and thick darkness, 16 a day of
-  trumpet blast and battle cry against the fortified cities and against the lofty battlements. 17 I will bring
+  Zephaniah 1:14-18 - ^14 The great day of the Lord is near, near and hastening fast; the sound of the day of the
+  Lord is bitter; the mighty man cries aloud there. ^15 A day of wrath is that day, a day of distress and anguish,
+  a day of ruin and devastation, a day of darkness and gloom, a day of clouds and thick darkness, ^16 a day of
+  trumpet blast and battle cry against the fortified cities and against the lofty battlements. ^17 I will bring
   distress on mankind, so that they shall walk like the blind, because they have sinned against the Lord; their
-  blood shall be poured out like dust, and their flesh like dung. 18 Neither their silver nor their gold shall be
+  blood shall be poured out like dust, and their flesh like dung. ^18 Neither their silver nor their gold shall be
   able to deliver them on the day of the wrath of the Lord. In the fire of his jealousy, all the earth shall be
   consumed; for a full and sudden end he will make of all the inhabitants of the earth. (ESV)
 
@@ -55951,6 +55991,147 @@ In this there is no comparison. It is only Jesus Christ of Nazareth as a human b
 is the only human who dared to claim this statement and this truth. He said, "He who hears My word and believeth
 in My word, even if he dies he shall live. But he who takes My body and drinks My blood will live in me, forever.
 I am the life and the resurrection.
+
+  Luke 6:45 - The good person out of the good treasure of his heart produces good, and the evil person out of his
+  evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
+
+  John 5:42-47 - But I know that you do not have the love of God within you. I have come in my Father's name, and
+  you do not receive me. If another comes in his own name, you will receive him. How can you believe, when you
+  receive glory from one another and do not seek the glory that comes from the only God? Do not think that I will
+  accuse you to the Father. There is one who accuses you: Moses, on whom you have set your hope. If you believed
+  Moses, you would believe me; for he wrote of me. But if you do not believe his writings, how will you believe my
+  words? (ESV)
+
+  Luke 7:40-50 - ^40 And Jesus answering said to him, “Simon, I have something to say to you.” And he answered,
+  “Say it, Teacher.” ^41 “A certain moneylender had two debtors. One owed five hundred denarii, and the other
+  fifty. ^42 When they could not pay, he cancelled the debt of both. Now which of them will love him more?” ^43
+  Simon answered, “The one, I suppose, for whom he cancelled the larger debt.” And he said to him, “You have
+  judged rightly.” ^44 Then turning toward the woman he said to Simon, “Do you see this woman? I entered your
+  house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair.
+  ^45 You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. ^46 You did not anoint
+  my head with oil, but she has anointed my feet with ointment. ^47 Therefore I tell you, her sins, which are
+  many, are forgiven—for she loved much. But he who is forgiven little, loves little.” ^48 And he said to her,
+  “Your sins are forgiven.” ^49 Then those who were at table with him began to say among themselves, “Who is this,
+  who even forgives sins?” ^50 And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
+
+  John 14:15 - If you love me, you will keep my commandments. (ESV)
+
+  I John 4:19-21 - We love because he first loved us. If anyone says, I love God, and hates his brother, he is a
+  liar; for he who does not love his brother whom he has seen cannot love God whom he has not seen. And this
+  commandment we have from him: whoever loves God must also love his brother. (ESV)
+
+  James 1:22-24 - But be doers of the word, and not hearers only, deceiving yourselves. For if anyone is a hearer
+  of the word and not a doer, he is like a man who looks intently at his natural face in a mirror. For he looks at
+  himself and goes away and at once forgets what he was like. (ESV)
+
+  Ezekiel 33:31-32 - And they come unto thee as the people cometh, and they sit before thee as my people, and they
+  hear thy words, but they will not do them: for with their mouth they shew much love, but their heart goeth after
+  their covetousness. And, lo, thou art unto them as a very lovely song of one that hath a pleasant voice, and can
+  play well on an instrument: for they hear thy words, but they do them not. (KJV)
+
+I don't like it when teachers use language which contradicts Scripture. I think it may lead others to not trust
+what the Scripture says. This quote ("Jesus shows us that you also have to repent of even the very reason you ever
+did anything good at all") I think is provided in such a way that may encourage a person who reads it to repent
+away from having sound, "child of God"-like faith. There could be a newcomer to the faith in Jesus who has been
+welcomed by God, and they are learning from God, trusting and obeying God in the fear of God, who might read this
+and be influenced to think that the faith they are having is evil because it is saying they have to repent of the
+reason they did anything good without even specifying what that reason is. But what does not proceed from faith is
+sin, and so upon reading that quote someone might then think they are being told that their love which they have
+had for God as they learn from Him is evil.
+
+Also, those who are practicing the truth come to Jesus Christ. Think of the three wise men. Or think of Cornelius.
+Or think of the prodigal son. Repentance, turning away from the love of evil and towards faith in God is doing the
+truth. Doing the truth, a person comes to Jesus Christ. Yes, it's crucially important to also receive, accept,
+love, trust in Jesus Christ too and to go on in faith too, and that will involve a recognition that one has a
+history of evil deeds. But not all the deeds of a person's past are necessarily evil. Otherwise it would be not be
+possible for someone who does what is true to come to the light:
+
+  John 3:21 - But whoever does what is true comes to the light, so that it may be clearly seen that his deeds have
+  been carried out in God. (ESV)
+
+We must receive the kingdom of God like a child - like Father God's child. Children easily trust, believe, follow
+and obey their parents - they also act like their parents. We must receive the kingdom of God like a child of God:
+
+  Luke 18:16-22 - But Jesus called them to him, saying, Let the children come to me, and do not hinder them, for
+  to such belongs the kingdom of God. Truly, I say to you, whoever does not receive the kingdom of God like a
+  child shall not enter it. And a ruler asked him, Good Teacher, what must I do to inherit eternal life? And Jesus
+  said to him, Why do you call me good? No one is good except God alone. You know the commandments: Do not commit
+  adultery, Do not murder, Do not steal, Do not bear false witness, Honor your father and mother. And he said, All
+  these I have kept from my youth. When Jesus heard this, he said to him, One thing you still lack. Sell all that
+  you have and distribute to the poor, and you will have treasure in heaven; and come, follow me.
+
+  John 6:45 - It is written in the Prophets, And they will all be taught by God. Everyone who has heard and
+  learned from the Father comes to me— (ESV)
+
+  Luke 6:27-36 - ^27 But I say to you who hear, Love your enemies, do good to those who hate you, ^28 bless those
+  who curse you, pray for those who abuse you. ^29 To one who strikes you on the cheek, offer the other also, and
+  from one who takes away your cloak do not withhold your tunic either. ^30 Give to everyone who begs from you,
+  and from one who takes away your goods do not demand them back. ^31 And as you wish that others would do to you,
+  do so to them. ^32 If you love those who love you, what benefit is that to you? For even sinners love those who
+  love them. ^33 And if you do good to those who do good to you, what benefit is that to you? For even sinners do
+  the same. ^34 And if you lend to those from whom you expect to receive, what credit is that to you? Even sinners
+  lend to sinners, to get back the same amount. ^35 But love your enemies, and do good, and lend, expecting
+  nothing in return, and your reward will be great, and you will be sons of the Most High, for he is kind to the
+  ungrateful and the evil. ^36 Be merciful, even as your Father is merciful. (ESV)
+
+Jesus Christ gave Himself for us to redeem us from all lawlessness and to purify for Himself a people for His own
+possession who are zealous for good works. Being zealous for good works, they would have the love of God in them.
+God is in the business of fixing people so that they are no longer enslaved to committing sin which would have led
+to them perishing.
+
+  Titus 2:9-14 - Slaves are to be submissive to their own masters in everything; they are to be well-pleasing, not
+  argumentative, not pilfering, but showing all good faith, so that in everything they may adorn the doctrine of
+  God our Savior. For the grace of God has appeared, bringing salvation for all people, training us to renounce
+  ungodliness and worldly passions, and to live self-controlled, upright, and godly lives in the present age,
+  waiting for our blessed hope, the appearing of the glory of our great God and Savior Jesus Christ, who gave
+  himself for us to redeem us from all lawlessness and to purify for himself a people for his own possession who
+  are zealous for good works. (ESV)
+
+  Ezekiel 18:20-24 - The soul who sins shall die. The son shall not suffer for the iniquity of the father, nor the
+  father suffer for the iniquity of the son. The righteousness of the righteous shall be upon himself, and the
+  wickedness of the wicked shall be upon himself. But if a wicked person turns away from all his sins that he has
+  committed and keeps all my statutes and does what is just and right, he shall surely live; he shall not die.
+  None of the transgressions that he has committed shall be remembered against him; for the righteousness that he
+  has done he shall live. Have I any pleasure in the death of the wicked, declares the Lord GOD, and not rather
+  that he should turn from his way and live? But when a righteous person turns away from his righteousness and
+  does injustice and does the same abominations that the wicked person does, shall he live? None of the righteous
+  deeds that he has done shall be remembered; for the treachery of which he is guilty and the sin he has
+  committed, for them he shall die. (ESV)
+
+  John 8:34-35,36,42,51 - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to
+  sin. The slave does not remain in the house forever; the son remains forever. So if the Son sets you free, you
+  will be free indeed. Jesus said to them, If God were your Father, you would love me, for I came from God and I
+  am here. I came not of my own accord, but he sent me. Truly, truly, I say to you, if anyone keeps my word, he
+  will never see death. (ESV)
+
+  I John 3:6-11 - No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or
+  known him. Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is
+  righteous. Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
+  beginning. The reason the Son of God appeared was to destroy the works of the devil. No one born of God makes a
+  practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of
+  God. By this it is evident who are the children of God, and who are the children of the devil: whoever does not
+  practice righteousness is not of God, nor is the one who does not love his brother. For this is the message that
+  you have heard from the beginning, that we should love one another. (ESV)
+
+An ungodly person is a person who has a history of committing sin and has accrued sin. An ungodly person who has
+faith in Jesus Christ (and so have the love of God in their heart), still has a history of committing sin and the
+accrued sin because of that sinning, but they have stopped committing sin as they are having faith:
+
+  Romans 4:3-8 - For what does the Scripture say? Abraham believed God, and it was counted to him as
+  righteousness. Now to the one who works, his wages are not counted as a gift but as his due. And to the one who
+  does not work but trusts him who justifies the ungodly, his faith is counted as righteousness, just as David
+  also speaks of the blessing of the one to whom God counts righteousness apart from works: Blessed are those
+  whose lawless deeds are forgiven, and whose sins are covered; blessed is the man against whom the Lord will not
+  count his sin. (ESV)
+
+A believer in Jesus is promised good deeds, and every true believer will carry them out provided they continue in
+faith in Jesus (Romans 11:17-23):
+
+  Colossians 1:21-23 - And you, who once were alienated and hostile in mind, doing evil deeds, he has now
+  reconciled in his body of flesh by his death, in order to present you holy and blameless and above reproach
+  before him, if indeed you continue in the faith, stable and steadfast, not shifting from the hope of the gospel
+  that you heard, which has been proclaimed in all creation under heaven, and of which I, Paul, became a minister.
+  (ESV)
 
 We are supposed to practice righteousness, and Jesus did come to redeem us, to make us alive together with Him, to
 sanctify us, so that we do practice good:
@@ -150525,11 +150706,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-14 Mon 11:49
+Date: 2026-12-14 Mon 17:57
 
 Author: Shane Mulligan
 
-Created: 2026-12-14 Mon 13:09
+Created: 2026-12-14 Mon 18:17
 
 Validate
 
