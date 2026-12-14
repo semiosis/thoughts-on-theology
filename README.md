@@ -1326,11 +1326,19 @@ When a person is forgiven, they are now someone who loves the truth, even the tr
 
 > **[Luke 7:40-50](https:www.biblegateway.compassage?search=Luke%207%3A40-50&version=ESV)** - [&#8203;<sup>40</sup>](Luke 7:40 (ESV)) And Jesus answering said to him, “Simon, I have something to say to you.” And he answered, “Say it, Teacher.” [&#8203;<sup>41</sup>](Luke 7:41 (ESV)) “A certain moneylender had two debtors. One owed five hundred denarii, and the other fifty. [&#8203;<sup>42</sup>](Luke 7:42 (ESV)) When they could not pay, he cancelled the debt of both. Now which of them will love him more?” [&#8203;<sup>43</sup>](Luke 7:43 (ESV)) Simon answered, “The one, I suppose, for whom he cancelled the larger debt.” And he said to him, “You have judged rightly.” [&#8203;<sup>44</sup>](Luke 7:44 (ESV)) Then turning toward the woman he said to Simon, “Do you see this woman? I entered your house; you gave me no water for my feet, but she has wet my feet with her tears and wiped them with her hair. [&#8203;<sup>45</sup>](Luke 7:45 (ESV)) You gave me no kiss, but from the time I came in she has not ceased to kiss my feet. [&#8203;<sup>46</sup>](Luke 7:46 (ESV)) You did not anoint my head with oil, but she has anointed my feet with ointment. [&#8203;<sup>47</sup>](Luke 7:47 (ESV)) Therefore I tell you, her sins, which are many, are forgiven—for she loved much. But he who is forgiven little, loves little.” [&#8203;<sup>48</sup>](Luke 7:48 (ESV)) And he said to her, “Your sins are forgiven.” [&#8203;<sup>49</sup>](Luke 7:49 (ESV)) Then those who were at table with him began to say among themselves, “Who is this, who even forgives sins?” [&#8203;<sup>50</sup>](Luke 7:50 (ESV)) And he said to the woman, “Your faith has saved you; go in peace.” (ESV)
 
-The Law points out sin, and for those who by walking by the flesh are "under the law" (**[Galatians 5:18](https://www.biblegateway.com/passage/?search=Galatians%205%3A18&version=ESV)**), the law should convict them of sin:
+The Law points out sin, and those who are by walking by the flesh are "under the law" (**[Galatians 5:18](https://www.biblegateway.com/passage/?search=Galatians%205%3A18&version=ESV)**):
 
 > **[Romans 7:7](https://www.biblegateway.com/passage/?search=Romans%207%3A7&version=ESV)** - What then shall we say? That the law is sin? By no means! Yet if it had not been for the law, I would not have known sin. I would not have known what it is to covet if the law had not said, You shall not covet. (ESV)
 
 > **[James 2:9](https://www.biblegateway.com/passage/?search=James%202%3A9&version=ESV)** - But if you show partiality, you are committing sin and are convicted by the law as transgressors. (ESV)
+
+The Law should be used to convict the listener of sin:
+
+> **[I Timothy 1:8-11](https://www.biblegateway.com/passage/?search=1%20Timothy%201%3A8-11&version=ESV)** - Now we know that the law is good, if one uses it lawfully, understanding this, that the law is not laid down for the just but for the lawless and disobedient, for the ungodly and sinners, for the unholy and profane, for those who strike their fathers and mothers, for murderers, the sexually immoral, men who practice homosexuality, enslavers, liars, perjurers, and whatever else is contrary to sound doctrine, in accordance with the glorious gospel of the blessed God with which I have been entrusted. (ESV)
+
+Walking righteously and by faith certainly does involve practicing righteousness, doing good rather than evil:
+
+> **[Romans 2:9-16](https://www.biblegateway.com/passage/?search=Romans%202%3A9-16&version=ESV)** - There will be tribulation and distress for every human being who does evil, the Jew first and also the Greek, but glory and honor and peace for everyone who does good, the Jew first and also the Greek. For God shows no partiality. For all who have sinned without the law will also perish without the law, and all who have sinned under the law will be judged by the law. For it is not the hearers of the law who are righteous before God, but the doers of the law who will be justified. For when Gentiles, who do not have the law, by nature do what the law requires, they are a law to themselves, even though they do not have the law. They show that the work of the law is written on their hearts, while their conscience also bears witness, and their conflicting thoughts accuse or even excuse them on that day when, according to my gospel, God judges the secrets of men by Christ Jesus. (ESV)
 
 Those who are "under the law" will be judged by the law, but there is no law against the fruit of the Spirit (**[Galatians 5:18-25](https://www.biblegateway.com/passage/?search=Galatians%205%3A18-25&version=ESV)**):
 
@@ -14208,6 +14216,35 @@ The "Law" and the "works of the Law" can in part be described like this:
 -   The "works of the Law" would then involve going about doing things without bearing false witness
     -   One does deeds without lying.
 
+Being cleansed from sin involves a cessation of committing sin (**[I Peter 4:1-3](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A1-3&version=ESV)**, **[Ephesians 5:1-21](https://www.biblegateway.com/passage/?search=Ephesians%205%3A1-21&version=ESV)**, **[I John 1:7](https://www.biblegateway.com/passage/?search=1%20John%201%3A7&version=ESV)**). To decide, "I will not steal" is to decide to "not work lawlessness".
+
+Keeping a commandment to "not deed" something (such as to "not steal") does not mean "working".
+
+And a cessation from working alongside the faith described in **[Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV)** is necessary to receive the blessing of forgiveness for past sins (**[Romans 4:6-8](https://www.biblegateway.com/passage/?search=Romans%204%3A6-8&version=ESV)**).
+
+> **[Romans 4:3-8](https://www.biblegateway.com/passage/?search=Romans%204%3A3-8&version=ESV)** - For what does the Scripture say? Abraham believed God, and it was counted to him as righteousness. Now to the one who works, his wages are not counted as a gift but as his due. And to the one who does not work but trusts him who justifies the ungodly, his faith is counted as righteousness, just as David also speaks of the blessing of the one to whom God counts righteousness apart from works: Blessed are those whose lawless deeds are forgiven, and whose sins are covered; blessed is the man against whom the Lord will not count his sin. (ESV)
+
+For a person to be justified by 'faith alone' as some people affirm (not of our own works) person needs to have actually stopped working (i.e. resting, abstaining from working evil) at some point that God alone works (**[John 6:28-29](https://www.biblegateway.com/passage/?search=John%206%3A28-29&version=ESV)**) in them, while they are acknowledging that they have been ungodly, yet still have faith in Jesus Christ.
+
+Jesus is the "telos" of the Law of God:
+
+> **[Romans 10:3-11](https://www.biblegateway.com/passage/?search=Romans%2010%3A3-11&version=ESV)** - [&#8203;<sup>3</sup>](Romans 10:3 (ESV)) For, being ignorant of the righteousness that comes from God, and seeking to establish their own, they did not submit to God's righteousness. [&#8203;<sup>4</sup>](Romans 10:4 (ESV)) For Christ is the end [&#8203;<sup>(G5056 telos)</sup>](G5056) of the law for righteousness to everyone who believes. [&#8203;<sup>5</sup>](Romans 10:5 (ESV)) For Moses writes about the righteousness that is based on the law, that the person who does [&#8203;<sup>(G4160 poiēsas; having done / having practiced)</sup>](G4160) the commandments shall live by them. [&#8203;<sup>6</sup>](Romans 10:6 (ESV)) But the righteousness based on faith says, *“Do not say in your heart, ‘Who will ascend into heaven?’”* (that is, to bring Christ down) [&#8203;<sup>7</sup>](Romans 10:7 (ESV)) or *“‘Who will descend into the abyss?’”* (that is, to bring Christ up from the dead). [&#8203;<sup>8</sup>](Romans 10:8 (ESV)) But what does it say? *“The word is near you, in your mouth and in your heart”* (that is, the word of faith that we proclaim); [&#8203;<sup>9</sup>](Romans 10:9 (ESV)) because, if you confess [&#8203;<sup>(G3670 homologēsēs; from homologeó: To confess, to acknowledge, to agree)</sup>](G3670) with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. [&#8203;<sup>10</sup>](Romans 10:10 (ESV)) For with the heart one believes and is justified, and with the mouth one confesses and is saved. [&#8203;<sup>11</sup>](Romans 10:11 (ESV)) For the Scripture says, *“Everyone who believes in him will not be put to shame.”* (ESV)
+
+It's certainly correct to be obedient to God to observe His moral law and endeavour to keep His precepts.
+But Law should still convict the believer in Jesus Christ of having a history of committing sin. But while sin empowered by the Law does kill a person, when a believer dies they get born-again. And a born-again believer is then able by God's power to keep the requirement of the Law:
+
+> **[John 5:42-47](https://www.biblegateway.com/passage/?search=John%205%3A42-47&version=ESV)** - But I know that you do not have the love of God within you. I have come in my Father's name, and you do not receive me. If another comes in his own name, you will receive him. How can you believe, when you receive glory from one another and do not seek the glory that comes from the only God? Do not think that I will accuse you to the Father. There is one who accuses you: Moses, on whom you have set your hope. If you believed Moses, you would believe me; for he wrote of me. But if you do not believe his writings, how will you believe my words? (ESV)
+
+What does Jesus mean here by "tasting/seeing death" (**[John 8:51-52](https://www.biblegateway.com/passage/?search=John%208%3A51-52&version=ESV)**)? A believer **can** die (**[John 11:25-27](https://www.biblegateway.com/passage/?search=John%2011%3A25-27&version=ESV)**), evidently, but they are reborn spiritually through the death and resurrection of Jesus Christ. Sin empowered by the law kills a believer in Jesus but because they believe in Him then they don't stay dead. Jesus Christ tasted death for all:
+
+> **[Hebrews 2:9](https://www.biblegateway.com/passage/?search=Hebrews%202%3A9&version=ESV)** - But we see him who for a little while was made lower than the angels, namely Jesus, crowned with glory and honor because of the suffering of death, so that by the grace of God he might taste [(G1089 geusētai)](G1089) death [(G2288 thanatou)](G2288) for everyone. (ESV)
+
+> **[Luke 9:27](https://www.biblegateway.com/passage/?search=Luke%209%3A27&version=ESV)** - But I tell you truly, there are some standing here who will not taste [(G1089 geusētai)](G1089) death [(G2288 thanatou)](G2288) until they see the kingdom of God. (ESV)
+
+> **[John 8:52](https://www.biblegateway.com/passage/?search=John%208%3A52&version=ESV)** - [&#8203;<sup>52</sup>](John 8:52 (ESV)) The Jews said to him, “Now we know that you have a demon! Abraham died, as did the prophets, yet you say, ‘If anyone keeps my word, he will never taste [(G1089 geusētai)](G1089) death [(G2288 thanatou)](G2288).’ (ESV)
+
+> **[I Corinthians 15:55-56](https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A55-56&version=ESV)** - O death, where is your victory? O death, where is your sting? The sting of death is sin, and the power of sin is the law. (ESV)
+
 The law still does its work:
 
 > **[Romans 2:15](https://www.biblegateway.com/passage/?search=Romans%202%3A15&version=ESV)** - They show that the work of the law is written on their hearts, while their conscience also bears witness, and their conflicting thoughts accuse or even excuse them (ESV)
@@ -25613,7 +25650,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orga0e3e8f) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orge8ad6e0) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -33030,7 +33067,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#orge81d934).
+I didn't know but it turned out to be the last day of my [sentence](#org7b6d203).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -62169,7 +62206,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#orge31a529)
+See: [33.4.1](#org4eda527)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -86248,7 +86285,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#orge31a529)
+See: [33.4.1](#org4eda527)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -89033,7 +89070,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org9c0f3c4) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#orgc96be49) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -98692,7 +98729,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org9c0f3c4) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#orgc96be49) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -100532,7 +100569,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org9022d67)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orga92ac81)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
@@ -105886,7 +105923,7 @@ I am appreciating this as I watch it now:
     Let me hear joy and gladness.
     I do not know what to do, but my eyes are on you.
 
-> **[II Chronicles 20:9-12](https://www.biblegateway.com/passage/?search=2%20Chronicles%2020%3A9-12&version=ESV)** - [&#8203;<sup>9</sup>](II Chronicles 20:9 (ESV)) ‘If disaster comes upon us, the sword, judgment, or pestilence, or famine, we will stand before this house and before you—for your name is in this house—and cry out to you in our affliction, and you will hear and save.’ [&#8203;<sup>10</sup>](II Chronicles 20:10 (ESV)) And now behold, the men of Ammon and Moab and Mount Seir, whom you would not let Israel invade when they came from the land of Egypt, and whom they avoided and did not destroy— [&#8203;<sup>11</sup>](II Chronicles 20:11 (ESV)) behold, they reward us by coming to drive us out of your possession, which you have given us to inherit. [&#8203;<sup>12</sup>](II Chronicles 20:12 (ESV)) O our God, will you not execute judgment on them? For we are powerless against this great horde that is coming against us. We do not know what to do, but our eyes are on you.”/ (ESV)
+> **[II Chronicles 20:9-12](https://www.biblegateway.com/passage/?search=2%20Chronicles%2020%3A9-12&version=ESV)** - [&#8203;<sup>9</sup>](II Chronicles 20:9 (ESV)) ‘If disaster comes upon us, the sword, judgment, or pestilence, or famine, we will stand before this house and before you—for your name is in this house—and cry out to you in our affliction, and you will hear and save.’ [&#8203;<sup>10</sup>](II Chronicles 20:10 (ESV)) And now behold, the men of Ammon and Moab and Mount Seir, whom you would not let Israel invade when they came from the land of Egypt, and whom they avoided and did not destroy— [&#8203;<sup>11</sup>](II Chronicles 20:11 (ESV)) behold, they reward us by coming to drive us out of your possession, which you have given us to inherit. [&#8203;<sup>12</sup>](II Chronicles 20:12 (ESV)) O our God, will you not execute judgment on them? For we are powerless against this great horde that is coming against us. We do not know what to do, but our eyes are on you.” (ESV)
 
 
 ## Prayer of thanks
