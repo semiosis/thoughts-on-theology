@@ -393,9 +393,8 @@ a believer in Jesus but because they believe in Him then they don't stay dead. J
   Luke 9:27 - But I tell you truly, there are some standing here who will not taste (G1089 geusētai) death (G2288
   thanatou) until they see the kingdom of God. (ESV)
 
-  John 8:52 - ^52 The Jews said to him, /“Now we know that you have a demon! Abraham died, as did the prophets,
-  yet you say, ‘If anyone keeps my word, he will never taste (G1089 geusētai) death [[G2288][(G2288 thanatou)].’
-  (ESV)
+  John 8:52 - ^52 The Jews said to him, “Now we know that you have a demon! Abraham died, as did the prophets, yet
+  you say, ‘If anyone keeps my word, he will never taste (G1089 geusētai) death (G2288 thanatou).’ (ESV)
 
   I Corinthians 15:55-56 - O death, where is your victory? O death, where is your sting? The sting of death is
   sin, and the power of sin is the law. (ESV)
@@ -5643,6 +5642,10 @@ commit sin, to do evil deeds. Sometimes a born-again person might "sin" from a l
 mean they are totally enslaved to sin. If a person has been baptised into Christ's death, Jesus has the power to
 get that person to the point where they no longer sin. If they haven't totally turned their back on Jesus Christ
 then they still have Him as their advocate to Father God (I John 2:1-6).
+
+  I Corinthians 4:3-4 - But to me it is a very small thing that I may be examined by you, or by any human court;
+  in fact, I do not even examine myself. For I am conscious of nothing against myself, yet I am not by this
+  acquitted; but the one who examines me is the Lord. (NASB)
 
 If a person commits sin (John 8:34-35,36,42,51), then that means they're enslaved to sin in some way but it
 doesn't mean they always will be. If a person abstains from committing a sin, then they just "stopped sinning" in
@@ -11093,6 +11096,13 @@ Those who are the good soil have the love of truth (God's Word) in their heart (
   liar; for he who does not love his brother whom he has seen cannot love God whom he has not seen. And this
   commandment we have from him: whoever loves God must also love his brother. (ESV)
 
+God asks us to trust in Him, do our duty and to leave certain things for Him to do such as avenge, judge the
+heart, commend faith, disclose, and reward:
+
+  I Corinthians 4:3-4 - But to me it is a very small thing that I may be examined by you, or by any human court;
+  in fact, I do not even examine myself. For I am conscious of nothing against myself, yet I am not by this
+  acquitted; but the one who examines me is the Lord. (NASB)
+
 I believe that this teaching of "many are called but few are chosen" can be connected with Luke 8:12-15. Those who
 hate (I John 3:13-16) and outright reject Jesus (John 1:11) are the ones who murdered the messengers. Those who
 receive Jesus are believers who believe in Jesus with love for Him, even for His name (John 1:12-13), not falling
@@ -11117,6 +11127,11 @@ but a state of unrepentant sin is not a place that someone can safely remain in 
   ‘Bind him hand and foot and cast him into the outer darkness. In that place there will be weeping and gnashing
   of teeth.’ ^14 For many are called, but few are chosen.” (ESV)
 
+Saying that good and evil people both attended the wedding banquet (Matthew 22:1-14) does not mean that the evil
+people do not become good people. They have done one thing that the king has approved of which is to come to the
+wedding banquet. An evil person who coming to the wedding banquet may be likened to the ungodly person who has a
+history of lawless deeds but who has stopped deeding and is having faith in Jesus (Romans 4:3-8).
+
 It seems as though not having the wedding garment coincides with essentially not getting ready or acting to do the
 will of God:
 
@@ -11125,6 +11140,17 @@ will of God:
 
   Luke 12:47 - And that servant who knew his master's will but did not get ready ^(G2090 hetoimasas; having
   prepared) or act ^(G4160 poiēsas; having done) according to his will, will receive a severe beating. (ESV)
+
+When God saves the evil person, they do not stay evil.
+
+Saying that good and evil people both attended the wedding banquet (Matthew 22:1-14) does not mean that the evil
+people do not become good people. They have done one thing that the king has approved of which is to come to the
+wedding banquet. An evil person who coming to the wedding banquet may be likened to the ungodly person who has a
+history of lawless deeds but who has stopped deeding and is having faith in Jesus (Romans 4:3-8).
+
+  I Corinthians 4:3-4 - But to me it is a very small thing that I may be examined by you, or by any human court;
+  in fact, I do not even examine myself. For I am conscious of nothing against myself, yet I am not by this
+  acquitted; but the one who examines me is the Lord. (NASB)
 
 While God does draw people to Jesus Christ, that does't mean that the person who has been "called" will be saved.
 We have to continue on in the love of the truth. When someone loves the world or the things of the world, they are
@@ -150706,11 +150732,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-14 Mon 17:57
+Date: 2026-12-14 Mon 21:16
 
 Author: Shane Mulligan
 
-Created: 2026-12-14 Mon 18:17
+Created: 2026-12-14 Mon 22:16
 
 Validate
 

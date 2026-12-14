@@ -1,18 +1,18 @@
-This is XeTeX, Version 3.14159265-2.6-0.99999 (TeX Live 2019/dev/Debian) (preloaded format=xelatex 2023.12.17)  27 JUN 2025 15:44
+This is XeTeX, Version 3.14159265-2.6-0.99999 (TeX Live 2019/dev/Debian) (preloaded format=xelatex 2023.12.17)  14 DEC 2026 21:54
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**faith-and-judgement.tex
+**test-export.tex
 
 ! Emergency stop.
-<*> faith-and-judgement.tex
-                           
+<*> test-export.tex
+                   
 *** (job aborted, file error in nonstop mode)
 
  
 Here is how much of TeX's memory you used:
  3 strings out of 494868
- 35 string characters out of 6175714
+ 27 string characters out of 6175714
  56228 words of memory out of 5000000
  4032 multiletter control sequences out of 15000+600000
  3640 words of font info for 14 fonts, out of 8000000 for 9000
