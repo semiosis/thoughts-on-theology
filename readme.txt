@@ -418,6 +418,16 @@ to Him:
   things is death. But now that you have been set free from sin and have become slaves of God, the fruit you get
   leads to sanctification and its end, eternal life. (ESV)
 
+  I Peter 1:1-2 - Peter, an apostle of Jesus Christ, To those who are elect exiles of the dispersion in Pontus,
+  Galatia, Cappadocia, Asia, and Bithynia, according to the foreknowledge of God the Father, in the sanctification
+  of the Spirit, for obedience to Jesus Christ and for sprinkling with his blood: May grace and peace be
+  multiplied to you. (ESV)
+
+  I Peter 1:3-5 - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has
+  caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an
+  inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being
+  guarded through faith for a salvation ready to be revealed in the last time. (ESV)
+
 When a person is born-again, their old self has died (Colossians 3:1-10), their flesh is dead (Romans 8:10) and
 they have a new spirit. So spiritually their old self to which the flesh belongs has died, and they are the new
 spirit which for the time being is still in the old flesh. When Jesus talks about how some will "not taste death"
@@ -507,6 +517,19 @@ also continues to have the love of God completed in them:
   I John 4:16-17 - So we have come to know and to believe the love that God has for us. God is love, and whoever
   abides in love abides in God, and God abides in him. By this is love perfected with us, so that we may have
   confidence for the day of judgment, because as he is so also are we in this world. (ESV)
+
+  Deuteronomy 30:6 - And the LORD your God will circumcise your heart and the heart of your offspring, so that you
+  will love the LORD your God with all your heart and with all your soul, that you may live. (ESV)
+
+  Colossians 2:11-12 - In him also you were circumcised with a circumcision made without hands, by putting off the
+  body of the flesh, by the circumcision of Christ, having been buried with him in baptism, in which you were also
+  raised with him through faith in the powerful working of God, who raised him from the dead. (ESV)
+
+  Ezekiel 36:25-28 - I will sprinkle clean water on you, and you shall be clean from all your uncleannesses, and
+  from all your idols I will cleanse you. And I will give you a new heart, and a new spirit I will put within you.
+  And I will remove the heart of stone from your flesh and give you a heart of flesh. And I will put my Spirit
+  within you, and cause you to walk in my statutes and be careful to obey my rules. You shall dwell in the land
+  that I gave to your fathers, and you shall be my people, and I will be your God. (ESV)
 
 Following Jesus, a person would be loving their family in Christ:
 
@@ -10525,6 +10548,18 @@ enter the Kingdom of God:
   Acts 13:38-39 - Let it be known to you therefore, brothers, that through this man forgiveness of sins is
   proclaimed to you, and by him everyone who believes is freed from everything from which you could not be freed
   by the law of Moses. (ESV)
+
+Analogy
+Imagine a car which is missing the stearing wheel, the brake pads, the wheels are out of alignment, and various
+other problems. Before being born-again, a person laden with damage from sin can't keep the requirement of the
+law. It's like a the damaged car being unable to drive properly. Being born-again and receiving propitiation is
+like receiving replacement parts. And it's not wrong to instruct someone to endeavour to keep the requirement of
+the law, even when sharing the gospel. But no mere man can ransom the life of another and save them from the pit,
+and a person can't sustain keeping the requirement of the law before being born-again because they're still in
+slavery to sin. Sin empowered by the law kills the believer in Jesus but they are reborn because they believe in
+Jesus. And they can now keep the requirement of the law. It's still correct to instruct people down this path of
+endeavouring to love God and one's neighbour and abstain from committing sin. But it's crucially important to
+share the gospel too (i.e. intruct someone to put their faith and trust and love in Jesus Christ and His words).
 
 Without being born-again, we can't fulfill the righteous requirement of the Law of God. In fact, sin kills the
 person because the Law of God condemns sin. But if that person had faith in Jesus Christ then they are reborn of
@@ -30724,10 +30759,15 @@ us born-again of the Spirit so that we are now "able" to please God.
 
 Through the gospel, God's living Word causes us to be born-again (receive a new heart and a new spirit):
 
-0 I Peter 1:3-5 - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has
-caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an
-inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being
-guarded through faith for a salvation ready to be revealed in the last time. (ESV) #+END_QUOTE
+  I Peter 1:1-2 - Peter, an apostle of Jesus Christ, To those who are elect exiles of the dispersion in Pontus,
+  Galatia, Cappadocia, Asia, and Bithynia, according to the foreknowledge of God the Father, in the sanctification
+  of the Spirit, for obedience to Jesus Christ and for sprinkling with his blood: May grace and peace be
+  multiplied to you. (ESV)
+
+  I Peter 1:3-5 - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has
+  caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an
+  inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being
+  guarded through faith for a salvation ready to be revealed in the last time. (ESV)
 
   I Peter 1:23 - since you have been born again, not of perishable seed but of imperishable, through the living
   and abiding word of God; (ESV)
@@ -97660,6 +97700,66 @@ court, for any perceived wrongdoing wrong or otherwise. I do not hold a grudge. 
 mentioning it here I am not asking to have the conviction rescinded, but are clarifying my position and thoughts
 about it for posterity.
 
+Journal <2026-12-15 Tue 19:01>
+
+  I do not renege on the vow which I made to the Lord Jesus Christ. God knows my heart. I do not renege on the
+  commitment which I made to the Dunedin court judge in the handwritten letter. I'm sorry to God for the bad
+  things I have done. I am also sorry for any mistakes I have made after being born-again. I believe that God
+  knows my heart. He is the one who examines me. I do not want any harm to come to others. I want to be delivered
+  from the evil which has been attacking me. I want maximum allowable grace passed forward to others. Given the
+  debt I have been forgiven, I certainly do not hold others accountable for any perceived wrongdoing done prior to
+  my being born-again which was on on 2 April 2022. And even now I am not holding any grudges with anyone for any
+  perceived wrongdoing which has happened after I was born-again. I cannot ransom another's life from the pit. I
+  accepted the legal consequences that come with pleading guilty to the criminal charge. But where there are other
+  downstream consequences that are not legal, or that I think are unjust, such as being unable to find work, I do
+  not have to accepts those unjust consequences. I do not have to accept, for example, getting harassed by demons
+  day after day being forcefully reminded of the pain of the committment which I have made when I'm occupied with
+  loving God and my neighbour from faith Jesus and holding a good conscience. I do not have to accept the demonic
+  harassment and I do not accept it. I feel as though Satan has set a trap for me to imprison me to punish me for
+  acting in good faith in Jesus Christ. I made a vow which I do not take back, and I have the interests of others
+  in mind. Sometimes it feels like I have a dagger in my heart from the grief, it is so painful. It feels like a
+  wound that can't be healed. I have asked God to heal that wound. All things are possible for God, but for Shane
+  it's as if God had made an exception, and has not yet liberated me from the prison of circumstance trying to
+  prevent me from moving forward. Instead of receiving the healing I've asked for, I've felt as though from daily
+  demonic harassment and oppression, as if I've been under a curse, my brand new soul been badly damaged,
+  stretched and ripped by demons. How much emotional, spiritual, and even physical tribulation can a person take?
+  I have felt so oppressed spiritually that my brand new soul has felt become very badly damaged. It's disgusting
+  stuff. I have seen my new soul. It looks like a fabric of thin blue fire or electricity in the shape of a human
+  body. And this brand new soul I have felt as though has been damaged. The painful memories also of situations
+  caused from the extremely frequent trials and hindrances (Matthew 16:21-23, Romans 14:18-23) from people who
+  seem to be walking in the flesh and trying to push onto me very bad theology causing me to stumble at times has
+  literally felt like I have been ferociously attacked by demons, observably. Before I was born-again I have felt
+  pushed into committing sin by being unable to marry. I was stuck in sinful habits and selfishness. Now after
+  being born-again, endeavouring to actually do the will of God from a sincere love for Jesus and desire to be
+  faithful to Him, I have experienced lewd and antichrist harassing dreams and visions, and some sexual
+  defilement, and being pushed into isolation etc. and this stuff preventing me from working and marrying had just
+  continued and I have felt pressured and tempted into committing sin day after day with the demonic attacks that
+  have been palpable, tactile, overt. Yet I've endeavoured to resist the evil as best as I can while waiting for
+  God to do what He has promised, which includes I believe testifying of the Lord Jesus Christ. I want to be
+  rescued. I'm absolutely sick of being put through this without hearing the promised testimony of Jesus Christ
+  from Holy Spirit. I'm waiting on the salvation which has been promised. I can't tolerate living here in this
+  world under these circumstances. Things have to change, I think:
+
+  I Peter 1:3-5 - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has
+  caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an
+  inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being
+  guarded through faith for a salvation ready to be revealed in the last time. (ESV)
+
+  Mark 13:13 - And you will be hated by all for my name's sake. But the one who endures to the end will be saved.
+  (ESV)
+
+  Matthew 24:12-13 - And because lawlessness will be increased, the love of many will grow cold. But the one who
+  endures to the end will be saved. (ESV)
+
+  I John 3:2-4 - Beloved, we are God's children now, and what we will be has not yet appeared; but we know that
+  when he appears we shall be like him, because we shall see him as he is. And everyone who thus hopes in him
+  purifies himself as he is pure. Everyone who makes a practice of sinning also practices lawlessness; sin is
+  lawlessness. (ESV)
+
+  Titus 2:11-13 - For the grace of God has appeared, bringing salvation for all people, training us to renounce
+  ungodliness and worldly passions, and to live self-controlled, upright, and godly lives in the present age,
+  waiting for our blessed hope, the appearing of the glory of our great God and Savior Jesus Christ, (ESV)
+
   II Thessalonians 1:4-10 - Therefore we ourselves boast about you in the churches of God for your steadfastness
   and faith in all your persecutions and in the afflictions that you are enduring. This is evidence of the
   righteous judgment of God, that you may be considered worthy of the kingdom of God, for which you are also
@@ -150948,11 +151048,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-15 Tue 09:19
+Date: 2026-12-15 Tue 19:52
 
 Author: Shane Mulligan
 
-Created: 2026-12-15 Tue 09:23
+Created: 2026-12-15 Tue 20:22
 
 Validate
 

@@ -218,6 +218,10 @@ A person is saved through faith in Jesus Christ and this means that they have be
 
 > **[Romans 6:6-11,17-18,20-22](https://www.biblegateway.com/passage/?search=Romans%206%3A6-11%2C17-18%2C20-22&version=ESV)** - We know that our old self was crucified with him in order that the body of sin might be brought to nothing, so that we would no longer be enslaved to sin. For one who has died has been set free from sin. Now if we have died with Christ, we believe that we will also live with him. We know that Christ being raised from the dead will never die again; death no longer has dominion over him. For the death he died he died to sin, once for all, but the life he lives he lives to God. So you also must consider yourselves dead to sin and alive to God in Christ Jesus. But thanks be to God, that you who were once slaves of sin have become obedient from the heart to the standard of teaching to which you were committed, and, having been set free from sin, have become slaves of righteousness. When you were slaves of sin, you were free in regard to righteousness. But what fruit were you getting at that time from the things of which you are now ashamed? The end of those things is death. But now that you have been set free from sin and have become slaves of God, the fruit you get leads to sanctification and its end, eternal life. (ESV)
 
+> **[I Peter 1:1-2](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A1-2&version=ESV)** - Peter, an apostle of Jesus Christ, To those who are elect exiles of the dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia, according to the foreknowledge of God the Father, **in the sanctification of the Spirit, for obedience to Jesus Christ and for sprinkling with his blood:** May grace and peace be multiplied to you. (ESV)
+
+> **[I Peter 1:3-5](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A3-5&version=ESV)** - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, **he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,** to an inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being guarded through faith for a salvation ready to be revealed in the last time. (ESV)
+
 When a person is born-again, their old self has died (**[Colossians 3:1-10](https://www.biblegateway.com/passage/?search=Colossians%203%3A1-10&version=ESV)**), their flesh is dead (**[Romans 8:10](https://www.biblegateway.com/passage/?search=Romans%208%3A10&version=ESV)**) and they have a new spirit. So spiritually their old self to which the flesh belongs has died, and they are the new spirit which for the time being is still in the old flesh. When Jesus talks about how some will "not taste death" **until** the have seen the Kingdom of God (**[Luke 9:27](https://www.biblegateway.com/passage/?search=Luke%209%3A27&version=ESV)**), I think that considering someone needs to be born-again in order to see the Kingdom of God, Jesus could have been saying that some standing there would be born-again, have their old self die) and see the Kingdom of God at the moment of being born-again:
 
 -   **[John 8:51](https://biblehub.com/interlinear/john/8-51.htm) (Interlinear):** <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
@@ -433,6 +437,12 @@ even when it brings them to the place of recognising that they have sinned and t
 And since God gives a new spirit and heart and circumcises the heart so that a person will love Him and live, I think that saving faith even after having come initially to receive Jesus Christ and even after being born-again also continues to have the love of God completed in them:
 
 > **[I John 4:16-17](https://www.biblegateway.com/passage/?search=1%20John%204%3A16-17&version=ESV)** - So we have come to know and to believe the love that God has for us. God is love, and whoever abides in love abides in God, and God abides in him. By this is love perfected with us, so that we may have confidence for the day of judgment, because as he is so also are we in this world. (ESV)
+
+> **[Deuteronomy 30:6](https://www.biblegateway.com/passage/?search=Deuteronomy%2030%3A6&version=ESV)** - And the LORD your God will circumcise your heart and the heart of your offspring, so that you will love the LORD your God with all your heart and with all your soul, that you may live. (ESV)
+
+> **[Colossians 2:11-12](https://www.biblegateway.com/passage/?search=Colossians%202%3A11-12&version=ESV)** - In him also you were circumcised with a circumcision made without hands, by putting off the body of the flesh, by the circumcision of Christ, having been buried with him in baptism, in which you were also raised with him through faith in the powerful working of God, who raised him from the dead. (ESV)
+
+> **[Ezekiel 36:25-28](https://www.biblegateway.com/passage/?search=Ezekiel%2036%3A25-28&version=ESV)** - I will sprinkle clean water on you, and you shall be clean from all your uncleannesses, and from all your idols I will cleanse you. And I will give you a new heart, and a new spirit I will put within you. And I will remove the heart of stone from your flesh and give you a heart of flesh. And I will put my Spirit within you, and cause you to walk in my statutes and be careful to obey my rules. You shall dwell in the land that I gave to your fathers, and you shall be my people, and I will be your God. (ESV)
 
 Following Jesus, a person would be loving their family in Christ:
 
@@ -6230,6 +6240,8 @@ Jesus Christ's words here logically mean that entering the Kingdom of Heaven req
 > **[Romans 6:7](https://read.lsbible.org/?q=Romans+6)** - for he who has died has been justified [&#8203;<sup>(G1344 dedikaiōtai; has been freed/aquitted)</sup>](G1344) from sin.  (LSB)
 
 > **[Acts 13:38-39](https://www.biblegateway.com/passage/?search=Acts%2013%3A38-39&version=ESV)** - Let it be known to you therefore, brothers, that through this man forgiveness of sins is proclaimed to you, and by him everyone who believes is freed from everything from which you could not be freed by the law of Moses. (ESV)
+
+-   **Analogy:** Imagine a car which is missing the stearing wheel, the brake pads, the wheels are out of alignment, and various other problems. Before being born-again, a person laden with damage from sin can't keep the requirement of the law. It's like a the damaged car being unable to drive properly. Being born-again and receiving propitiation is like receiving replacement parts. And it's not wrong to instruct someone to endeavour to keep the requirement of the law, even when sharing the gospel. But no mere man can ransom the life of another and save them from the pit, and a person can't sustain keeping the requirement of the law before being born-again because they're still in slavery to sin. Sin empowered by the law kills the believer in Jesus but they are reborn because they believe in Jesus. And they can now keep the requirement of the law. It's still correct to instruct people down this path of endeavouring to love God and one's neighbour and abstain from committing sin. But it's crucially important to share the gospel too (i.e. intruct someone to put their faith and trust and love in Jesus Christ and His words).
 
 Without being born-again, we can't fulfill the righteous requirement of the Law of God. In fact, sin kills the person because the Law of God condemns sin. But if that person had faith in Jesus Christ then they are reborn of the Spirit. They are reborn in order have the righteous requirement of the Law fulfilled in them. A person doesn't go back "under" Law, but we are still obligated to keep the commandments of God which are to do with loving one-another:
 
@@ -19272,8 +19284,9 @@ God makes us born-again of the Spirit so that we are now "able" to please God.
 
 Through the gospel, God's living Word causes us to be born-again (receive a new heart and a new spirit):
 
-0 **[I Peter 1:3-5](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A3-5&version=ESV)** - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being guarded through faith for a salvation ready to be revealed in the last time. (ESV)
-\#+END\_QUOTE
+> **[I Peter 1:1-2](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A1-2&version=ESV)** - Peter, an apostle of Jesus Christ, To those who are elect exiles of the dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia, according to the foreknowledge of God the Father, **in the sanctification of the Spirit, for obedience to Jesus Christ and for sprinkling with his blood:** May grace and peace be multiplied to you. (ESV)
+
+> **[I Peter 1:3-5](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A3-5&version=ESV)** - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, **he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,** to an inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being guarded through faith for a salvation ready to be revealed in the last time. (ESV)
 
 > **[I Peter 1:23](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A23&version=ESV)** - since you have been born again, not of perishable seed but of imperishable, through the living and abiding word of God; (ESV)
 
@@ -25681,7 +25694,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org9463e38) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgc783f90) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -33098,7 +33111,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org385f9c0).
+I didn't know but it turned out to be the last day of my [sentence](#orgdebb5c7).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -62237,7 +62250,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org1a7df78)
+See: [33.4.1](#orgb3d0349)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -67843,6 +67856,55 @@ I also have not reneged on the committment I made in the letter I hand-wrote to 
 I forgive every involved in the court situation including the judges (both of them), the court staff, the law-enforcement and the other side of court who accused me,
 and any others directly involved in my brush with court, for any perceived wrongdoing wrong or otherwise.
 I do not hold a grudge. I'm committed to moving on. In mentioning it here I am not asking to have the conviction rescinded, but are clarifying my position and thoughts about it for posterity.
+
+-   **Journal <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-15 Tue 19:01&gt;</span></span>:** > I do not renege on the vow which I made to the Lord Jesus Christ. God knows my heart.
+    > I do not renege on the commitment which I made to the Dunedin court judge in the handwritten letter.
+    > I'm sorry to God for the bad things I have done.
+    > I am also sorry for any mistakes I have made after being born-again.
+    > I believe that God knows my heart.
+    > He is the one who examines me.
+    > I do not want any harm to come to others.
+    > I want to be delivered from the evil which has been attacking me.
+    > I want maximum allowable grace passed forward to others.
+    > Given the debt I have been forgiven, I certainly do not hold others accountable for any perceived wrongdoing done prior to my being born-again which was on on 2 April 2022. And even now I am not holding any grudges with anyone for any perceived wrongdoing which has happened after I was born-again.
+    > I cannot ransom another's life from the pit.
+    > I accepted the legal consequences that come with pleading guilty to the criminal charge.
+    > But where there are other downstream consequences that are not legal, or that I think are unjust, such as being unable to find work,
+    > I do not have to accepts those unjust consequences.
+    > I do not have to accept, for example, getting harassed by demons day after day being forcefully reminded of the pain of the committment which I have made when I'm occupied with loving God and my neighbour from faith Jesus and holding a good conscience.
+    > I do not have to accept the demonic harassment and I do not accept it.
+    > I feel as though Satan has set a trap for me to imprison me to punish me for acting in good faith in Jesus Christ.
+    > I made a vow which I do not take back, and I have the interests of others in mind.
+    > Sometimes it feels like I have a dagger in my heart from the grief, it is so painful.
+    > It feels like a wound that can't be healed.
+    > I have asked God to heal that wound. All things are possible for God, but for Shane it's as if God had made an exception,
+    > and has not yet liberated me from the prison of circumstance trying to prevent me from moving forward.
+    > Instead of receiving the healing I've asked for, I've felt as though from daily demonic harassment and oppression, as if I've been under a curse,
+    > my brand new soul been badly damaged, stretched and ripped by demons. How much emotional, spiritual, and even physical tribulation can a person take?
+    > I have felt so oppressed spiritually that my brand new soul has felt become very badly damaged.
+    > It's disgusting stuff. I have seen my new soul. It looks like a fabric of thin blue fire or electricity in the shape of a human body.
+    > And this brand new soul I have felt as though has been damaged.
+    > The painful memories also of situations caused from the extremely frequent trials and hindrances (**[Matthew 16:21-23](https://www.biblegateway.com/passage/?search=Matthew%2016%3A21-23&version=ESV)**, **[Romans 14:18-23](https://www.biblegateway.com/passage/?search=Romans%2014%3A18-23&version=ESV)**)
+    > from people who seem to be walking in the flesh and trying to push onto me very bad theology causing me to stumble at times has literally felt like
+    > I have been ferociously attacked by demons, observably.
+    > Before I was born-again I have felt pushed into committing sin by being unable to marry. I was stuck in sinful habits and selfishness.
+    > Now after being born-again, endeavouring to actually do the will of God from a sincere love for Jesus and desire to be faithful to Him,
+    > I have experienced lewd and antichrist harassing dreams and visions, and some sexual defilement,
+    > and being pushed into isolation etc. and this stuff preventing me from working and marrying had just continued
+    > and I have felt pressured and tempted into committing sin day after day with the demonic attacks that have been palpable, tactile, overt.
+    > Yet I've endeavoured to resist the evil as best as I can while waiting for God to do what He has promised, which includes I believe testifying of the Lord Jesus Christ.
+    > I want to be rescued. I'm absolutely sick of being put through this without hearing the promised testimony of Jesus Christ from Holy Spirit.
+    > I'm waiting on the salvation which has been promised. I can't tolerate living here in this world under these circumstances. Things have to change, I think:
+    
+    > **[I Peter 1:3-5](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A3-5&version=ESV)** - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, **he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,** to an inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being guarded through faith for a salvation ready to be revealed in the last time. (ESV)
+    
+    > **[Mark 13:13](https://www.biblegateway.com/passage/?search=Mark%2013%3A13&version=ESV)** - And you will be hated by all for my name's sake. But the one who endures to the end will be saved. (ESV)
+    
+    > **[Matthew 24:12-13](https://www.biblegateway.com/passage/?search=Matthew%2024%3A12-13&version=ESV)** - And because lawlessness will be increased, the love of many will grow cold. But the one who endures to the end will be saved. (ESV)
+    
+    > **[I John 3:2-4](https://www.biblegateway.com/passage/?search=1%20John%203%3A2-4&version=ESV)** - Beloved, we are God's children now, and what we will be has not yet appeared; but we know that <ins>when he appears we shall be like him, because we shall see him as he is.</ins> And **everyone who thus hopes in him purifies himself as he is pure**. Everyone who makes a practice of sinning also practices lawlessness; sin is lawlessness. (ESV)
+    
+    > **[Titus 2:11-13](https://www.biblegateway.com/passage/?search=Titus%202%3A11-13&version=ESV)** - For the grace of God has appeared, bringing **salvation for all people**, <ins>training us</ins> to **renounce ungodliness and worldly passions**, and to **live self-controlled, upright, and godly lives** <ins>in the present age</ins>, **waiting for our blessed hope**, the appearing of the glory of our great God and Savior Jesus Christ, (ESV)
 
 > **[II Thessalonians 1:4-10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%201%3A4-10&version=ESV)** - Therefore we ourselves boast about you in the churches of God for your steadfastness and faith in all your persecutions and in the afflictions that you are enduring. This is evidence of the righteous judgment of God, that you may be considered worthy of the kingdom of God, for which you are also suffering— since indeed God considers it just to repay with affliction those who afflict you, and to grant relief to you who are afflicted as well as to us, when the Lord Jesus is revealed from heaven with his mighty angels in flaming fire, inflicting vengeance on those who do not know God and on those who do not obey the gospel of our Lord Jesus. They will suffer the punishment of eternal destruction, away from the presence of the Lord and from the glory of his might, when he comes on that day to be glorified in his saints, and to be marveled at among all who have believed, because our testimony to you was believed. (ESV)
 
@@ -86316,7 +86378,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org1a7df78)
+See: [33.4.1](#orgb3d0349)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -89101,7 +89163,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org755b07c) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org66d9f2f) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -98760,7 +98822,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org755b07c) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org66d9f2f) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -100600,7 +100662,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org60d0c17)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgf265421)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
