@@ -12982,6 +12982,41 @@ the other is to be born again of the spirit:
   and you hear its sound, but you do not know where it comes from or where it goes. So it is with everyone who is
   born of the Spirit. (ESV)
 
+Without regeneration, trying to be cleansed from sin to no longer be enslaved to it is like trying to pull oneself
+up by their own bootstraps (i.e. it's impossible). What's needed is a "new heart" and a "new spirit". Repentance,
+turning away from sin, and towards faith in God does lead to this (Ezekiel 18:26-32). In doing the truth a person
+comes to Jesus (John 3:19-21, John 6:40-47). In abiding in Jesus' word, that person will be born-again (John
+8:31-32) and set free from committing sin. It's God's doing (I Corinthians 1:30), and it's by the blood of Jesus.
+
+  Deuteronomy 30:6 - And the LORD your God will circumcise your heart and the heart of your offspring, so that you
+  will love the LORD your God with all your heart and with all your soul, that you may live. (ESV)
+
+  Colossians 2:11-12 - In him also you were circumcised with a circumcision made without hands, by putting off the
+  body of the flesh, by the circumcision of Christ, having been buried with him in baptism, in which you were also
+  raised with him through faith in the powerful working of God, who raised him from the dead. (ESV)
+
+  Ezekiel 36:25-28 - I will sprinkle clean water on you, and you shall be clean from all your uncleannesses, and
+  from all your idols I will cleanse you. And I will give you a new heart, and a new spirit I will put within you.
+  And I will remove the heart of stone from your flesh and give you a heart of flesh. And I will put my Spirit
+  within you, and cause you to walk in my statutes and be careful to obey my rules. You shall dwell in the land
+  that I gave to your fathers, and you shall be my people, and I will be your God. (ESV)
+
+  Hebrews 9:22 - Indeed, under the law almost everything is purified with blood, and without the shedding of blood
+  there is no forgiveness of sins. (ESV)
+
+  I Peter 1:1-5 - Peter, an apostle of Jesus Christ, To those who are elect exiles of the dispersion in Pontus,
+  Galatia, Cappadocia, Asia, and Bithynia, according to the foreknowledge of God the Father, in the sanctification
+  of the Spirit, for obedience to Jesus Christ and for sprinkling with his blood: May grace and peace be
+  multiplied to you. Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has
+  caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an
+  inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being
+  guarded through faith for a salvation ready to be revealed in the last time. (ESV)
+
+  Hebrews 9:13-14 - For if the sprinkling of defiled persons with the blood of goats and bulls and with the ashes
+  of a heifer sanctifies for the purification of the flesh, how much more will the blood of Christ, who through
+  the eternal Spirit offered himself without blemish to God, purify our conscience from dead works to serve the
+  living God. (ESV)
+
 Analogy
 Trying to maintain flight in the Birdman competition reminds me of trying to practice righteousness before getting
 born-again because a person who has not been born-again can't sustain practicing righteousness perpetually. And
@@ -56285,6 +56320,12 @@ I am the life and the resurrection.
   hear thy words, but they will not do them: for with their mouth they shew much love, but their heart goeth after
   their covetousness. And, lo, thou art unto them as a very lovely song of one that hath a pleasant voice, and can
   play well on an instrument: for they hear thy words, but they do them not. (KJV)
+
+Without regeneration, trying to be cleansed from sin to no longer be enslaved to it is like trying to pull oneself
+up by their own bootstraps (i.e. it's impossible). What's needed is a "new heart" and a "new spirit". Repentance,
+turning away from sin, and towards faith in God does lead to this (Ezekiel 18:26-32). In doing the truth a person
+comes to Jesus (John 3:19-21, John 6:40-47). In abiding in Jesus' word, that person will be born-again (John
+8:31-32) and set free from committing sin. It's God's doing (I Corinthians 1:30), and it's by the blood of Jesus.
 
 I don't like it when teachers use language which contradicts Scripture. I think it may lead others to not trust
 what the Scripture says. This quote ("Jesus shows us that you also have to repent of even the very reason you ever
@@ -151079,11 +151120,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-15 Tue 21:43
+Date: 2026-12-16 Wed 08:25
 
 Author: Shane Mulligan
 
-Created: 2026-12-15 Tue 21:45
+Created: 2026-12-16 Wed 08:34
 
 Validate
 
