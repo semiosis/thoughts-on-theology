@@ -25694,7 +25694,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgc783f90) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org0a831b7) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -33111,7 +33111,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#orgdebb5c7).
+I didn't know but it turned out to be the last day of my [sentence](#org55b9843).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -62250,7 +62250,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#orgb3d0349)
+See: [33.4.1](#org3c8cdfc)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -67857,44 +67857,50 @@ I forgive every involved in the court situation including the judges (both of th
 and any others directly involved in my brush with court, for any perceived wrongdoing wrong or otherwise.
 I do not hold a grudge. I'm committed to moving on. In mentioning it here I am not asking to have the conviction rescinded, but are clarifying my position and thoughts about it for posterity.
 
--   **Journal <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-15 Tue 19:01&gt;</span></span>:** > I do not renege on the vow which I made to the Lord Jesus Christ. God knows my heart.
-    > I do not renege on the commitment which I made to the Dunedin court judge in the handwritten letter.
-    > I'm sorry to God for the bad things I have done.
-    > I am also sorry for any mistakes I have made after being born-again.
-    > I believe that God knows my heart.
-    > He is the one who examines me.
-    > I do not want any harm to come to others.
-    > I want to be delivered from the evil which has been attacking me.
-    > I want maximum allowable grace passed forward to others.
-    > Given the debt I have been forgiven, I certainly do not hold others accountable for any perceived wrongdoing done prior to my being born-again which was on on 2 April 2022. And even now I am not holding any grudges with anyone for any perceived wrongdoing which has happened after I was born-again.
-    > I cannot ransom another's life from the pit.
-    > I accepted the legal consequences that come with pleading guilty to the criminal charge.
-    > But where there are other downstream consequences that are not legal, or that I think are unjust, such as being unable to find work,
-    > I do not have to accepts those unjust consequences.
-    > I do not have to accept, for example, getting harassed by demons day after day being forcefully reminded of the pain of the committment which I have made when I'm occupied with loving God and my neighbour from faith Jesus and holding a good conscience.
-    > I do not have to accept the demonic harassment and I do not accept it.
-    > I feel as though Satan has set a trap for me to imprison me to punish me for acting in good faith in Jesus Christ.
-    > I made a vow which I do not take back, and I have the interests of others in mind.
-    > Sometimes it feels like I have a dagger in my heart from the grief, it is so painful.
-    > It feels like a wound that can't be healed.
-    > I have asked God to heal that wound. All things are possible for God, but for Shane it's as if God had made an exception,
-    > and has not yet liberated me from the prison of circumstance trying to prevent me from moving forward.
-    > Instead of receiving the healing I've asked for, I've felt as though from daily demonic harassment and oppression, as if I've been under a curse,
-    > my brand new soul been badly damaged, stretched and ripped by demons. How much emotional, spiritual, and even physical tribulation can a person take?
-    > I have felt so oppressed spiritually that my brand new soul has felt become very badly damaged.
-    > It's disgusting stuff. I have seen my new soul. It looks like a fabric of thin blue fire or electricity in the shape of a human body.
-    > And this brand new soul I have felt as though has been damaged.
-    > The painful memories also of situations caused from the extremely frequent trials and hindrances (**[Matthew 16:21-23](https://www.biblegateway.com/passage/?search=Matthew%2016%3A21-23&version=ESV)**, **[Romans 14:18-23](https://www.biblegateway.com/passage/?search=Romans%2014%3A18-23&version=ESV)**)
-    > from people who seem to be walking in the flesh and trying to push onto me very bad theology causing me to stumble at times has literally felt like
-    > I have been ferociously attacked by demons, observably.
-    > Before I was born-again I have felt pushed into committing sin by being unable to marry. I was stuck in sinful habits and selfishness.
-    > Now after being born-again, endeavouring to actually do the will of God from a sincere love for Jesus and desire to be faithful to Him,
-    > I have experienced lewd and antichrist harassing dreams and visions, and some sexual defilement,
-    > and being pushed into isolation etc. and this stuff preventing me from working and marrying had just continued
-    > and I have felt pressured and tempted into committing sin day after day with the demonic attacks that have been palpable, tactile, overt.
-    > Yet I've endeavoured to resist the evil as best as I can while waiting for God to do what He has promised, which includes I believe testifying of the Lord Jesus Christ.
-    > I want to be rescued. I'm absolutely sick of being put through this without hearing the promised testimony of Jesus Christ from Holy Spirit.
-    > I'm waiting on the salvation which has been promised. I can't tolerate living here in this world under these circumstances. Things have to change, I think:
+-   **Journal <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-15 Tue 19:01&gt;</span></span>:** I do not renege on the vow which I made to the Lord Jesus Christ. God knows my heart.
+    I do not renege on the commitment which I made to the Dunedin court judge in the handwritten letter.
+    I'm sorry to God for the bad things I have done.
+    I am also sorry for any mistakes I have made after being born-again.
+    I believe that God knows my heart.
+    He is the one who examines me.
+    I do not want any harm to come to others.
+    I want to be delivered from the evil which has been attacking me.
+    I want maximum allowable grace passed forward to others.
+    Given the debt I have been forgiven, I certainly do not hold others accountable for any perceived wrongdoing done prior to my being born-again which was on on 2 April 2022. And even now I am not holding any grudges with anyone for any perceived wrongdoing which has happened after I was born-again.
+    I cannot ransom another's life from the pit.
+    I accepted the legal consequences that come with pleading guilty to the criminal charge.
+    But where there are other downstream consequences that are not legal, or that I think are unjust, such as being unable to find work,
+    I do not have to accepts those unjust consequences.
+    I do not have to accept, for example, getting harassed by demons day after day being forcefully reminded of the pain of the committment which I have made when I'm occupied with loving God and my neighbour from faith Jesus and holding a good conscience.
+    I do not have to accept the demonic harassment and I do not accept it.
+    I feel as though Satan has set a trap for me to imprison me to punish me for acting in good faith in Jesus Christ.
+    I made a vow which I do not take back, and I have the interests of others in mind.
+    Sometimes it feels like I have a dagger in my heart from the grief, it is so painful.
+    It feels like a wound that can't be healed.
+    I have asked God to heal that wound. All things are possible for God, but for Shane it's as if God had made an exception,
+    and has not yet liberated me from the prison of circumstance trying to prevent me from moving forward.
+    Instead of receiving the healing I've asked for, I've felt as though from daily demonic harassment and oppression, as if I've been under a curse,
+    my brand new soul been badly damaged, stretched and ripped by demons. How much emotional, spiritual, and even physical tribulation can a person take?
+    I have felt so oppressed spiritually that my brand new soul has felt become very badly damaged.
+    It's disgusting stuff. I have seen my new soul. It looks like a fabric of thin blue fire or electricity in the shape of a human body.
+    And this brand new soul I have felt as though has been damaged.
+    The painful memories also of situations caused from the extremely frequent trials and hindrances (**[Matthew 16:21-23](https://www.biblegateway.com/passage/?search=Matthew%2016%3A21-23&version=ESV)**, **[Romans 14:18-23](https://www.biblegateway.com/passage/?search=Romans%2014%3A18-23&version=ESV)**)
+    from people who seem to be walking by the flesh with the carnal mind and trying to push onto me very bad theology causing me to stumble at times has literally felt like
+    I have been ferociously attacked by demons, observably.
+    Before I was born-again I have felt pushed into committing sin by being unable to marry. I was stuck in sinful habits and selfishness.
+    Now after being born-again, endeavouring to actually do the will of God from a sincere love for Jesus and desire to be faithful to Him,
+    I have experienced lewd and antichrist harassing dreams and visions, and some sexual defilement,
+    and being pushed into isolation etc. and this stuff preventing me from working and marrying had just continued
+    and I have felt pressured and tempted into committing sin day after day with the demonic attacks that have been palpable, tactile, overt,
+    but which are nothing to do with exposing any true desire that I might have for evil.
+    Truly, I have had lots of joy in God's commandments and in pursuing and maintaining holiness.
+    After getting born-again, I had exuberant joy feeling clean and restored and close to Jesus.
+    But despite being healed spiritually and having joy in pursuing holiness and love for neighbour, I was subsequently assailed non-stop with extreme frequency by demonic dreams depicting sexual explicit and illicit things, and with this sexual defilement (something trying to induce sensations of sexual intercourse over my body).
+    Yet I've endeavoured to resist the evil as best as I can while waiting for God to do what He has promised, which includes I believe testifying of the Lord Jesus Christ.
+    I want to be rescued. I'm absolutely sick of being put through this without hearing the promised testimony of Jesus Christ from Holy Spirit.
+    The issue for me is not unforgiveness but is, rather, the fact that despite forgiving, actually, and despite a concerted effort to do God's will, I have been tormented and oppressed nonetheless, which I thought was a fate reserved for the wicked and unforgiving rather than for those who love God. Just reading [II Peter 2:4-11](https://www.biblegateway.com/passage/?search=2%20Peter%202%3A4-11&version=ESV) makes me see how Satan might have been attempting to frame me as being one who "indulges in the lust of defiling passion" and who "despises authority". But the reality is that with my whole heart I have yield my life to Jesus for the sake of His gospel, giving up more and more for Jesus, and I have subsequently been attacked, cornered and oppressed day after day by demons anyway. And as I have endeavoured to learn and do God's will, something began to mess with my soul sexually too. Also, I have had to endure these things without receiving the testimony which Jesus promised. I hate my life and I wish God would do one of two things: Either simultaneously heal me, protect me from evil (as Jesus has prayed to Father God asking for His disciples and for those who will believe His disciples' word) and provide for the needs I have while I am in this world, or to simply give me a martyr's death and put me out of my misery and let me go to a better place which is not here. I have often imagined driving off or jumping off Lover's Leap. I've not yet felt remotely close to acting to do that though. But I despise my life and this situation I have been brought to. I feel as though my life has been ruined beyond repair and I want a new one. I'm not taking back the vow I made. And I hope that God does neither renege on His vows which He has made.
+    
+    > **[II Peter 2:4-11](https://www.biblegateway.com/passage/?search=2%20Peter%202%3A4-11&version=ESV)** - For if God did not spare angels when they sinned, but cast them into hell and committed them to chains of gloomy darkness to be kept until the judgment; if he did not spare the ancient world, but preserved Noah, a herald of righteousness, with seven others, when he brought a flood upon the world of the ungodly; if by turning the cities of Sodom and Gomorrah to ashes he condemned them to extinction, making them an example of what is going to happen to the ungodly; and **if he rescued righteous Lot, greatly distressed by the sensual conduct of the wicked (for as that righteous man lived among them day after day, he was tormenting his righteous soul over their lawless deeds that he saw and heard); then the Lord knows how to rescue the godly from trials, and to keep the unrighteous under punishment until the day of judgment,** and especially those who indulge in the lust of defiling passion and despise authority. Bold and willful, they do not tremble as they blaspheme the glorious ones, whereas angels, though greater in might and power, do not pronounce a blasphemous judgment against them before the Lord. (ESV)
     
     > **[I Peter 1:3-5](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A3-5&version=ESV)** - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, **he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,** to an inheritance that is imperishable, undefiled, and unfading, kept in heaven for you, who by God's power are being guarded through faith for a salvation ready to be revealed in the last time. (ESV)
     
@@ -86378,7 +86384,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#orgb3d0349)
+See: [33.4.1](#org3c8cdfc)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -89163,7 +89169,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org66d9f2f) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#orge5a198a) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -98822,7 +98828,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org66d9f2f) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#orge5a198a) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -100662,7 +100668,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgf265421)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org6e52742)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
