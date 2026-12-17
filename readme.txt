@@ -365,9 +365,19 @@ continue on in the teaching of Christ:
   darkness, but will have the light of life. (ESV)
 
 Jesus Christ has said that whoever is believing in Him, though they die, yet they will live. I believe this
-applies to when a person is born-again. I believe it also applies to a believer who has "fallen asleep" (I
-Thessalonians 4:13-18, Luke 8:52), or in other words who by the appearance of their earthly flesh have died but
-who are actually not dead:
+applies to when a person is born-again. I believe it also applies to a believer who has "fallen asleep" (Acts
+9:36-42, I Thessalonians 4:13-18, Luke 8:52), or in other words who by the appearance of their earthly flesh have
+died but who are actually not dead:
+
+  Acts 9:36-42 - Now there was in Joppa a disciple named Tabitha, which, translated, means Dorcas. She was full of
+  good works and acts of charity. In those days she became ill and died, and when they had washed her, they laid
+  her in an upper room. Since Lydda was near Joppa, the disciples, hearing that Peter was there, sent two men to
+  him, urging him, Please come to us without delay. So Peter rose and went with them. And when he arrived, they
+  took him to the upper room. All the widows stood beside him weeping and showing tunics and other garments that
+  Dorcas made while she was with them. But Peter put them all outside, and knelt down and prayed; and turning to
+  the body he said, Tabitha, arise. And she opened her eyes, and when she saw Peter she sat up. And he gave her
+  his hand and raised her up. Then calling the saints and widows, he presented her alive. And it became known
+  throughout all Joppa, and many believed in the Lord. (ESV)
 
   Luke 8:52 - And all were weeping and mourning for her, but he said, “Do not weep, for she is not dead but
   sleeping.” (ESV)
@@ -466,7 +476,7 @@ they were not born-again then they wouldn't be able to see the Kingdom of God:
   kingdom of God. (ESV)
 
 So a person who is believing in Jesus, although they die, they will yet live (i.e. get born-again). What does the
-faith which preceeds being born-again then look like? I think it looks like "continuing in Jesus' word."
+faith which precedes being born-again then look like? I think it looks like "continuing in Jesus' word."
 
   John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
   abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
@@ -1510,6 +1520,42 @@ blood God will require of them that are disobedient unto Him.
 2:2 Now He that raised Him from the dead will raise us also; if we do His will and walk in His commandments and
 love the things which He loved, abstaining from all unrighteousness, covetousness, love of money, evil speaking,
 false witness; not rendering evil for evil or railing for railing or blow for blow or cursing for cursing;
+
+Since baptism is an appeal to God for a good conscience through the resurrection of Jesus Christ, it's important
+to be walking in faith and keeping a good conscience, even after being baptised in water and after being
+born-again, since being born-again happens through the resurrection of Jesus Christ, and baptism corresponds to
+this:
+
+  I Peter 3:17-22 - For it is better to suffer for doing good, if that should be God's will, than for doing evil.
+  For Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God, being
+  put to death in the flesh but made alive in the spirit, in which he went and proclaimed to the spirits in
+  prison, because they formerly did not obey, when God's patience waited in the days of Noah, while the ark was
+  being prepared, in which a few, that is, eight persons, were brought safely through water. Baptism, which
+  corresponds to this, now saves you, not as a removal of dirt from the body but as an appeal to God for a good
+  conscience, through the resurrection of Jesus Christ, who has gone into heaven and is at the right hand of God,
+  with angels, authorities, and powers having been subjected to him. (ESV)
+
+We should then have Noah-like faith in God and in Jesus Christ His Son with the fear of God turning away from
+evil:
+
+  Genesis 7:1 - Then the LORD said to Noah, Go into the ark, you and all your household, for I have seen that you
+  are righteous before me in this generation. (ESV)
+
+  Philippians 2:15-16 - that you may be blameless and innocent, children of God without blemish in the midst of a
+  crooked and twisted generation, among whom you shine as lights in the world, holding fast to the word of life,
+  so that in the day of Christ I may be proud that I did not run in vain or labor in vain. (ESV)
+
+  II Peter 2:4-5,9 - For if God did not spare angels when they sinned, but cast them into hell and committed them
+  to chains of gloomy darkness to be kept until the judgment; if he did not spare the ancient world, but preserved
+  Noah, a herald of righteousness, with seven others, when he brought a flood upon the world of the ungodly; then
+  the Lord knows how to rescue the godly from trials, and to keep the unrighteous under punishment until the day
+  of judgment, (ESV)
+
+  Hebrews 11:7 - By faith Noah, being warned by God concerning events as yet unseen, in reverent fear constructed
+  an ark for the saving of his household. By this he condemned the world and became an heir of the righteousness
+  that comes by faith. (ESV)
+
+  Proverbs 3:7 - Be not wise in your own eyes; fear the LORD, and turn away from evil. (ESV)
 
 Journal <2026-12-02 Wed 12:26>
 
@@ -3947,8 +3993,10 @@ dirty plate, they clean the plate. Jesus is clean and cleans us. Jesus sanctifie
 is actually different from "committing sin". We can confess sin that we have (1 John 1:9) and should to be cleaned
 from it.
 
-Someone who is born-again has had their old self crucified, and has been set free from sin (Romans 6:6-8) in the
-sense that they now have the power to rule over sin and to put sinful desires to death.
+Someone who is born-again has had their old self crucified, and has been set free from sin (Romans 6:6-8). They
+now have the power to rule over sin (Romans 6:14-18) and to put sinful deeds (Romans 8:5-13) and desires
+(Colossians 3:1-10) to death. As they obey the teaching Romans 6:16-18 they are getting sanctified (Romans
+6:19-20).
 
   Proverbs 5:22 - The iniquities of the wicked ensnare him, and he is held fast in the cords of his sin. (ESV)
 
@@ -10549,17 +10597,43 @@ enter the Kingdom of God:
   proclaimed to you, and by him everyone who believes is freed from everything from which you could not be freed
   by the law of Moses. (ESV)
 
-Analogy
-Imagine a car which is missing the stearing wheel, the brake pads, the wheels are out of alignment, and various
-other problems. Before being born-again, a person laden with damage from sin can't keep the requirement of the
-law. It's like a the damaged car being unable to drive properly. Being born-again and receiving propitiation is
-like receiving replacement parts. And it's not wrong to instruct someone to endeavour to keep the requirement of
-the law, even when sharing the gospel. But no mere man can ransom the life of another and save them from the pit,
-and a person can't sustain keeping the requirement of the law before being born-again because they're still in
-slavery to sin. Sin empowered by the law kills the believer in Jesus but they are reborn because they believe in
-Jesus. And they can now keep the requirement of the law. It's still correct to instruct people down this path of
-endeavouring to love God and one's neighbour and abstain from committing sin. But it's crucially important to
-share the gospel too (i.e. intruct someone to put their faith and trust and love in Jesus Christ and His words).
+Limited analogy to describe how keeping the requirement of the law is to do with salvation and eternal life, but
+how faith in Jesus is needed in order to get born-again in order to do so
+I've used the analogy of a car before to refer to the flesh and getting born-again to be like having a new driver
+inside the car. That corresponds to how God said that He would put a new heart and spirit inside a person. But
+this time I want to use the concept of a car to make a different analogy describing how a Christian is empowered
+by God to abide by God's law. Imagine a car which is missing the stearing wheel, the brake pads, the wheels are
+out of alignment, and various other problems. Before being born-again, a person laden with damage from sin can't
+keep the requirement of the law, even from the heart. It's like a damaged car being unable to drive properly,
+swerving off course, unable to follow the road rules. Being born-again and receiving propitiation is a bit like
+receiving replacement parts from Jesus Christ the donor. The replacement parts are a new heart and a new spirit.
+It's not wrong to instruct someone to endeavour to keep the requirement of the law, even when sharing the gospel
+with others. But because of sin even in the inner nature of a person, that is the sinful heart (Jeremiah 17:9-10),
+a person can't love God with their whole heart to live and have eternal life, at least not without a heart
+transplant. But no mere man can ransom the life of another and save them from the pit, and so no mere person can
+conjure up the replacement parts or give God the price of a person's life. Before being born-again through the
+resurrection of Jesus, and whilst unbelieving, a person is still in slavery to sin. Sin empowered by the law kills
+the sinful believer in Jesus but they are reborn because they believe in Jesus. And it's the new person who can
+now keep the requirement of the law. It's still correct to instruct people to love God and one's neighbour and to
+abstain from committing sin. Jesus did not speak against doing so for eternal life (Luke 10:25-37). But it's
+crucially important to share the gospel too (i.e. intruct someone to put their faith and trust and love in Jesus
+Christ and His words) because when a believer dies, they yet will live (John 11:25-27). Jesus when instructing to
+love God and neighbour also instructed to follow Him.
+
+  Luke 10:25-28 - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to
+  inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, You shall
+  love the Lord your God with all your heart and with all your soul and with all your strength and with all your
+  mind, and your neighbor as yourself. And he said to him, You have answered correctly; do this, and you will
+  live. (ESV)
+
+  Mark 10:17-23 - And as he was setting out on his journey, a man ran up and knelt before him and asked him, Good
+  Teacher, what must I do to inherit eternal life? And Jesus said to him, Why do you call me good? No one is good
+  except God alone. You know the commandments: Do not murder, Do not commit adultery, Do not steal, Do not bear
+  false witness, Do not defraud, Honor your father and mother. And he said to him, Teacher, all these I have kept
+  from my youth. And Jesus, looking at him, loved him, and said to him, You lack one thing: go, sell all that you
+  have and give to the poor, and you will have treasure in heaven; and come, follow me. Disheartened by the
+  saying, he went away sorrowful, for he had great possessions. And Jesus looked around and said to his disciples,
+  How difficult it will be for those who have wealth to enter the kingdom of God! (ESV)
 
 Without being born-again, we can't fulfill the righteous requirement of the Law of God. In fact, sin kills the
 person because the Law of God condemns sin. But if that person had faith in Jesus Christ then they are reborn of
@@ -78879,8 +78953,7 @@ and I shall overcome; Yet not I, but through Christ in me
   John 11:25 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die, yet
   shall he live, (ESV)
 
-It's interesting the way this verse has been interpreted and some words removed. I want to do a more in-depth
-study on ages and generations.
+It's interesting the way this verse has been interpreted and some words removed.
 
   John 11:25-26 - Said to her - Jesus I am the resurrection and the life the [one] believing in Me even if he
   should die he will live and everyone - living and believing in Me never not shall die to the age Believe you
@@ -78937,6 +79010,51 @@ Strongs Code  Transliteration    Greek    Translation   Grammar
 ^G4100        pisteueis        πιστεύεις  Believe you  V-PIA-2S
 ^G3778        touto            τοῦτο ?    this         DPro-ANS
 ──────────────────────────────────────────────────────────────────
+
+  John 11:25-26 - 25 Jesus said to her, `I am the rising again, and the life; he who is believing in me, even if
+  he may die, shall live; 26 and every one who is living and believing in me shall not die–to the age; (YLT)
+
+I want to do a more in-depth study on ages and generations.
+
+  Colossians 1:26 (Interlinear)
+
+  ────────────────────────────────────────────────────────────────────────────────────
+   Strongs Code  Transliteration      Greek            Translation          Grammar
+  ────────────────────────────────────────────────────────────────────────────────────
+   G3588         to               τὸ              the                     Art-ANS
+   G3466         mystērion        μυστήριον       mystery                 N-ANS
+   G3588         to               τὸ              -                       Art-ANS
+   G613          apokekrymmenon   ἀποκεκρυμμένον  having been hidden      V-RPM/P-ANS
+   G575          apo              ἀπὸ             from                    Prep
+   G3588         tōn              τῶν             the                     Art-GMP
+   G165          aiōnōn           αἰώνων          ages                    N-GMP
+   G2532         kai              καὶ             and                     Conj
+   G575          apo              ἀπὸ             from                    Prep
+   G3588         tōn              τῶν             the                     Art-GFP
+   G1074         geneōn           γενεῶν ,        generations             N-GFP
+   G3568         nyn              νῦν             now                     Adv
+   G1161         de               δὲ              moreover                Conj
+   G5319         ephanerōthē      ἐφανερώθη       has been made manifest  V-AIP-3S
+   G3588         tois             τοῖς            to the                  Art-DMP
+   G40           hagiois          ἁγίοις          saints                  Adj-DMP
+   G846          autou            αὐτοῦ ;         of him                  PPro-GM3S
+  ────────────────────────────────────────────────────────────────────────────────────
+
+  Genesis 7:1 - Then the LORD said to Noah, Go into the ark, you and all your household, for I have seen that you
+  are righteous before me in this generation. (ESV)
+
+  Acts 14:15-17 - Men, why are you doing these things? We also are men, of like nature with you, and we bring you
+  good news, that you should turn from these vain things to a living God, who made the heaven and the earth and
+  the sea and all that is in them. In past generations he allowed all the nations to walk in their own ways. Yet
+  he did not leave himself without witness, for he did good by giving you rains from heaven and fruitful seasons,
+  satisfying your hearts with food and gladness. (ESV)
+
+  Philippians 2:15-16 - that you may be blameless and innocent, children of God without blemish in the midst of a
+  crooked and twisted generation, among whom you shine as lights in the world, holding fast to the word of life,
+  so that in the day of Christ I may be proud that I did not run in vain or labor in vain. (ESV)
+
+  Mark 9:19 - And he answered them, O faithless generation, how long am I to be with you? How long am I to bear
+  with you? Bring him to me. (ESV)
 
 6.1.6. The Way, the Truth and the Life
 
@@ -151120,11 +151238,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-16 Wed 08:25
+Date: 2026-12-17 Thu 12:28
 
 Author: Shane Mulligan
 
-Created: 2026-12-16 Wed 08:34
+Created: 2026-12-17 Thu 12:44
 
 Validate
 

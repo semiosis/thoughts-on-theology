@@ -196,7 +196,9 @@ Someone having faith in Jesus Christ and His words, though they die, yet they wi
 
 > **[John 8:12](https://www.biblegateway.com/passage/?search=John%208%3A12&version=ESV)** - Again Jesus spoke to them, saying, I am the light of the world. Whoever follows me will not walk in darkness, but will have the light of life. (ESV)
 
-Jesus Christ has said that whoever is believing in Him, though they die, yet they will live. I believe this applies to when a person is born-again. I believe it also applies to a believer who has "fallen asleep" (**[I Thessalonians 4:13-18](https://www.biblegateway.com/passage/?search=1%20Thessalonians%204%3A13-18&version=ESV)**, **[Luke 8:52](https://www.biblegateway.com/passage/?search=Luke%208%3A52&version=ESV)**), or in other words who by the appearance of their earthly flesh have died but who are actually not dead:
+Jesus Christ has said that whoever is believing in Him, though they die, yet they will live. I believe this applies to when a person is born-again. I believe it also applies to a believer who has "fallen asleep" (**[Acts 9:36-42](https://www.biblegateway.com/passage/?search=Acts%209%3A36-42&version=ESV)**, **[I Thessalonians 4:13-18](https://www.biblegateway.com/passage/?search=1%20Thessalonians%204%3A13-18&version=ESV)**, **[Luke 8:52](https://www.biblegateway.com/passage/?search=Luke%208%3A52&version=ESV)**), or in other words who by the appearance of their earthly flesh have died but who are actually not dead:
+
+> **[Acts 9:36-42](https://www.biblegateway.com/passage/?search=Acts%209%3A36-42&version=ESV)** - Now there was in Joppa a disciple named Tabitha, which, translated, means Dorcas. She was full of good works and acts of charity. In those days she became ill and died, and when they had washed her, they laid her in an upper room. Since Lydda was near Joppa, the disciples, hearing that Peter was there, sent two men to him, urging him, Please come to us without delay. So Peter rose and went with them. And when he arrived, they took him to the upper room. All the widows stood beside him weeping and showing tunics and other garments that Dorcas made while she was with them. But Peter put them all outside, and knelt down and prayed; and turning to the body he said, Tabitha, arise. And she opened her eyes, and when she saw Peter she sat up. And he gave her his hand and raised her up. Then calling the saints and widows, he presented her alive. And it became known throughout all Joppa, and many believed in the Lord. (ESV)
 
 > **[Luke 8:52](https://www.biblegateway.com/passage/?search=Luke%208%3A52&version=ESV)** - And all were weeping and mourning for her, but he said, *“Do not weep, for she is not dead but sleeping.”* (ESV)
 
@@ -408,7 +410,7 @@ I think that it is then implied that some of these standing around Jesus in [Luk
 > **[Luke 9:27](https://www.biblegateway.com/passage/?search=Luke%209%3A27&version=ESV)** - But I tell you truly, there are some standing here who will not taste death until they see the kingdom of God. (ESV)
 
 So a person who is believing in Jesus, although they die, they will yet live (i.e. get born-again).
-What does the faith which preceeds being born-again then look like?
+What does the faith which precedes being born-again then look like?
 I think it looks like "continuing in Jesus' word."
 
 > **[John 8:31-32](https://www.biblegateway.com/passage/?search=John%208%3A31-32&version=ESV)** - So Jesus said to the Jews who had believed [&#8203;<sup>(G4100 pepisteukotas; having believed)</sup>](G4100) in him, **If** you abide [&#8203;<sup>(G3306 meinēte; remain, abide, stay, continue, dwell, endure)</sup>](G3306) in my word, you are truly my disciples, and you will know the truth [&#8203;<sup>(G225 alētheia; truth, reality; i.e. walking in reality)</sup>](G225), and the truth will set you free. (ESV)
@@ -980,6 +982,22 @@ Indeed, even after being born-again by God's grace, we are instructed to do God'
     loved, abstaining from all unrighteousness, covetousness, love of
     money, evil speaking, false witness; not rendering evil for evil or
     railing for railing or blow for blow or cursing for cursing;
+
+Since baptism is an appeal to God for a good conscience through the resurrection of Jesus Christ, it's important to be walking in faith and keeping a good conscience, even after being baptised in water and after being born-again, since being born-again happens through the resurrection of Jesus Christ, and baptism corresponds to this:
+
+> **[I Peter 3:17-22](https://www.biblegateway.com/passage/?search=1%20Peter%203%3A17-22&version=ESV)** - For it is better to suffer for doing good, if that should be God's will, than for doing evil. For Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God, being put to death in the flesh but made alive in the spirit, in which he went and proclaimed to the spirits in prison, because they formerly did not obey, when God's patience waited in the days of Noah, while the ark was being prepared, in which a few, that is, eight persons, were brought safely through water. Baptism, which corresponds to this, now saves you, not as a removal of dirt from the body but as **an appeal to God for a good conscience, through the resurrection of Jesus Christ,** who has gone into heaven and is at the right hand of God, with angels, authorities, and powers having been subjected to him. (ESV)
+
+We should then have Noah-like faith in God and in Jesus Christ His Son with the fear of God turning away from evil:
+
+> **[Genesis 7:1](https://www.biblegateway.com/passage/?search=Genesis%207%3A1&version=ESV)** - Then the LORD said to Noah, Go into the ark, you and all your household, for I have seen that you are **righteous before me in this generation.** (ESV)
+
+> **[Philippians 2:15-16](https://www.biblegateway.com/passage/?search=Philippians%202%3A15-16&version=ESV)** - that you may be blameless and innocent, <ins>children of God without blemish</ins> in the midst of a crooked and twisted generation, among whom you shine as lights in the world, holding fast to the word of life, so that in the day of Christ I may be proud that I did not run in vain or labor in vain. (ESV)
+
+> **[II Peter 2:4-5,9](https://www.biblegateway.com/passage/?search=2%20Peter%202%3A4-5%2C9&version=ESV)** - For if God did not spare angels when they sinned, but cast them into hell and committed them to chains of gloomy darkness to be kept until the judgment; if he did not spare the ancient world, but preserved Noah, a herald of righteousness, with seven others, when he brought a flood upon the world of the ungodly; then the Lord knows how to rescue the godly from trials, and to keep the unrighteous under punishment until the day of judgment, (ESV)
+
+> **[Hebrews 11:7](https://www.biblegateway.com/passage/?search=Hebrews%2011%3A7&version=ESV)** - By faith Noah, being warned by God concerning events as yet unseen, in reverent fear constructed an ark for the saving of his household. By this he condemned the world and became an heir of the righteousness that comes by faith. (ESV)
+
+> **[Proverbs 3:7](https://www.biblegateway.com/passage/?search=Proverbs%203%3A7&version=ESV)** - Be not wise in your own eyes; fear the LORD, and turn away from evil. (ESV)
 
 -   **Journal <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-02 Wed 12:26&gt;</span></span>:** While a person can't "work their way to heaven on their own merit apart from Jesus' merit",
     I think that a person comes to Jesus by practicing the truth, learning from Father God (**[Matthew 21:24-32](https://www.biblegateway.com/passage/?search=Matthew%2021%3A24-32&version=ESV)**, **[John 5:42-47](https://www.biblegateway.com/passage/?search=John%205%3A42-47&version=ESV)**, [John 6:45](https://www.biblegateway.com/passage/?search=John%206%3A45&version=ESV)),
@@ -2678,7 +2696,7 @@ Someone who is sinning (caught in transgression as [Galatians 6:1](https://www.b
 
 When a person uses a dirty towel on a clean plate, they dirty the plate. When a person uses a clean towel on a dirty plate, they clean the plate. Jesus is clean and cleans us. Jesus sanctifies us. 'Having sin' (**[I John 1:6-10](https://www.biblegateway.com/passage/?search=1%20John%201%3A6-10&version=ESV)**) is actually different from "committing sin". We can confess sin that we have (**[1 John 1:9](https://www.biblegateway.com/passage/?search=1%20John%201%3A9&version=ESV)**) and should to be cleaned from it.
 
-Someone who is born-again has had their old self crucified, and has been set free from sin (**[Romans 6:6-8](https://www.biblegateway.com/passage/?search=Romans%206%3A6-8&version=ESV)**) in the sense that they now have the power to rule over sin and to put sinful desires to death.
+Someone who is born-again has had their old self crucified, and has been set free from sin (**[Romans 6:6-8](https://www.biblegateway.com/passage/?search=Romans%206%3A6-8&version=ESV)**). They now have the power to rule over sin (**[Romans 6:14-18](https://www.biblegateway.com/passage/?search=Romans%206%3A14-18&version=ESV)**) and to put sinful deeds (**[Romans 8:5-13](https://www.biblegateway.com/passage/?search=Romans%208%3A5-13&version=ESV)**) and desires (**[Colossians 3:1-10](https://www.biblegateway.com/passage/?search=Colossians%203%3A1-10&version=ESV)**) to death. As they obey the teaching **[Romans 6:16-18](https://www.biblegateway.com/passage/?search=Romans%206%3A16-18&version=ESV)** they are getting sanctified (**[Romans 6:19-20](https://www.biblegateway.com/passage/?search=Romans%206%3A19-20&version=ESV)**).
 
 > **[Proverbs 5:22](https://www.biblegateway.com/passage/?search=Proverbs%205%3A22&version=ESV)** - The iniquities of the wicked ensnare him, and he is held fast in the cords of his sin. (ESV)
 
@@ -6241,7 +6259,11 @@ Jesus Christ's words here logically mean that entering the Kingdom of Heaven req
 
 > **[Acts 13:38-39](https://www.biblegateway.com/passage/?search=Acts%2013%3A38-39&version=ESV)** - Let it be known to you therefore, brothers, that through this man forgiveness of sins is proclaimed to you, and by him everyone who believes is freed from everything from which you could not be freed by the law of Moses. (ESV)
 
--   **Analogy:** Imagine a car which is missing the stearing wheel, the brake pads, the wheels are out of alignment, and various other problems. Before being born-again, a person laden with damage from sin can't keep the requirement of the law. It's like a the damaged car being unable to drive properly. Being born-again and receiving propitiation is like receiving replacement parts. And it's not wrong to instruct someone to endeavour to keep the requirement of the law, even when sharing the gospel. But no mere man can ransom the life of another and save them from the pit, and a person can't sustain keeping the requirement of the law before being born-again because they're still in slavery to sin. Sin empowered by the law kills the believer in Jesus but they are reborn because they believe in Jesus. And they can now keep the requirement of the law. It's still correct to instruct people down this path of endeavouring to love God and one's neighbour and abstain from committing sin. But it's crucially important to share the gospel too (i.e. intruct someone to put their faith and trust and love in Jesus Christ and His words).
+-   **Limited analogy to describe how keeping the requirement of the law is to do with salvation and eternal life, but how faith in Jesus is needed in order to get born-again in order to do so:** I've used the analogy of a car before to refer to the flesh and getting born-again to be like having a new driver inside the car. That corresponds to how God said that He would put a new heart and spirit inside a person. But this time I want to use the concept of a car to make a different analogy describing how a Christian is empowered by God to abide by God's law. Imagine a car which is missing the stearing wheel, the brake pads, the wheels are out of alignment, and various other problems. Before being born-again, a person laden with damage from sin can't keep the requirement of the law, even from the heart. It's like a damaged car being unable to drive properly, swerving off course, unable to follow the road rules. Being born-again and receiving propitiation is a bit like receiving replacement parts from Jesus Christ the donor. The replacement parts are a new heart and a new spirit. It's not wrong to instruct someone to endeavour to keep the requirement of the law, even when sharing the gospel with others. But because of sin even in the inner nature of a person, that is the sinful heart (**[Jeremiah 17:9-10](https://www.biblegateway.com/passage/?search=Jeremiah%2017%3A9-10&version=ESV)**), a person can't love God with their whole heart to live and have eternal life, at least not without a heart transplant. But no mere man can ransom the life of another and save them from the pit, and so no mere person can conjure up the replacement parts or give God the price of a person's life. Before being born-again through the resurrection of Jesus, and whilst unbelieving, a person is still in slavery to sin. Sin empowered by the law kills the sinful believer in Jesus but they are reborn because they believe in Jesus. And it's the new person who can now keep the requirement of the law. It's still correct to instruct people to love God and one's neighbour and to abstain from committing sin. Jesus did not speak against doing so for eternal life (**[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)**). But it's crucially important to share the gospel too (i.e. intruct someone to put their faith and trust and love in Jesus Christ and His words) because when a believer dies, they yet will live (**[John 11:25-27](https://www.biblegateway.com/passage/?search=John%2011%3A25-27&version=ESV)**). Jesus when instructing to love God and neighbour also instructed to follow Him.
+
+> **[Luke 10:25-28](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-28&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him, You have answered correctly; do this, and you will live. (ESV)
+
+> **[Mark 10:17-23](https://www.biblegateway.com/passage/?search=Mark%2010%3A17-23&version=ESV)** - And as he was setting out on his journey, a man ran up and knelt before him and asked him, Good Teacher, what must I do to inherit eternal life? And Jesus said to him, Why do you call me good? No one is good except God alone. You know the commandments: Do not murder, Do not commit adultery, Do not steal, Do not bear false witness, Do not defraud, Honor your father and mother. And he said to him, Teacher, all these I have kept from my youth. And Jesus, looking at him, loved him, and said to him, You lack one thing: go, sell all that you have and give to the poor, and you will have treasure in heaven; and come, follow me. Disheartened by the saying, he went away sorrowful, for he had great possessions. And Jesus looked around and said to his disciples, How difficult it will be for those who have wealth to enter the kingdom of God! (ESV)
 
 Without being born-again, we can't fulfill the righteous requirement of the Law of God. In fact, sin kills the person because the Law of God condemns sin. But if that person had faith in Jesus Christ then they are reborn of the Spirit. They are reborn in order have the righteous requirement of the Law fulfilled in them. A person doesn't go back "under" Law, but we are still obligated to keep the commandments of God which are to do with loving one-another:
 
@@ -25708,7 +25730,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org542348a) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org6c93010) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -33125,7 +33147,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org7459cca).
+I didn't know but it turned out to be the last day of my [sentence](#org6f8c7d7).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -54098,7 +54120,6 @@ Believing Father God Jehovah, loving Him, obeying His commandments, loving and o
 > **[John 11:25](https://www.biblegateway.com/passage/?search=John%2011%3A25&version=ESV)** - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die, yet shall he live, (ESV)
 
 It's interesting the way this verse has been interpreted and some words removed.
-I want to do a more in-depth study on ages and generations.
 
 > **[John 11:25-26](https://biblehub.com/interlinear/john/11-25.htm)** - Said to her - Jesus I am the resurrection and the life the [one] believing in Me even if he should die he will live and everyone - living and believing in Me never not shall die <ins>to the age</ins> Believe you this (Interlinear)
 
@@ -54463,6 +54484,197 @@ I want to do a more in-depth study on ages and generations.
     </tr>
     </tbody>
     </table>
+
+> **[John 11:25-26](https://www.biblegateway.com/passage/?search=John%2011%3A25-26&version=ESV)** - 25 Jesus said to her, \`I am the rising again, and the life; he who is believing in me, even if he may die, shall live; 26 and every one who is living and believing in me shall not die&#x2013;to the age; (YLT)
+
+I want to do a more in-depth study on ages and generations.
+
+> -   **[Colossians 1:26](https://biblehub.com/interlinear/colossians/1-26.htm) (Interlinear):** <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+>     
+>     
+>     <colgroup>
+>     <col  class="org-left" />
+>     
+>     <col  class="org-left" />
+>     
+>     <col  class="org-left" />
+>     
+>     <col  class="org-left" />
+>     
+>     <col  class="org-left" />
+>     </colgroup>
+>     <thead>
+>     <tr>
+>     <th scope="col" class="org-left">Strongs Code</th>
+>     <th scope="col" class="org-left">Transliteration</th>
+>     <th scope="col" class="org-left">Greek</th>
+>     <th scope="col" class="org-left">Translation</th>
+>     <th scope="col" class="org-left">Grammar</th>
+>     </tr>
+>     </thead>
+>     
+>     <tbody>
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+>     <td class="org-left">to</td>
+>     <td class="org-left">τὸ</td>
+>     <td class="org-left">the</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/art-ans.htm">Art-ANS</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3466/kjv/tr/0-1/">G3466</a></td>
+>     <td class="org-left">mystērion</td>
+>     <td class="org-left">μυστήριον</td>
+>     <td class="org-left">mystery</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/n-ans.htm">N-ANS</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+>     <td class="org-left">to</td>
+>     <td class="org-left">τὸ</td>
+>     <td class="org-left">-</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/art-ans.htm">Art-ANS</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g613/kjv/tr/0-1/">G613</a></td>
+>     <td class="org-left">apokekrymmenon</td>
+>     <td class="org-left">ἀποκεκρυμμένον</td>
+>     <td class="org-left">having been hidden</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/v-rpm%2Fp-ans.htm">V-RPM/P-ANS</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g575/kjv/tr/0-1/">G575</a></td>
+>     <td class="org-left">apo</td>
+>     <td class="org-left">ἀπὸ</td>
+>     <td class="org-left">from</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+>     <td class="org-left">tōn</td>
+>     <td class="org-left">τῶν</td>
+>     <td class="org-left">the</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/art-gmp.htm">Art-GMP</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g165/kjv/tr/0-1/">G165</a></td>
+>     <td class="org-left"><b>aiōnōn</b></td>
+>     <td class="org-left">αἰώνων</td>
+>     <td class="org-left">ages</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/n-gmp.htm">N-GMP</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2532/kjv/tr/0-1/">G2532</a></td>
+>     <td class="org-left">kai</td>
+>     <td class="org-left">καὶ</td>
+>     <td class="org-left">and</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g575/kjv/tr/0-1/">G575</a></td>
+>     <td class="org-left">apo</td>
+>     <td class="org-left">ἀπὸ</td>
+>     <td class="org-left">from</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+>     <td class="org-left">tōn</td>
+>     <td class="org-left">τῶν</td>
+>     <td class="org-left">the</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/art-gfp.htm">Art-GFP</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1074/kjv/tr/0-1/">G1074</a></td>
+>     <td class="org-left"><b>geneōn</b></td>
+>     <td class="org-left">γενεῶν ,</td>
+>     <td class="org-left">generations</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/n-gfp.htm">N-GFP</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3568/kjv/tr/0-1/">G3568</a></td>
+>     <td class="org-left">nyn</td>
+>     <td class="org-left">νῦν</td>
+>     <td class="org-left">now</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/adv.htm">Adv</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1161/kjv/tr/0-1/">G1161</a></td>
+>     <td class="org-left">de</td>
+>     <td class="org-left">δὲ</td>
+>     <td class="org-left">moreover</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5319/kjv/tr/0-1/">G5319</a></td>
+>     <td class="org-left">ephanerōthē</td>
+>     <td class="org-left">ἐφανερώθη</td>
+>     <td class="org-left">has been made manifest</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/v-aip-3s.htm">V-AIP-3S</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+>     <td class="org-left">tois</td>
+>     <td class="org-left">τοῖς</td>
+>     <td class="org-left">to the</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/art-dmp.htm">Art-DMP</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g40/kjv/tr/0-1/">G40</a></td>
+>     <td class="org-left">hagiois</td>
+>     <td class="org-left">ἁγίοις</td>
+>     <td class="org-left">saints</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/adj-dmp.htm">Adj-DMP</a></td>
+>     </tr>
+>     
+>     
+>     <tr>
+>     <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g846/kjv/tr/0-1/">G846</a></td>
+>     <td class="org-left">autou</td>
+>     <td class="org-left">αὐτοῦ ;</td>
+>     <td class="org-left">of him</td>
+>     <td class="org-left"><a href="https://biblehub.com/grammar/ppro-gm3s.htm">PPro-GM3S</a></td>
+>     </tr>
+>     </tbody>
+>     </table>
+
+> **[Genesis 7:1](https://www.biblegateway.com/passage/?search=Genesis%207%3A1&version=ESV)** - Then the LORD said to Noah, Go into the ark, you and all your household, for I have seen that you are righteous before me in this generation. (ESV)
+
+> **[Acts 14:15-17](https://www.biblegateway.com/passage/?search=Acts%2014%3A15-17&version=ESV)** - Men, why are you doing these things? We also are men, of like nature with you, and we bring you good news, that you should turn from these vain things to a living God, who made the heaven and the earth and the sea and all that is in them. **In past generations he allowed all the nations to walk in their own ways.** Yet he did not leave himself without witness, for he did good by giving you rains from heaven and fruitful seasons, satisfying your hearts with food and gladness. (ESV)
+
+> **[Philippians 2:15-16](https://www.biblegateway.com/passage/?search=Philippians%202%3A15-16&version=ESV)** - that you may be blameless and innocent, <ins>children of God without blemish</ins> in the midst of a crooked and twisted generation, among whom you shine as lights in the world, holding fast to the word of life, so that in the day of Christ I may be proud that I did not run in vain or labor in vain. (ESV)
+
+> **[Mark 9:19](https://www.biblegateway.com/passage/?search=Mark%209%3A19&version=ESV)** - And he answered them, O faithless generation, how long am I to be with you? How long am I to bear with you? Bring him to me. (ESV)
 
 
 ### The Way, the Truth and the Life
@@ -62266,7 +62478,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org62e32bc)
+See: [33.4.1](#orgdddc524)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -86400,7 +86612,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org62e32bc)
+See: [33.4.1](#orgdddc524)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -89185,7 +89397,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org4ef6099) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org92afb43) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -98844,7 +99056,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org4ef6099) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org92afb43) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -100684,7 +100896,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org4a2f838)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orge78c950)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
