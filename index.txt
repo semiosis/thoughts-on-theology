@@ -34,6 +34,11 @@ us into Christ (I Corinthians 1:30) but we must remain in Him (John 15:1-6):
   you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
   free. (ESV)
 
+  Colossians 3:16-17 - Let the word of Christ dwell in you richly, teaching and admonishing one another in all
+  wisdom, singing psalms and hymns and spiritual songs, with thankfulness in your hearts to God. And whatever you
+  do, in word or deed, do everything in the name of the Lord Jesus, giving thanks to God the Father through him.
+  (ESV)
+
   John 10:4-5 - When he has brought out all his own, he goes before them, and the sheep follow him, for they know
   his voice. A stranger they will not follow, but they will flee from him, for they do not know the voice of
   strangers. (ESV)
@@ -152,6 +157,11 @@ The Gospel is Jesus Christ and His words and His deeds!
   Mark 1:14-15 - Now after John was arrested, Jesus came into Galilee, proclaiming the gospel of God, and saying,
   “The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.” (ESV)
 
+  Colossians 3:16-17 - Let the word of Christ dwell in you richly, teaching and admonishing one another in all
+  wisdom, singing psalms and hymns and spiritual songs, with thankfulness in your hearts to God. And whatever you
+  do, in word or deed, do everything in the name of the Lord Jesus, giving thanks to God the Father through him.
+  (ESV)
+
 Imitating God, imitating His love, we should bear with people in hope that they will repent and put their faith in
 Jesus. Jesus Christ says in Revelation, "I gave her time to repent." (Revelation of John 2:21) God giving us time
 to repent is grace.
@@ -246,6 +256,17 @@ And to remain abiding within Jesus Christ's teachings including His commandmnts 
 
   II John 1:9 - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have God.
   Whoever abides in the teaching has both the Father and the Son. (ESV)
+
+  Colossians 3:16-17 - Let the word of Christ dwell in you richly, teaching and admonishing one another in all
+  wisdom, singing psalms and hymns and spiritual songs, with thankfulness in your hearts to God. And whatever you
+  do, in word or deed, do everything in the name of the Lord Jesus, giving thanks to God the Father through him.
+  (ESV)
+
+  Colossians 4:12 - Epaphras, who is one of you, a servant of Christ Jesus, greets you, always struggling on your
+  behalf in his prayers, that you may stand mature and fully assured in all the will of God. (ESV)
+
+  I John 3:21-22 - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask
+  we receive from him, because we keep his commandments and do what pleases him. (ESV)
 
 I think that if a person isn't believing then they need to simply repent (change their mind) and believe, and
 continue to believe and hold fast to the truth of God's word, treasuring God's word and trusting it in their heart
@@ -647,6 +668,10 @@ Being "made alive" is a gift that is gifted to us to save us from being enslaved
   hath life age-during, and to judgment he doth not come (G2064 erchomai), but hath passed (G3327 metabain;
   changes place; From meta and the base of basis; to change place – depart, go, pass, remove.) out of the death to
   the life. (YLT)
+
+  Colossians 2:13-14 - And you, who were dead in your trespasses and the uncircumcision of your flesh, God made
+  alive together with him, having forgiven us all our trespasses, by canceling the record of debt that stood
+  against us with its legal demands. This he set aside, nailing it to the cross. (ESV)
 
 We receive grace from God which is the mercy we receive that leads to eternal life. I believe I received that
 grace when I was born-again:
@@ -1693,6 +1718,9 @@ Christ is condemned:
   believes in him receives forgiveness of sins through his name.” ^44 While Peter was still saying these things,
   the Holy Spirit fell on all who heard the word. ^45 And the believers from among the circumcised who had come
   with Peter were amazed, because the gift of the Holy Spirit was poured out even on the Gentiles. (ESV)
+
+  Colossians 1:28 - Him we proclaim, warning everyone and teaching everyone with all wisdom, that we may present
+  everyone mature in Christ. (ESV)
 
   Matthew 19:16-22 - ^16 And behold, a man came up to him, saying, “Teacher, what good deed must I do to have
   eternal life?” ^17 And he said to him, “Why do you ask me about what is good? There is only one who is good. If
@@ -3478,6 +3506,15 @@ Jesus to save them but not yet having entered the Heavenly Jerusalem per-se:
   Hebrews 9:27-28 - And just as it is appointed for man to die once, and after that comes judgment, so Christ,
   having been offered once to bear the sins of many, will appear a second time, not to deal with sin but to save
   those who are eagerly waiting for him. (ESV)
+
+  Acts 10:41-44 - not to all the people but to us who had been chosen by God as witnesses, who ate and drank with
+  him after he rose from the dead. And he commanded us to preach to the people and to testify that he is the one
+  appointed by God to be judge of the living and the dead. To him all the prophets bear witness that everyone who
+  believes in him receives forgiveness of sins through his name. While Peter was still saying these things, the
+  Holy Spirit fell on all who heard the word. (ESV)
+
+  Colossians 1:28 - Him we proclaim, warning everyone and teaching everyone with all wisdom, that we may present
+  everyone mature in Christ. (ESV)
 
   II Corinthians 7:1 - Since we have these promises, beloved, let us cleanse ourselves from every defilement of
   body and spirit, bringing holiness to completion in the fear of God. (ESV)
@@ -5464,6 +5501,21 @@ Someone who is learning from Father God, coming to Jesus, still belongs to Jesus
   world, but they are in the world, and I am coming to you. Holy Father, keep them in your name, which you have
   given me, that they may be one, even as we are one. (ESV)
 
+Jesus wont cast out a person who is learning from God. Someone doing Jesus' words is someone really understands
+Jesus' word:
+
+  Jn 6:37,44,64-65 - All that the Father gives me will come to me, and whoever comes to me I will never cast out.
+  No one can come to me unless the Father who sent me draws him. And I will raise him up on the last day. But
+  there are some of you who do not believe. (For Jesus knew from the beginning who those were who did not believe,
+  and who it was who would betray him.) And he said, This is why I told you that no one can come to me unless it
+  is granted him by the Father. (ESV)
+
+  Psalms 111:10 - The fear of the Lord is the beginning of wisdom; all those who practice it have a good
+  understanding. His praise endures forever! (ESV)
+
+  Matthew 13:19 - When anyone hears the word of the kingdom and does not understand it, the evil one comes and
+  snatches away what has been sown in his heart. This is what was sown along the path. (ESV)
+
 The Lord Jesus Christ's words have not passed away. Jesus prayed that Father God would keep His disciples from the
 evil one while they are in the world:
 
@@ -5673,6 +5725,27 @@ lə·hiṯ·pā·’êr.)
 Jesus taught words from His Father, and so a person receiving Jesus and His words, or the words of God that have
 been spoken about Him, come to Jesus.
 
+  Colossians 3:16-17 - Let the word of Christ dwell in you richly, teaching and admonishing one another in all
+  wisdom, singing psalms and hymns and spiritual songs, with thankfulness in your hearts to God. And whatever you
+  do, in word or deed, do everything in the name of the Lord Jesus, giving thanks to God the Father through him.
+  (ESV)
+
+  John 6:68 - Simon Peter answered him, Lord, to whom shall we go? You have the words of eternal life, (ESV)
+
+  John 5:24 - Truly, truly, I say to you, whoever hears my word and believes him who sent me has eternal life. He
+  does not come into judgment, but has passed from death to life. (ESV)
+
+  John 5:46-47 - If you believed Moses, you would believe me; for he wrote of me. But if you do not believe his
+  writings, how will you believe my words? (ESV)
+
+  Luke 6:45-49 - The good person out of the good treasure of his heart produces good, and the evil person out of
+  his evil treasure produces evil, for out of the abundance of the heart his mouth speaks. Why do you call me
+  Lord, Lord, and not do what I tell you? Everyone who comes to me and hears my words and does them, I will show
+  you what he is like: he is like a man building a house, who dug deep and laid the foundation on the rock. And
+  when a flood arose, the stream broke against that house and could not shake it, because it had been well built.
+  But the one who hears and does not do them is like a man who built a house on the ground without a foundation.
+  When the stream broke against it, immediately it fell, and the ruin of that house was great. (ESV)
+
 We need to have the "love of God" in us:
 
   John 5:37-42 - And the Father who sent me has himself borne witness about me. His voice you have never heard,
@@ -5680,6 +5753,21 @@ We need to have the "love of God" in us:
   he has sent. You search the Scriptures because you think that in them you have eternal life; and it is they that
   bear witness about me, yet you refuse to come to me that you may have life. I do not receive glory from people.
   But I know that you do not have the love of God within you. (ESV)
+
+Jesus wont cast out a person who is learning from God. Someone doing Jesus' words is someone really understands
+Jesus' word:
+
+  Jn 6:37,44,64-65 - All that the Father gives me will come to me, and whoever comes to me I will never cast out.
+  No one can come to me unless the Father who sent me draws him. And I will raise him up on the last day. But
+  there are some of you who do not believe. (For Jesus knew from the beginning who those were who did not believe,
+  and who it was who would betray him.) And he said, This is why I told you that no one can come to me unless it
+  is granted him by the Father. (ESV)
+
+  Psalms 111:10 - The fear of the Lord is the beginning of wisdom; all those who practice it have a good
+  understanding. His praise endures forever! (ESV)
+
+  Matthew 13:19 - When anyone hears the word of the kingdom and does not understand it, the evil one comes and
+  snatches away what has been sown in his heart. This is what was sown along the path. (ESV)
 
 It's not possible to come to Jesus by committing sin. We have to come to Jesus Christ is faith, and as it's by
 faith then it's not by committing sin. So we come to Jesus with sin, sure, but not by committing sin. It's not
@@ -151238,11 +151326,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-17 Thu 12:28
+Date: 2026-12-17 Thu 21:02
 
 Author: Shane Mulligan
 
-Created: 2026-12-17 Thu 12:44
+Created: 2026-12-17 Thu 21:10
 
 Validate
 
