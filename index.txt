@@ -268,6 +268,18 @@ And to remain abiding within Jesus Christ's teachings including His commandmnts 
   I John 3:21-22 - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask
   we receive from him, because we keep his commandments and do what pleases him. (ESV)
 
+  I Thessalonians 4:2-12 - For you know what commandments we gave you by the authority of the Lord Jesus. For this
+  is the will of God, your sanctification; that is, that you abstain from sexual immorality; that each of you know
+  how to possess his own vessel in sanctification and honor, not in lustful passion, like the Gentiles who do not
+  know God; and that no man transgress and defraud his brother in the matter because the Lord is the avenger in
+  all these things, just as we also told you before and solemnly warned you. For God has not called us for the
+  purpose of impurity, but in sanctification. So, he who rejects this is not rejecting man but the God who gives
+  His Holy Spirit to you. Now as to the love of the brethren, you have no need for anyone to write to you, for*
+  you yourselves are taught by God to love one another;* for indeed you do practice it toward all the brethren who
+  are in all Macedonia. But we urge you, brethren, to excel still more, and to make it your ambition to lead a
+  quiet life and attend to your own business and work with your hands, just as we commanded you, so that you will
+  behave properly toward outsiders and not be in any need. (NASB)
+
 I think that if a person isn't believing then they need to simply repent (change their mind) and believe, and
 continue to believe and hold fast to the truth of God's word, treasuring God's word and trusting it in their heart
 heart and keep a trusting Jesus' words, continuing to abide in Jesus' word, and if they do so then they will be
@@ -1096,6 +1108,13 @@ had the faith to still call his father 'father', yet considered himself unworthy
 similarly call upon God as their father, yet acknowledging that they have sinned, have stopped the lawlessness
 they were working and cry out to God for mercy (like the Israelites did in Judges 10:10-15).
 
+  Joel 2:11-14 - The LORD utters his voice before his army, for his camp is exceedingly great; he who executes his
+  word is powerful. For the day of the LORD is great and very awesome; who can endure it? Yet even now, declares
+  the LORD, return to me with all your heart, with fasting, with weeping, and with mourning; and rend your hearts
+  and not your garments. Return to the LORD, your God, for he is gracious and merciful, slow to anger, and
+  abounding in steadfast love; and he relents over disaster. Who knows whether he will not turn and relent, and
+  leave a blessing behind him, a grain offering and a drink offering for the LORD your God? (ESV)
+
 In other words, if somebody is saying to others "I'm justified by faith alone, not my own work, but Jesus' works
 only" while they are themselves actually "deeding" (rather than resting), or if they are still doing evil deeds
 (lying, stealing, lusting, etc.), then that goes against Romans 4:5. A person has to have stopped working in
@@ -1878,6 +1897,18 @@ are in reality walking as He walked. Jesus Christ instructed to call no man on e
   in him truly the love of God is perfected. By this we may be sure that we are in him: whoever says he abides in
   him ought to walk in the same way in which he walked. (ESV)
 
+  Luke 2:42-52 - And when he was twelve years old, they went up according to custom. And when the feast was ended,
+  as they were returning, the boy Jesus stayed behind in Jerusalem. His parents did not know it, but supposing him
+  to be in the group they went a day's journey, but then they began to search for him among their relatives and
+  acquaintances, and when they did not find him, they returned to Jerusalem, searching for him. After three days
+  they found him in the temple, sitting among the teachers, listening to them and asking them questions. And all
+  who heard him were amazed at his understanding and his answers. And when his parents saw him, they were
+  astonished. And his mother said to him, Son, why have you treated us so? Behold, your father and I have been
+  searching for you in great distress. And he said to them, Why were you looking for me? Did you not know that I
+  must be in my Father's house? And they did not understand the saying that he spoke to them. And he went down
+  with them and came to Nazareth and was submissive to them. And his mother treasured up all these things in her
+  heart. And Jesus increased in wisdom and in stature and in favor with God and man. (ESV)
+
 The married man has divided interests (I Corinthians 7:28-35), and has worldly trouble (I Corinthians 7:24-31).
 And as Jesus explained with the parable of the sower, tribulation and distress on account of the word is the
 reason that some people fall away (Matthew 13:18-21). So I think that just because many people do not accept (John
@@ -2434,7 +2465,10 @@ deeds of the flesh:
   I Corinthians 10:5-6 - Nevertheless, with most of them God was not pleased, for they were overthrown in the
   wilderness. Now these things took place as examples for us, that we might not desire evil as they did. (ESV)
 
-God disciplines every son He receives:
+God disciplines every son He receives. When Scripture says that "it is for discipline that you need to endure" it
+is saying that a) we need to endure, and b) that the endurance is for discipline. Also, Scripture says that God's
+patience waited in the time of Noad and that we should consider the patience of the Lord as salvation. So this
+discipline is to do with salvation. Also, this endurance involves resisting sin:
 
   Hebrews 12:3-11 - ^3 Consider him who endured from sinners such hostility against himself, so that you may not
   grow weary or fainthearted. ^4 In your struggle against sin you have not yet resisted to the point of shedding
@@ -2450,6 +2484,26 @@ God disciplines every son He receives:
 
   Proverbs 29:19 - By mere words a servant is not disciplined, for though he understands, he will not respond.
   (ESV)
+
+  Hebrews 12:12-17 - ^12 Therefore lift your drooping hands and strengthen your weak knees, ^13 and make straight
+  paths for your feet, so that what is lame may not be put out of joint but rather be healed. ^14 Strive for peace
+  with everyone, and for the holiness without which no one will see the Lord. ^15 See to it that no one fails to
+  obtain the grace of God; that no “root of bitterness” springs up and causes trouble, and by it many become
+  defiled; ^16 that no one is sexually immoral or unholy like Esau, who sold his birthright for a single meal. ^17
+  For you know that afterward, when he desired to inherit the blessing, he was rejected, for he found no chance to
+  repent, though he sought it with tears. (ESV)
+
+  II Peter 3:15 - And count the patience of our Lord as salvation, just as our beloved brother Paul also wrote to
+  you according to the wisdom given him, (ESV)
+
+  I Peter 3:17-22 - For it is better to suffer for doing good, if that should be God's will, than for doing evil.
+  For Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God, being
+  put to death in the flesh but made alive in the spirit, in which he went and proclaimed to the spirits in
+  prison, because they formerly did not obey, when God's patience waited in the days of Noah, while the ark was
+  being prepared, in which a few, that is, eight persons, were brought safely through water. Baptism, which
+  corresponds to this, now saves you, not as a removal of dirt from the body but as an appeal to God for a good
+  conscience, through the resurrection of Jesus Christ, who has gone into heaven and is at the right hand of God,
+  with angels, authorities, and powers having been subjected to him. (ESV)
 
 God disciplines us in advance so that we will not be condemned along with the world:
 
@@ -2600,6 +2654,9 @@ Agape love entails and begets faith and hope:
   rejoices with the truth. Love bears ^(G4722 stegei; it bears; to cover with silence (endure patiently)) all
   things, believes all things, hopes all things, endures all things. Love never ends. As for prophecies, they will
   pass away; as for tongues, they will cease; as for knowledge, it will pass away. (ESV)
+
+  Romans 15:4 - For whatever was written in former days was written for our instruction, that through endurance
+  and through the encouragement of the Scriptures we might have hope. (ESV)
 
 • Polycarp 3:3 [3:2 the faith given to you] which is the mother of us all, while hope followeth after and love
 goeth before – love toward God and Christ and toward our neighbor. For if any man be occupied with these, he
@@ -4036,6 +4093,38 @@ now have the power to rule over sin (Romans 6:14-18) and to put sinful deeds (Ro
 6:19-20).
 
   Proverbs 5:22 - The iniquities of the wicked ensnare him, and he is held fast in the cords of his sin. (ESV)
+
+  Proverbs 11:6 - The righteousness of the upright delivers them, but the treacherous are taken captive by their
+  lust. (ESV)
+
+Through faith in Jesus Christ, we are delivered from sin as we abstain from it:
+
+  Proverbs 11:6 - The righteousness of the upright delivers them, but the treacherous are taken captive by their
+  lust. (ESV)
+
+  Hebrews 12:1 - Therefore, since we are surrounded by so great a cloud of witnesses, let us also lay aside every
+  weight, and sin which clings so closely, and let us run with endurance the race that is set before us, (ESV)
+
+  Matthew 5:17-20 - Do not think that I have come to abolish the Law or the Prophets; I have not come to abolish
+  them but to fulfill them. For truly, I say to you, until heaven and earth pass away, not an iota, not a dot,
+  will pass from the Law until all is accomplished. Therefore whoever relaxes one of the least of these
+  commandments and teaches others to do the same will be called least in the kingdom of heaven, but whoever does
+  them and teaches them will be called great in the kingdom of heaven. For I tell you, unless your righteousness
+  exceeds that of the scribes and Pharisees, you will never enter the kingdom of heaven. (ESV)
+
+  Romans 3:23-26 - for all have sinned and fall short of the glory of God, and are justified by his grace as a
+  gift, through the redemption that is in Christ Jesus, whom God put forward as a propitiation by his blood, to be
+  received by faith. This was to show God's righteousness, because in his divine forbearance he had passed over
+  former sins. It was to show his righteousness at the present time, so that he might be just and the justifier of
+  the one who has faith in Jesus. (ESV)
+
+  Psalms 103:17-18 - But the steadfast love of the LORD is from everlasting to everlasting on those who fear him,
+  and his righteousness to children's children, to those who keep his covenant and remember to do his
+  commandments. (ESV)
+
+  I John 3:23-24 - And this is his commandment, that we believe in the name of his Son Jesus Christ and love one
+  another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this
+  we know that he abides in us, by the Spirit whom he has given us. (ESV)
 
 If a born-again person loves Jesus more than some evil desire, then they have the power through faith in Jesus to
 put that evil desire to death completely and to stop doing the evil deeds that arise from that bad desire, and to
@@ -8922,6 +9011,76 @@ world hates us as we hold Jesus Christ as the topmost love in our heart:
   woman is anxious about worldly things, how to please her husband. I say this for your own benefit, not to lay
   any restraint upon you, but to promote good order and to secure your undivided devotion to the Lord. (ESV)
 
+Jesus Christ's commandments for us include a commandment to abstain from sin. To be keeping Jesus' commandments,
+abiding in Him, involves abstaining from committing sin. The Apostles confirm:
+
+  I Thessalonians 4:2-12 - For you know what commandments we gave you by the authority of the Lord Jesus. For this
+  is the will of God, your sanctification; that is, that you abstain from sexual immorality; that each of you know
+  how to possess his own vessel in sanctification and honor, not in lustful passion, like the Gentiles who do not
+  know God; and that no man transgress and defraud his brother in the matter because the Lord is the avenger in
+  all these things, just as we also told you before and solemnly warned you. For God has not called us for the
+  purpose of impurity, but in sanctification. So, he who rejects this is not rejecting man but the God who gives
+  His Holy Spirit to you. Now as to the love of the brethren, you have no need for anyone to write to you, for you
+  yourselves are taught by God to love one another; for indeed you do practice it toward all the brethren who are
+  in all Macedonia. But we urge you, brethren, to excel still more, and to make it your ambition to lead a quiet
+  life and attend to your own business and work with your hands, just as we commanded you, so that you will behave
+  properly toward outsiders and not be in any need. (NASB)
+
+  II Timothy 2:19 - But God's firm foundation stands, bearing this seal: The Lord knows those who are his, and,
+  Let everyone who names the name of the Lord depart from iniquity. (ESV)
+
+  1Jn 3:4,6,8,9 - Everyone who makes a practice of sinning also practices lawlessness; sin is lawlessness. No one
+  who abides in him keeps on sinning; no one who keeps on sinning has either seen him or known him. Whoever makes
+  a practice of sinning is of the devil, for the devil has been sinning from the beginning. The reason the Son of
+  God appeared was to destroy the works of the devil. No one born of God makes a practice of sinning, for God's
+  seed abides in him, and he cannot keep on sinning because he has been born of God. (ESV)
+
+  II Peter 2:4-9 - For if God did not spare angels when they sinned, but cast them into hell and committed them to
+  chains of gloomy darkness to be kept until the judgment; if he did not spare the ancient world, but preserved
+  Noah, a herald of righteousness, with seven others, when he brought a flood upon the world of the ungodly; if by
+  turning the cities of Sodom and Gomorrah to ashes he condemned them to extinction, making them an example of
+  what is going to happen to the ungodly; and if he rescued righteous Lot, greatly distressed by the sensual
+  conduct of the wicked (for as that righteous man lived among them day after day, he was tormenting his righteous
+  soul over their lawless deeds that he saw and heard); then the Lord knows how to rescue the godly from trials,
+  and to keep the unrighteous under punishment until the day of judgment, (ESV)
+
+  James 5:19-20 - My brothers, if anyone among you wanders from the truth and someone brings him back, let him
+  know that whoever brings back a sinner from his wandering will save his soul from death and will cover a
+  multitude of sins. (ESV)
+
+  Luke 5:31-32 - And Jesus answered them, Those who are well have no need of a physician, but those who are sick.
+  I have not come to call the righteous but sinners to repentance. (ESV)
+
+  II Peter 3:9 - The Lord is not slow to fulfill his promise as some count slowness, but is patient toward you,
+  not wishing that any should perish, but that all should reach repentance. (ESV)
+
+  Isaiah 55:6-7 - Seek the Lord while he may be found; call upon him while he is near; let the wicked forsake his
+  way, and the unrighteous man his thoughts; let him return to the Lord, that he may have compassion on him, and
+  to our God, for he will abundantly pardon. (ESV)
+
+  Acts 17:30-31 - The times of ignorance God overlooked, but now he commands all people everywhere to repent,
+  because he has fixed a day on which he will judge the world in righteousness by a man whom he has appointed; and
+  of this he has given assurance to all by raising him from the dead.”/ (ESV)
+
+  Acts 3:25-26 - You are the sons of the prophets and of the covenant that God made with your fathers, saying to
+  Abraham, ‘And in your offspring shall all the families of the earth be blessed.’ God, having raised up his
+  servant, sent him to you first, to bless you by turning every one of you from your wickedness.”/ (ESV)
+
+  II Timothy 2:24-26 - And the Lord's servant must not be quarrelsome but kind to everyone, able to teach,
+  patiently enduring evil, correcting his opponents with gentleness. God may perhaps grant them repentance leading
+  to a knowledge of the truth, and they may escape from the snare of the devil, after being captured by him to do
+  his will. (ESV)
+
+  John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
+  abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
+  you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
+  free. (ESV)
+
+  John 5:11-14 - But he answered them, The man who healed me, that man said to me, Take up your bed, and walk.
+  They asked him, Who is the man who said to you, Take up your bed and walk? Now the man who had been healed did
+  not know who it was, for Jesus had withdrawn, as there was a crowd in the place. Afterward Jesus found him in
+  the temple and said to him, See, you are well! Sin no more, that nothing worse may happen to you. (ESV)
+
 To abide in Jesus means not only to be in Jesus but also it means to have not departed (See: abiding.org).
 
 • https://billmounce.com/greek-dictionary/meno
@@ -9779,7 +9938,7 @@ Christ, we are saved into God working through us, and the fruit of that leads to
 
   Romans 10:3-4 - For, being ignorant of the righteousness that comes from God, and seeking to establish their
   own, they did not submit to God's righteousness. For Christ is the end of the law for righteousness to everyone
-  who believes (G4100 pisteuo has faith in Jesus).
+  who believes (G4100 pisteuo; i.e. has faith in Jesus).
 
   John 8:34-35,36,42,51 - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to
   sin. The slave does not remain in the house forever; the son remains forever. So if the Son sets you free, you
@@ -21219,6 +21378,8 @@ have stopped committing sin. Someone who commits sin doesn't remain in the house
 immediately cast out. But a person must put sin to death by sanctification in order to remain in God's house
 forever. God's will for us is our sanctification. The one who does the will of God abides forever.
 
+  Psalms 37:27 - Turn away from evil and do good; so shall you dwell forever. (ESV)
+
 youtube.com: Comment from @ QuestR - Tv {@ holynope }
 
 I commented,
@@ -24855,6 +25016,8 @@ Spirit, Spirit of Truth:
   pride in possessions—is not from the Father but is from the world. And the world is passing away along with its
   desires, but whoever does the will of God abides forever. (ESV)
 
+  Psalms 37:27 - Turn away from evil and do good; so shall you dwell forever. (ESV)
+
   I Corinthians 7:28-35 - But if you do marry, you have not sinned, and if a betrothed woman marries, she has not
   sinned. Yet those who marry will have worldly troubles, and I would spare you that. This is what I mean,
   brothers: the appointed time has grown very short. From now on, let those who have wives live as though they had
@@ -26296,6 +26459,8 @@ We are instructed to not agape love the world "possessions", nor take pride in o
   pride in possessions—is not from the Father but is from the world. And the world is passing away along with its
   desires, but whoever does the will of God abides forever. (ESV)
 
+  Psalms 37:27 - Turn away from evil and do good; so shall you dwell forever. (ESV)
+
   I Corinthians 7:28-35 - But if you do marry, you have not sinned, and if a betrothed woman marries, she has not
   sinned. Yet those who marry will have worldly troubles, and I would spare you that. This is what I mean,
   brothers: the appointed time has grown very short. From now on, let those who have wives live as though they had
@@ -27590,6 +27755,8 @@ We need the correct desires. The desires of the flesh are against the desires of
   Father is not in him. For all that is in the world—the desires of the flesh and the desires of the eyes and
   pride in possessions—is not from the Father but is from the world. And the world is passing away along with its
   desires, but whoever does the will of God abides forever. (ESV)
+
+  Psalms 37:27 - Turn away from evil and do good; so shall you dwell forever. (ESV)
 
 So in the fear of God we should serve Him, keeping Jesus Christ's commandments faithfully with all our heart:
 
@@ -29411,6 +29578,8 @@ People who have God's seed in them keep God's commandments and abide in God and 
   Father is not in him. For all that is in the world—the desires of the flesh and the desires of the eyes and
   pride in possessions—is not from the Father but is from the world. And the world is passing away along with its
   desires, but whoever does the will of God abides forever. (ESV)
+
+  Psalms 37:27 - Turn away from evil and do good; so shall you dwell forever. (ESV)
 
 Nevertheless, God is the judge and if so happened that God willed to save a person in ways beyond my understanding
 so be it. But my current understanding on the issue remains unchanged even after watching this video. The children
@@ -52042,6 +52211,13 @@ again, but on the day of Pentecost, they received the Holy Spirit. All right? So
   Bring quickly the best robe, and put it on him, and put a ring on his hand, and shoes on his feet. And bring the
   fattened calf and kill it, and let us eat and celebrate. For this my son was dead, and is alive again; he was
   lost, and is found. And they began to celebrate. (ESV)
+
+  Joel 2:11-14 - The LORD utters his voice before his army, for his camp is exceedingly great; he who executes his
+  word is powerful. For the day of the LORD is great and very awesome; who can endure it? Yet even now, declares
+  the LORD, return to me with all your heart, with fasting, with weeping, and with mourning; and rend your hearts
+  and not your garments. Return to the LORD, your God, for he is gracious and merciful, slow to anger, and
+  abounding in steadfast love; and he relents over disaster. Who knows whether he will not turn and relent, and
+  leave a blessing behind him, a grain offering and a drink offering for the LORD your God? (ESV)
 
 3.1.3. Further repentance from sin after being born of the Spirit
 
@@ -108283,6 +108459,8 @@ To get to know Jesus, we must obey His commandments:
 
   Matthew 5:5 - Blessed are the meek, for they shall inherit the earth.
 
+  Psalms 37:11 - But the meek shall inherit the land and delight themselves in abundant peace. (ESV)
+
 38.3. Those who hunger and thirst for righteousness will be satisfied
 
   Matthew 5:6 - Blessed are those who hunger and thirst for righteousness, for they shall be satisfied.
@@ -126137,6 +126315,8 @@ Promise: They will be comforted
 
   Matthew 5:5 - Blessed are the meek, for they shall inherit the earth. (ESV)
 
+  Psalms 37:11 - But the meek shall inherit the land and delight themselves in abundant peace. (ESV)
+
 Condition: For the gentle, humble and/or meek
 Promise: They will be inherit the Earth
 
@@ -135592,17 +135772,23 @@ Suffering for Christian obedience, as Christ suffered for His obedience:
 Sermon
 youtube.com: John Piper Recites from 1 Peter
 
-Please your neighbour for their good:
+Please your neighbour for their good (rather than just seeking to please them). But seek to please our neighbour
+in a specific way, that is in the way God wants us to (i.e. according to God's will):
 
   Romans 15:2-3 - Let each of us please his neighbor for his good, to build him up. For Christ did not please
-  himself, but as it is written, The reproaches of those who reproached you fell on me.
+  himself, but as it is written, “The reproaches of those who reproached you fell on me.” (ESV)
+
+  Ephesians 6:5-8 - Slaves, obey your earthly masters with fear and trembling, with a sincere heart, as you would
+  Christ, not by the way of eye-service, as people-pleasers, but as servants of Christ, doing the will of God from
+  the heart, rendering service with a good will as to the Lord and not to man, knowing that whatever good anyone
+  does, this he will receive back from the Lord, whether he is a slave or free. (ESV)
 
 Welcome one another as Christ has welcomed you. Live in harmony with one-another, encouraging and serving one
 another [as Christ did]:
 
-  Romans 15:5-7 May the God of endurance and encouragement grant you to live in such harmony with one another, in
-  accord with Christ Jesus, that together you may with one voice glorify the God and Father of our Lord Jesus
-  Christ. Therefore welcome one another as Christ has welcomed you, for the glory of God.
+  Romans 15:5-7 - May the God of endurance and encouragement grant you to live in such harmony with one another,
+  in accord with Christ Jesus, that together you may with one voice glorify the God and Father of our Lord Jesus
+  Christ. Therefore welcome one another as Christ has welcomed you, for the glory of God. (ESV)
 
 Be merciful and serving to others, show God's truthfulness. glorify God by your conduct. Others then praise God:
 
@@ -151326,11 +151512,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-17 Thu 21:02
+Date: 2026-12-21 Mon 10:00
 
 Author: Shane Mulligan
 
-Created: 2026-12-17 Thu 21:10
+Created: 2026-12-21 Mon 10:15
 
 Validate
 
