@@ -41269,14 +41269,24 @@ AMEN!!
 1. Confessions of faith
 
 I believe Catechisms and creeds are very useful but the catechism is not the personal relationship with Jesus
-Christ. Remember, a person can take a sacrament without discerning (G1252 diakrinó) the body, and people were able
-to receive Christ before there were modern creeds/catechisms.
+Christ.
+
+Remember, a person can take a sacrament without discerning (G1252 diakrinó) the body, and so it's important for a
+person to be sound in faith in heart and mind, otherwis a person's religous practices may be harmful. Also, people
+were able to receive Christ before there were modern creeds/catechisms.
 
   I Corinthians 11:28-32 - Let a person examine himself, then, and so eat of the bread and drink of the cup. For
   anyone who eats and drinks without discerning ^(G1252 diakrinōn: discerning) the body eats and drinks judgment
   on himself. That is why many of you are weak and ill, and some have died. But if we judged ourselves truly, we
   would not be judged. But when we are judged by the Lord, we are disciplined so that we may not be condemned
   along with the world. (ESV)
+
+  Acts 10:44-48 - While Peter was still saying these things, the Holy Spirit fell on all who heard the word. And
+  the believers from among the circumcised who had come with Peter were amazed, because the gift of the Holy
+  Spirit was poured out even on the Gentiles. For they were hearing them speaking in tongues and extolling God.
+  Then Peter declared, Can anyone withhold water for baptizing these people, who have received the Holy Spirit
+  just as we have? And he commanded them to be baptized in the name of Jesus Christ. Then they asked him to remain
+  for some days. (ESV)
 
 So we need to have the love of the truth to be saved.
 
@@ -41287,9 +41297,41 @@ Him:
   daughter more than me is not worthy of me. And whoever does not take his cross and follow me is not worthy of
   me. (ESV)
 
+We should also endeavour to be worthy of God's calling standing firm in one spirit with love for one-another
+striving side by side for the faith of the gospel:
+
   II Thessalonians 1:11-12 - To this end we always pray for you, that our God may make you worthy of his calling
   and may fulfill every resolve for good and every work of faith by his power, so that the name of our Lord Jesus
   may be glorified in you, and you in him, according to the grace of our God and the Lord Jesus Christ. (ESV)
+
+  Colossians 1:3-14 - We always thank God, the Father of our Lord Jesus Christ, when we pray for you, since we
+  heard of your faith in Christ Jesus and of the love that you have for all the saints, because of the hope laid
+  up for you in heaven. Of this you have heard before in the word of the truth, the gospel, which has come to you,
+  as indeed in the whole world it is bearing fruit and growing—as it also does among you, since the day you heard
+  it and understood the grace of God in truth, just as you learned it from Epaphras our beloved fellow servant. He
+  is a faithful minister of Christ on your behalf and has made known to us your love in the Spirit. And so, from
+  the day we heard, we have not ceased to pray for you, asking that you may be filled with the knowledge of his
+  will in all spiritual wisdom and understanding, so as to walk in a manner worthy of the Lord, fully pleasing to
+  him, bearing fruit in every good work and increasing in the knowledge of God. May you be strengthened with all
+  power, according to his glorious might, for all endurance and patience with joy, giving thanks to the Father,
+  who has qualified you to share in the inheritance of the saints in light. He has delivered us from the domain of
+  darkness and transferred us to the kingdom of his beloved Son, in whom we have redemption, the forgiveness of
+  sins. (ESV)
+
+  Philippians 1:27-28 - Only let your manner of life be worthy of the gospel of Christ, so that whether I come and
+  see you or am absent, I may hear of you that you are standing firm in one spirit, with one mind striving side by
+  side for the faith of the gospel, and not frightened in anything by your opponents. This is a clear sign to them
+  of their destruction, but of your salvation, and that from God. (ESV)
+
+  II Thessalonians 1:4-10 - Therefore we ourselves boast about you in the churches of God for your steadfastness
+  and faith in all your persecutions and in the afflictions that you are enduring. This is evidence of the
+  righteous judgment of God, that you may be considered worthy of the kingdom of God, for which you are also
+  suffering— since indeed God considers it just to repay with affliction those who afflict you, and to grant
+  relief to you who are afflicted as well as to us, when the Lord Jesus is revealed from heaven with his mighty
+  angels in flaming fire, inflicting vengeance on those who do not know God and on those who do not obey the
+  gospel of our Lord Jesus. They will suffer the punishment of eternal destruction, away from the presence of the
+  Lord and from the glory of his might, when he comes on that day to be glorified in his saints, and to be
+  marveled at among all who have believed, because our testimony to you was believed. (ESV)
 
 When we drink the cup of the Lord, we must drink it in a worthy manner (I Corinthians 11:24-29)
 
@@ -151564,11 +151606,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-21 Mon 15:12
+Date: 2026-12-21 Mon 21:45
 
 Author: Shane Mulligan
 
-Created: 2026-12-21 Mon 15:18
+Created: 2026-12-21 Mon 21:54
 
 Validate
 
