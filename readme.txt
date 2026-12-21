@@ -3258,6 +3258,13 @@ But as long as a person is able to be saved and brought back to faith in God, Go
 coming back to faith though faith in Jesus, their former sins are blotted out and as they continue in faith, they
 are cleaned up through sanctification. But they must continue in faith. Their faith must not fail overall:
 
+  Luke 19:5-10 - And when Jesus came to the place, he looked up and said to him, Zacchaeus, hurry and come down,
+  for I must stay at your house today. So he hurried and came down and received him joyfully. And when they saw
+  it, they all grumbled, He has gone in to be the guest of a man who is a sinner. And Zacchaeus stood and said to
+  the Lord, Behold, Lord, the half of my goods I give to the poor. And if I have defrauded anyone of anything, I
+  restore it fourfold. And Jesus said to him, Today salvation has come to this house, since he also is a son of
+  Abraham. For the Son of Man came to seek and to save the lost. (ESV)
+
   Colossians 1:21-23 - And you, who once were alienated and hostile in mind, doing evil deeds, he has now
   reconciled in his body of flesh by his death, in order to present you holy and blameless and above reproach
   before him, if indeed you continue in the faith, stable and steadfast, not shifting from the hope of the gospel
@@ -151436,6 +151443,51 @@ gladness. I do not know what to do, but my eyes are on you.
   you not execute judgment on them? For we are powerless against this great horde that is coming against us. We do
   not know what to do, but our eyes are on you.” (ESV)
 
+78.4.100. Journal <2026-12-21 Mon 10:07>
+
+I know it's for discipline that I must endure. This time of difficulty for me I think is to do with salvation and
+to do with receiving discipline. It's important, I think to endeavour to continue abiding in Jesus' teaching
+including commandments, and to resist committing sin. It's important to lay aside every sin which clings so
+closely (Hebrews 12:1), and continue running the race.
+
+Whatever had been causing these sexual sensations over my body has had me terrified. It concerns me because I do
+not want to be unable to be set free from this stuff. I truly believe it is very important to not double-down on
+sinful passions after being born-again. Now I know that the situation is a bit different for me now to times past
+because what I've been experiencing recently feels like some fleshly or soulish "force" which I must resist rather
+than me seeking out sinful stimuli. I feel like it's important to make that distinction between what I'm battling
+and what someone might incorrectly think I'm battling.
+
+I'm not battling addiction to porn or to sex toys or to sleeping around or anything like that. What I'm battling
+feels like a force on my body and soul. And I think that I'm supposed to resist it. Doubling down on the passions
+of the flesh might have catastrophic consequences, but successfully resisting whatever is this force I think would
+result in sharing God's holiness.
+
+But the thought of squandering this gift of grace grieves me. When I feel as though I have stumbled it quickly
+robs the joy leaving me feeling like a failure and feeling in a deadly precarious situation, literally scared for
+my life.
+
+  Judges 10:10-15 - And the people of Israel cried out to the Lord, saying, We have sinned against you, because we
+  have forsaken our God and have served the Baals. And the Lord said to the people of Israel, Did I not save you
+  from the Egyptians and from the Amorites, from the Ammonites and from the Philistines? The Sidonians also, and
+  the Amalekites and the Maonites oppressed you, and you cried out to me, and I saved you out of their hand. Yet
+  you have forsaken me and served other gods; therefore I will save you no more. Go and cry out to the gods whom
+  you have chosen; let them save you in the time of your distress. And the people of Israel said to the Lord, We
+  have sinned; do to us whatever seems good to you. Only please deliver us this day. (ESV)
+
+78.4.101. Journal <2026-12-21 Mon 10:26>
+
+Last night I just left FBC radio running through the night as I slept. I feel like it has been very helpful to
+have that running in the background. It has certainly lifted my morale listening in to FBC, and I much prefer
+being woken up to beautiful Christmas carols than to the harassing dreams. And the Christmas carols are of the
+highest quality that I have ever heard, I think.
+
+There was, for example, an amazing rendition of Silent Night which was very memorable which I heard this morning.
+The choir sang to a slower than usual pace, as a chord progression from an orchestra ebbed and waned drawing out
+the song but keeping it really interesting musically, similarly to, say Requiem in D minor. And overtop of the
+choir and orchestra was an interesting extra melody going at about twice the speed that I hadn't heard before I
+think. I hope I find where I can listen to it again. But FBC Radio plays a lot of high quality Christian music and
+sermons, generally.
+
 78.5. Prayer of thanks
 
   I Chronicles 29:11 - Yours, O LORD, is the greatness and the power and the glory and the victory and the
@@ -151512,11 +151564,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-21 Mon 10:00
+Date: 2026-12-21 Mon 15:12
 
 Author: Shane Mulligan
 
-Created: 2026-12-21 Mon 10:15
+Created: 2026-12-21 Mon 15:18
 
 Validate
 
