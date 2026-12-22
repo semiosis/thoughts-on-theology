@@ -10615,6 +10615,8 @@ from the beginning, that we should love one another. (ESV)
 of his evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
 • I Corinthians 16:13-14 - Be watchful, stand firm in the faith, act like men, be strong. Let all that you
 do be done in love. (ESV)
+• III John 1:11 - Beloved, do not imitate evil but imitate good. Whoever does good is from God; whoever
+does evil has not seen God. (ESV)
 
 The servant who is disobedient to God will receive a 'severe' (Luke 12:47) beating.
 
@@ -15320,11 +15322,14 @@ Some passages I've been looking at this morning about the love of the truth:
   truth and so be saved. Therefore God sends them a strong delusion, so that they may believe what is false, in
   order that all may be condemned who did not believe the truth but had pleasure in unrighteousness. (ESV)
 
-  Isaiah 45:22-25 - Turn to me and be saved, all the ends of the earth! For I am God, and there is no other. By
-  myself I have sworn; from my mouth has gone out in righteousness a word that shall not return: To me every knee
-  shall bow, every tongue shall swear allegiance. Only in the LORD, it shall be said of me, are righteousness and
-  strength; to him shall come and be ashamed all who were incensed against him. In the LORD all the offspring of
-  Israel shall be justified and shall glory. (ESV)
+  Isaiah 45:22-25 - Look unto me, and be ye saved, all the ends of the earth: for I am God, and there is none
+  else. I have sworn by myself, the word is gone out of my mouth in righteousness, and shall not return, That unto
+  me every knee shall bow, every tongue shall swear. Surely, shall one say, in the Lord have I righteousness and
+  strength: even to him shall men come; and all that are incensed against him shall be ashamed. In the Lord shall
+  all the seed of Israel be justified, and shall glory. (KJV)
+
+  Zephaniah 2:11 - The LORD will be awesome against them; for he will famish all the gods of the earth, and to him
+  shall bow down, each in its place, all the lands of the nations. (ESV)
 
 Walking in the light is following Jesus. We must abide in Him and so we accept He loved us first, and we must love
 in the same way that He loves (confess the truth, love the truth and hate evil, laying our lives down for
@@ -15968,11 +15973,11 @@ applies to the Christian who by the law of faith abides in Jesus Christ's comman
 Someone who is "in Christ Jesus" has God's righteousness who is Jesus Christ, and they are abiding in Jesus
 Christ's commandments. Yeshuah Hamashiach (Jesus Christ) is Yahweh (Jehovah) and is God the Son of God:
 
-  Isaiah 45:22-25 - Turn to me and be saved, all the ends of the earth! For I am God, and there is no other. By
-  myself I have sworn; from my mouth has gone out in righteousness a word that shall not return: To me every knee
-  shall bow, every tongue shall swear allegiance. Only in the LORD, it shall be said of me, are righteousness and
-  strength; to him shall come and be ashamed all who were incensed against him. In the LORD all the offspring of
-  Israel shall be justified and shall glory. (ESV)
+  Isaiah 45:22-25 - Look unto me, and be ye saved, all the ends of the earth: for I am God, and there is none
+  else. I have sworn by myself, the word is gone out of my mouth in righteousness, and shall not return, That unto
+  me every knee shall bow, every tongue shall swear. Surely, shall one say, in the Lord have I righteousness and
+  strength: even to him shall men come; and all that are incensed against him shall be ashamed. In the Lord shall
+  all the seed of Israel be justified, and shall glory. (KJV)
 
   Isaiah 45:25 - In Jehovah are all the seed of Israel justified, And they boast themselves.' (YLT)
 
@@ -20520,6 +20525,12 @@ that might have come through Jesus' mother's side through Abraham, Jesus may hav
 when he took on flesh through Mary (Psalms 51:5). But there might be a problem with this because Jesus is the
 "Word become flesh", and God's word is immaculate.
 
+Jesus descended from David only according to the flesh (i.e. his mother's side):
+
+  Romans 1:3-4 - concerning his Son, who was descended from David according to the flesh and was declared to be
+  the Son of God in power according to the Spirit of holiness by his resurrection from the dead, Jesus Christ our
+  Lord, (ESV)
+
 The reason why I considered that Jesus may have "taken on" generational sin though Jesus' mother's side (let's
 call that Theory A) is that these two verses made it seem plausible. But after thinking about it, I might have a
 more plausible explanation (Theory B):
@@ -20738,6 +20749,12 @@ I think that Mary must surely have been participating as the one "born of God", 
 
   John 1:14 - And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son
   from the Father, full of grace and truth. (ESV)
+
+Jesus descended from David only according to the flesh (i.e. his mother's side):
+
+  Romans 1:3-4 - concerning his Son, who was descended from David according to the flesh and was declared to be
+  the Son of God in power according to the Spirit of holiness by his resurrection from the dead, Jesus Christ our
+  Lord, (ESV)
 
 So that's my reasoning towards believing that the "Mary who conceived" was herself born of the word of God (i.e.
 born of God) and presently acting as the one born of God (rather than from her flesh).
@@ -22106,13 +22123,24 @@ God can also compel the elements of nature to do His will:
 
 We don't want to be those who resist God's will to the point where we are compelled to be summonned by God to
 receive judgement. Every knee will bow and every tongue confess that Jesus is Lord to the glory of God the Father
-(Philippians 2:9-11). We don't want to be those who are compelled unwillingly to do that in feigned obedience
-(H3584 yə·ḵa·ḥă·šū-). Being "being summonned to the Principal's office to receive the eternal cain" (the wrath of
-God, lake of fire, second death), a person would go to the Principal but have no love for the Principal (H3584
-yə·ḵa·ḥă·šū-), and they would receive the second death (lake of fire) which is what they want for hating God since
-they hate Jesus and love death. God gives us time to repent (I Thessalonians 1:9-10) in advance of the final
-judgement to come to a love for the truth and acknowledge Jesus Christ's lordship. We don't want to ignore this
-(Hebrews 12:22-25) warning.
+(Philippians 2:9-11):
+
+  Zephaniah 2:11 - The LORD will be awesome against them; for he will famish all the gods of the earth, and to him
+  shall bow down, each in its place, all the lands of the nations. (ESV)
+
+  Isaiah 45:22-25 - Look unto me, and be ye saved, all the ends of the earth: for I am God, and there is none
+  else. I have sworn by myself, the word is gone out of my mouth in righteousness, and shall not return, That unto
+  me every knee shall bow, every tongue shall swear. Surely, shall one say, in the Lord have I righteousness and
+  strength: even to him shall men come; and all that are incensed against him shall be ashamed. In the Lord shall
+  all the seed of Israel be justified, and shall glory. (KJV)
+
+We don't want to be those who are compelled unwillingly to do that in feigned obedience (H3584 yə·ḵa·ḥă·šū-).
+Being "being summonned to the Principal's office to receive the eternal cain" (the wrath of God, lake of fire,
+second death), a person would go to the Principal but have no love for the Principal (H3584 yə·ḵa·ḥă·šū-), and
+they would receive the second death (lake of fire) which is what they want for hating God since they hate Jesus
+and love death. God gives us time to repent (I Thessalonians 1:9-10) in advance of the final judgement to come to
+a love for the truth and acknowledge Jesus Christ's lordship. We don't want to ignore this (Hebrews 12:22-25)
+warning.
 
 H3584 yə·ḵa·ḥă·šū-
 to be untrue, in word (to lie, feign, disown) or deed (to disappoint, fail, cringe), act deceptively against (i.e.
@@ -23663,11 +23691,11 @@ with the same Jesus (II John 1:9-10).
 So we mere human persons of God's creation are not justified on the basis of our own righteousness (how good we
 are, even how good we endeavour to be):
 
-  Isaiah 45:22-25 - Turn to me and be saved, all the ends of the earth! For I am God, and there is no other. By
-  myself I have sworn; from my mouth has gone out in righteousness a word that shall not return: To me every knee
-  shall bow, every tongue shall swear allegiance. Only in the LORD, it shall be said of me, are righteousness and
-  strength; to him shall come and be ashamed all who were incensed against him. In the LORD all the offspring of
-  Israel shall be justified and shall glory. (ESV)
+  Isaiah 45:22-25 - Look unto me, and be ye saved, all the ends of the earth: for I am God, and there is none
+  else. I have sworn by myself, the word is gone out of my mouth in righteousness, and shall not return, That unto
+  me every knee shall bow, every tongue shall swear. Surely, shall one say, in the Lord have I righteousness and
+  strength: even to him shall men come; and all that are incensed against him shall be ashamed. In the Lord shall
+  all the seed of Israel be justified, and shall glory. (KJV)
 
   Romans 3:4,20,26-28,31 - By no means! Let God be true though every one were a liar, as it is written, That you
   may be justified in your words, and prevail when you are judged. For by works of the law no human being will be
@@ -42962,6 +42990,11 @@ John 3:3-11), doing good deeds (III John 1:11).
   III John 1:11 - Beloved, do not imitate evil but imitate good. Whoever does good is from God; whoever does evil
   has not seen God. (ESV)
 
+  Luke 1:76-79 - And you, child, will be called the prophet of the Most High; for you will go before the Lord to
+  prepare his ways, to give knowledge of salvation to his people in the forgiveness of their sins, because of the
+  tender mercy of our God, whereby the sunrise shall visit us from on high to give light to those who sit in
+  darkness and in the shadow of death, to guide our feet into the way of peace. (ESV)
+
 "Seeing" and "hearing" Jesus Christ must be united with faith. How can they believe in Him who they have not seen
 or heard (Romans 10:14-21)? Yet believing is also necessary (John 6:40). Also, it's a continued beholding and
 believing that is necessary. Faith must continue:
@@ -43002,6 +43035,40 @@ believing that is necessary. Faith must continue:
 
   Hebrews 4:2 - For good news came to us just as to them, but the message they heard did not benefit them, because
   they were not united by faith with those who listened. (ESV)
+
+Jesus, the bread of life wants us to discern the true bread which does not perish. When Jesus says, "you are
+seeking me, not because you saw signs, but because you ate your fill of the loaves", and "Do not labor for the
+food that perishes, but for the food that endures to eternal life" I think He is instructing these people to
+"learn from Him", "believe and treasure His words" and to "be believing in Him", to endeavour to see Him for who
+He is, to accept and receive the truth from Him. These people appeared to be going after the free lunch to fill
+their belly with perishable food, but the true food is actually Jesus. His words are spirit and life. Jesus wants
+us to discern the true manna from heaven which is Him, and believe in Him.
+
+  John 6:23-33 - ^23 Other boats from Tiberias came near the place where they had eaten the bread after the Lord
+  had given thanks. ^24 So when the crowd saw that Jesus was not there, nor his disciples, they themselves got
+  into the boats and went to Capernaum, seeking Jesus. ^25 When they found him on the other side of the sea, they
+  said to him, “Rabbi, when did you come here?” ^26 Jesus answered them, “Truly, truly, I say to you, you are
+  seeking me, not because you saw signs, but because you ate your fill of the loaves. ^27 Do not labor for the
+  food that perishes, but for the food that endures to eternal life, which the Son of Man will give to you. For on
+  him God the Father has set his seal.” ^28 Then they said to him, “What must we do, to be doing the works of
+  God?” ^29 Jesus answered them, “This is the work of God, that you believe in him whom he has sent.” ^30 So they
+  said to him, “Then what sign do you do, that we may see and believe you? What work do you perform? ^31 Our
+  fathers ate the manna in the wilderness; as it is written, ‘He gave them bread from heaven to eat.’” ^32 Jesus
+  then said to them, “Truly, truly, I say to you, it was not Moses who gave you the bread from heaven, but my
+  Father gives you the true bread from heaven. ^33 For the bread of God is he who comes down from heaven and gives
+  life to the world.” (ESV)
+
+  John 6:53-58 - So Jesus said to them, Truly, truly, I say to you, unless you eat the flesh of the Son of Man and
+  drink his blood, you have no life in you. Whoever feeds on my flesh and drinks my blood has eternal life, and I
+  will raise him up on the last day. For my flesh is true food, and my blood is true drink. Whoever feeds on my
+  flesh and drinks my blood abides in me, and I in him. As the living Father sent me, and I live because of the
+  Father, so whoever feeds on me, he also will live because of me. This is the bread that came down from heaven,
+  not as the fathers ate and died. Whoever feeds on this bread will live forever. (ESV)
+
+  Ephesians 4:8-10 - Therefore it says, “When he ascended on high he led a host of captives, and he gave gifts to
+  men.” (In saying, “He ascended,” what does it mean but that he had also descended into the lower parts of the
+  earth? He who descended is the one who also ascended far above all the heavens, that he might fill all things.)
+  (ESV)
 
 Paul clearly led people to be imitators of Christ for themself as he is an imitator of Christ, so Paul's followers
 should imitate him in imitating Christ:
@@ -54190,6 +54257,16 @@ actually to live in some kind of delusion:
   association with idols, eat food as really offered to an idol, and their conscience, being weak, is defiled.
   (ESV)
 
+Idols have no real existence:
+
+  Psalms 96:5 - For all the gods of the peoples are nought, And Jehovah made the heavens. (YLT)
+
+  II Chronicles 32:19 - And they spoke of the God of Jerusalem as they spoke of the gods of the peoples of the
+  earth, which are the work of men's hands. (ESV)
+
+  Jeremiah 14:22 - Are there any among the false gods of the nations that can bring rain? Or can the heavens give
+  showers? Are you not he, O Lord our God? We set our hope on you, for you do all these things. (ESV)
+
 It's true that there are such 'heavenly' beings, but we're not supposed to worship them:
 
   Psalms 82:6-8 - I said, You are gods, sons of the Most High, all of you; nevertheless, like men you shall die,
@@ -62671,6 +62748,8 @@ from the beginning, that we should love one another. (ESV)
 of his evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
 • I Corinthians 16:13-14 - Be watchful, stand firm in the faith, act like men, be strong. Let all that you
 do be done in love. (ESV)
+• III John 1:11 - Beloved, do not imitate evil but imitate good. Whoever does good is from God; whoever
+does evil has not seen God. (ESV)
 
 The servant who is disobedient to God will receive a 'severe' (Luke 12:47) beating.
 
@@ -73713,6 +73792,8 @@ from the beginning, that we should love one another. (ESV)
 of his evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
 • I Corinthians 16:13-14 - Be watchful, stand firm in the faith, act like men, be strong. Let all that you
 do be done in love. (ESV)
+• III John 1:11 - Beloved, do not imitate evil but imitate good. Whoever does good is from God; whoever
+does evil has not seen God. (ESV)
 
 The servant who is disobedient to God will receive a 'severe' (Luke 12:47) beating.
 
@@ -104948,11 +105029,11 @@ testimony:
 
 All things are under God's feet. In the LORD, all of the offspring of Israel shall be justified:
 
-  Isaiah 45:22-25 - Turn to me and be saved, all the ends of the earth! For I am God, and there is no other.
-  By myself I have sworn; from my mouth has gone out in righteousness a word that shall not return: To me
-  every knee shall bow, every tongue shall swear allegiance. Only in the LORD, it shall be said of me, are
-  righteousness and strength; to him shall come and be ashamed all who were incensed against him. In the LORD
-  all the offspring of Israel shall be justified and shall glory. (ESV)
+  Isaiah 45:22-25 - Look unto me, and be ye saved, all the ends of the earth: for I am God, and there is none
+  else. I have sworn by myself, the word is gone out of my mouth in righteousness, and shall not return, That
+  unto me every knee shall bow, every tongue shall swear. Surely, shall one say, in the Lord have I
+  righteousness and strength: even to him shall men come; and all that are incensed against him shall be
+  ashamed. In the Lord shall all the seed of Israel be justified, and shall glory. (KJV)
 
 Everything is in subjection to Jesus, God has left nothing outside Jesus' control.
 
@@ -151606,11 +151687,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-21 Mon 21:45
+Date: 2026-12-22 Tue 20:27
 
 Author: Shane Mulligan
 
-Created: 2026-12-21 Mon 21:54
+Created: 2026-12-22 Tue 20:33
 
 Validate
 
