@@ -2959,6 +2959,19 @@ ungodly and it's coming for all the ungodly (Romans 1:18-25):
   the apostles of our Lord Jesus Christ. They said to you, In the last time there will be scoffers, following
   their own ungodly passions. (ESV)
 
+  Isaiah 66:18-24 - For I know their works and their thoughts, and the time is coming to gather all nations and
+  tongues. And they shall come and shall see my glory, and I will set a sign among them. And from them I will send
+  survivors to the nations, to Tarshish, Pul, and Lud, who draw the bow, to Tubal and Javan, to the coastlands
+  afar off, that have not heard my fame or seen my glory. And they shall declare my glory among the nations. And
+  they shall bring all your brothers from all the nations as an offering to the LORD, on horses and in chariots
+  and in litters and on mules and on dromedaries, to my holy mountain Jerusalem, says the LORD, just as the
+  Israelites bring their grain offering in a clean vessel to the house of the LORD. And some of them also I will
+  take for priests and for Levites, says the LORD. For as the new heavens and the new earth that I make shall
+  remain before me, says the LORD, so shall your offspring and your name remain. From new moon to new moon, and
+  from Sabbath to Sabbath, all flesh shall come to worship before me, declares the LORD. And they shall go out and
+  look on the dead bodies of the men who have rebelled against me. For their worm shall not die, their fire shall
+  not be quenched, and they shall be an abhorrence to all flesh. (ESV)
+
 Like a person who goes bankrupt would be forced to stop trading (think Spirit Airlines forced to stop flying their
 planes), receiving the free gift (Mark 8:37) of righteousness, does necessitate a cessation of work at some point
 and thus a cessation of bad works (Ephesians 2:1-3):
@@ -29517,6 +29530,19 @@ the lake of fire.
   Revelation of John 20:13-14 - And the sea gave up the dead who were in it, Death and Hades (86. hadés) gave up
   the dead who were in them, and they were judged, each one of them, according to what they had done. Then Death
   and Hades were thrown into the lake of fire. This is the second death, the lake of fire. (ESV)
+
+  Isaiah 66:18-24 - For I know their works and their thoughts, and the time is coming to gather all nations and
+  tongues. And they shall come and shall see my glory, and I will set a sign among them. And from them I will send
+  survivors to the nations, to Tarshish, Pul, and Lud, who draw the bow, to Tubal and Javan, to the coastlands
+  afar off, that have not heard my fame or seen my glory. And they shall declare my glory among the nations. And
+  they shall bring all your brothers from all the nations as an offering to the LORD, on horses and in chariots
+  and in litters and on mules and on dromedaries, to my holy mountain Jerusalem, says the LORD, just as the
+  Israelites bring their grain offering in a clean vessel to the house of the LORD. And some of them also I will
+  take for priests and for Levites, says the LORD. For as the new heavens and the new earth that I make shall
+  remain before me, says the LORD, so shall your offspring and your name remain. From new moon to new moon, and
+  from Sabbath to Sabbath, all flesh shall come to worship before me, declares the LORD. And they shall go out and
+  look on the dead bodies of the men who have rebelled against me. For their worm shall not die, their fire shall
+  not be quenched, and they shall be an abhorrence to all flesh. (ESV)
 
 Matthew 25:41 (Interlinear)
 Then ^(G5119 tote) will He say ^(G2046 erei) also ^(G2532 kai) to those ^(G3588 tois) on ^(G1537 ex) [the] left
@@ -66077,6 +66103,19 @@ I don't like the idea of an invulnerable worm moving through my soul for all ete
   with one eye than with two eyes to be thrown into hell, where their worm does not die and the fire is not
   quenched. For everyone will be salted with fire. Salt is good, but if the salt has lost its saltiness, how will
   you make it salty again? Have salt in yourselves, and be at peace with one another. (ESV)
+
+  Isaiah 66:18-24 - For I know their works and their thoughts, and the time is coming to gather all nations and
+  tongues. And they shall come and shall see my glory, and I will set a sign among them. And from them I will send
+  survivors to the nations, to Tarshish, Pul, and Lud, who draw the bow, to Tubal and Javan, to the coastlands
+  afar off, that have not heard my fame or seen my glory. And they shall declare my glory among the nations. And
+  they shall bring all your brothers from all the nations as an offering to the LORD, on horses and in chariots
+  and in litters and on mules and on dromedaries, to my holy mountain Jerusalem, says the LORD, just as the
+  Israelites bring their grain offering in a clean vessel to the house of the LORD. And some of them also I will
+  take for priests and for Levites, says the LORD. For as the new heavens and the new earth that I make shall
+  remain before me, says the LORD, so shall your offspring and your name remain. From new moon to new moon, and
+  from Sabbath to Sabbath, all flesh shall come to worship before me, declares the LORD. And they shall go out and
+  look on the dead bodies of the men who have rebelled against me. For their worm shall not die, their fire shall
+  not be quenched, and they shall be an abhorrence to all flesh. (ESV)
 
 We want to be overcome by Christ so that we just do the will of God and can't help but do the will of God. To get
 there we are instructed to keep Jesus' commandments and resist sin:
@@ -151687,11 +151726,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-22 Tue 20:27
+Date: 2026-12-22 Tue 21:26
 
 Author: Shane Mulligan
 
-Created: 2026-12-22 Tue 20:33
+Created: 2026-12-22 Tue 21:45
 
 Validate
 
