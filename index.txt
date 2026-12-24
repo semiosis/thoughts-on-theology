@@ -1864,6 +1864,10 @@ external actions which are done in either faith in God or without faith in God. 
 way demons believe. Real faith in Jesus loves the truth as opposed to hates the truth. That's evident when Jesus
 says, "If God were your father, you would love me." Faith in Jesus isn't self-righteous, and so faith in Jesus has
 the fear of God (i.e. seeking to please God, knowing God can point out fault in any of us etc., humility, etc.).
+
+  Psalms 36:1-2 - An oracle is in my heart regarding the transgression of the wicked man: There is no fear of God
+  before his eyes. For his eyes are too full of conceit to detect or hate his own sin. (engbsb2020eb)
+
 Faith in Jesus receives correction from Jesus (i.e. teachable by God). Any deeds done without faith are evil
 deeds. Faith needs to continue in order to receive the promises. If a person has this genuine faith in Jesus then
 God justifies that person, and as they hold this faith and go through suffering, they are being sanctified to love
@@ -35694,6 +35698,64 @@ repentance, too, or a change of heart can be obedience and not "works":
   because I have rejected him. For the LORD sees not as man sees: man looks on the outward appearance, but the
   LORD looks on the heart. (ESV)
 
+OK, so there are Jews who pursed the law by faith rather than works who received Jesus and who are elect and are
+the stump, the holy root here:
+
+  Isaiah 6:1-13 - In the year that King Uzziah died I saw the Lord sitting upon a throne, high and lifted up; and
+  the train of his robe filled the temple. Above him stood the seraphim. Each had six wings: with two he covered
+  his face, and with two he covered his feet, and with two he flew. And one called to another and said: Holy,
+  holy, holy is the LORD of hosts; the whole earth is full of his glory! And the foundations of the thresholds
+  shook at the voice of him who called, and the house was filled with smoke. And I said: Woe is me! For I am lost;
+  for I am a man of unclean lips, and I dwell in the midst of a people of unclean lips; for my eyes have seen the
+  King, the LORD of hosts! Then one of the seraphim flew to me, having in his hand a burning coal that he had
+  taken with tongs from the altar. And he touched my mouth and said: Behold, this has touched your lips; your
+  guilt is taken away, and your sin atoned for. And I heard the voice of the Lord saying, Whom shall I send, and
+  who will go for us? Then I said, Here am I! Send me. And he said, Go, and say to this people: Keep on hearing,
+  but do not understand; keep on seeing, but do not perceive. Make the heart of this people dull, and their ears
+  heavy, and blind their eyes; lest they see with their eyes, and hear with their ears, and understand with their
+  hearts, and turn and be healed. Then I said, How long, O Lord? And he said: Until cities lie waste without
+  inhabitant, and houses without people, and the land is a desolate waste, and the LORD removes people far away,
+  and the forsaken places are many in the midst of the land. And though a tenth remain in it, it will be burned
+  again, like a terebinth or an oak, whose stump remains when it is felled. The holy seed is its stump. (ESV)
+
+  Romans 11:16-18 - If the dough offered as firstfruits is holy, so is the whole lump, and if the root is holy, so
+  are the branches. But if some of the branches were broken off, and you, although a wild olive shoot, were
+  grafted in among the others and now share in the nourishing root of the olive tree, do not be arrogant toward
+  the branches. If you are, remember it is not you who support the root, but the root that supports you. (ESV)
+
+  Romans 11:6-8 - But if it is by grace, it is no longer on the basis of works; otherwise grace would no longer be
+  grace. What then? Israel failed to obtain what it was seeking. The elect obtained it, but the rest were
+  hardened, as it is written, God gave them a spirit of stupor, eyes that would not see and ears that would not
+  hear, down to this very day. (ESV)
+
+  Matthew 13:11-23 - And he answered them, To you it has been given to know the secrets of the kingdom of heaven,
+  but to them it has not been given. For to the one who has, more will be given, and he will have an abundance,
+  but from the one who has not, even what he has will be taken away. This is why I speak to them in parables,
+  because seeing they do not see, and hearing they do not hear, nor do they understand. Indeed, in their case the
+  prophecy of Isaiah is fulfilled that says: You will indeed hear but never understand, and you will indeed see
+  but never perceive. For this people's heart has grown dull, and with their ears they can barely hear, and their
+  eyes they have closed, lest they should see with their eyes and hear with their ears and understand with their
+  heart and turn, and I would heal them. But blessed are your eyes, for they see, and your ears, for they hear.
+  Truly, I say to you, many prophets and righteous people longed to see what you see, and did not see it, and to
+  hear what you hear, and did not hear it. Hear then the parable of the sower: When anyone hears the word of the
+  kingdom and does not understand it, the evil one comes and snatches away what has been sown in his heart. This
+  is what was sown along the path. As for what was sown on rocky ground, this is the one who hears the word and
+  immediately receives it with joy, yet he has no root in himself, but endures for a while, and when tribulation
+  or persecution arises on account of the word, immediately he falls away. As for what was sown among thorns, this
+  is the one who hears the word, but the cares of the world and the deceitfulness of riches choke the word, and it
+  proves unfruitful. As for what was sown on good soil, this is the one who hears the word and understands it. He
+  indeed bears fruit and yields, in one case a hundredfold, in another sixty, and in another thirty. (ESV)
+
+  Acts 28:23-28 - When they had appointed a day for him, they came to him at his lodging in greater numbers. From
+  morning till evening he expounded to them, testifying to the kingdom of God and trying to convince them about
+  Jesus both from the Law of Moses and from the Prophets. And some were convinced by what he said, but others
+  disbelieved. And disagreeing among themselves, they departed after Paul had made one statement: The Holy Spirit
+  was right in saying to your fathers through Isaiah the prophet: Go to this people, and say, You will indeed hear
+  but never understand, and you will indeed see but never perceive. For this people's heart has grown dull, and
+  with their ears they can barely hear, and their eyes they have closed; lest they should see with their eyes and
+  hear with their ears and understand with their heart and turn, and I would heal them. Therefore let it be known
+  to you that this salvation of God has been sent to the Gentiles; they will listen. (ESV)
+
 OK, but is justification by works possible? Yes it is. So how to put this… through faith alone in Jesus Christ, in
 the blood of Jesus Christ, we are able to call ourselves children of God and everyone who does so purifies
 themself as Jesus Christ is pure, and Jesus Christ's blood washes those who walk in the light with the love of the
@@ -36037,7 +36099,7 @@ This makes it it quite clear that we must be law-abiding:
   sons of the evil one, and the enemy who sowed them is the devil. The harvest is the close of the age, and the
   reapers are angels. Just as the weeds are gathered and burned with fire, so will it be at the close of the age.
   The Son of Man will send his angels, and they will gather out of his kingdom all causes of sin and all
-  law-breakers (G4160 poiountas 3588 tēn G458 anomian; practicing lawlessness), and throw them into the fiery
+  law-breakers (G4160 poiountas G3588 tēn G458 anomian; practicing lawlessness), and throw them into the fiery
   furnace. In that place there will be weeping and gnashing of teeth. (ESV)
 
 We must love one another the way God has commanded us:
@@ -60461,6 +60523,9 @@ the animals and we should too:
 
   Proverbs 12:10 - Whoever is righteous has regard for the life of his beast, but the mercy of the wicked is
   cruel. (ESV)
+
+  Psalms 36:6 - Your righteousness is like the mountains of God; your judgments are like the great deep; man and
+  beast you save, O LORD. (ESV)
 
   Numbers 22:28-32 - Then the LORD opened the mouth of the donkey, and she said to Balaam, What have I done to
   you, that you have struck me these three times? And Balaam said to the donkey, Because you have made a fool of
@@ -95243,6 +95308,45 @@ Put on the full armour of God:
   devil. For we do not wrestle against flesh and blood, but against the rulers, against the authorities, against
   the cosmic powers over this present darkness, against the spiritual forces of evil in the heavenly places. (ESV)
 
+Self-control evidently is important to have in resisting the devil (Proverbs 25:28). The fruit of the Spirit is
+the fruit of believing. And because self-control is a fruit of the Spirit, I think the way to get self-control is
+by having faith. Having faith in God and in Jesus Christ and His word is an important aspect of submitting to God
+(James 4:7-8, Romans 10:12-21) which is important to be doing when resistind the devil:
+
+  James 4:7-8 - Submit yourselves therefore to God. Resist the devil, and he will flee from you. Draw near to God,
+  and he will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded. (ESV)
+
+  Romans 15:13 - May the God of hope fill you with all joy and peace in believing, so that by the power of the
+  Holy Spirit you may abound in hope. (ESV)
+
+  Proverbs 25:28 - A man without self-control is like a city broken into and left without walls. (ESV)
+
+  Galatians 5:18-25 - But if you are led by the Spirit, you are not under the law. Now the works of the flesh are
+  evident: sexual immorality, impurity, sensuality, idolatry, sorcery, enmity, strife, jealousy, fits of anger,
+  rivalries, dissensions, divisions, envy, drunkenness, orgies, and things like these. I warn you, as I warned you
+  before, that those who do such things will not inherit the kingdom of God. But the fruit of the Spirit is love,
+  joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is
+  no law. And those who belong to Christ Jesus have crucified the flesh with its passions and desires. If we live
+  by the Spirit, let us also walk by the Spirit. (ESV)
+
+Romans 10:17 (Interlinear)
+
+────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration    Greek    Translation  Grammar
+────────────────────────────────────────────────────────────────
+G686          ara              ἄρα        So           Conj
+G3588         hē               ἡ          -            Art-NFS
+G4102         pistis           πίστις     faith [is]   N-NFS
+G1537         ex               ἐξ         by           Prep
+G189          akoēs            ἀκοῆς ,    hearing      N-GFS
+G3588         hē               ἡ          -            Art-NFS
+G1161         de               δὲ         moreover     Conj
+G189          akoē             ἀκοὴ       hearing      N-NFS
+G1223         dia              διὰ        by [the]     Prep
+G4487         rhēmatos         ῥήματος    word         N-GNS
+G5547         Christou         Χριστοῦ .  of Christ    N-GMS
+────────────────────────────────────────────────────────────────
+
 18.10.8. Prayer by Derek Prince
 
 youtube.com: How To Expel The Enemy | Basics Of Deliverance Pt. 2 | Derek Prince @time: 48 min 48 sec
@@ -117075,6 +117179,9 @@ Even the animals went into the ark two by two, male with their female:
 
   Genesis 6:19 - And of every living thing of all flesh, you shall bring two of every sort into the ark to keep
   them alive with you. They shall be male and female.
+
+  Psalms 36:6 - Your righteousness is like the mountains of God; your judgments are like the great deep; man and
+  beast you save, O LORD. (ESV)
 
 Noah still had a wife, a believing wife, I assume.
 
@@ -151748,11 +151855,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-24 Thu 14:44
+Date: 2026-12-24 Thu 21:51
 
 Author: Shane Mulligan
 
-Created: 2026-12-24 Thu 14:50
+Created: 2026-12-24 Thu 22:11
 
 Validate
 

@@ -1116,11 +1116,15 @@ A person gets born-again (made alive, made new) by the word of God (**[I Peter 1
 
 -   **I commented on the following video: [youtube.com:  Comment from @ ShaneMulligan - n7h {@ GESvids }](https://www.youtube.com/watch?v=30FGMo1VmzU&lc=Ugx0wHLGRueEBxMqXHd4AaABAg):** I think it's important to grasp the concepts of faith in and obedience to God, and of faithlessness and disobedience to God, and the consequences. Grasp the basics first, understand what we even mean by "faith", and then the object of our faith, which should be God the Father of Jesus Christ and Jesus Christ who He sent, and then start to reason about things like eschatology, and what happens ultimately. And I think that because whatever does not proceed from faith is sin and because biblical faith looks like Abraham's faith. The faith we need to have when "believing" in Jesus looks like Abraham's faith. One characteristic of Abraham's faith is, for example, the fear of God.
     
-    It's non-self-commending faith in Jesus Christ (i.e. lets God be the judge of the person's faith, rather than patting oneself on the back) that we need to be saved. Faith is to do with the heart attitudes. Works/deeds are external actions which are done in either faith in God or without faith in God. Real faith in Jesus isn't like the way demons believe. Real faith in Jesus loves the truth as opposed to hates the truth. That's evident when Jesus says, "If God were your father, you would love me." Faith in Jesus isn't self-righteous, and so faith in Jesus has the fear of God (i.e. seeking to please God, knowing God can point out fault in any of us etc.,  humility, etc.). Faith in Jesus receives correction from Jesus (i.e. teachable by God). Any deeds done without faith are evil deeds. Faith needs to continue in order to receive the promises. If a person has this genuine faith in Jesus then God justifies that person, and as they hold this faith and go through suffering, they are being sanctified to love in the way God wants us to love. The love of God in a person is only partial if they only love the truth that they have been loved by God in God having sent Jesus to die for them yet do not love their brother. The love of God is made complete in a person when they love others too the way God wants us to love others. That doesn't mean love everyone the same way, but it does mean loving people in the way God instructs without partiality. Getting cleaned up to love in a complete way is the process of sanctification, and of course that does involve abstaining from committing sin (**[Romans 13:8-10](https://www.biblegateway.com/passage/?search=Romans%2013%3A8-10&version=ESV)**). God gives us a new heart, a heart of flesh and then circumcises it to love Him with our whole heart, writing His laws on our hearts, so that we have good desires in our heart, love God with all our heart and live. God's work of sanctification in us happens as we have faith in Jesus and take every thought captive for obedience to Him:
+    It's non-self-commending faith in Jesus Christ (i.e. lets God be the judge of the person's faith, rather than patting oneself on the back) that we need to be saved. Faith is to do with the heart attitudes. Works/deeds are external actions which are done in either faith in God or without faith in God. Real faith in Jesus isn't like the way demons believe. Real faith in Jesus loves the truth as opposed to hates the truth. That's evident when Jesus says, "If God were your father, you would love me." Faith in Jesus isn't self-righteous, and so faith in Jesus has the fear of God (i.e. seeking to please God, knowing God can point out fault in any of us etc.,  humility, etc.).
     
-    > **[II Corinthians 10:5-6](https://www.biblegateway.com/passage/?search=2%20Corinthians%2010%3A5-6&version=ESV)** - We destroy arguments and every lofty opinion raised against the knowledge of God, and take every thought captive to obey Christ, being ready to punish every disobedience, when your obedience is complete. (ESV)
-    
-    If a person has obedience in their heart then they willingly obey. So I make a distinction between obedience and works. The two are not the same. Desires for other things compete with a person's faith. So we are instructed very sound advice to persevere, to not agape love money, the world's possessions, etc. etc. etc. If a person [presently] rejects Jesus then they are presently condemned [and they need to repent]. Faith and obedience to Jesus are sanctifying (salvific) and both depend on having a love for the truth. Obeying sin and distrust for Jesus, etc. is destructive.
+    > **[Psalms 36:1-2](https://www.biblegateway.com/passage/?search=Psalms%2036%3A1-2&version=ESV)** - An oracle is in my heart regarding the transgression of the wicked man: There is no fear of God before his eyes. For his eyes are too full of conceit to detect or hate his own sin. (engbsb2020eb)
+
+Faith in Jesus receives correction from Jesus (i.e. teachable by God). Any deeds done without faith are evil deeds. Faith needs to continue in order to receive the promises. If a person has this genuine faith in Jesus then God justifies that person, and as they hold this faith and go through suffering, they are being sanctified to love in the way God wants us to love. The love of God in a person is only partial if they only love the truth that they have been loved by God in God having sent Jesus to die for them yet do not love their brother. The love of God is made complete in a person when they love others too the way God wants us to love others. That doesn't mean love everyone the same way, but it does mean loving people in the way God instructs without partiality. Getting cleaned up to love in a complete way is the process of sanctification, and of course that does involve abstaining from committing sin (**[Romans 13:8-10](https://www.biblegateway.com/passage/?search=Romans%2013%3A8-10&version=ESV)**). God gives us a new heart, a heart of flesh and then circumcises it to love Him with our whole heart, writing His laws on our hearts, so that we have good desires in our heart, love God with all our heart and live. God's work of sanctification in us happens as we have faith in Jesus and take every thought captive for obedience to Him:
+
+> **[II Corinthians 10:5-6](https://www.biblegateway.com/passage/?search=2%20Corinthians%2010%3A5-6&version=ESV)** - We destroy arguments and every lofty opinion raised against the knowledge of God, and take every thought captive to obey Christ, being ready to punish every disobedience, when your obedience is complete. (ESV)
+
+If a person has obedience in their heart then they willingly obey. So I make a distinction between obedience and works. The two are not the same. Desires for other things compete with a person's faith. So we are instructed very sound advice to persevere, to not agape love money, the world's possessions, etc. etc. etc. If a person [presently] rejects Jesus then they are presently condemned [and they need to repent]. Faith and obedience to Jesus are sanctifying (salvific) and both depend on having a love for the truth. Obeying sin and distrust for Jesus, etc. is destructive.
 
 Walking as Jesus Christ walked, I do believe one would not be referring to the father of the flesh as their father. Jesus Christ referred to God as His father, and a Christian may be sure that they are "in Christ" if they are in reality walking as He walked. Jesus Christ instructed to call no man on earth "father":
 
@@ -21954,6 +21958,18 @@ Because justification by faith in the blood of Jesus is by grace, it's not on th
 
 > **[1 Samuel 16:7](https://www.biblegateway.com/passage/?search=1%20Samuel%2016%3A7&version=ESV)** - But the LORD said to Samuel, Do not look on his appearance or on the height of his stature, because I have rejected him.  For the LORD sees not as man sees: man looks on the outward appearance, but the LORD looks on the heart.  (ESV)
 
+OK, so there are Jews who pursed the law by faith rather than works who received Jesus and who are elect and are the stump, the holy root here:
+
+> **[Isaiah 6:1-13](https://www.biblegateway.com/passage/?search=Isaiah%206%3A1-13&version=ESV)** - In the year that King Uzziah died I saw the Lord sitting upon a throne, high and lifted up; and the train of his robe filled the temple. Above him stood the seraphim. Each had six wings: with two he covered his face, and with two he covered his feet, and with two he flew. And one called to another and said: Holy, holy, holy is the LORD of hosts; the whole earth is full of his glory! And the foundations of the thresholds shook at the voice of him who called, and the house was filled with smoke. And I said: Woe is me! For I am lost; for I am a man of unclean lips, and I dwell in the midst of a people of unclean lips; for my eyes have seen the King, the LORD of hosts! Then one of the seraphim flew to me, having in his hand a burning coal that he had taken with tongs from the altar. And he touched my mouth and said: Behold, this has touched your lips; your guilt is taken away, and your sin atoned for. And I heard the voice of the Lord saying, Whom shall I send, and who will go for us? Then I said, Here am I! Send me. And he said, Go, and say to this people: Keep on hearing, but do not understand; keep on seeing, but do not perceive. Make the heart of this people dull, and their ears heavy, and blind their eyes; lest they see with their eyes, and hear with their ears, and understand with their hearts, and turn and be healed. Then I said, How long, O Lord? And he said: Until cities lie waste without inhabitant, and houses without people, and the land is a desolate waste, and the LORD removes people far away, and the forsaken places are many in the midst of the land. <ins>And though a tenth remain in it, it will be burned again, like a terebinth or an oak, whose stump remains when it is felled. The holy seed is its stump.</ins> (ESV)
+
+> **[Romans 11:16-18](https://www.biblegateway.com/passage/?search=Romans%2011%3A16-18&version=ESV)** - If the dough offered as firstfruits is holy, so is the whole lump, and <ins>if the root is holy, so are the branches.</ins> But if some of the branches were broken off, and you, although a wild olive shoot, were grafted in among the others and now share in the nourishing root of the olive tree, do not be arrogant toward the branches. If you are, remember it is not you who support the root, but the root that supports you. (ESV)
+
+> **[Romans 11:6-8](https://www.biblegateway.com/passage/?search=Romans%2011%3A6-8&version=ESV)** - But if it is by grace, it is no longer on the basis of works; otherwise grace would no longer be grace. What then? Israel failed to obtain what it was seeking. The elect obtained it, but the rest were hardened, as it is written, God gave them a spirit of stupor, eyes that would not see and ears that would not hear, down to this very day. (ESV)
+
+> **[Matthew 13:11-23](https://www.biblegateway.com/passage/?search=Matthew%2013%3A11-23&version=ESV)** - And he answered them, To you it has been given to know the secrets of the kingdom of heaven, but to them it has not been given. For to the one who has, more will be given, and he will have an abundance, but from the one who has not, even what he has will be taken away. This is why I speak to them in parables, because seeing they do not see, and hearing they do not hear, nor do they understand. Indeed, in their case the prophecy of Isaiah is fulfilled that says: You will indeed hear but never understand, and you will indeed see but never perceive. For this people's heart has grown dull, and with their ears they can barely hear, and their eyes they have closed, lest they should see with their eyes and hear with their ears and understand with their heart and turn, and I would heal them. But blessed are your eyes, for they see, and your ears, for they hear. Truly, I say to you, many prophets and righteous people longed to see what you see, and did not see it, and to hear what you hear, and did not hear it. Hear then the parable of the sower: When anyone hears the word of the kingdom and does not understand it, the evil one comes and snatches away what has been sown in his heart. This is what was sown along the path. As for what was sown on rocky ground, this is the one who hears the word and immediately receives it with joy, yet he has no root in himself, but endures for a while, and when tribulation or persecution arises on account of the word, immediately he falls away. As for what was sown among thorns, this is the one who hears the word, but the cares of the world and the deceitfulness of riches choke the word, and it proves unfruitful. As for what was sown on good soil, this is the one who hears the word and understands it. He indeed bears fruit and yields, in one case a hundredfold, in another sixty, and in another thirty. (ESV)
+
+> **[Acts 28:23-28](https://www.biblegateway.com/passage/?search=Acts%2028%3A23-28&version=ESV)** - When they had appointed a day for him, they came to him at his lodging in greater numbers. From morning till evening he expounded to them, testifying to the kingdom of God and trying to convince them about Jesus both from the Law of Moses and from the Prophets. And some were convinced by what he said, but others disbelieved. And disagreeing among themselves, they departed after Paul had made one statement: The Holy Spirit was right in saying to your fathers through Isaiah the prophet: Go to this people, and say, You will indeed hear but never understand, and you will indeed see but never perceive. For this people's heart has grown dull, and with their ears they can barely hear, and their eyes they have closed; lest they should see with their eyes and hear with their ears and understand with their heart and turn, and I would heal them. Therefore let it be known to you that this salvation of God has been sent to the Gentiles; they will listen. (ESV)
+
 OK, but is justification by works possible? Yes it is. So how to put this&#x2026; through faith alone in Jesus Christ, in the blood of Jesus Christ, we are able to call ourselves children of God and everyone who does so purifies themself as Jesus Christ is pure, and Jesus Christ's blood washes those who walk in the light with the love of the truth and Jesus empowers us to make spiritual sacrifices that are pleasing to God through faith in Him (Jesus Christ) and Jesus empowers us to fulfill the requirement of the law and all Christians should strive by faith, obediently to Jesus Christ to have the requirement of the law fulfilled in us. I believe that justification by works ([James 2:21-25](https://www.biblegateway.com/passage/?search=James%202%3A21-25&version=ESV)) is contingent on justification by faith. So whilst we can be justified by works (Gen 22:16-18, James 2:21, James 2:25, Hebrews 11:31), it can't be while denying that we ourselves first needed forgiveness from God through faith in Jesus Christ because then that would be not submitting to God's righteousness (**[Romans 10:3](https://www.biblegateway.com/passage/?search=Romans%2010%3A3&version=ESV)**). So even justification by works happens by God's grace:
 
 > **[Romans 4:23-25](https://www.biblegateway.com/passage/?search=Romans%204%3A23-25&version=ESV)** - But the words it was counted to him were not written for his sake alone, but for ours also. It will be counted to us who believe in him who raised from the dead Jesus our Lord, who was delivered up for our trespasses and raised for our justification. (ESV)
@@ -22149,7 +22165,7 @@ I truly believe that God tests all people to see if they are law-abiding:
 
 This makes it it quite clear that we must be law-abiding:
 
-> **[Matthew 13:38-42](https://www.biblegateway.com/passage/?search=Matthew%2013%3A38-42&version=ESV)** - The field is the world, and the good seed is the children of the kingdom. The weeds are the sons of the evil one, and the enemy who sowed them is the devil. The harvest is the close of the age, and the reapers are angels. Just as the weeds are gathered and burned with fire, so will it be at the close of the age. The Son of Man will send his angels, and they will gather out of his kingdom all causes of sin and all law-breakers (G4160 poiountas 3588 tēn G458 anomian; practicing lawlessness), and throw them into the fiery furnace. In that place there will be weeping and gnashing of teeth. (ESV)
+> **[Matthew 13:38-42](https://www.biblegateway.com/passage/?search=Matthew%2013%3A38-42&version=ESV)** - The field is the world, and the good seed is the children of the kingdom. The weeds are the sons of the evil one, and the enemy who sowed them is the devil. The harvest is the close of the age, and the reapers are angels. Just as the weeds are gathered and burned with fire, so will it be at the close of the age. The Son of Man will send his angels, and they will gather out of his kingdom all causes of sin and all law-breakers ([G4160 poiountas](G4160) [G3588 tēn](G3588) [G458 anomian; practicing lawlessness](G458)), and throw them into the fiery furnace. In that place there will be weeping and gnashing of teeth. (ESV)
 
 We must love one another the way God has commanded us:
 
@@ -25884,7 +25900,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orga1927cb) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org6e0a8c3) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -33316,7 +33332,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#orgfe78863).
+I didn't know but it turned out to be the last day of my [sentence](#orgb7cc486).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -40784,6 +40800,8 @@ It's not right to value animalkind above humankind and of course it's not right 
 > **[Luke 12:24](https://www.biblegateway.com/passage/?search=Luke%2012%3A24&version=ESV)** - Consider the ravens: they neither sow nor reap, they have neither storehouse nor barn, and yet God feeds them. Of how much more value are you than the birds! (ESV)
 
 > **[Proverbs 12:10](https://www.biblegateway.com/passage/?search=Proverbs%2012%3A10&version=ESV)** - Whoever is righteous has regard for the life of his beast, but the mercy of the wicked is cruel. (ESV)
+
+> **[Psalms 36:6](https://www.biblegateway.com/passage/?search=Psalms%2036%3A6&version=ESV)** - Your righteousness is like the mountains of God; your judgments are like the great deep; man and beast you save, O LORD. (ESV)
 
 > **[Numbers 22:28-32](https://www.biblegateway.com/passage/?search=Numbers%2022%3A28-32&version=ESV)** - Then the LORD opened the mouth of the donkey, and she said to Balaam, What have I done to you, that you have struck me these three times? And Balaam said to the donkey, Because you have made a fool of me. I wish I had a sword in my hand, for then I would kill you. And the donkey said to Balaam, Am I not your donkey, on which you have ridden all your life long to this day? Is it my habit to treat you this way? And he said, No. Then the LORD opened the eyes of Balaam, and he saw the angel of the LORD standing in the way, with his drawn sword in his hand. And he bowed down and fell on his face. And the angel of the LORD said to him, Why have you struck your donkey these three times? Behold, I have come out to oppose you because your way is perverse before me. (ESV)
 
@@ -62661,7 +62679,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org6fb6edc)
+See: [33.4.1](#org977ccca)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -65978,6 +65996,141 @@ Do not sin:
 Put on the full armour of God:
 
 > **[Ephesians 6:11-12](https://www.biblegateway.com/passage/?search=Ephesians%206%3A11-12&version=ESV)** - Put on the whole armor of God, that you may be able to stand against the schemes of the devil. For we do not wrestle against flesh and blood, but against the rulers, against the authorities, against the cosmic powers over this present darkness, against the spiritual forces of evil in the heavenly places. (ESV)
+
+Self-control evidently is important to have in resisting the devil (**[Proverbs 25:28](https://www.biblegateway.com/passage/?search=Proverbs%2025%3A28&version=ESV)**). The fruit of the Spirit is the fruit of believing. And because self-control is a fruit of the Spirit, I think the way to get self-control is by having faith. Having faith in God and in Jesus Christ and His word is an important aspect of submitting to God (**[James 4:7-8](https://www.biblegateway.com/passage/?search=James%204%3A7-8&version=ESV)**, **[Romans 10:12-21](https://www.biblegateway.com/passage/?search=Romans%2010%3A12-21&version=ESV)**) which is important to be doing when resistind the devil:
+
+> **[James 4:7-8](https://www.biblegateway.com/passage/?search=James%204%3A7-8&version=ESV)** - Submit yourselves therefore to God. Resist the devil, and he will flee from you. Draw near to God, and he will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded. (ESV)
+
+> **[Romans 15:13](https://www.biblegateway.com/passage/?search=Romans%2015%3A13&version=ESV)** - May the God of hope fill you with all joy and peace in believing, so that by the power of the Holy Spirit you may abound in hope. (ESV)
+
+> **[Proverbs 25:28](https://www.biblegateway.com/passage/?search=Proverbs%2025%3A28&version=ESV)** - A man without self-control is like a city broken into and left without walls. (ESV)
+
+> **[Galatians 5:18-25](https://www.biblegateway.com/passage/?search=Galatians%205%3A18-25&version=ESV)** - But if you are led by the Spirit, you are not under the law. Now the works of the flesh are evident: sexual immorality, impurity, sensuality, idolatry, sorcery, enmity, strife, jealousy, fits of anger, rivalries, dissensions, divisions, envy, drunkenness, orgies, and things like these. I warn you, as I warned you before, that those who do such things will not inherit the kingdom of God. But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law. And those who belong to Christ Jesus have crucified the flesh with its passions and desires. If we live by the Spirit, let us also walk by the Spirit. (ESV)
+
+-   **[Romans 10:17](https://biblehub.com/interlinear/romans/10-17.htm) (Interlinear):** <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+    
+    
+    <colgroup>
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    </colgroup>
+    <thead>
+    <tr>
+    <th scope="col" class="org-left">Strongs Code</th>
+    <th scope="col" class="org-left">Transliteration</th>
+    <th scope="col" class="org-left">Greek</th>
+    <th scope="col" class="org-left">Translation</th>
+    <th scope="col" class="org-left">Grammar</th>
+    </tr>
+    </thead>
+    
+    <tbody>
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g686/kjv/tr/0-1/">G686</a></td>
+    <td class="org-left">ara</td>
+    <td class="org-left">ἄρα</td>
+    <td class="org-left">So</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">hē</td>
+    <td class="org-left">ἡ</td>
+    <td class="org-left">-</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-nfs.htm">Art-NFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g4102/kjv/tr/0-1/">G4102</a></td>
+    <td class="org-left">pistis</td>
+    <td class="org-left">πίστις</td>
+    <td class="org-left">faith [is]</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-nfs.htm">N-NFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1537/kjv/tr/0-1/">G1537</a></td>
+    <td class="org-left">ex</td>
+    <td class="org-left">ἐξ</td>
+    <td class="org-left">by</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g189/kjv/tr/0-1/">G189</a></td>
+    <td class="org-left">akoēs</td>
+    <td class="org-left">ἀκοῆς ,</td>
+    <td class="org-left">hearing</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-gfs.htm">N-GFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">hē</td>
+    <td class="org-left">ἡ</td>
+    <td class="org-left">-</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-nfs.htm">Art-NFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1161/kjv/tr/0-1/">G1161</a></td>
+    <td class="org-left">de</td>
+    <td class="org-left">δὲ</td>
+    <td class="org-left">moreover</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g189/kjv/tr/0-1/">G189</a></td>
+    <td class="org-left">akoē</td>
+    <td class="org-left">ἀκοὴ</td>
+    <td class="org-left">hearing</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-nfs.htm">N-NFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1223/kjv/tr/0-1/">G1223</a></td>
+    <td class="org-left">dia</td>
+    <td class="org-left">διὰ</td>
+    <td class="org-left">by [the]</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g4487/kjv/tr/0-1/">G4487</a></td>
+    <td class="org-left">rhēmatos</td>
+    <td class="org-left">ῥήματος</td>
+    <td class="org-left">word</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-gns.htm">N-GNS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5547/kjv/tr/0-1/">G5547</a></td>
+    <td class="org-left">Christou</td>
+    <td class="org-left">Χριστοῦ .</td>
+    <td class="org-left">of Christ</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-gms.htm">N-GMS</a></td>
+    </tr>
+    </tbody>
+    </table>
 
 
 ### Prayer by Derek Prince
@@ -81978,6 +82131,8 @@ Even the animals went into the ark two by two, <ins>male with their female</ins>
 
 > **[Genesis 6:19](https://www.biblegateway.com/passage/?search=Genesis%206%3A19&version=ESV)** - And of every living thing of all flesh, you shall bring two of every sort into the ark to keep them alive with you. They shall be male and female.
 
+> **[Psalms 36:6](https://www.biblegateway.com/passage/?search=Psalms%2036%3A6&version=ESV)** - Your righteousness is like the mountains of God; your judgments are like the great deep; man and beast you save, O LORD. (ESV)
+
 Noah still had a wife, a believing wife, I assume.
 
 > **[Matthew 24:38](https://www.biblegateway.com/passage/?search=Matthew%2024%3A38&version=ESV)** - For as in those days before the flood they were eating and drinking, marrying and giving in marriage, until the day that Noah entered the ark,
@@ -86797,7 +86952,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org6fb6edc)
+See: [33.4.1](#org977ccca)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -89584,7 +89739,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org982d8b7) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org4436397) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -99245,7 +99400,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org982d8b7) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org4436397) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -101085,7 +101240,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgb1acce6)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org3edf8cd)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
