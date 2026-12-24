@@ -8460,6 +8460,12 @@ And loving God and one another is our duty (**[Ecclesiastes 12:13](https://www.b
 And if we do what Jesus commands us then we will love one-another (**[John 15:14-17](https://www.biblegateway.com/passage/?search=John%2015%3A14-17&version=ESV)**, **[I John 5:1-2](https://www.biblegateway.com/passage/?search=1%20John%205%3A1-2&version=ESV)**) in faith working through love (**[Galatians 5:3-7](https://www.biblegateway.com/passage/?search=Galatians%205%3A3-7&version=ESV)**).
 And the vineyard is the world and the field (**[Matthew 13:37-42](https://www.biblegateway.com/passage/?search=Matthew%2013%3A37-42&version=ESV)**) is full of believers (wheat) and unbelievers (tares). The wheat bears good fruit (**[Luke 13:6-9](https://www.biblegateway.com/passage/?search=Luke%2013%3A6-9&version=ESV)**). They have a genuine love for God and hatred of evil (**[Matthew 13:37-42](https://www.biblegateway.com/passage/?search=Matthew%2013%3A37-42&version=ESV)**).
 
+> **[Acts 2:36](https://www.biblegateway.com/passage/?search=Acts%202%3A36&version=ESV)** - Let all the house of Israel therefore know for certain that God has made him both Lord [(G2962 Kyrion; from kuros (supremacy); supreme in authority)](G2962) and Christ, this Jesus whom you crucified. (ESV)
+
+> **[Psalms 37:1-9](https://www.biblegateway.com/passage/?search=Psalms%2037%3A1-9&version=ESV)** - Fret not yourself because of evildoers; be not envious of wrongdoers! For they will soon fade like the grass and wither like the green herb. Trust in the Lord ([H3068 יְהוָ֛ה; Yhvh; Yahweh; N‑proper‑ms](https://biblehub.com/hebrew/3068.htm) - *Phonetic Spelling: (yeh-ho-vaw'), Jehovah, Yahweh*), and do good; dwell in the land and befriend faithfulness. Delight yourself in the Lord, and he will give you the desires of your heart. Commit your way to the Lord; trust in him, and he will act. He will bring forth your righteousness as the light, and your justice as the noonday. Be still before the Lord and wait patiently for him; fret not yourself over the one who prospers in his way, over the man who carries out evil devices! Refrain from anger, and forsake wrath! Fret not yourself; it tends only to evil. For the evildoers shall be cut off, but those who wait for the Lord shall inherit the land. (ESV)
+
+> **[Psalms 37:12-13](https://www.biblegateway.com/passage/?search=Psalms%2037%3A12-13&version=ESV)** - The wicked plots against the righteous and gnashes his teeth at him, but the Lord [(H136 ’a·ḏō·nāy)](H136) laughs at the wicked, for he sees that his day is coming. (ESV)
+
 So there **is** "baseline 'performance'" which is **"going to"** work in the vineyard but that happens if someone has real faith in Jesus. If a person were unable to move themself physically but had real faith in Jesus Christ in their heart they still have hearing with faith and still do "embark" on this journey of doing the will of God. The will of God is our sanctification (**[I Thessalonians 4:3-8](https://www.biblegateway.com/passage/?search=1%20Thessalonians%204%3A3-8&version=ESV)**). A person can embark on that journey by faith and love and obedience for Jesus no matter where they are physically. A person buried alive 6 feet underground in a coffin who is unable to go anywhere physically could embark on the journey of faith in Jesus and still be like the first son in Jesus' parable of the two sons (**[Matthew 21:24-32](https://www.biblegateway.com/passage/?search=Matthew%2021%3A24-32&version=ESV)**) who changed his mind and went. Faith believes that Jesus Christ and that His words (**[John 12:44-48](https://www.biblegateway.com/passage/?search=John%2012%3A44-48&version=ESV)**) are trustworthy and that there is **reward** for seeking God:
 
 > **[Hebrews 11:6](https://www.biblegateway.com/passage/?search=Hebrews%2011%3A6&version=ESV)** - And without faith it is impossible to please him, for whoever would draw near to God must believe that he exists and that he **rewards** those who seek him. (ESV)
@@ -25878,7 +25884,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org589b5f6) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orga1927cb) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -32031,6 +32037,10 @@ We have to be in agreement with the truth, walking in the light, to be children 
 
 AMEN!!
 
+-   **John MacArthur is very convincing here:** [youtube.com:  John MacArthur Proves Peter Was Never The Pope {@ ETHANGELIST }](https://www.youtube.com/watch?v=0nhfWqZa8CU)
+
+-   **There appears, however, to be some non-Scriptural and far less authoritative evidence for Peter being in Rome. Maybe Peter did go to Rome? I don't see what the big deal is.:** [youtube.com:  Was Peter In ROME ? { YES Peter was in Rome !} {@ CatholicTruthOfficial }](https://www.youtube.com/watch?v=2wCXqh3VpW8)
+
 Now on some of Martin Luther's comments. I certainly agree with Martin Luther on some of these points. I'm not a Roman Catholic.
 
 -   **[youtube.com: 13 Reasons Luther Was EXCOMMUNICATED from the Catholic Church! {@LuxVeritatisApologetics}](https://www.youtube.com/watch?v=CDkDV7Am3JM):** \#1 "there is no true, basic difference between laymen and priests." #2 "they play about with words&#x2026;, trying to persuade us that the pope cannot err in matters of faith." #3 "if we are all priests&#x2026; why should we not also have the power to test and judge what is right or wrong in matters of the faith?" #4 "leave every man free to marry or not marry" #5 "popes, bishops and monks. God has not instituted these offices." #6 "What spirit gave the pope authority to canonize saints?" #7 "Transubstantiation is a Monsterous idea." #8 "He describes as 'wicked' the belief that 'the mass is a good work and a sactifice.'" #9 "Christ has given every one of his believers the power to absolve even open sins." #10 "I deny that they (the 7 sacraments) can be proved from Scripture."
@@ -33306,7 +33316,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#orgc9d1376).
+I didn't know but it turned out to be the last day of my [sentence](#orgfe78863).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -62651,7 +62661,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org8117ae5)
+See: [33.4.1](#org6fb6edc)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -86787,7 +86797,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org8117ae5)
+See: [33.4.1](#org6fb6edc)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -89574,7 +89584,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org549c313) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org982d8b7) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -99235,7 +99245,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org549c313) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org982d8b7) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -101075,7 +101085,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org2500b74)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgb1acce6)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

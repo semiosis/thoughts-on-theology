@@ -12406,6 +12406,21 @@ through love (Galatians 5:3-7). And the vineyard is the world and the field (Mat
 believers (wheat) and unbelievers (tares). The wheat bears good fruit (Luke 13:6-9). They have a genuine love for
 God and hatred of evil (Matthew 13:37-42).
 
+  Acts 2:36 - Let all the house of Israel therefore know for certain that God has made him both Lord (G2962
+  Kyrion; from kuros (supremacy); supreme in authority) and Christ, this Jesus whom you crucified. (ESV)
+
+  Psalms 37:1-9 - Fret not yourself because of evildoers; be not envious of wrongdoers! For they will soon fade
+  like the grass and wither like the green herb. Trust in the Lord (H3068 יהוה; Yhvh; Yahweh; N‑proper‑ms -
+  Phonetic Spelling: (yeh-ho-vaw'), Jehovah, Yahweh), and do good; dwell in the land and befriend faithfulness.
+  Delight yourself in the Lord, and he will give you the desires of your heart. Commit your way to the Lord; trust
+  in him, and he will act. He will bring forth your righteousness as the light, and your justice as the noonday.
+  Be still before the Lord and wait patiently for him; fret not yourself over the one who prospers in his way,
+  over the man who carries out evil devices! Refrain from anger, and forsake wrath! Fret not yourself; it tends
+  only to evil. For the evildoers shall be cut off, but those who wait for the Lord shall inherit the land. (ESV)
+
+  Psalms 37:12-13 - The wicked plots against the righteous and gnashes his teeth at him, but the Lord (H136
+  ’a·ḏō·nāy) laughs at the wicked, for he sees that his day is coming. (ESV)
+
 So there is "baseline 'performance'" which is "going to" work in the vineyard but that happens if someone has real
 faith in Jesus. If a person were unable to move themself physically but had real faith in Jesus Christ in their
 heart they still have hearing with faith and still do "embark" on this journey of doing the will of God. The will
@@ -50313,6 +50328,13 @@ follow Paul. Praise God you follow Peter. Because we are all one body. We're not
 different head.
 
 AMEN!!
+
+John MacArthur is very convincing here
+youtube.com: John MacArthur Proves Peter Was Never The Pope {@ ETHANGELIST }
+
+There appears, however, to be some non-Scriptural and far less authoritative evidence for Peter being in Rome.
+Maybe Peter did go to Rome? I don't see what the big deal is.
+youtube.com: Was Peter In ROME ? { YES Peter was in Rome !} {@ CatholicTruthOfficial }
 
 Now on some of Martin Luther's comments. I certainly agree with Martin Luther on some of these points. I'm not a
 Roman Catholic.
@@ -151726,11 +151748,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-22 Tue 21:26
+Date: 2026-12-24 Thu 14:44
 
 Author: Shane Mulligan
 
-Created: 2026-12-22 Tue 21:45
+Created: 2026-12-24 Thu 14:50
 
 Validate
 
