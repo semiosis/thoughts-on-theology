@@ -23593,6 +23593,15 @@ out of a love for the light, out of a love for Jesus Christ and His word).
   it, so that they would not be put out of the synagogue; for they loved the glory that comes from man more than
   the glory that comes from God. (ESV)
 
+youtube.com: They Called It Legalism . MacArthur Calls It Christianity . {@ DiamondsFromScripture } @time: 3 min
+10 sec
+"You're in a process now of being sanctified. You you are being conformed to the image of God. You have you have
+new impulses, new longings, new desires. We say this that when you know you're a Christian not by the perfection
+of your life, but by the direction of your life. And all of a sudden you're moving toward the things that you your
+heart wants. You have a new set of values, new set of motives, new set of desires. You have an appetite for the
+truth, you have a hunger to honor Christ, you don't want to displease him. Those are all the impulses of the new
+man.
+
 Something has a velocity but the distance travelled is a different thing. Likewise, the Christian can have faith
 but the works done is a different thing. I'm likening the faith (the heart attitudes) to the velocity, and the
 works of the past (deeds done) to the distance travelled. So long as a person's heart has been made right and that
@@ -35685,8 +35694,10 @@ repentance, too, or a change of heart can be obedience and not "works":
   that God raised him from the dead, you will be saved. For with the heart one believes and is justified, and with
   the mouth one confesses and is saved. (ESV)
 
-  Romans 11:5-6 - So too at the present time there is a remnant, chosen by grace. But if it is by grace, it is no
-  longer on the basis of works; otherwise grace would no longer be grace. (ESV)
+  Romans 11:6-8 - But if it is by grace, it is no longer on the basis of works; otherwise grace would no longer be
+  grace. What then? Israel failed to obtain what it was seeking. The elect obtained it, but the rest were
+  hardened, as it is written, God gave them a spirit of stupor, eyes that would not see and ears that would not
+  hear, down to this very day. (ESV)
 
   Titus 3:4-7 - But when the goodness and loving kindness (G5363 philanthrōpia; love of mankind) of God our Savior
   appeared (G2014 epephanē; appeared), he saved us, not because of works done by us in righteousness, but
@@ -35697,6 +35708,23 @@ repentance, too, or a change of heart can be obedience and not "works":
   1 Samuel 16:7 - But the LORD said to Samuel, Do not look on his appearance or on the height of his stature,
   because I have rejected him. For the LORD sees not as man sees: man looks on the outward appearance, but the
   LORD looks on the heart. (ESV)
+
+  Romans 9:30-33 - What shall we say, then? That Gentiles who did not pursue righteousness have attained it, that
+  is, a righteousness that is by faith; but that Israel who pursued a law that would lead to righteousness did not
+  succeed in reaching that law. Why? Because they did not pursue it by faith, but as if it were based on works.
+  They have stumbled over the stumbling stone, as it is written, “Behold, I am laying in Zion a stone of
+  stumbling, and a rock of offense; and whoever believes (G4100 pisteuōn) in him will not be put to shame.” (ESV)
+
+  Romans 10:3-11 - For, being ignorant of the righteousness that comes from God, and seeking to establish their
+  own, they did not submit to God's righteousness. For Christ is the end of the law for righteousness to everyone
+  who believes. For Moses writes about the righteousness that is based on the law, that the person who does the
+  commandments shall live by them. But the righteousness based on faith says, “Do not say in your heart, ‘Who will
+  ascend into heaven?’” (that is, to bring Christ down) or “‘Who will descend into the abyss?’” (that is, to bring
+  Christ up from the dead). But what does it say? “The word is near you, in your mouth and in your heart” (that
+  is, the word of faith that we proclaim); because, if you confess with your mouth that Jesus is Lord and believe
+  in your heart that God raised him from the dead, you will be saved. For with the heart one believes and is
+  justified, and with the mouth one confesses and is saved. For the Scripture says, “Everyone who believes (G4100
+  pisteuōn) in him will not be put to shame.” (ESV)
 
 OK, so there are Jews who pursed the law by faith rather than works who received Jesus and who are elect and are
 the stump, the holy root here:
@@ -151855,11 +151883,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-24 Thu 21:51
+Date: 2026-12-25 Fri 15:08
 
 Author: Shane Mulligan
 
-Created: 2026-12-24 Thu 22:11
+Created: 2026-12-25 Fri 15:14
 
 Validate
 
