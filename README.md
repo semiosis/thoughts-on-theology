@@ -132,6 +132,8 @@ The trusting, believing, loving of the truth of Jesus Christ must continue:
 
 > **[Luke 8:11-15](https://www.biblegateway.com/passage/?search=Luke%208%3A11-15&version=ESV)** - Now the parable is this: The seed is the word of God. The ones along the path are those who have heard. Then the devil comes and takes away the word from their hearts, so that they may not believe and be saved. And the ones on the rock are those who, when they hear the word, receive it with joy. But these have no root; they believe for a while, and in time of testing fall away. And as for what fell among the thorns, they are those who hear, but as they go on their way they are choked by the cares and riches and pleasures of life, and their fruit does not mature. As for that in the good soil, they are those who, hearing the word, hold it fast in an honest and good heart, and bear fruit with patience. (ESV)
 
+> **[Isaiah 26:3-4](https://www.biblegateway.com/passage/?search=Isaiah%2026%3A3-4&version=ESV)** - You keep him in perfect peace whose mind is stayed on you, because he trusts in you. Trust in the LORD forever, for the LORD GOD is an everlasting rock. (ESV)
+
 And to remain abiding within Jesus Christ's teachings including His commandmnts must also continue:
 
 > **[II John 1:9](https://www.biblegateway.com/passage/?search=2%20John%201%3A9&version=ESV)** - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have God. Whoever abides in the teaching has both the Father and the Son. (ESV)
@@ -516,6 +518,12 @@ I am not the same person as the person who died in baptism on 2 April 2022. 2 Ap
 > **[Colossians 3:9-10](https://www.biblegateway.com/passage/?search=Colossians%203%3A9-10&version=ESV)** - Do not lie to one another, seeing that you have put off the old self with its practices and have put on the new self, which is being renewed in knowledge after the image of its creator. (ESV)
 
 > **[Ephesians 4:17-24](https://www.biblegateway.com/passage/?search=Ephesians%204%3A17-24&version=ESV)** - Now this I say and testify in the Lord, that you must no longer walk as the Gentiles do, in the futility of their minds. They are darkened in their understanding, alienated from the life of God because of the ignorance that is in them, due to their hardness of heart. They have become callous and have given themselves up to sensuality, greedy to practice every kind of impurity. But that is not the way you learned Christ!— assuming that you have heard about him and were taught in him, as the truth is in Jesus, to put off your old self, which belongs to your former manner of life and is corrupt through deceitful desires, and to be renewed in the spirit of your minds, and to put on the new self, created after the likeness of God in true righteousness and holiness. (ESV)
+
+> **[II Timothy 2:19-22](https://www.biblegateway.com/passage/?search=2%20Timothy%202%3A19-22&version=ESV)** - But God's firm foundation stands, bearing this seal: The Lord knows those who are his, and, Let everyone who names the name of the Lord depart from iniquity. Now in a great house there are not only vessels of gold and silver but also of wood and clay, some for honorable use, some for dishonorable. Therefore, if anyone cleanses himself from what is dishonorable, he will be a vessel for honorable use, set apart as holy, useful to the master of the house, ready for every good work. So flee youthful passions and pursue righteousness, faith, love, and peace, along with those who call on the Lord from a pure heart. (ESV)
+
+> **[Hebrews 12:14](https://www.biblegateway.com/passage/?search=Hebrews%2012%3A14&version=ESV)** - Strive for peace with everyone, and for the holiness without which no one will see the Lord. (ESV)
+
+> **[I Peter 3:9-12](https://www.biblegateway.com/passage/?search=1%20Peter%203%3A9-12&version=ESV)** - Do not repay evil for evil or reviling for reviling, but on the contrary, bless, for to this you were called, that you may obtain a blessing. For Whoever desires to love life and see good days, let him keep his tongue from evil and his lips from speaking deceit; let him turn away from evil and do good; let him seek peace and pursue it. For the eyes of the Lord are on the righteous, and his ears are open to their prayer. But the face of the Lord is against those who do evil. (ESV)
 
 From hypocrisy, malice and evil in the heart come evil deeds. But the true Christian must cleanse out the old leaven of disbelief and sinful desire from the heart. Going forward, the Christian practices righteousness in sincerity and truth (in reality from the heart);
 
@@ -942,6 +950,10 @@ By faith, in obedience to Jesus Christ we are to overcome evil with good loving 
 
 > **[Hebrews 12:4-8](https://www.biblegateway.com/passage/?search=Hebrews%2012%3A4-8&version=ESV)** - In your struggle against sin you have not yet resisted to the point of shedding your blood. And have you forgotten the exhortation that addresses you as sons? My son, do not regard lightly the discipline of the Lord, nor be weary when reproved by him. For the Lord disciplines the one he loves, and chastises every son whom he receives. It is for discipline that you have to endure. God is treating you as sons. For what son is there whom his father does not discipline? If you are left without discipline, in which all have participated, then you are illegitimate children and not sons. (ESV)
 
+> **[Isaiah 26:10](https://www.biblegateway.com/passage/?search=Isaiah%2026%3A10&version=ESV)** - If favor is shown to the wicked, he does not learn righteousness; in the land of uprightness he deals corruptly and does not see the majesty of the LORD. (ESV)
+
+> **[Hebrews 12:14](https://www.biblegateway.com/passage/?search=Hebrews%2012%3A14&version=ESV)** - Pursue peace with all men, and the sanctification without which no one will see the Lord.
+
 > **[Revelation of John 21:7](https://www.biblegateway.com/passage/?search=Revelation%2021%3A7&version=ESV)** - The one who conquers will have this heritage, and I will be his God and he will be my son. (ESV)
 
 > **[Matthew 5:43-48](https://www.biblegateway.com/passage/?search=Matthew%205%3A43-48&version=ESV)** - You have heard that it was said, You shall love your neighbor and hate your enemy. But I say to you, Love your enemies and pray for those who persecute you, so that you may be sons of your Father who is in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You therefore must be perfect, as your heavenly Father is perfect. (ESV)
@@ -1094,7 +1106,13 @@ We should then have Noah-like faith in God and in Jesus Christ His Son with the 
 
 > **[Matthew 5:14](https://www.biblegateway.com/passage/?search=Matthew%205%3A14&version=ESV)** - You are the light of the world. A city set on a hill cannot be hidden. (ESV)
 
-The resurrection of the body is to be awaited i.e. (it hasn't happened yet). Sure, I have been spiritually resurrected (new spirit in old flesh), but there is a bodily resurrection also, which I take it happens typically after old flesh dies (**[I Corinthians 15:42-48](https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A42-48&version=ESV)**). In the resurrection they neither marry nor are given in marriage. Am I allowed to marry a believing (holding faith in Jesus Christ) wife? According to my present understanding, I think so (**[I Corinthians 9:5-9](https://www.biblegateway.com/passage/?search=1%20Corinthians%209%3A5-9&version=ESV)**), but not whoever I want as a wife is a gift from God (**[I Corinthians 7:7](https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A7&version=ESV)**) and they are <ins>given</ins> (**[Matthew 22:30](https://www.biblegateway.com/passage/?search=Matthew%2022%3A30&version=ESV)**). But even if I think that I am allowed to marry at all, that doesn't mean I would. I feel like my situation is very highly strung, so I wouldn't marry in my present state I think, and certainly not without reliable (**[I John 4:1-3](https://www.biblegateway.com/passage/?search=1%20John%204%3A1-3&version=ESV)**) instruction (**[Matthew 1:20](https://www.biblegateway.com/passage/?search=Matthew%201%3A20&version=ESV)**) from God. For it to be done in God's timing is important, I think, if it ever were to be. For something to be done in God's timing, I think it has to be done in faith and obedience:
+The resurrection of the body is to be awaited i.e. (it hasn't happened yet). Sure, I have been spiritually resurrected (new spirit in old flesh), but there is a bodily resurrection also, which I take it happens typically after old flesh dies (**[I Corinthians 15:42-48](https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A42-48&version=ESV)**).
+
+"Bodily training" (the training of the flesh) holds value for living in the flesh prior to receiving the resurrection body:
+
+> **[I Timothy 4:6-8](https://www.biblegateway.com/passage/?search=1%20Timothy%204%3A6-8&version=ESV)** - If you put these things before the brothers, you will be a good servant of Christ Jesus, being trained in the words of the faith and of the good doctrine that you have followed. Have nothing to do with irreverent, silly myths. Rather train yourself for godliness; for while bodily training is of some value, godliness is of value in every way, as it holds promise for the present life and also for the life to come. (ESV)
+
+In the resurrection they neither marry nor are given in marriage. Am I allowed to marry a believing (holding faith in Jesus Christ) wife? According to my present understanding, I think so (**[I Corinthians 9:5-9](https://www.biblegateway.com/passage/?search=1%20Corinthians%209%3A5-9&version=ESV)**), but not whoever I want as a wife is a gift from God (**[I Corinthians 7:7](https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A7&version=ESV)**) and they are <ins>given</ins> (**[Matthew 22:30](https://www.biblegateway.com/passage/?search=Matthew%2022%3A30&version=ESV)**). But even if I think that I am allowed to marry at all, that doesn't mean I would. I feel like my situation is very highly strung, so I wouldn't marry in my present state I think, and certainly not without reliable (**[I John 4:1-3](https://www.biblegateway.com/passage/?search=1%20John%204%3A1-3&version=ESV)**) instruction (**[Matthew 1:20](https://www.biblegateway.com/passage/?search=Matthew%201%3A20&version=ESV)**) from God. For it to be done in God's timing is important, I think, if it ever were to be. For something to be done in God's timing, I think it has to be done in faith and obedience:
 
 > **[II Timothy 2:11-18](https://www.biblegateway.com/passage/?search=2%20Timothy%202%3A11-18&version=ESV)** - The saying is trustworthy, for: <ins>If we have died with him, we will also live with him; if we endure, we will also reign with him; if we deny him, he also will deny us; if we are faithless, he remains faithful— for he cannot deny himself</ins>. Remind them of these things, and charge them before God not to quarrel about words, which does no good, but only ruins the hearers. Do your best to present yourself to God as one approved, a worker who has no need to be ashamed, rightly handling the word of truth. But <ins>avoid irreverent babble, for it will lead people into more and more ungodliness, and their talk will spread like gangrene</ins>. Among them are Hymenaeus and Philetus, who have **swerved from the truth, saying that the resurrection has already happened**. They are upsetting the faith of some. (ESV)
 
@@ -3816,6 +3834,8 @@ We've got to love Jesus rather than evil. Jesus cleans us so that we stop commit
     
     > **[II Timothy 3:12](https://www.biblegateway.com/passage/?search=2%20Timothy%203%3A12&version=ESV)** - Indeed, all who desire to live a godly life in Christ Jesus will be persecuted, (ESV)
     
+    > **[Isaiah 59:15](https://www.biblegateway.com/passage/?search=Isaiah%2059%3A15&version=ESV)** - Truth is lacking, and he who departs from evil makes himself a prey. The LORD saw it, and it displeased him that there was no justice. (ESV)
+    
     > **[John 16:33](https://www.biblegateway.com/passage/?search=John%2016%3A33&version=ESV)** - I have said these things to you, that in me you may have peace. In the world you will have tribulation. But take heart; I have overcome the world. (ESV)
     
     God makes us born-again because without being born-again it's not possible to see or enter the Kingdom of God.
@@ -4320,6 +4340,8 @@ People perish for lack of knowledge, knowledge that necessitates love for the tr
 
 > **[I John 4:8,19-21](https://www.biblegateway.com/passage/?search=1%20John%204%3A8%2C19-21&version=ESV)** - Anyone who does not love does not know God, because God is love. We love because he first loved us. If anyone says, I love God, and hates his brother, he is a liar; for he who does not love his brother whom he has seen cannot love God whom he has not seen. And this commandment we have from him: whoever loves God must also love his brother. (ESV)
 
+> **[Jeremiah 9:3-6](https://www.biblegateway.com/passage/?search=Jeremiah%209%3A3-6&version=ESV)** - They bend their tongue like a bow; falsehood and not truth has grown strong in the land; for they proceed from evil to evil, and they do not know me, declares the LORD. Let everyone beware of his neighbor, and put no trust in any brother, for every brother is a deceiver, and every neighbor goes about as a slanderer. Everyone deceives his neighbor, and no one speaks the truth; they have taught their tongue to speak lies; they weary themselves committing iniquity. Heaping oppression upon oppression, and deceit upon deceit, they refuse to know me, declares the LORD. (ESV)
+
 Jesus loved us first. But we must go on in love for our family in Christ to abide (remain) in Christ:
 
 > **[John 15:9-14](https://www.biblegateway.com/passage/?search=John%2015%3A9-14&version=ESV)** - As the Father has loved me, so have I loved you. Abide in my love. If you keep my commandments, you will abide in my love, just as I have kept my Father's commandments and abide in his love. **These things I have spoken to you, that my joy may be in you, and that your joy may be full.** This is my commandment, that you love one another as I have loved you. Greater love has no one than this, that someone lays down his life for his friends. You are my friends if you do what I command you. (ESV)
@@ -4559,6 +4581,8 @@ Love for the truth saves:
 If someone believes that Jesus Christ is God (even God the Son) then that person must love their brother in order to have a genuine faith in Jesus Christ:
 
 > **[I John 4:8,19-21](https://www.biblegateway.com/passage/?search=1%20John%204%3A8%2C19-21&version=ESV)** - Anyone who does not love does not know God, because God is love. We love because he first loved us. If anyone says, I love God, and hates his brother, he is a liar; for he who does not love his brother whom he has seen cannot love God whom he has not seen. And this commandment we have from him: whoever loves God must also love his brother. (ESV)
+
+> **[Jeremiah 9:3-6](https://www.biblegateway.com/passage/?search=Jeremiah%209%3A3-6&version=ESV)** - They bend their tongue like a bow; falsehood and not truth has grown strong in the land; for they proceed from evil to evil, and they do not know me, declares the LORD. Let everyone beware of his neighbor, and put no trust in any brother, for every brother is a deceiver, and every neighbor goes about as a slanderer. Everyone deceives his neighbor, and no one speaks the truth; they have taught their tongue to speak lies; they weary themselves committing iniquity. Heaping oppression upon oppression, and deceit upon deceit, they refuse to know me, declares the LORD. (ESV)
 
 -   **[Polycarp 3:2](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** For neither am I, nor is any other like unto me, able to follow the
     wisdom of the blessed and glorious Paul, who when he came among you
@@ -4981,6 +5005,8 @@ While a child might be saved in the household of their believing biological pare
 > **[Acts 16:31](https://www.biblegateway.com/passage/?search=Acts%2016%3A31&version=ESV)** - And they said, Believe in the Lord Jesus, and you will be saved, you and your household. (ESV)
 
 > **[I Corinthians 7:12-16](https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A12-16&version=ESV)** - To the rest I say (I, not the Lord) that if any brother has a wife who is an unbeliever, and she consents to live with him, he should not divorce her. If any woman has a husband who is an unbeliever, and he consents to live with her, she should not divorce him. **For the unbelieving husband is made holy because of his wife, and the unbelieving wife is made holy because of her husband. Otherwise your children would be unclean, but as it is, they are holy.** But if the unbelieving partner separates, let it be so. In such cases the brother or sister is not enslaved. God has called you to peace. Wife, how do you know whether you will save your husband? Husband, how do you know whether you will save your wife? (ESV)
+
+> **[Malachi 2:15](https://www.biblegateway.com/passage/?search=Malachi%202%3A15&version=ESV)** - Did he not make them one, with a portion of the Spirit in their union? And what was the one God seeking? Godly offspring. So guard yourselves in your spirit, and let none of you be faithless to the wife of your youth. (ESV)
 
 > **[Hebrews 12:9](https://www.biblegateway.com/passage/?search=Hebrews%2012%3A9&version=ESV)** - Besides this, we have had earthly fathers who disciplined us and we respected them. Shall we not much more be subject to the Father of spirits and live? (ESV)
 
@@ -25921,7 +25947,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org5d4341e) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgb60c2ed) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -33353,7 +33379,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org5fb3f28).
+I didn't know but it turned out to be the last day of my [sentence](#orgd5a854d).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -62700,7 +62726,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org2321c8e)
+See: [33.4.1](#orgda91f48)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -78763,7 +78789,7 @@ He is the Way, the Truth and the Life.
 
 > **[Luke 6:45](https://www.biblegateway.com/passage/?search=Luke%206%3A45&version=ESV)** - The good person out of the good treasure of his heart produces good, and the evil person out of his evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
 
-John 6:56 Talks about a person who is "presently" eating of the flesh of Jesus Christ and drinking of His blood. This is meant to be an ongoing and thing, I believe. Who ever is abiding in Jesus **is** presently eating of the flesh of Jesus Christ and drinking of His blood. It's not just merely discrete event which happens on a Sunday through the Lord's supper, but should, like faith, be happening continuously:
+[John 6:56](https://www.biblegateway.com/passage/?search=John%206%3A56&version=ESV) Talks about a person who is "presently" eating of the flesh of Jesus Christ and drinking of His blood. This is meant to be an ongoing and thing, I believe. Who ever is abiding in Jesus **is** presently eating of the flesh of Jesus Christ and drinking of His blood. It's not just merely discrete event which happens on a Sunday through the Lord's supper, but should, like faith, be happening continuously:
 
 -   **[John 6:56](https://biblehub.com/interlinear/john/6-56.htm) (Interlinear):** the [one] [&#8203;<sup>(G3588 ho)</sup>](G3588)
     eating [&#8203;<sup>(G5176 trōgōn)</sup>](G5176)
@@ -86973,7 +86999,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org2321c8e)
+See: [33.4.1](#orgda91f48)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -89760,7 +89786,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org8f853bc) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org6561001) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -92499,6 +92525,10 @@ Paul following and teaching Christ's teachings regarding overcoming evil with go
 The word godliness, I think means, to <ins>act in a way fitting of having true knowledge of our God, and of our Lord and Saviour Jesus Christ</ins>, and preparing oneself for eternity.
 
 > **[Titus 1:1](https://www.biblegateway.com/passage/?search=Titus%201%3A1&version=ESV)** - Paul, a bond-servant (G1401 doulos) of God ([G2316 theos](https://www.blueletterbible.org/lexicon/g2316/kjv/tr/0-1/)) and an apostle of Jesus ([G2424 Iesous](https://www.blueletterbible.org/lexicon/g2424/kjv/tr/0-1/)) Christ ([G5547 Christos](https://www.blueletterbible.org/lexicon/g5547/kjv/tr/0-1/)), for the faith ([G4102 pistis](https://www.blueletterbible.org/lexicon/g4102/kjv/tr/0-1/)) of those chosen of God ([G2316 theos](https://www.blueletterbible.org/lexicon/g2316/kjv/tr/0-1/)) and the knowledge (G1922 epignosis) of the truth [(G225 aletheia)](https://www.blueletterbible.org/lexicon/g225/kjv/tr/0-1/) which is according to godliness (G2150 eusebeia),
+
+"Bodily training" is training of the flesh. Training in godliness is training of the mind and heart in faith:
+
+> **[I Timothy 4:6-8](https://www.biblegateway.com/passage/?search=1%20Timothy%204%3A6-8&version=ESV)** - If you put these things before the brothers, you will be a good servant of Christ Jesus, being trained in the words of the faith and of the good doctrine that you have followed. Have nothing to do with irreverent, silly myths. Rather train yourself for godliness; for while bodily training is of some value, godliness is of value in every way, as it holds promise for the present life and also for the life to come. (ESV)
 
 Perfect godliness revealing God through Jesus Christ:
 
@@ -99421,7 +99451,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org8f853bc) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org6561001) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -101261,7 +101291,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgac8e544)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org1f98938)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

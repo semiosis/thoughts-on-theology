@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.14159265-2.6-0.99999 (TeX Live 2019/dev/Debian) (preloaded format=xelatex 2023.12.17)  25 DEC 2026 15:55
+This is XeTeX, Version 3.14159265-2.6-0.99999 (TeX Live 2019/dev/Debian) (preloaded format=xelatex 2023.12.17)  26 DEC 2026 16:04
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -509,24 +509,24 @@ Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
  [12]
-Overfull \hbox (16.04842pt too wide) in paragraph at lines 573--574
+Overfull \hbox (16.04842pt too wide) in paragraph at lines 577--578
 \TU/lmr/m/n/10.95 And the Lord added to their number day by day those who were 
 being saved [] $[]$[].
  []
 
-[13] [14]
-Overfull \hbox (45.69533pt too wide) in paragraph at lines 674--675
+[13] [14] [15]
+Overfull \hbox (45.69533pt too wide) in paragraph at lines 690--691
 [][]\TU/lmr/bx/n/10.95 Romans 10:4[] \TU/lmr/m/n/10.95 - For Christ is the end 
 of the law for righteousness to everyone who believes [] $[]$[].
  []
 
-[15] [16] [17] [18]
-Overfull \hbox (113.3104pt too wide) in paragraph at lines 794--795
+[16] [17] [18]
+Overfull \hbox (113.3104pt too wide) in paragraph at lines 810--811
 []
  []
 
 [19] [20]
-Overfull \hbox (400.3646pt too wide) in paragraph at lines 889--890
+Overfull \hbox (400.3646pt too wide) in paragraph at lines 905--906
 []
  []
 
@@ -569,68 +569,67 @@ Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
-
-Overfull \hbox (48.6324pt too wide) in paragraph at lines 1459--1460
+ [35]
+Overfull \hbox (48.6324pt too wide) in paragraph at lines 1491--1492
 []
  []
 
-[35] [36] [37]
-Overfull \hbox (18.45888pt too wide) in paragraph at lines 1607--1608
+[36] [37] [38]
+Overfull \hbox (18.45888pt too wide) in paragraph at lines 1639--1640
 \TU/lmr/m/n/10.95 those who obey [] $[]$[]
  []
 
-[38]
-Overfull \hbox (94.26952pt too wide) in paragraph at lines 1619--1620
+
+Overfull \hbox (94.26952pt too wide) in paragraph at lines 1651--1652
 \TU/lmr/m/n/10.95 Men, you should have listened [] $[]$[]
  []
 
 
-Overfull \hbox (218.68004pt too wide) in paragraph at lines 1623--1630
+Overfull \hbox (218.68004pt too wide) in paragraph at lines 1655--1662
 \TU/lmr/m/n/10.95 them said It behoved [you] indeed O men having been obedient 
 [] $[]$[]
  []
 
 
-Overfull \hbox (324.83466pt too wide) in paragraph at lines 1633--1634
+Overfull \hbox (324.83466pt too wide) in paragraph at lines 1665--1666
 [][]\TU/lmr/bx/n/10.95 Titus 3:1[] \TU/lmr/m/n/10.95 - Remind them to be submis
 sive to rulers and authorities, to be obedient [] $[]$[],
  []
 
-
-Overfull \hbox (309.99158pt too wide) in paragraph at lines 1637--1644
+[39]
+Overfull \hbox (309.99158pt too wide) in paragraph at lines 1669--1676
 []\TU/lmr/m/n/10.95 Remind them to rulers to authorities to be subject to be ob
 edient [] $[]$[]
  []
 
 
-Overfull \hbox (239.00932pt too wide) in paragraph at lines 1647--1648
+Overfull \hbox (239.00932pt too wide) in paragraph at lines 1679--1680
 [][]\TU/lmr/bx/n/10.95 Acts 5:29[] \TU/lmr/m/n/10.95 - But Peter and the apostl
 es answered, We must obey [] $[]$[]
  []
 
 
-Overfull \hbox (273.47408pt too wide) in paragraph at lines 1651--1654
+Overfull \hbox (273.47408pt too wide) in paragraph at lines 1683--1686
 []\TU/lmr/m/n/10.95 answering moreover Peter and the apostles said To obey [] $
 []$[]
  []
 
-[39] [40] [41] [42] [43] [44]
-Overfull \hbox (4.99669pt too wide) in paragraph at lines 1937--1946
+[40] [41] [42] [43] [44] [45]
+Overfull \hbox (4.99669pt too wide) in paragraph at lines 1969--1978
 []\TU/lmr/m/n/10.95 The kingdom of
  []
 
-[45]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
- [46] [47] [48] [49] [50] [51] [52] [53] [54] [55]
-Underfull \hbox (badness 6047) in paragraph at lines 2430--2430
+[46] [47] [48] [49] [50] [51] [52] [53] [54] [55] [56]
+Underfull \hbox (badness 6047) in paragraph at lines 2462--2462
 []\TU/lmr/m/n/10.95 Faith without working [] $[]$[]
  []
 
-[56] [57]
-Overfull \hbox (6.97498pt too wide) in paragraph at lines 2465--2469
+[57]
+Overfull \hbox (6.97498pt too wide) in paragraph at lines 2497--2501
 []\TU/lmr/m/n/10.95 What
  []
 
@@ -742,6 +741,7 @@ Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no λ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ί in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ᾳ in font [lmroman10-regular]:mapping=tex-text;!
+ [65]
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
@@ -847,7 +847,6 @@ Missing character: There is no η in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ρ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ί in font [lmroman10-regular]:mapping=tex-text;!
- [65]
 Missing character: There is no δ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
@@ -974,13 +973,13 @@ Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ω in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ⧽ in font [lmroman10-regular]:mapping=tex-text;!
- [66] [67] [68]
-Overfull \hbox (46.5957pt too wide) in paragraph at lines 2935--2936
+ [66] [67] [68] [69]
+Overfull \hbox (46.5957pt too wide) in paragraph at lines 2967--2968
 []
  []
 
-[69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80] [81] [82] [83]
-[84] [85] [86] [87] [88] [89] [90] [91]
+[70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80] [81] [82] [83] [84]
+[85] [86] [87] [88] [89] [90] [91]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
@@ -990,41 +989,42 @@ Missing character: There is no ṓ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ṓ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ṓ in font [lmroman8-regular]:mapping=tex-text;!
  [93] [94]
-Overfull \hbox (40.8991pt too wide) in paragraph at lines 3843--3844
+Overfull \hbox (40.8991pt too wide) in paragraph at lines 3875--3876
 [][]\TU/lmr/bx/n/10.95 Acts 20:32[] \TU/lmr/m/n/10.95 - And now I commend you t
 o God and to the word of his grace, which is able [] $[]$[]
  []
 
-[95] [96] [97] [98] [99] [100] [101] [102]
+[95] [96] [97] [98] [99] [100] [101] [102] [103]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
- [103] [104]
-Overfull \hbox (16.04842pt too wide) in paragraph at lines 4248--4249
+ [104]
+Overfull \hbox (16.04842pt too wide) in paragraph at lines 4280--4281
 \TU/lmr/m/n/10.95 And the Lord added to their number day by day those who were 
 being saved [] $[]$[].
  []
 
+[105]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
-[105] [106]
-Overfull \hbox (131.88162pt too wide) in paragraph at lines 4361--4362
+ [106] [107]
+Overfull \hbox (131.88162pt too wide) in paragraph at lines 4393--4394
 \TU/lmr/m/n/10.95 causes of sin and all law-breakers |   [],
  []
 
-[107] [108]
+[108]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
- [109]
+ [109] [110]
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1035,7 +1035,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1046,7 +1046,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1057,7 +1057,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1068,7 +1068,7 @@ my insertion and my current dilemma will both disappear.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1079,7 +1079,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1090,7 +1090,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1101,7 +1101,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1112,7 +1112,7 @@ my insertion and my current dilemma will both disappear.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1123,7 +1123,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1134,7 +1134,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1145,7 +1145,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1156,7 +1156,7 @@ my insertion and my current dilemma will both disappear.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1167,7 +1167,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1178,7 +1178,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1189,7 +1189,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1200,7 +1200,7 @@ my insertion and my current dilemma will both disappear.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1211,7 +1211,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1222,7 +1222,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1233,7 +1233,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.4455 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.4487 ...extsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1241,7 +1241,7 @@ With luck, this will get me unwedged. But if you
 really didn't forget anything, try typing `2' now; then
 my insertion and my current dilemma will both disappear.
 
-[110] [111] [112]
+[111] [112]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
@@ -1331,43 +1331,44 @@ Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ῦ in font [lmroman10-regular]:mapping=tex-text;!
  [115] [116] [117] [118] [119] [120]
-Overfull \hbox (27.86714pt too wide) in paragraph at lines 4903--4904
+Overfull \hbox (27.86714pt too wide) in paragraph at lines 4939--4940
 [][]\TU/lmr/bx/n/10.95 Luke 12:47[] \TU/lmr/m/n/10.95 - And that servant who kn
 ew his master’s will but did not get ready [] $[]$[]
  []
 
-
-Overfull \hbox (0.61201pt too wide) in paragraph at lines 4946--4973
+[121]
+Overfull \hbox (0.61201pt too wide) in paragraph at lines 4982--5009
 []\TU/lmr/m/n/10.95 Through [] $[]$[] this [] $[]$[] manifest [] $[]$[] are [] 
 $[]$[] the [] $[]$[]
  []
 
-[121] [122] [123] [124] [125] [126]
-Overfull \hbox (155.88765pt too wide) in paragraph at lines 5201--5202
+[122] [123] [124] [125] [126] [127]
+Overfull \hbox (155.88765pt too wide) in paragraph at lines 5237--5238
 []
  []
 
-[127] [128] [129] [130] [131]
-Overfull \hbox (4.99669pt too wide) in paragraph at lines 5369--5381
+[128] [129] [130] [131] [132]
+Overfull \hbox (4.99669pt too wide) in paragraph at lines 5405--5417
 []\TU/lmr/m/n/10.95 The kingdom of
  []
 
-[132] [133]
-Overfull \hbox (57.03108pt too wide) in paragraph at lines 5420--5421
+[133]
+Overfull \hbox (57.03108pt too wide) in paragraph at lines 5456--5457
 []
  []
 
+[134]
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman10-regular]:mapping=tex-text;!
-[134] [135] [136] [137] [138] [139]
+ [135] [136] [137] [138] [139]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
  [140] [141] [142] [143] [144] [145]
-[146] [147] [148] [149] [150] [151] [152] [153] [154]
+[146] [147] [148] [149] [150] [151] [152] [153] [154] [155]
 Missing character: There is no י in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ְ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ה in font [lmroman10-regular]:mapping=tex-text;!
@@ -1375,17 +1376,17 @@ Missing character: There is no ו in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ָ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ֛ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ה in font [lmroman10-regular]:mapping=tex-text;!
- [155]
-Overfull \hbox (2.44534pt too wide) in paragraph at lines 6376--6393
+ [156]
+Overfull \hbox (2.44534pt too wide) in paragraph at lines 6420--6437
 []
  []
 
-[156] [157]
-Overfull \hbox (4.0112pt too wide) in paragraph at lines 6454--6455
+[157] [158]
+Overfull \hbox (4.0112pt too wide) in paragraph at lines 6498--6499
 []\TU/lmr/m/n/10.95 The traditional interpre-
  []
 
-[158] [159] [160] [161] [162]
+[159] [160] [161] [162] [163]
 Missing character: There is no י in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ְ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ה in font [lmroman10-regular]:mapping=tex-text;!
@@ -1394,16 +1395,16 @@ Missing character: There is no ָ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ֛ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ה in font [lmroman10-regular]:mapping=tex-text;!
 
-Overfull \hbox (131.88162pt too wide) in paragraph at lines 6713--6714
+Overfull \hbox (131.88162pt too wide) in paragraph at lines 6761--6762
 \TU/lmr/m/n/10.95 causes of sin and all law-breakers |   [],
  []
 
-[163]
+[164]
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman10-regular]:mapping=tex-text;!
- [164] [165] [166] [167] [168] [169] [170] [171]
+ [165] [166] [167] [168] [169] [170] [171] [172]
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὶ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
@@ -1496,38 +1497,38 @@ Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ῦ in font [lmroman10-regular]:mapping=tex-text;!
- [172] [173]
-Overfull \hbox (18.90926pt too wide) in paragraph at lines 7233--7234
+ [173] [174]
+Overfull \hbox (18.90926pt too wide) in paragraph at lines 7281--7282
 []\TU/lmr/m/n/10.95 Christians \TU/lmr/bx/n/10.95 must \TU/lmr/m/n/10.95 be law
 -abiding [] $[]$[] by Jesus’ commandments ([]\TU/lmr/bx/n/10.95 Matthew
  []
 
-[174]
-Overfull \hbox (131.88162pt too wide) in paragraph at lines 7238--7239
+[175]
+Overfull \hbox (131.88162pt too wide) in paragraph at lines 7286--7287
 \TU/lmr/m/n/10.95 causes of sin and all law-breakers |   [],
  []
 
-[175]
-Overfull \hbox (62.433pt too wide) in paragraph at lines 7284--7312
+[176]
+Overfull \hbox (62.433pt too wide) in paragraph at lines 7332--7360
 []
  []
 
-[176] [177] [178] [179] [180] [181] [182]
-Overfull \hbox (20.1605pt too wide) in paragraph at lines 7580--7599
+[177] [178] [179] [180] [181] [182] [183]
+Overfull \hbox (20.1605pt too wide) in paragraph at lines 7628--7647
 []\TU/lmr/m/n/10.95 So [] $[]$[] ought [] $[]$[] also [] $[]$[] - [] $[]$[] hus
 bands [] $[]$[]
  []
 
-[183] [184] [185] [186] [187] [188] [189]
-Overfull \hbox (455.516pt too wide) in paragraph at lines 7900--7901
+[184] [185] [186] [187] [188] [189] [190]
+Overfull \hbox (455.516pt too wide) in paragraph at lines 7948--7949
 []
  []
 
-[190] [191] [192] [193] [194] [195] [196]
+[191] [192] [193] [194] [195] [196] [197]
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.8177 ...{\hspace{0pt}\textsuperscript{believe}}}
+l.8225 ...{\hspace{0pt}\textsuperscript{believe}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1538,7 +1539,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.8177 ...{\hspace{0pt}\textsuperscript{believe}}}
+l.8225 ...{\hspace{0pt}\textsuperscript{believe}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1549,7 +1550,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.8177 ...{\hspace{0pt}\textsuperscript{believe}}}
+l.8225 ...{\hspace{0pt}\textsuperscript{believe}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1560,7 +1561,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.8177 ...{\hspace{0pt}\textsuperscript{believe}}}
+l.8225 ...{\hspace{0pt}\textsuperscript{believe}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1571,7 +1572,7 @@ my insertion and my current dilemma will both disappear.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.8177 ...{\hspace{0pt}\textsuperscript{believe}}}
+l.8225 ...{\hspace{0pt}\textsuperscript{believe}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1582,7 +1583,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.8177 ...{\hspace{0pt}\textsuperscript{believe}}}
+l.8225 ...{\hspace{0pt}\textsuperscript{believe}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -1593,7 +1594,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.8177 ...{\hspace{0pt}\textsuperscript{believe}}}
+l.8225 ...{\hspace{0pt}\textsuperscript{believe}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1604,7 +1605,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.8177 ...{\hspace{0pt}\textsuperscript{believe}}}
+l.8225 ...{\hspace{0pt}\textsuperscript{believe}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -1613,38 +1614,38 @@ really didn't forget anything, try typing `2' now; then
 my insertion and my current dilemma will both disappear.
 
 
-Overfull \hbox (35.24973pt too wide) in paragraph at lines 8224--8225
+Overfull \hbox (35.24973pt too wide) in paragraph at lines 8272--8273
 [][]\TU/lmr/bx/n/10.95 John 6:40[] \TU/lmr/m/n/10.95 - For this is the will of 
 my Father, that everyone who looks on [] $[]$[]
  []
 
-[197] [198] [199]
-Overfull \hbox (27.86714pt too wide) in paragraph at lines 8281--8282
+[198] [199] [200]
+Overfull \hbox (27.86714pt too wide) in paragraph at lines 8329--8330
 [][]\TU/lmr/bx/n/10.95 Luke 12:47[] \TU/lmr/m/n/10.95 - And that servant who kn
 ew his master’s will but did not get ready [] $[]$[]
  []
 
 
-Overfull \hbox (320.49896pt too wide) in paragraph at lines 8288--8289
+Overfull \hbox (320.49896pt too wide) in paragraph at lines 8336--8337
 []
  []
 
-[200] [201]
-Overfull \hbox (143.94485pt too wide) in paragraph at lines 8329--8330
+[201] [202]
+Overfull \hbox (143.94485pt too wide) in paragraph at lines 8377--8378
 []
  []
 
-[202] [203]
+[203] [204]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
 
-Overfull \hbox (485.39134pt too wide) in paragraph at lines 8419--8420
+Overfull \hbox (485.39134pt too wide) in paragraph at lines 8467--8468
 []
  []
 
-[204] [205] [206] [207] [208] [209] [210]
+[205] [206] [207] [208] [209] [210] [211]
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
@@ -1726,7 +1727,7 @@ Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ῶ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
- [211]
+ [212]
 Missing character: There is no κ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὶ in font [lmroman10-regular]:mapping=tex-text;!
@@ -1963,7 +1964,7 @@ Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ῷ in font [lmroman10-regular]:mapping=tex-text;!
- [212]
+ [213]
 Missing character: There is no κ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὶ in font [lmroman10-regular]:mapping=tex-text;!
@@ -2195,7 +2196,7 @@ Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ς in font [lmroman10-regular]:mapping=tex-text;!
- [213]
+ [214]
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ῦ in font [lmroman10-regular]:mapping=tex-text;!
@@ -2373,19 +2374,19 @@ Missing character: There is no ς in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no σ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no υ in font [lmroman10-regular]:mapping=tex-text;!
- [214] [215]
-[216] [217]
-Overfull \hbox (27.86714pt too wide) in paragraph at lines 8974--8975
+ [215] [216]
+[217] [218]
+Overfull \hbox (27.86714pt too wide) in paragraph at lines 9022--9023
 [][]\TU/lmr/bx/n/10.95 Luke 12:47[] \TU/lmr/m/n/10.95 - And that servant who kn
 ew his master’s will but did not get ready [] $[]$[]
  []
 
-[218] [219] [220] [221] [222] [223] [224] [225] [226] [227] [228] [229]
-Overfull \hbox (171.31984pt too wide) in paragraph at lines 9461--9462
+[219] [220] [221] [222] [223] [224] [225] [226] [227] [228] [229] [230]
+Overfull \hbox (171.31984pt too wide) in paragraph at lines 9509--9510
 []
  []
 
-[230] [231] [232]
+[231] [232] [233]
 Missing character: There is no י in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ְ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ה in font [lmroman10-regular]:mapping=tex-text;!
@@ -2393,13 +2394,13 @@ Missing character: There is no ו in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ָ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ֛ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ה in font [lmroman10-regular]:mapping=tex-text;!
- [233] [234]
-Overfull \hbox (40.8991pt too wide) in paragraph at lines 9706--9707
+ [234] [235]
+Overfull \hbox (40.8991pt too wide) in paragraph at lines 9754--9755
 [][]\TU/lmr/bx/n/10.95 Acts 20:32[] \TU/lmr/m/n/10.95 - And now I commend you t
 o God and to the word of his grace, which is able [] $[]$[]
  []
 
-[235] [236]
+[236] [237]
 Missing character: There is no ἀ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ρ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ρ in font [lmroman8-regular]:mapping=tex-text;!
@@ -2421,34 +2422,34 @@ Missing character: There is no ָ in font [lmmono10-regular]:!
 Missing character: There is no ב in font [lmmono10-regular]:!
 Missing character: There is no וֹ in font [lmmono10-regular]:!
 Missing character: There is no ן in font [lmmono10-regular]:!
- [237] [238] [239]
+ [238] [239] [240]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
- [240] [241] [242]
+ [241] [242] [243]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
- [243] [244] [245] [246]
-[247] [248]
+ [244] [245] [246] [247]
+[248] [249]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
- [249] [250] [251] [252] [253]
-Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
-Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
-Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
-Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
- [254]
+ [250] [251] [252] [253] [254]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
  [255]
-Overfull \hbox (48.16884pt too wide) in paragraph at lines 10475--10476
+Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
+Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
+Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
+Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
+ [256]
+Overfull \hbox (48.16884pt too wide) in paragraph at lines 10523--10524
 []
  []
 
@@ -2456,49 +2457,49 @@ Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
-[256] [257] [258] [259] [260] [261] [262] [263]
+[257] [258] [259] [260] [261] [262] [263] [264]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
 
-Overfull \hbox (40.8991pt too wide) in paragraph at lines 10737--10738
+Overfull \hbox (40.8991pt too wide) in paragraph at lines 10785--10786
 [][]\TU/lmr/bx/n/10.95 Acts 20:32[] \TU/lmr/m/n/10.95 - And now I commend you t
 o God and to the word of his grace, which is able [] $[]$[]
  []
 
-[264] [265] [266] [267]
-Overfull \hbox (29.74017pt too wide) in paragraph at lines 10851--10852
+[265] [266] [267] [268]
+Overfull \hbox (29.74017pt too wide) in paragraph at lines 10899--10900
 \TU/lmr/m/n/10.95 all making my prayer with joy, because of your partnership []
  $[]$[]
  []
 
-[268]
-Overfull \hbox (10.49722pt too wide) in paragraph at lines 10901--10911
+[269]
+Overfull \hbox (10.49722pt too wide) in paragraph at lines 10949--10959
 []\TU/lmr/m/n/10.95 When it hurts,
  []
 
-[269] [270] [271]
+[270] [271] [272]
 LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <10.95> not available
-(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 11012.
+(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 11060.
 
 
-Overfull \hbox (67.0686pt too wide) in paragraph at lines 11012--11013
+Overfull \hbox (67.0686pt too wide) in paragraph at lines 11060--11061
 []
  []
 
-[272] [273] [274] [275] [276] [277] [278]
+[273] [274] [275] [276] [277] [278] [279]
 Missing character: There is no ḗ in font [lmroman10-bold]:mapping=tex-text;!
- [279] [280] [281] [282] [283]
-[284] [285]
-Overfull \hbox (11.97913pt too wide) in paragraph at lines 11494--11498
+ [280] [281] [282] [283] [284]
+[285] [286]
+Overfull \hbox (11.97913pt too wide) in paragraph at lines 11542--11546
 [][]\TU/lmr/m/n/10.95 Proverbs 9:10[]
  []
 
-[286] [287] [288] [289] [290] [291] [292] [293] [294] [295] [296] [297]
+[287] [288] [289] [290] [291] [292] [293] [294] [295] [296] [297] [298]
 Missing character: There is no ḇ in font [lmroman8-regular]:mapping=tex-text;!
 
-[298] [299] [300]
+[299] [300] [301]
 Missing character: There is no δ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ί in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no κ in font [lmroman8-regular]:mapping=tex-text;!
@@ -2506,17 +2507,17 @@ Missing character: There is no α in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman8-regular]:mapping=tex-text;!
- [301]
-Overfull \hbox (164.0855pt too wide) in paragraph at lines 12219--12220
+ [302]
+Overfull \hbox (164.0855pt too wide) in paragraph at lines 12267--12268
 \TU/lmr/m/n/10.95 the breath of life; and man became a living soul [] $[]$[] []
  $[]$[]
  []
 
-[302] [303] [304]
+[303] [304] [305]
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.12341 ...d have believed that I came from God.}}
+l.12389 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -2527,7 +2528,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.12341 ...d have believed that I came from God.}}
+l.12389 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -2538,7 +2539,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.12341 ...d have believed that I came from God.}}
+l.12389 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -2549,7 +2550,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.12341 ...d have believed that I came from God.}}
+l.12389 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -2557,34 +2558,34 @@ With luck, this will get me unwedged. But if you
 really didn't forget anything, try typing `2' now; then
 my insertion and my current dilemma will both disappear.
 
-[305] [306] [307]
-Overfull \hbox (24.13365pt too wide) in paragraph at lines 12443--12447
+[306] [307] [308]
+Overfull \hbox (24.13365pt too wide) in paragraph at lines 12491--12495
 []
  []
 
-[308] [309]
+[309] [310]
 File: ./kick-against-goads.jpeg Graphic file (type bmp)
 <./kick-against-goads.jpeg>
- [310] [311] [312]
-Overfull \hbox (11.51556pt too wide) in paragraph at lines 12679--12680
+ [311] [312] [313]
+Overfull \hbox (11.51556pt too wide) in paragraph at lines 12727--12728
 []
  []
 
-[313] [314] [315] [316] [317] [318]
-Overfull \hbox (62.433pt too wide) in paragraph at lines 12915--12943
+[314] [315] [316] [317] [318] [319]
+Overfull \hbox (62.433pt too wide) in paragraph at lines 12963--12991
 []
  []
 
-[319] [320] [321]
-Overfull \hbox (14.20927pt too wide) in paragraph at lines 13099--13121
+[320] [321] [322]
+Overfull \hbox (14.20927pt too wide) in paragraph at lines 13147--13169
 []
  []
 
-[322]
+[323]
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.13156 ...d, but the one whom the Lord commends.}
+l.13204 ...d, but the one whom the Lord commends.}
                                                    (ESV)
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -2595,7 +2596,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.13156 ...d, but the one whom the Lord commends.}
+l.13204 ...d, but the one whom the Lord commends.}
                                                    (ESV)
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -2606,7 +2607,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.13156 ...d, but the one whom the Lord commends.}
+l.13204 ...d, but the one whom the Lord commends.}
                                                    (ESV)
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -2617,7 +2618,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.13156 ...d, but the one whom the Lord commends.}
+l.13204 ...d, but the one whom the Lord commends.}
                                                    (ESV)
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -2625,58 +2626,58 @@ With luck, this will get me unwedged. But if you
 really didn't forget anything, try typing `2' now; then
 my insertion and my current dilemma will both disappear.
 
-[323] [324]
-Overfull \hbox (390.119pt too wide) in paragraph at lines 13229--13241
+[324] [325]
+Overfull \hbox (390.119pt too wide) in paragraph at lines 13277--13289
 []
  []
 
-[325]
-Overfull \hbox (390.119pt too wide) in paragraph at lines 13278--13305
+[326]
+Overfull \hbox (390.119pt too wide) in paragraph at lines 13326--13353
 []
  []
 
-[326] [327] [328] [329] [330] [331] [332]
-Overfull \hbox (134.08615pt too wide) in paragraph at lines 13615--13630
+[327] [328] [329] [330] [331] [332] [333]
+Overfull \hbox (134.08615pt too wide) in paragraph at lines 13663--13678
 []
  []
 
-[333] [334] [335]
+[334] [335] [336]
 File: ./3nails.png Graphic file (type bmp)
 <./3nails.png>
- [336] [337] [338] [339] [340] [341] [342] [343]
-Overfull \hbox (249.98827pt too wide) in paragraph at lines 14060--14096
+ [337] [338] [339] [340] [341] [342] [343] [344]
+Overfull \hbox (249.98827pt too wide) in paragraph at lines 14108--14144
 []
  []
 
 
-Overfull \hbox (111.08385pt too wide) in paragraph at lines 14097--14099
+Overfull \hbox (111.08385pt too wide) in paragraph at lines 14145--14147
 []
  []
 
-[344]
+[345]
 Missing character: There is no ₂ in font [lmroman10-regular]:mapping=tex-text;!
- [345]
-Overfull \hbox (8.91806pt too wide) in paragraph at lines 14226--14227
+ [346]
+Overfull \hbox (8.91806pt too wide) in paragraph at lines 14274--14275
 \TU/lmr/m/n/10.95 be your slave, even as the Son of Man came not to be served [
 ] $[]$[]
  []
 
 
-Overfull \hbox (15.27374pt too wide) in paragraph at lines 14230--14231
+Overfull \hbox (15.27374pt too wide) in paragraph at lines 14278--14279
 \TU/lmr/m/n/10.95 and peace and joy in the Holy Spirit. Whoever thus serves [] 
 $[]$[]
  []
 
-[346] [347] [348] [349] [350] [351] [352]
-Overfull \hbox (86.83698pt too wide) in paragraph at lines 14563--14574
+[347] [348] [349] [350] [351] [352] [353]
+Overfull \hbox (86.83698pt too wide) in paragraph at lines 14611--14622
 []
  []
 
-[353]
+[354]
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.14621 ...d have believed that I came from God.}}
+l.14669 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -2687,7 +2688,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.14621 ...d have believed that I came from God.}}
+l.14669 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -2698,7 +2699,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.14621 ...d have believed that I came from God.}}
+l.14669 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -2709,7 +2710,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.14621 ...d have believed that I came from God.}}
+l.14669 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -2717,18 +2718,18 @@ With luck, this will get me unwedged. But if you
 really didn't forget anything, try typing `2' now; then
 my insertion and my current dilemma will both disappear.
 
-[354] [355]
+[355] [356]
 Missing character: There is no ḇ in font [lmroman8-regular]:mapping=tex-text;!
 
-Overfull \hbox (48.3331pt too wide) in paragraph at lines 14725--14726
+Overfull \hbox (48.3331pt too wide) in paragraph at lines 14773--14774
 []
  []
 
-[356] [357] [358] [359] [360] [361] [362] [363]
+[357] [358] [359] [360] [361] [362] [363] [364]
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.15077 ...d have believed that I came from God.}}
+l.15125 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -2739,7 +2740,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.15077 ...d have believed that I came from God.}}
+l.15125 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -2750,7 +2751,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.15077 ...d have believed that I came from God.}}
+l.15125 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -2761,7 +2762,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.15077 ...d have believed that I came from God.}}
+l.15125 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -2769,21 +2770,21 @@ With luck, this will get me unwedged. But if you
 really didn't forget anything, try typing `2' now; then
 my insertion and my current dilemma will both disappear.
 
-[364] [365] [366]
-Overfull \hbox (65.72536pt too wide) in paragraph at lines 15185--15186
+[365] [366] [367]
+Overfull \hbox (65.72536pt too wide) in paragraph at lines 15233--15234
 []
  []
 
-[367] [368]
-Overfull \hbox (13.75667pt too wide) in paragraph at lines 15287--15293
+[368] [369]
+Overfull \hbox (13.75667pt too wide) in paragraph at lines 15335--15341
 []
  []
 
-[369]
+[370]
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.15383 .../tr/0-1/}{(G3551 nomou; of [the] Law)}}
+l.15431 .../tr/0-1/}{(G3551 nomou; of [the] Law)}}
                                                    or by hearing with faith?...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -2794,7 +2795,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.15383 .../tr/0-1/}{(G3551 nomou; of [the] Law)}}
+l.15431 .../tr/0-1/}{(G3551 nomou; of [the] Law)}}
                                                    or by hearing with faith?...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -2805,7 +2806,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.15383 .../tr/0-1/}{(G3551 nomou; of [the] Law)}}
+l.15431 .../tr/0-1/}{(G3551 nomou; of [the] Law)}}
                                                    or by hearing with faith?...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -2816,7 +2817,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.15383 .../tr/0-1/}{(G3551 nomou; of [the] Law)}}
+l.15431 .../tr/0-1/}{(G3551 nomou; of [the] Law)}}
                                                    or by hearing with faith?...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -2824,61 +2825,61 @@ With luck, this will get me unwedged. But if you
 really didn't forget anything, try typing `2' now; then
 my insertion and my current dilemma will both disappear.
 
-[370] [371] [372]
-Overfull \hbox (331.19707pt too wide) in paragraph at lines 15556--15557
+[371] [372] [373]
+Overfull \hbox (331.19707pt too wide) in paragraph at lines 15604--15605
 []
  []
 
-[373]
-Overfull \hbox (164.0855pt too wide) in paragraph at lines 15570--15571
+[374]
+Overfull \hbox (164.0855pt too wide) in paragraph at lines 15618--15619
 \TU/lmr/m/n/10.95 the breath of life; and man became a living soul [] $[]$[] []
  $[]$[]
  []
 
-[374] [375]
-Overfull \hbox (17.0584pt too wide) in paragraph at lines 15691--15692
+[375] [376]
+Overfull \hbox (17.0584pt too wide) in paragraph at lines 15739--15740
 [][]\TU/lmr/bx/n/10.95 John 3:21[] \TU/lmr/m/n/10.95 - The [one] however practi
 cing [] $[]$[] the truth [] $[]$[] comes [] $[]$[]
  []
 
-[376] [377] [378] [379] [380] [381] [382]
+[377] [378] [379] [380] [381] [382] [383]
 Missing character: There is no ḗ in font [lmroman10-bold]:mapping=tex-text;!
- [383]
-Overfull \hbox (3.41367pt too wide) in paragraph at lines 15981--15982
+ [384]
+Overfull \hbox (3.41367pt too wide) in paragraph at lines 16029--16030
 []\TU/lmr/m/n/10.95 having gone [] $[]$[] therefore [] $[]$[] disciple [] $[]$[
 ]
  []
 
 
-Overfull \hbox (51.50864pt too wide) in paragraph at lines 15987--15992
+Overfull \hbox (51.50864pt too wide) in paragraph at lines 16035--16040
 []
  []
 
-[384]
+[385]
 Missing character: There is no ב in font [lmroman10-bold]:mapping=tex-text;!
 Missing character: There is no ֵ in font [lmroman10-bold]:mapping=tex-text;!
 Missing character: There is no ּ in font [lmroman10-bold]:mapping=tex-text;!
 Missing character: There is no ן in font [lmroman10-bold]:mapping=tex-text;!
 
-Overfull \hbox (7.73422pt too wide) in paragraph at lines 16020--16021
+Overfull \hbox (7.73422pt too wide) in paragraph at lines 16068--16069
 []\TU/lmr/m/n/10.95 1. a son (as a builder
  []
 
-[385] [386]
-Overfull \hbox (38.0218pt too wide) in paragraph at lines 16090--16107
+[386] [387]
+Overfull \hbox (38.0218pt too wide) in paragraph at lines 16138--16155
 []
  []
 
-[387] [388] [389]
-Overfull \hbox (22.17715pt too wide) in paragraph at lines 16201--16210
+[388] [389] [390]
+Overfull \hbox (22.17715pt too wide) in paragraph at lines 16249--16258
 []
  []
 
-[390] [391] [392] [393] [394] [395] [396] [397] [398]
+[391] [392] [393] [394] [395] [396] [397] [398] [399]
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.16624 ...d have believed that I came from God.}}
+l.16672 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -2889,7 +2890,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.16624 ...d have believed that I came from God.}}
+l.16672 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -2900,7 +2901,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.16624 ...d have believed that I came from God.}}
+l.16672 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -2911,7 +2912,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.16624 ...d have believed that I came from God.}}
+l.16672 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -2919,33 +2920,33 @@ With luck, this will get me unwedged. But if you
 really didn't forget anything, try typing `2' now; then
 my insertion and my current dilemma will both disappear.
 
-[399] [400]
+[400] [401]
 Missing character: There is no ο in font [lmroman8-bold]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-bold]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-bold]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-bold]:mapping=tex-text;!
- [401] [402] [403] [404] [405]
-Overfull \hbox (1.59496pt too wide) in paragraph at lines 16936--16937
+ [402] [403] [404] [405] [406]
+Overfull \hbox (1.59496pt too wide) in paragraph at lines 16984--16985
 []\TU/lmr/m/n/10.95 Somebody commented the verse []1 John 1:8[]: 
  []
 
 
-Overfull \hbox (54.47607pt too wide) in paragraph at lines 16941--16941
+Overfull \hbox (54.47607pt too wide) in paragraph at lines 16989--16989
  []\TU/lmtt/m/n/10.95 2  ([[https://www.biblegateway.com/passage/?search=1%20Jo
 hn%201%3A8&version=ESV][1 John 1:8]], KJV)[] 
  []
 
-[406] [407] [408] [409] [410]
+[407] [408] [409] [410] [411]
 Missing character: There is no ο in font [lmroman8-bold]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-bold]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-bold]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-bold]:mapping=tex-text;!
- [411] [412] [413] [414]
-Overfull \hbox (256.81374pt too wide) in paragraph at lines 17346--17362
+ [412] [413] [414] [415]
+Overfull \hbox (256.81374pt too wide) in paragraph at lines 17394--17410
 []
  []
 
-[415] [416]
+[416] [417]
 Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ḵ in font [lmroman10-bold]:mapping=tex-text;!
@@ -2955,25 +2956,25 @@ Missing character: There is no ḇ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ḵ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ḵ in font [lmroman8-regular]:mapping=tex-text;!
 
-Overfull \hbox (169.98491pt too wide) in paragraph at lines 17461--17462
+Overfull \hbox (169.98491pt too wide) in paragraph at lines 17509--17510
 \TU/lmr/m/n/10.95 strangers [] $[]$[] the foreigners [] $[]$[] submit [] $[]$[]
 )
  []
 
 Missing character: There is no ḵ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ḡ in font [lmroman8-regular]:mapping=tex-text;!
-[417] [418] [419] [420] [421] [422] [423]
+[418] [419] [420] [421] [422] [423] [424]
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman10-regular]:mapping=tex-text;!
- [424] [425] [426] [427] [428]
-[429]
+ [425] [426] [427] [428] [429]
+[430]
 Missing character: There is no ≟ in font [lmmono10-regular]:!
 Missing character: There is no ≟ in font [lmmono10-regular]:!
 Missing character: There is no ≟ in font [lmmono10-regular]:!
 Missing character: There is no ∵ in font [lmmono10-regular]:!
- [430]
+ [431]
 Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ז in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no כ in font [lmroman10-regular]:mapping=tex-text;!
@@ -3024,17 +3025,17 @@ Missing character: There is no ם in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ׃ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ס in font [lmroman10-regular]:mapping=tex-text;!
 
-Overfull \hbox (3.37746pt too wide) in paragraph at lines 18107--18122
+Overfull \hbox (3.37746pt too wide) in paragraph at lines 18155--18170
  [] 
  []
 
-[431] [432] [433]
+[432] [433] [434]
 Missing character: There is no ‟ in font [lmroman10-regular]:mapping=tex-text;!
- [434] [435] [436] [437] [438] [439] [440] [441]
+ [435] [436] [437] [438] [439] [440] [441] [442]
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.18557 ...d have believed that I came from God.}}
+l.18605 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3045,7 +3046,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.18557 ...d have believed that I came from God.}}
+l.18605 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3056,7 +3057,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.18557 ...d have believed that I came from God.}}
+l.18605 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3067,7 +3068,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.18557 ...d have believed that I came from God.}}
+l.18605 ...d have believed that I came from God.}}
                                                    I came from the Father an...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3075,29 +3076,29 @@ With luck, this will get me unwedged. But if you
 really didn't forget anything, try typing `2' now; then
 my insertion and my current dilemma will both disappear.
 
-[442]
-Overfull \hbox (162.93213pt too wide) in paragraph at lines 18593--18609
+[443]
+Overfull \hbox (162.93213pt too wide) in paragraph at lines 18641--18657
 []
  []
 
-[443] [444] [445]
-Overfull \hbox (390.119pt too wide) in paragraph at lines 18777--18790
+[444] [445] [446]
+Overfull \hbox (390.119pt too wide) in paragraph at lines 18825--18838
 []
  []
 
-[446] [447]
-Overfull \hbox (147.25323pt too wide) in paragraph at lines 18872--18873
+[447] [448]
+Overfull \hbox (147.25323pt too wide) in paragraph at lines 18920--18921
 \TU/lmr/m/n/10.95 ness of speech, so that the cross of Christ would not be made
  void [] $[]$[].
  []
 
-[448]
-Overfull \hbox (54.94196pt too wide) in paragraph at lines 18882--18883
+[449]
+Overfull \hbox (54.94196pt too wide) in paragraph at lines 18930--18931
 \TU/lmr/m/n/10.95 [the] power, strength, ability, might, miracle, miraculous po
 wer)[] is made perfect [] $[]$[]
  []
 
-[449]
+[450]
 Missing character: There is no δ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ί in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no κ in font [lmroman8-regular]:mapping=tex-text;!
@@ -3105,7 +3106,7 @@ Missing character: There is no α in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman8-regular]:mapping=tex-text;!
- [450] [451] [452] [453]
+ [451] [452] [453] [454]
 
 ! LaTeX Error: Too deeply nested.
 
@@ -3113,7 +3114,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.19083 \begin{itemize}
+l.19131 \begin{itemize}
                        
 You're in trouble here.  Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -3125,22 +3126,22 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.19085 \begin{itemize}
+l.19133 \begin{itemize}
                        
 You're in trouble here.  Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-[454] [455]
-Overfull \hbox (65.05739pt too wide) in paragraph at lines 19143--19147
+[455] [456]
+Overfull \hbox (65.05739pt too wide) in paragraph at lines 19191--19195
 []
  []
 
 
-Overfull \hbox (5.02588pt too wide) in paragraph at lines 19166--19167
+Overfull \hbox (5.02588pt too wide) in paragraph at lines 19214--19215
 []\TU/lmr/bx/n/10.95 True
  []
 
-[456] [457]
+[457] [458]
 Missing character: There is no ί in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no σ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
@@ -3252,66 +3253,66 @@ Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
- [458] [459]
-Overfull \hbox (52.77881pt too wide) in paragraph at lines 19368--19369
+ [459] [460]
+Overfull \hbox (52.77881pt too wide) in paragraph at lines 19416--19417
 []
  []
 
-[460] [461] [462] [463]
-Overfull \hbox (2.36107pt too wide) in paragraph at lines 19474--19475
+[461] [462] [463] [464]
+Overfull \hbox (2.36107pt too wide) in paragraph at lines 19522--19523
 [][]\TU/lmr/bx/n/10.95 Romans 10:4[] \TU/lmr/m/n/10.95 - For Christ is the end 
 [] $[]$[] of the law [] $[]$[] for righteousness [] $[]$[]
  []
 
-[464]
-Overfull \hbox (134.03874pt too wide) in paragraph at lines 19506--19507
+[465]
+Overfull \hbox (134.03874pt too wide) in paragraph at lines 19554--19555
 []
  []
 
 
-Overfull \hbox (10.4701pt too wide) in paragraph at lines 19516--19517
+Overfull \hbox (10.4701pt too wide) in paragraph at lines 19564--19565
 \TU/lmr/m/n/10.95 makes an offering for sin ([]{H7760 tā·śîm; You make}[] [] $[
 ]$[] [] $[]$[]),
  []
 
-[465] [466]
+[466] [467]
 Missing character: There is no ḗ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ḗ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ḗ in font [lmroman10-bold]:mapping=tex-text;!
 Missing character: There is no ḗ in font [lmroman10-bold]:mapping=tex-text;!
 Missing character: There is no ḗ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ḗ in font [lmroman10-regular]:mapping=tex-text;!
- [467] [468] [469]
-Overfull \hbox (233.37712pt too wide) in paragraph at lines 19745--19758
+ [468] [469] [470]
+Overfull \hbox (233.37712pt too wide) in paragraph at lines 19793--19806
 []
  []
 
-[470]
-Overfull \hbox (163.66214pt too wide) in paragraph at lines 19795--19808
+[471]
+Overfull \hbox (163.66214pt too wide) in paragraph at lines 19843--19856
 []
  []
 
 
-Overfull \hbox (18.05832pt too wide) in paragraph at lines 19813--19814
+Overfull \hbox (18.05832pt too wide) in paragraph at lines 19861--19862
 [][]\TU/lmr/bx/n/10.95 John 6:40[] \TU/lmr/m/n/10.95 - For this is the will of 
 my Father, that everyone who looks on [] $[]$[]
  []
 
-[471] [472] [473]
-Overfull \hbox (249.29106pt too wide) in paragraph at lines 19931--19937
+[472] [473] [474]
+Overfull \hbox (249.29106pt too wide) in paragraph at lines 19979--19985
 []
  []
 
-[474] [475]
+[475] [476]
 Missing character: There is no ḇ in font [lmroman8-regular]:mapping=tex-text;!
- [476] [477] [478] [479] [480]
-Overfull \hbox (29.96349pt too wide) in paragraph at lines 20302--20303
+ [477] [478] [479] [480] [481]
+Overfull \hbox (29.96349pt too wide) in paragraph at lines 20350--20351
 []\TU/lmr/m/n/10.95 Glory in [the] highest to God and on [] $[]$[] earth [] $[]
 $[] peace [] $[]$[]
  []
 
 
-Overfull \hbox (200.84036pt too wide) in paragraph at lines 20302--20303
+Overfull \hbox (200.84036pt too wide) in paragraph at lines 20350--20351
 \TU/lmr/m/n/10.95 among [] $[]$[] men [] $[]$[] with whom He is pleased [] $[]$
 [] 
  []
@@ -3365,11 +3366,11 @@ Missing character: There is no κ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ί in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ς in font [lmroman10-regular]:mapping=tex-text;!
-[481] [482] [483] [484] [485]
+[482] [483] [484] [485] [486]
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.20567 ...}\textsuperscript{(G4043 peripateis)}}}
+l.20615 ...}\textsuperscript{(G4043 peripateis)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3380,7 +3381,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.20567 ...}\textsuperscript{(G4043 peripateis)}}}
+l.20615 ...}\textsuperscript{(G4043 peripateis)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3391,7 +3392,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20567 ...}\textsuperscript{(G4043 peripateis)}}}
+l.20615 ...}\textsuperscript{(G4043 peripateis)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3402,7 +3403,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20567 ...}\textsuperscript{(G4043 peripateis)}}}
+l.20615 ...}\textsuperscript{(G4043 peripateis)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3413,7 +3414,7 @@ my insertion and my current dilemma will both disappear.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.20567 ...}\textsuperscript{(G4043 peripateis)}}}
+l.20615 ...}\textsuperscript{(G4043 peripateis)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3424,7 +3425,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.20567 ...}\textsuperscript{(G4043 peripateis)}}}
+l.20615 ...}\textsuperscript{(G4043 peripateis)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3435,7 +3436,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20567 ...}\textsuperscript{(G4043 peripateis)}}}
+l.20615 ...}\textsuperscript{(G4043 peripateis)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3446,7 +3447,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20567 ...}\textsuperscript{(G4043 peripateis)}}}
+l.20615 ...}\textsuperscript{(G4043 peripateis)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3457,7 +3458,7 @@ my insertion and my current dilemma will both disappear.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.20567 ...}\textsuperscript{(G4043 peripateis)}}}
+l.20615 ...}\textsuperscript{(G4043 peripateis)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3468,7 +3469,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.20567 ...}\textsuperscript{(G4043 peripateis)}}}
+l.20615 ...}\textsuperscript{(G4043 peripateis)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3479,7 +3480,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20567 ...}\textsuperscript{(G4043 peripateis)}}}
+l.20615 ...}\textsuperscript{(G4043 peripateis)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3490,7 +3491,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20567 ...}\textsuperscript{(G4043 peripateis)}}}
+l.20615 ...}\textsuperscript{(G4043 peripateis)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3498,11 +3499,11 @@ With luck, this will get me unwedged. But if you
 really didn't forget anything, try typing `2' now; then
 my insertion and my current dilemma will both disappear.
 
-[486] [487] [488] [489] [490] [491]
+[487] [488] [489] [490] [491] [492]
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3513,7 +3514,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3524,7 +3525,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3535,51 +3536,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
-                                                  
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-! Extra }, or forgotten \endgroup.
-\UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
-                                                  \egroup \UL@putbox \fi \if...
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
-                                                  
-I've deleted a group-closing symbol because it seems to be
-spurious, as in `$x}$'. But perhaps the } is legitimate and
-you forgot something else, as in `\hbox{$x}'. In such cases
-the way to recover is to insert both the forgotten and the
-deleted material, e.g., by typing `I$}'.
-
-! Extra }, or forgotten \endgroup.
-\UL@stop ... \UL@putbox \fi \else \egroup \egroup 
-                                                  \UL@putbox \fi \ifnum \UL@...
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
-                                                  
-I've deleted a group-closing symbol because it seems to be
-spurious, as in `$x}$'. But perhaps the } is legitimate and
-you forgot something else, as in `\hbox{$x}'. In such cases
-the way to recover is to insert both the forgotten and the
-deleted material, e.g., by typing `I$}'.
-
-! Missing } inserted.
-<inserted text> 
-                }
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
-                                                  
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-! Missing } inserted.
-<inserted text> 
-                }
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3590,7 +3547,7 @@ my insertion and my current dilemma will both disappear.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3601,7 +3558,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3612,7 +3569,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3623,7 +3580,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3634,7 +3591,7 @@ my insertion and my current dilemma will both disappear.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3645,7 +3602,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3656,7 +3613,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3667,7 +3624,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3678,7 +3635,7 @@ my insertion and my current dilemma will both disappear.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3689,7 +3646,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3700,7 +3657,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3711,7 +3668,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.20770 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3719,30 +3676,74 @@ With luck, this will get me unwedged. But if you
 really didn't forget anything, try typing `2' now; then
 my insertion and my current dilemma will both disappear.
 
-[492] [493] [494] [495] [496] [497] [498] [499] [500] [501] [502] [503]
-[504] [505]
-Overfull \hbox (3.5243pt too wide) in paragraph at lines 21374--21381
+! Extra }, or forgotten \endgroup.
+\UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
+                                                  \egroup \UL@putbox \fi \if...
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+                                                  
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+! Extra }, or forgotten \endgroup.
+\UL@stop ... \UL@putbox \fi \else \egroup \egroup 
+                                                  \UL@putbox \fi \ifnum \UL@...
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+                                                  
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+! Missing } inserted.
+<inserted text> 
+                }
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+                                                  
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+! Missing } inserted.
+<inserted text> 
+                }
+l.20818 ...xtsuperscript{(H6286 lə·hiṯ·pā·’êr.)}}}
+                                                  
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+[493] [494] [495] [496] [497] [498] [499] [500] [501] [502] [503] [504]
+[505] [506]
+Overfull \hbox (3.5243pt too wide) in paragraph at lines 21422--21429
 []\TU/lmr/m/n/10.95 Lord, You know that we love You;
  []
 
 
-Overfull \hbox (144.85367pt too wide) in paragraph at lines 21384--21389
+Overfull \hbox (144.85367pt too wide) in paragraph at lines 21432--21437
 []
  []
 
 
-Overfull \hbox (76.40157pt too wide) in paragraph at lines 21398--21399
+Overfull \hbox (76.40157pt too wide) in paragraph at lines 21446--21447
 []
  []
 
-[506] [507] [508] [509]
-Overfull \hbox (10.4701pt too wide) in paragraph at lines 21621--21622
+[507] [508] [509] [510]
+Overfull \hbox (10.4701pt too wide) in paragraph at lines 21669--21670
 \TU/lmr/m/n/10.95 makes an offering for sin ([]{H7760 tā·śîm; You make}[] [] $[
 ]$[] [] $[]$[]),
  []
 
-[510] [511] [512]
-Overfull \hbox (27.86714pt too wide) in paragraph at lines 21715--21716
+[511] [512] [513]
+Overfull \hbox (27.86714pt too wide) in paragraph at lines 21763--21764
 [][]\TU/lmr/bx/n/10.95 Luke 12:47[] \TU/lmr/m/n/10.95 - And that servant who kn
 ew his master’s will but did not get ready [] $[]$[]
  []
@@ -3754,7 +3755,7 @@ Missing character: There is no α in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman8-regular]:mapping=tex-text;!
-[513] [514] [515] [516] [517] [518]
+[514] [515] [516] [517] [518] [519]
 
 ! LaTeX Error: Too deeply nested.
 
@@ -3762,7 +3763,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.21913 \begin{itemize}
+l.21961 \begin{itemize}
                        
 You're in trouble here.  Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
@@ -3774,24 +3775,24 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.21915 \begin{itemize}
+l.21963 \begin{itemize}
                        
 You're in trouble here.  Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-[519]
-Overfull \hbox (10.4701pt too wide) in paragraph at lines 21941--21942
+[520]
+Overfull \hbox (10.4701pt too wide) in paragraph at lines 21989--21990
 \TU/lmr/m/n/10.95 makes an offering for sin ([]{H7760 tā·śîm; You make}[] [] $[
 ]$[] [] $[]$[]),
  []
 
-[520]
-Overfull \hbox (9.15128pt too wide) in paragraph at lines 21961--21962
+[521]
+Overfull \hbox (9.15128pt too wide) in paragraph at lines 22009--22010
 [][]\TU/lmr/bx/n/10.95 I Corinthians 10:6-12[] \TU/lmr/m/n/10.95 - Now these th
 ings took place as examples for us, |   []   |   []   |   []
  []
 
-[521]
+[522]
 Missing character: There is no י in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ר in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no א in font [lmroman10-regular]:mapping=tex-text;!
@@ -3825,36 +3826,36 @@ Missing character: There is no ו in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no א in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ׃ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ḇ in font [lmroman8-regular]:mapping=tex-text;!
- [522]
-Overfull \hbox (14.57976pt too wide) in paragraph at lines 22112--22113
+ [523]
+Overfull \hbox (14.57976pt too wide) in paragraph at lines 22160--22161
 []\TU/lmr/m/n/10.95 In the ESV translation of []I Peter 1:11[], the word ’subse
 quent’ represents the Greek word ’meta’ [] $[]$[],
  []
 
-[523] [524] [525] [526]
-Overfull \hbox (9.15128pt too wide) in paragraph at lines 22245--22246
+[524] [525] [526] [527]
+Overfull \hbox (9.15128pt too wide) in paragraph at lines 22293--22294
 [][]\TU/lmr/bx/n/10.95 I Corinthians 10:6-12[] \TU/lmr/m/n/10.95 - Now these th
 ings took place as examples for us, |   []   |   []   |   []
  []
 
-[527] [528] [529] [530] [531] [532] [533] [534] [535] [536] [537] [538]
-[539] [540] [541] [542] [543] [544] [545] [546] [547] [548] [549]
-Overfull \hbox (131.88162pt too wide) in paragraph at lines 23108--23109
+[528] [529] [530] [531] [532] [533] [534] [535] [536] [537] [538] [539]
+[540] [541] [542] [543] [544] [545] [546] [547] [548] [549] [550]
+Overfull \hbox (131.88162pt too wide) in paragraph at lines 23156--23157
 \TU/lmr/m/n/10.95 causes of sin and all law-breakers |   [],
  []
 
-[550] [551]
-Overfull \hbox (100.52512pt too wide) in paragraph at lines 23144--23145
+[551] [552]
+Overfull \hbox (100.52512pt too wide) in paragraph at lines 23192--23193
 []$[]\TU/lmr/m/n/10.95 ,
  []
 
-[552]
-Overfull \hbox (15.10925pt too wide) in paragraph at lines 23210--23225
+[553]
+Overfull \hbox (15.10925pt too wide) in paragraph at lines 23258--23273
 []\TU/lmr/m/n/10.95 who [] $[]$[] [the] penalty [] $[]$[] will suffer [] $[]$[]
 
  []
 
-[553] [554]
+[554] [555]
 Missing character: There is no π in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ά in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
@@ -3956,7 +3957,7 @@ Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.23347 ...e{0pt}\textsuperscript{(G3956 panti)}}}
+l.23395 ...e{0pt}\textsuperscript{(G3956 panti)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3967,7 +3968,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.23347 ...e{0pt}\textsuperscript{(G3956 panti)}}}
+l.23395 ...e{0pt}\textsuperscript{(G3956 panti)}}}
                                                   
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -3978,7 +3979,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.23347 ...e{0pt}\textsuperscript{(G3956 panti)}}}
+l.23395 ...e{0pt}\textsuperscript{(G3956 panti)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3989,7 +3990,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.23347 ...e{0pt}\textsuperscript{(G3956 panti)}}}
+l.23395 ...e{0pt}\textsuperscript{(G3956 panti)}}}
                                                   
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -3998,45 +3999,45 @@ really didn't forget anything, try typing `2' now; then
 my insertion and my current dilemma will both disappear.
 
 
-Overfull \hbox (4.0705pt too wide) in paragraph at lines 23345--23365
+Overfull \hbox (4.0705pt too wide) in paragraph at lines 23393--23413
 \TU/lmr/m/n/10.95 many [] $[]$[] false prophets [] $[]$[] have gone out [] $[]$
 [] into [] $[]$[]
  []
 
-[555]
-Overfull \hbox (1.34111pt too wide) in paragraph at lines 23370--23388
+[556]
+Overfull \hbox (1.34111pt too wide) in paragraph at lines 23418--23436
 \TU/lmr/m/n/10.95 confesses [] $[]$[] Jesus [] $[]$[] Christ [] $[]$[] in [] $[
 ]$[] [the] flesh [] $[]$[]
  []
 
 
-Overfull \hbox (5.97424pt too wide) in paragraph at lines 23393--23425
+Overfull \hbox (5.97424pt too wide) in paragraph at lines 23441--23473
 []\TU/lmr/m/n/10.95 and [] $[]$[] any [] $[]$[] spirit [] $[]$[] that [] $[]$[]
  not [] $[]$[]
  []
 
-[556] [557] [558] [559] [560]
-Overfull \hbox (18.05832pt too wide) in paragraph at lines 23654--23655
+[557] [558] [559] [560] [561]
+Overfull \hbox (18.05832pt too wide) in paragraph at lines 23702--23703
 [][]\TU/lmr/bx/n/10.95 John 6:40[] \TU/lmr/m/n/10.95 - For this is the will of 
 my Father, that everyone who looks on [] $[]$[]
  []
 
-[561] [562]
-Overfull \hbox (4.07689pt too wide) in paragraph at lines 23773--23774
+[562] [563]
+Overfull \hbox (4.07689pt too wide) in paragraph at lines 23821--23822
 []
  []
 
 
-Overfull \hbox (4.07689pt too wide) in paragraph at lines 23775--23777
+Overfull \hbox (4.07689pt too wide) in paragraph at lines 23823--23825
 []
  []
 
-[563] [564]
-Overfull \hbox (52.77881pt too wide) in paragraph at lines 23869--23870
+[564] [565]
+Overfull \hbox (52.77881pt too wide) in paragraph at lines 23917--23918
 []
  []
 
-[565] [566]
+[566] [567]
 Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ἶ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no π in font [lmroman10-regular]:mapping=tex-text;!
@@ -4140,7 +4141,7 @@ Missing character: There is no ὑ in font [lmroman10-regular]:mapping=tex-text;
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ῶ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
- [567]
+ [568]
 Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ἶ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no π in font [lmroman10-regular]:mapping=tex-text;!
@@ -4199,47 +4200,47 @@ Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ἰ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ί in font [lmroman10-regular]:mapping=tex-text;!
- [568] [569] [570] [571] [572]
-Overfull \hbox (197.24576pt too wide) in paragraph at lines 24192--24197
+ [569] [570] [571] [572] [573]
+Overfull \hbox (197.24576pt too wide) in paragraph at lines 24240--24245
 []
  []
 
 
-Overfull \hbox (222.10223pt too wide) in paragraph at lines 24200--24219
+Overfull \hbox (222.10223pt too wide) in paragraph at lines 24248--24267
 []
  []
 
-[573] [574]
-Overfull \hbox (0.9379pt too wide) in paragraph at lines 24303--24327
+[574] [575]
+Overfull \hbox (0.9379pt too wide) in paragraph at lines 24351--24375
 []\TU/lmr/m/n/10.95 What is the
  []
 
-[575]
-Overfull \hbox (109.1311pt too wide) in paragraph at lines 24346--24365
+[576]
+Overfull \hbox (109.1311pt too wide) in paragraph at lines 24394--24413
 []
  []
 
-[576] [577]
+[577] [578]
 Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
- [578]
+ [579]
 Missing character: There is no ḵ in font [lmroman10-regular]:mapping=tex-text;!
 
-Overfull \hbox (273.8191pt too wide) in paragraph at lines 24476--24479
+Overfull \hbox (273.8191pt too wide) in paragraph at lines 24524--24527
 []
  []
 
-[579] [580] [581]
-Overfull \hbox (68.85341pt too wide) in paragraph at lines 24574--24575
+[580] [581] [582]
+Overfull \hbox (68.85341pt too wide) in paragraph at lines 24622--24623
 []
  []
 
 
-Overfull \hbox (5.69847pt too wide) in paragraph at lines 24603--24604
+Overfull \hbox (5.69847pt too wide) in paragraph at lines 24651--24652
 []\TU/lmr/m/n/10.95 I commented, ”I
  []
 
-[582] [583] [584] [585] [586] [587] [588] [589] [590] [591] [592] [593]
-[594] [595]
+[583] [584] [585] [586] [587] [588] [589] [590] [591] [592] [593] [594]
+[595] [596]
 Missing character: There is no ἀ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no π in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
@@ -4254,104 +4255,104 @@ Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
- [596] [597] [598] [599]
-Overfull \hbox (203.63693pt too wide) in paragraph at lines 25305--25324
+ [597] [598] [599] [600]
+Overfull \hbox (203.63693pt too wide) in paragraph at lines 25353--25372
 []
  []
 
 
-Overfull \hbox (7.26698pt too wide) in paragraph at lines 25349--25372
+Overfull \hbox (7.26698pt too wide) in paragraph at lines 25397--25420
 []\TU/lmr/m/n/10.95 This
  []
 
-[600] [601] [602] [603] [604] [605] [606] [607] [608] [609] [610] [611]
-[612] [613]
-Overfull \hbox (370.81783pt too wide) in paragraph at lines 26004--26005
+[601] [602] [603] [604] [605] [606] [607] [608] [609] [610] [611] [612]
+[613] [614]
+Overfull \hbox (370.81783pt too wide) in paragraph at lines 26052--26053
 |   []
  []
 
-[614]
-Overfull \hbox (393.7617pt too wide) in paragraph at lines 26047--26048
+[615]
+Overfull \hbox (393.7617pt too wide) in paragraph at lines 26095--26096
 []
  []
 
-[615] [616] [617]
-Overfull \hbox (14.57976pt too wide) in paragraph at lines 26209--26210
+[616] [617] [618]
+Overfull \hbox (14.57976pt too wide) in paragraph at lines 26257--26258
 []\TU/lmr/m/n/10.95 In the ESV translation of []I Peter 1:11[], the word ’subse
 quent’ represents the Greek word ’meta’ [] $[]$[],
  []
 
-[618] [619] [620] [621] [622] [623] [624]
-Overfull \hbox (78.50403pt too wide) in paragraph at lines 26517--26518
+[619] [620] [621] [622] [623] [624] [625]
+Overfull \hbox (78.50403pt too wide) in paragraph at lines 26565--26566
 []
  []
 
-[625] [626]
-Overfull \hbox (7.14656pt too wide) in paragraph at lines 26632--26636
+[626] [627]
+Overfull \hbox (7.14656pt too wide) in paragraph at lines 26680--26684
 []\TU/lmr/m/n/10.95 Purify my heart.
  []
 
-[627] [628]
-Overfull \hbox (15.30063pt too wide) in paragraph at lines 26753--26773
+[628] [629]
+Overfull \hbox (15.30063pt too wide) in paragraph at lines 26801--26821
 []
  []
 
-[629] [630]
-Overfull \hbox (105.35342pt too wide) in paragraph at lines 26832--26836
+[630] [631]
+Overfull \hbox (105.35342pt too wide) in paragraph at lines 26880--26884
 []
  []
 
-[631] [632] [633] [634] [635]
-Overfull \hbox (126.8628pt too wide) in paragraph at lines 27104--27123
+[632] [633] [634] [635] [636]
+Overfull \hbox (126.8628pt too wide) in paragraph at lines 27152--27171
 []
  []
 
-[636]
-Overfull \hbox (331.19707pt too wide) in paragraph at lines 27173--27174
+[637]
+Overfull \hbox (331.19707pt too wide) in paragraph at lines 27221--27222
 []
  []
 
-[637] [638] [639] [640] [641] [642]
-Overfull \hbox (61.59361pt too wide) in paragraph at lines 27435--27435
+[638] [639] [640] [641] [642] [643]
+Overfull \hbox (61.59361pt too wide) in paragraph at lines 27483--27483
 [] \TU/lmtt/m/n/10.95 3  I (G1473 egō) lives (G2198 zē) however (G1161 de) in (
 G1722 en) me G1473 emoi Christ (G5547 Christos)[] 
  []
 
-[643]
-Overfull \hbox (27.10112pt too wide) in paragraph at lines 27435--27435
+[644]
+Overfull \hbox (27.10112pt too wide) in paragraph at lines 27483--27483
 [] \TU/lmtt/m/n/10.95 9        that (G3588 tē) from the (G3588 tou) Son (G5207 
 Huiou) - (G3588 tou) of God (G2316 Theou)[] 
  []
 
-[644] [645] [646] [647] [648] [649] [650] [651] [652]
-Overfull \hbox (122.19952pt too wide) in paragraph at lines 27823--27824
+[645] [646] [647] [648] [649] [650] [651] [652] [653]
+Overfull \hbox (122.19952pt too wide) in paragraph at lines 27871--27872
 []\TU/lmr/m/n/10.95 Ongoing repentance, I believe, means continuing on in prefe
 ring God to sin (we love God [] $[]$[]
  []
 
-[653] [654] [655] [656] [657] [658]
-Overfull \hbox (155.88765pt too wide) in paragraph at lines 28072--28073
+[654] [655] [656] [657] [658] [659]
+Overfull \hbox (155.88765pt too wide) in paragraph at lines 28120--28121
 []
  []
 
-[659]
-Overfull \hbox (13.66423pt too wide) in paragraph at lines 28114--28115
+[660]
+Overfull \hbox (13.66423pt too wide) in paragraph at lines 28162--28163
 []$[] \TU/lmr/m/n/10.95 having laid aside [] $[]$[] every [] $[]$[] and the eas
 ily entangling [] $[]$[]
  []
 
-[660] [661]
-Overfull \hbox (27.52448pt too wide) in paragraph at lines 28206--28207
+[661] [662]
+Overfull \hbox (27.52448pt too wide) in paragraph at lines 28254--28255
 []
  []
 
-[662] [663] [664] [665] [666] [667] [668] [669] [670] [671]
+[663] [664] [665] [666] [667] [668] [669] [670] [671] [672]
 Missing character: There is no ο in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ὐ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman8-regular]:mapping=tex-text;!
 Missing character: There is no ή in font [lmroman8-regular]:mapping=tex-text;!
- [672] [673]
-[674]
+ [673] [674]
+[675]
 Missing character: There is no 细 in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no 罗 in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no 音 in font [lmroman10-regular]:mapping=tex-text;!
@@ -4359,88 +4360,88 @@ Missing character: There is no 乐 in font [lmroman10-regular]:mapping=tex-text;
 Missing character: There is no 小 in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no 组 in font [lmroman10-regular]:mapping=tex-text;!
 
-Overfull \hbox (86.83698pt too wide) in paragraph at lines 28711--28722
+Overfull \hbox (86.83698pt too wide) in paragraph at lines 28759--28770
 []
  []
 
-[675]
-Overfull \hbox (18.05832pt too wide) in paragraph at lines 28733--28734
+[676]
+Overfull \hbox (18.05832pt too wide) in paragraph at lines 28781--28782
 [][]\TU/lmr/bx/n/10.95 John 6:40[] \TU/lmr/m/n/10.95 - For this is the will of 
 my Father, that everyone who looks on [] $[]$[]
  []
 
-[676] [677] [678] [679] [680] [681] [682] [683] [684] [685] [686] [687]
-[688] [689] [690] [691]
-Overfull \hbox (10.4701pt too wide) in paragraph at lines 29405--29406
+[677] [678] [679] [680] [681] [682] [683] [684] [685] [686] [687] [688]
+[689] [690] [691] [692]
+Overfull \hbox (10.4701pt too wide) in paragraph at lines 29453--29454
 \TU/lmr/m/n/10.95 makes an offering for sin ([]{H7760 tā·śîm; You make}[] [] $[
 ]$[] [] $[]$[]),
  []
 
-[692]
-Overfull \hbox (50.58153pt too wide) in paragraph at lines 29455--29458
+[693]
+Overfull \hbox (50.58153pt too wide) in paragraph at lines 29503--29506
 []
  []
 
-[693] [694] [695] [696]
-Overfull \hbox (7.26698pt too wide) in paragraph at lines 29592--29615
+[694] [695] [696] [697]
+Overfull \hbox (7.26698pt too wide) in paragraph at lines 29640--29663
 []\TU/lmr/m/n/10.95 This
  []
 
 
-Overfull \hbox (50.58153pt too wide) in paragraph at lines 29638--29641
+Overfull \hbox (50.58153pt too wide) in paragraph at lines 29686--29689
 []
  []
 
-[697] [698] [699] [700] [701]
-Overfull \hbox (65.63412pt too wide) in paragraph at lines 29869--29889
+[698] [699] [700] [701] [702]
+Overfull \hbox (65.63412pt too wide) in paragraph at lines 29917--29937
 []
  []
 
-[702]
-Overfull \hbox (10.4701pt too wide) in paragraph at lines 29951--29952
+[703]
+Overfull \hbox (10.4701pt too wide) in paragraph at lines 29999--30000
 \TU/lmr/m/n/10.95 makes an offering for sin ([]{H7760 tā·śîm; You make}[] [] $[
 ]$[] [] $[]$[]),
  []
 
-[703] [704]
-Overfull \hbox (76.89072pt too wide) in paragraph at lines 29997--30001
+[704] [705]
+Overfull \hbox (76.89072pt too wide) in paragraph at lines 30045--30049
 []
  []
 
-[705] [706]
-Overfull \hbox (2.36107pt too wide) in paragraph at lines 30119--30120
+[706] [707]
+Overfull \hbox (2.36107pt too wide) in paragraph at lines 30167--30168
 [][]\TU/lmr/bx/n/10.95 Romans 10:4[] \TU/lmr/m/n/10.95 - For Christ is the end 
 [] $[]$[] of the law [] $[]$[] for righteousness [] $[]$[]
  []
 
-[707] [708] [709] [710] [711] [712] [713] [714] [715] [716] [717] [718]
-Overfull \hbox (387.46916pt too wide) in paragraph at lines 30628--30644
+[708] [709] [710] [711] [712] [713] [714] [715] [716] [717] [718] [719]
+Overfull \hbox (387.46916pt too wide) in paragraph at lines 30676--30692
 []
  []
 
-[719]
-Overfull \hbox (387.46916pt too wide) in paragraph at lines 30748--30770
+[720]
+Overfull \hbox (387.46916pt too wide) in paragraph at lines 30796--30818
 []
  []
 
-[720] [721] [722] [723] [724]
-Overfull \hbox (18.05832pt too wide) in paragraph at lines 30965--30966
+[721] [722] [723] [724] [725]
+Overfull \hbox (18.05832pt too wide) in paragraph at lines 31013--31014
 [][]\TU/lmr/bx/n/10.95 John 6:40[] \TU/lmr/m/n/10.95 - For this is the will of 
 my Father, that everyone who looks on [] $[]$[]
  []
 
-[725] [726]
-Overfull \hbox (18.05832pt too wide) in paragraph at lines 31001--31002
+[726] [727]
+Overfull \hbox (18.05832pt too wide) in paragraph at lines 31049--31050
 [][]\TU/lmr/bx/n/10.95 John 6:40[] \TU/lmr/m/n/10.95 - For this is the will of 
 my Father, that everyone who looks on [] $[]$[]
  []
 
-[727] [728] [729] [730] [731] [732] [733] [734] [735]
-Overfull \hbox (4.67505pt too wide) in paragraph at lines 31449--31450
+[728] [729] [730] [731] [732] [733] [734] [735] [736]
+Overfull \hbox (4.67505pt too wide) in paragraph at lines 31497--31498
 []\TU/lmr/m/n/10.95 Commented, ’Satan also ”over-encumbers you” too, I think
  []
 
-[736] [737] [738] [739]
+[737] [738] [739] [740]
 Missing character: There is no π in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no σ in font [lmroman10-regular]:mapping=tex-text;!
@@ -4456,53 +4457,53 @@ Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ε in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ύ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ω in font [lmroman10-regular]:mapping=tex-text;!
- [740] [741] [742] [743] [744] [745]
+ [741] [742] [743] [744] [745] [746]
 Missing character: There is no 🇵 in font [lmroman10-bold]:mapping=tex-text;!
 Missing character: There is no 🇰 in font [lmroman10-bold]:mapping=tex-text;!
 
-Overfull \hbox (65.27644pt too wide) in paragraph at lines 31882--31887
+Overfull \hbox (65.27644pt too wide) in paragraph at lines 31930--31935
 []
  []
 
 
-Overfull \hbox (13.46472pt too wide) in paragraph at lines 31888--31895
+Overfull \hbox (13.46472pt too wide) in paragraph at lines 31936--31943
 []\TU/lmr/m/n/10.95 And this is a mes-
  []
 
-[746] [747]
-Overfull \hbox (27.52448pt too wide) in paragraph at lines 32020--32021
+[747] [748]
+Overfull \hbox (27.52448pt too wide) in paragraph at lines 32068--32069
 []
  []
 
-[748]
-Overfull \hbox (73.86867pt too wide) in paragraph at lines 32069--32070
+[749]
+Overfull \hbox (73.86867pt too wide) in paragraph at lines 32117--32118
 \TU/lmr/m/n/10.95 ings/commandments and we have to not pervert the oracles of G
 od but continue abiding in the teachings/doctrines/commandments
  []
 
-[749] [750] [751]
-Overfull \hbox (441.01103pt too wide) in paragraph at lines 32239--32239
+[750] [751] [752]
+Overfull \hbox (441.01103pt too wide) in paragraph at lines 32287--32287
 [] \TU/lmtt/m/n/10.95 6  Grace has no prerequisites. It doesn’t wait for perfec
 tion—it meets us in our brokenness and calls us righteous through Christ’s sacr
 ifice. When we stop trying to earn[] 
  []
 
 
-Overfull \hbox (464.00603pt too wide) in paragraph at lines 32239--32239
+Overfull \hbox (464.00603pt too wide) in paragraph at lines 32287--32287
 [] \TU/lmtt/m/n/10.95 9  The cross is not a ladder we climb; it’s the bridge al
 ready built. Today, let grace quiet your inner critic and remind you that you a
 re fully accepted, fully forgiven, and[] 
  []
 
-[752]
-Overfull \hbox (429.51353pt too wide) in paragraph at lines 32239--32239
+[753]
+Overfull \hbox (429.51353pt too wide) in paragraph at lines 32287--32287
 []\TU/lmtt/m/n/10.95 14  Heavenly Father, thank You for the gift of grace that 
 I could never earn. Help me to rest in the redemption found in Christ Jesus and
  to live each day with gratitude[] 
  []
 
 
-Overfull \hbox (458.25728pt too wide) in paragraph at lines 32239--32239
+Overfull \hbox (458.25728pt too wide) in paragraph at lines 32287--32287
 []\TU/lmtt/m/n/10.95 17  Teach me to extend the same grace to others that You’v
 e so freely given to me. May my heart reflect Your mercy, and my life point oth
 ers to Your redeeming love. In Jesus’[] 
@@ -4511,7 +4512,7 @@ ers to Your redeeming love. In Jesus’[]
 ! Extra }, or forgotten \endgroup.
 \UL@stop ...z@ \else \UL@putbox \fi \else \egroup 
                                                   \egroup \UL@putbox \fi \if...
-l.32244 ...ing)}} in him will not be put to shame}
+l.32292 ...ing)}} in him will not be put to shame}
                                                   . For there is no distinct...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -4522,7 +4523,7 @@ deleted material, e.g., by typing `I$}'.
 ! Extra }, or forgotten \endgroup.
 \UL@stop ... \UL@putbox \fi \else \egroup \egroup 
                                                   \UL@putbox \fi \ifnum \UL@...
-l.32244 ...ing)}} in him will not be put to shame}
+l.32292 ...ing)}} in him will not be put to shame}
                                                   . For there is no distinct...
 I've deleted a group-closing symbol because it seems to be
 spurious, as in `$x}$'. But perhaps the } is legitimate and
@@ -4533,7 +4534,7 @@ deleted material, e.g., by typing `I$}'.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.32244 ...ing)}} in him will not be put to shame}
+l.32292 ...ing)}} in him will not be put to shame}
                                                   . For there is no distinct...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -4544,7 +4545,7 @@ my insertion and my current dilemma will both disappear.
 ! Missing } inserted.
 <inserted text> 
                 }
-l.32244 ...ing)}} in him will not be put to shame}
+l.32292 ...ing)}} in him will not be put to shame}
                                                   . For there is no distinct...
 I've inserted something that you may have forgotten.
 (See the <inserted text> above.)
@@ -4635,85 +4636,85 @@ Missing character: There is no ὐ in font [lmroman10-regular]:mapping=tex-text;
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ῦ in font [lmroman10-regular]:mapping=tex-text;!
-[753] [754]
-Overfull \hbox (720.36732pt too wide) in paragraph at lines 32336--32337
+[754] [755]
+Overfull \hbox (720.36732pt too wide) in paragraph at lines 32384--32385
 |   []
  []
 
 
-Overfull \hbox (61.31995pt too wide) in paragraph at lines 32358--32359
+Overfull \hbox (61.31995pt too wide) in paragraph at lines 32406--32407
 |   []
  []
 
-[755] [756]
-Overfull \hbox (2.31276pt too wide) in paragraph at lines 32450--32451
+[756] [757]
+Overfull \hbox (2.31276pt too wide) in paragraph at lines 32498--32499
 []\TU/lmr/m/n/10.95 I don’t believe you
  []
 
-[757]
-Overfull \hbox (90.1621pt too wide) in paragraph at lines 32505--32519
-[]
- []
-
-
-Overfull \hbox (15.69484pt too wide) in paragraph at lines 32520--32538
-[]
- []
-
 [758]
-Overfull \hbox (214.65263pt too wide) in paragraph at lines 32547--32568
+Overfull \hbox (90.1621pt too wide) in paragraph at lines 32553--32567
 []
  []
 
 
-Overfull \hbox (133.50214pt too wide) in paragraph at lines 32569--32570
+Overfull \hbox (15.69484pt too wide) in paragraph at lines 32568--32586
 []
- []
-
-
-Overfull \hbox (13.66423pt too wide) in paragraph at lines 32575--32576
-[]$[] \TU/lmr/m/n/10.95 having laid aside [] $[]$[] every [] $[]$[] and the eas
-ily entangling [] $[]$[]
- []
-
-
-Overfull \hbox (16.1511pt too wide) in paragraph at lines 32585--32592
-[]\TU/lmr/m/n/10.95 Re-pent. Re-
  []
 
 [759]
-Overfull \hbox (2.68991pt too wide) in paragraph at lines 32670--32682
-[]\TU/lmr/m/n/10.95 Love for God is the be-
+Overfull \hbox (214.65263pt too wide) in paragraph at lines 32595--32616
+[]
+ []
+
+
+Overfull \hbox (133.50214pt too wide) in paragraph at lines 32617--32618
+[]
+ []
+
+
+Overfull \hbox (13.66423pt too wide) in paragraph at lines 32623--32624
+[]$[] \TU/lmr/m/n/10.95 having laid aside [] $[]$[] every [] $[]$[] and the eas
+ily entangling [] $[]$[]
+ []
+
+
+Overfull \hbox (16.1511pt too wide) in paragraph at lines 32633--32640
+[]\TU/lmr/m/n/10.95 Re-pent. Re-
  []
 
 [760]
-Overfull \hbox (83.49358pt too wide) in paragraph at lines 32697--32698
-[]
+Overfull \hbox (2.68991pt too wide) in paragraph at lines 32718--32730
+[]\TU/lmr/m/n/10.95 Love for God is the be-
  []
 
 [761]
-Overfull \hbox (13.66423pt too wide) in paragraph at lines 32753--32754
+Overfull \hbox (83.49358pt too wide) in paragraph at lines 32745--32746
+[]
+ []
+
+[762]
+Overfull \hbox (13.66423pt too wide) in paragraph at lines 32801--32802
 []$[] \TU/lmr/m/n/10.95 having laid aside [] $[]$[] every [] $[]$[] and the eas
 ily entangling [] $[]$[]
  []
 
 
-Overfull \hbox (13.66423pt too wide) in paragraph at lines 32757--32758
+Overfull \hbox (13.66423pt too wide) in paragraph at lines 32805--32806
 []$[] \TU/lmr/m/n/10.95 having laid aside [] $[]$[] every [] $[]$[] and the eas
 ily entangling [] $[]$[]
  []
 
-[762] [763]
-Overfull \hbox (10.36948pt too wide) in paragraph at lines 32823--32825
+[763] [764]
+Overfull \hbox (10.36948pt too wide) in paragraph at lines 32871--32873
 []
  []
 
-[764] [765]
-Overfull \hbox (148.64604pt too wide) in paragraph at lines 32932--32947
+[765] [766]
+Overfull \hbox (148.64604pt too wide) in paragraph at lines 32980--32995
 []
  []
 
-[766] [767] [768] [769] [770] [771] [772] [773] [774] [775] [776] [777]
+[767] [768] [769] [770] [771] [772] [773] [774] [775] [776] [777] [778]
 Missing character: There is no δ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
@@ -4723,78 +4724,78 @@ Missing character: There is no ί in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ω in font [lmroman10-regular]:mapping=tex-text;!
 
-[778]
-Overfull \hbox (80.29248pt too wide) in paragraph at lines 33503--33519
-[]
- []
-
 [779]
-Overfull \hbox (123.59975pt too wide) in paragraph at lines 33555--33560
+Overfull \hbox (80.29248pt too wide) in paragraph at lines 33551--33567
+[]
+ []
+
+[780]
+Overfull \hbox (123.59975pt too wide) in paragraph at lines 33603--33608
 []
  []
 
 
-Overfull \hbox (12.76611pt too wide) in paragraph at lines 33565--33573
+Overfull \hbox (12.76611pt too wide) in paragraph at lines 33613--33621
 []\TU/lmr/m/n/10.95 Hey guys, I’m ”Re-
  []
 
-[780] [781] [782]
+[781] [782] [783]
 
-LaTeX Warning: Hyper reference `sec:orgd9284f8' on page 783 undefined on input 
-line 33959.
+LaTeX Warning: Hyper reference `sec:orgb6e9474' on page 784 undefined on input 
+line 34007.
 
-[783] [784] [785] [786] [787] [788]
-Underfull \hbox (badness 2521) in paragraph at lines 34225--34225
+[784] [785] [786] [787] [788] [789]
+Underfull \hbox (badness 2521) in paragraph at lines 34273--34273
 \TU/lmr/m/n/10.95 Him obeying Jesus’ command-
  []
 
 
-Underfull \hbox (badness 2245) in paragraph at lines 34231--34231
+Underfull \hbox (badness 2245) in paragraph at lines 34279--34279
 \TU/lmr/m/n/10.95 ([]G4100 pisteuōn[] - \TU/lmr/m/it/10.95 is believing
  []
 
 
-Underfull \hbox (badness 1394) in paragraph at lines 34233--34233
+Underfull \hbox (badness 1394) in paragraph at lines 34281--34281
 [][]\TU/lmr/bx/n/10.95 Luke 18:22-24[] \TU/lmr/m/n/10.95 - When Jesus
  []
 
 
-Underfull \hbox (badness 1394) in paragraph at lines 34234--34234
+Underfull \hbox (badness 1394) in paragraph at lines 34282--34282
 [][]\TU/lmr/bx/n/10.95 Luke 18:22-24[] \TU/lmr/m/n/10.95 - When Jesus
  []
 
-[789]
+[790]
 Overfull \vbox (1067.40063pt too high) has occurred while \output is active []
 
 
-[790]
-Underfull \hbox (badness 5533) in paragraph at lines 34243--34243
+[791]
+Underfull \hbox (badness 5533) in paragraph at lines 34291--34291
 []\TU/lmr/m/n/10.95 Obediently obey Jesus’s com-
  []
 
 
-Underfull \hbox (badness 1168) in paragraph at lines 34243--34243
+Underfull \hbox (badness 1168) in paragraph at lines 34291--34291
 [][]\TU/lmr/bx/n/10.95 I Peter 1:22[] \TU/lmr/m/n/10.95 - Having \TU/lmr/bx/n/1
 0.95 puri-
  []
 
 
-Underfull \hbox (badness 2065) in paragraph at lines 34244--34244
+Underfull \hbox (badness 2065) in paragraph at lines 34292--34292
 \TU/lmr/m/n/10.95 the appearing of the glory of
  []
 
 
-Underfull \hbox (badness 1642) in paragraph at lines 34249--34249
+Underfull \hbox (badness 1642) in paragraph at lines 34297--34297
 [][]\TU/lmr/bx/n/10.95 Galatians 3:22-27[] \TU/lmr/m/n/10.95 - But the
  []
 
 
-Underfull \hbox (badness 1400) in paragraph at lines 34249--34249
+Underfull \hbox (badness 1400) in paragraph at lines 34297--34297
 \TU/lmr/m/n/10.95 Scripture imprisoned everything
  []
 
 
-Underfull \hbox (badness 1424) in paragraph at lines 34250--34250
+Underfull \hbox (badness 1424) in paragraph at lines 34298--34298
 \TU/lmr/bx/n/10.95 8:13-23[] \TU/lmr/m/n/10.95 - |   []   |   []   |   []
  []
 
@@ -4802,23 +4803,23 @@ Underfull \hbox (badness 1424) in paragraph at lines 34250--34250
 Overfull \vbox (1393.80078pt too high) has occurred while \output is active []
 
 
-[791]
-Underfull \hbox (badness 1184) in paragraph at lines 34259--34259
+[792]
+Underfull \hbox (badness 1184) in paragraph at lines 34307--34307
 \TU/lmr/m/n/10.95 believe He exists, be corrected
  []
 
 
-Underfull \hbox (badness 1931) in paragraph at lines 34259--34259
+Underfull \hbox (badness 1931) in paragraph at lines 34307--34307
 \TU/lmr/m/n/10.95 no one. But each person is
  []
 
 
-Underfull \hbox (badness 1043) in paragraph at lines 34261--34261
+Underfull \hbox (badness 1043) in paragraph at lines 34309--34309
 \TU/lmr/m/n/10.95 from Father God. Have faith
  []
 
 
-Underfull \hbox (badness 1163) in paragraph at lines 34265--34265
+Underfull \hbox (badness 1163) in paragraph at lines 34313--34313
 \TU/lmr/m/n/10.95 from him: whoever loves God
  []
 
@@ -4826,8 +4827,8 @@ Underfull \hbox (badness 1163) in paragraph at lines 34265--34265
 Overfull \vbox (1244.20073pt too high) has occurred while \output is active []
 
 
-[792]
-Underfull \hbox (badness 3291) in paragraph at lines 34275--34275
+[793]
+Underfull \hbox (badness 3291) in paragraph at lines 34323--34323
 \TU/lmr/m/n/10.95 did God love ([]G25 agapaó[] -
  []
 
@@ -4835,53 +4836,53 @@ Underfull \hbox (badness 3291) in paragraph at lines 34275--34275
 Overfull \vbox (183.40038pt too high) has occurred while \output is active []
 
 
-[793]
-Underfull \hbox (badness 1215) in paragraph at lines 34284--34284
+[794]
+Underfull \hbox (badness 1215) in paragraph at lines 34332--34332
 \TU/lmr/m/n/10.95 to the Jews |   []   |   []   |   []
  []
 
 
-Underfull \hbox (badness 3547) in paragraph at lines 34287--34287
+Underfull \hbox (badness 3547) in paragraph at lines 34335--34335
 |   []   |   []   |   []   |   []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 34288--34288
+Underfull \hbox (badness 10000) in paragraph at lines 34336--34336
 [][]\TU/lmr/bx/n/10.95 I Corinthians 10:6-12[] \TU/lmr/m/n/10.95 -
  []
 
 
-Underfull \hbox (badness 5331) in paragraph at lines 34288--34288
+Underfull \hbox (badness 5331) in paragraph at lines 34336--34336
 \TU/lmr/m/n/10.95 Now these things took place
  []
 
 
-Underfull \hbox (badness 3701) in paragraph at lines 34288--34288
+Underfull \hbox (badness 3701) in paragraph at lines 34336--34336
 \TU/lmr/m/n/10.95 as examples for us, |   []   |   []
  []
 
 
-Underfull \hbox (badness 2277) in paragraph at lines 34288--34288
+Underfull \hbox (badness 2277) in paragraph at lines 34336--34336
 |   []   |   []   |   []
  []
 
 
-Underfull \hbox (badness 1117) in paragraph at lines 34288--34288
+Underfull \hbox (badness 1117) in paragraph at lines 34336--34336
 \TU/lmr/m/n/10.95 three thousand fell in a single
  []
 
 
-Underfull \hbox (badness 4060) in paragraph at lines 34288--34288
+Underfull \hbox (badness 4060) in paragraph at lines 34336--34336
 \TU/lmr/m/n/10.95 ends[]) of the ages has come.
  []
 
 
-Underfull \hbox (badness 1325) in paragraph at lines 34288--34288
+Underfull \hbox (badness 1325) in paragraph at lines 34336--34336
 \TU/lmr/m/n/10.95 Was it not all those who left
  []
 
 
-Underfull \hbox (badness 1796) in paragraph at lines 34289--34289
+Underfull \hbox (badness 1796) in paragraph at lines 34337--34337
 \TU/lmr/m/n/10.95 swered them, Do not grumble
  []
 
@@ -4889,7 +4890,7 @@ Underfull \hbox (badness 1796) in paragraph at lines 34289--34289
 Overfull \vbox (2739.8014pt too high) has occurred while \output is active []
 
 
-[794]
+[795]
 Missing character: There is no ἁ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no μ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no α in font [lmroman10-regular]:mapping=tex-text;!
@@ -4944,7 +4945,7 @@ Missing character: There is no ά in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ρ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ν in font [lmroman10-regular]:mapping=tex-text;!
- [795]
+ [796]
 Missing character: There is no ί in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ὖ in font [lmroman10-regular]:mapping=tex-text;!
@@ -5000,23 +5001,23 @@ Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ι in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no τ in font [lmroman10-regular]:mapping=tex-text;!
 Missing character: There is no ο in font [lmroman10-regular]:mapping=tex-text;!
- [796] [797] [798]
-Overfull \hbox (73.86867pt too wide) in paragraph at lines 34513--34514
+ [797] [798] [799]
+Overfull \hbox (73.86867pt too wide) in paragraph at lines 34561--34562
 \TU/lmr/m/n/10.95 ings/commandments and we have to not pervert the oracles of G
 od but continue abiding in the teachings/doctrines/commandments
  []
 
-[799] [800] [801] [802] [803] [804]
-Overfull \hbox (18.05832pt too wide) in paragraph at lines 34748--34749
+[800] [801] [802] [803] [804] [805]
+Overfull \hbox (18.05832pt too wide) in paragraph at lines 34796--34797
 [][]\TU/lmr/bx/n/10.95 John 6:40[] \TU/lmr/m/n/10.95 - For this is the will of 
 my Father, that everyone who looks on [] $[]$[]
  []
 
-[805]
+[806]
 Runaway argument?
 {“Truly, truly, I say to you, you are seeking me, not because you s\ETC.
 ! TeX capacity exceeded, sorry [main memory size=5000000].
-l.86175 ...to good works, so as to help cases of u
+l.86223 ...to good works, so as to help cases of u
                                                   rgent need, and not be unf...
 If you really absolutely need more capacity,
 you can ask a wizard to enlarge me.
@@ -5030,4 +5031,4 @@ Here is how much of TeX's memory you used:
  10411 words of font info for 54 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  28i,12n,45p,8795b,589s stack positions out of 5000i,500n,10000p,200000b,80000s
-Output written on ./README.pdf (805 pages).
+Output written on ./README.pdf (806 pages).
