@@ -758,8 +758,8 @@ sincerity and truth (in reality from the heart);
   do with judging outsiders? Is it not those inside the church whom you are to judge? God judges those outside.
   Purge the evil person from among you. (ESV)
 
-If a person does good from faith in Jesus Christ and His words and commandments then when they are doing good they
-are not doing evil.
+If a person does good from faith in Jesus Christ and His words and commandments then when they are doing good (III
+John 1:11, Luke 6:45) they are not doing evil.
 
   Galatians 5:16-17 - But I say, walk by the Spirit, and you will not gratify the desires of the flesh. For the
   desires of the flesh are against the Spirit, and the desires of the Spirit are against the flesh, for these are
@@ -1282,7 +1282,28 @@ instruct so it must be without hypocrisy (Romans 2:1-13):
   yourself do not see the log that is in your own eye? You hypocrite, first take the log out of your own eye, and
   then you will see clearly to take out the speck that is in your brother's eye. (ESV)
 
+A person is saved from slavery to practicing wickedness from sinful desire into faithful obedience practicing
+righteousness from the love of the truth (good desire):
+
   Proverbs 11:19 - Whoever is steadfast in righteousness will live, but he who pursues evil will die. (ESV)
+
+  Romans 6:16-23 - Do you not know that if you present yourselves to anyone as obedient slaves, you are slaves of
+  the one whom you obey, either of sin, which leads to death, or of obedience, which leads to righteousness? But
+  thanks be to God, that you who were once slaves of sin have become obedient from the heart to the standard of
+  teaching to which you were committed, and, having been set free from sin, have become slaves of righteousness. I
+  am speaking in human terms, because of your natural limitations. For just as you once presented your members as
+  slaves to impurity and to lawlessness leading to more lawlessness, so now present your members as slaves to
+  righteousness leading to sanctification. When you were slaves of sin, you were free in regard to righteousness.
+  But what fruit were you getting at that time from the things of which you are now ashamed? The end of those
+  things is death. But now that you have been set free from sin and have become slaves of God, the fruit you get
+  leads to sanctification and its end, eternal life. For the wages of sin is death, but the free gift of God is
+  eternal life in Christ Jesus our Lord. (ESV)
+
+  Romans 2:6-11 - He will render to each one according to his works: to those who by patience in well-doing seek
+  for glory and honor and immortality, he will give eternal life; but for those who are self-seeking and do not
+  obey the truth, but obey unrighteousness, there will be wrath and fury. There will be tribulation and distress
+  for every human being who does evil, the Jew first and also the Greek, but glory and honor and peace for
+  everyone who does good, the Jew first and also the Greek. For God shows no partiality. (ESV)
 
 I've identified at least two conditions for entering the Kingdom of God. One is to be doing the will of God, and
 the other is to be born again of the spirit:
@@ -5996,9 +6017,13 @@ Father God drawing a person to Jesus coincides with a person being willing to co
   and who it was who would betray him.) And he said, This is why I told you that no one can come to me unless it
   is granted him by the Father. (ESV)
 
-God at some point in His Sovereign and wise plan, makes a person born again. This new birth I believe is being
-baptised into Jesus' death, and this purifies the heart, regenerating the spirit, killing the sin that was there,
-and empowers the person to practice righteousness from a position of being dead to sin:
+God at some point in His Sovereign and wise plan, makes a person born again.
+
+  John 3:27 - John answered, A person cannot receive even one thing unless it is given him from heaven. (ESV)
+
+This new birth I believe is being baptised into Jesus' death, and this purifies the heart, regenerating the
+spirit, killing the sin that was there, and empowers the person to practice righteousness from a position of being
+dead to sin:
 
   I Peter 1:3 - Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has
   caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, (ESV)
@@ -7761,6 +7786,8 @@ righteousness; for he that hath love is far from all sin.
 
 I think that God gives a new heart that fears him (Ezekiel 36:25-28, Ezekiel 18:31) then circumcises it to love
 Him with our whole heart (Deuteronomy 30:6). Such a heart is not deceitful desperately sick.
+
+  John 3:27 - John answered, A person cannot receive even one thing unless it is given him from heaven. (ESV)
 
 This heart circumcision involves keeping His commandments (Proverbs 3:3, Romans 2:29, I Corinthians 7:19) but the
 Christian way. Applying the commandment to honor one's father and mother, for example, is applied the 'Christian
@@ -11253,6 +11280,8 @@ Christ. If we live by the spirit, then let us walk by the spirit:
 
   I Corinthians 12:11 - All these are empowered by one and the same Spirit, who apportions to each one
   individually as he wills. (ESV)
+
+  John 3:27 - John answered, A person cannot receive even one thing unless it is given him from heaven. (ESV)
 
   John 1:12-13 - But to all who did receive him, who believed in his name, he gave the right to become children of
   God, who were born, not of blood nor of the will of the flesh nor of the will of man, but of God. (ESV)
@@ -20654,8 +20683,14 @@ did that as a sinless person, not as a person who had any sin:
   (KJV)
 
 Another argument to be made is that it was Mary who was "born of God" rather than "sin in Mary's flesh" (Romans
-7:17-23) in whom Holy Spirit had conceived Jesus. The Mary who is "born of God from the word of God" together with
-Holy Spirit conceieved Jesus (Let's call that Theory B, my present favourite theory).
+7:17-23) in whom Holy Spirit had conceived Jesus.
+
+  Luke 11:27-28 - As he said these things, a woman in the crowd raised her voice and said to him, Blessed is the
+  womb that bore you, and the breasts at which you nursed! But he said, Blessed rather are those who hear the word
+  of God and keep it! (ESV)
+
+The Mary who is "born of God from the word of God" together with Holy Spirit conceieved Jesus (Let's call that
+Theory B, my present favourite theory).
 
   I Corinthians 7:12-16 - To the rest I say (I, not the Lord) that if any brother has a wife who is an unbeliever,
   and she consents to live with him, he should not divorce her. If any woman has a husband who is an unbeliever,
@@ -22957,8 +22992,8 @@ will reap the pleasant reward for having done good:
   Luke 6:45 - The good person out of the good treasure of his heart produces good, and the evil person out of his
   evil treasure produces evil, for out of the abundance of the heart his mouth speaks. (ESV)
 
-  I Corinthians 2:9 - But, as it is written, /“What no eye has seen, nor ear heard, nor the heart of man imagined,
-  what God has prepared for those who love him”/— (ESV)
+  I Corinthians 2:9 - But, as it is written, “What no eye has seen, nor ear heard, nor the heart of man imagined,
+  what God has prepared for those who love him” — (ESV)
 
   Isaiah 64:4 - From of old no one has heard or perceived by the ear, no eye has seen a God besides you, who acts
   for those who wait for him. (ESV)
@@ -51628,8 +51663,8 @@ Believing in the Lord Jesus Christ in the heart is how to get saved:
 For those in Christ, we are commanded to agape love others who are in Christ, and that is a must. But for those
 outside of Christ, who are of the world, we don't unite ourselves to. We do good to all, we love all. But those in
 Christ we must love with agape love or else we are in darkness. So there is an upwards call to agape love
-everybody. I think Christians do typically love everyone. We love the sinner, but we hate the sin. And we do good
-to all but take care of our own who depend on us. And Jesus is our first love:
+everybody. I think Christians do typically love everyone. We love the sinner (Leviticus 19:17-18), but we hate the
+sin (Psalms 36:1-2). And we do good to all but take care of our own who depend on us. And Jesus is our first love:
 
   Psalms 139:21 - Do I not hate (H6962. quwt, loathe) those who hate you, O LORD? And do I not loathe those who
   rise up against you? (ESV)
@@ -145845,6 +145880,8 @@ I'll take a look at you."
 • No matter what that spirit said to me, I testified of Jesus. I testified of the God of Truth. I don't
 think I said anything wrong there. I was set free from sin through baptism into Jesus Christ's death
 (Romans 6:7). So I was set free from lies.
+• Proverbs 12:20 - Deceit is in the heart of those who devise evil, but those who plan peace have joy.
+(ESV)
 • But, later on, I have come see the spirit's response with a big question mark because of what Jesus says in
 Matthew 5:37. It's a little bit ambiguous because the response was simply a yes, followed by another separate
 sentence. I cannot be conclusive about it. In my view because there was not the "I John 4:2" testimony of
@@ -145866,9 +145903,7 @@ before I was born-again, I just had joy over it. It was pure joy for me. The onl
 "what other people thought" as far as I could tell.
 • 2. And on 3rd of May 2022, I thought that having that "meeting" with someone who claimed to be Holy Spirit was
 providence because of the date that it happened. One year later, on 3 May 2023, I'm in a court of law being
-told by a judge that I must have
-
-e been baptised at midnight.
+told by a judge that I must have been baptised at midnight.
 
 I feel like my joy of being born-again and the feeling of being right and clean with God, and the feeling of
 having someone who I thought God made for me has all been taken from me, and I've been left feeling abandoned by
@@ -152019,11 +152054,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-27 Sun 13:36
+Date: 2026-12-27 Sun 22:39
 
 Author: Shane Mulligan
 
-Created: 2026-12-27 Sun 14:12
+Created: 2026-12-27 Sun 22:56
 
 Validate
 
