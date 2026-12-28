@@ -29,7 +29,9 @@ In trusting Jesus and His words, we are led by Him. And it's **very** important 
 
 > **[John 7:29](https://www.biblegateway.com/passage/?search=John%207%3A29&version=ESV)** - I know him, for I come from him, and he sent me. (ESV)
 
-> **[I John 4:6](https://www.biblegateway.com/passage/?search=1%20John%204%3A6&version=ESV)** - We are from God. **Whoever knows God listens to us;** whoever is not from God does not listen to us. By this we know the Spirit of truth and the spirit of error. (ESV)
+> **[I John 4:6](https://www.biblegateway.com/passage/?search=1%20John%204%3A6&version=ESV)** - We are from God. **Whoever knows God listens to us;** <ins>whoever is not from God does not listen to us.</ins> By this we know the Spirit of truth and the spirit of error. (ESV)
+
+> **[III John 1:11](https://www.biblegateway.com/passage/?search=3%20John%201%3A11&version=ESV)** - Beloved, do not imitate evil but imitate good. <ins>Whoever does good is from God;</ins> whoever does evil has not seen God. (ESV)
 
 > **[I John 4:8,19-21](https://www.biblegateway.com/passage/?search=1%20John%204%3A8%2C19-21&version=ESV)** - Anyone who does not love does not know God, because God is love. We love because he first loved us. If anyone says, I love God, and hates his brother, he is a liar; for he who does not love his brother whom he has seen cannot love God whom he has not seen. And this commandment we have from him: whoever loves God must also love his brother. (ESV)
 
@@ -144,7 +146,7 @@ And to remain abiding within Jesus Christ's teachings including His commandmnts 
 
 > **[I John 3:21-22](https://www.biblegateway.com/passage/?search=1%20John%203%3A21-22&version=ESV)** - Beloved, if our heart does not condemn us, we have confidence before God; and whatever we ask we receive from him, because we keep his commandments and do what pleases him. (ESV)
 
-> **[I Thessalonians 4:2-12](https://www.biblegateway.com/passage/?search=1%20Thessalonians%204%3A2-12&version=NASB)** - For you know **what commandments we gave you by the authority of the Lord Jesus.** For this is the will of God, your sanctification; that is, **that you abstain from sexual immorality; that each of you know how to possess his own vessel in sanctification and honor, not in lustful passion, like the Gentiles who do not know God;** and that no man transgress and defraud his brother in the matter because the Lord is the avenger in all these things, just as we also told you before and solemnly warned you. For God has not called us for the purpose of impurity, but in sanctification. So, he who rejects this is not rejecting man but the God who gives His Holy Spirit to you. Now as to the love of the brethren, you have no need for anyone to write to you, for\* you yourselves are taught by God to love one another;\* for indeed you do practice it toward all the brethren who are in all Macedonia. But we urge you, brethren, to excel still more, and to make it your ambition to lead a quiet life and attend to your own business and work with your hands, just as we commanded you, so that you will behave properly toward outsiders and not be in any need. (NASB)
+> **[I Thessalonians 4:2-12](https://www.biblegateway.com/passage/?search=1%20Thessalonians%204%3A2-12&version=NASB)** - For you know **what commandments we gave you by the authority of the Lord Jesus.** For this is the will of God, your sanctification; that is, **that you abstain from sexual immorality; that each of you know how to possess his own vessel in sanctification and honor, not in lustful passion, like the Gentiles who do not know God;** and that no man transgress and defraud his brother in the matter because the Lord is the avenger in all these things, just as we also told you before and solemnly warned you. For God has not called us for the purpose of impurity, but in sanctification. So, he who rejects this is not rejecting man but the God who gives His Holy Spirit to you. Now as to the love of the brethren, you have no need for anyone to write to you, for **you yourselves are taught by God to love one another;** for indeed you do practice it toward all the brethren who are in all Macedonia. But we urge you, brethren, to excel still more, and to make it your ambition to lead a quiet life and attend to your own business and work with your hands, just as we commanded you, so that you will behave properly toward outsiders and not be in any need. (NASB)
 
 I think that if a person isn't believing then they need to simply repent (change their mind) and believe, and continue to believe and hold fast to the truth of God's word, treasuring God's word and trusting it in their heart heart and keep a trusting Jesus' words, continuing to abide in Jesus' word, and if they do so then they will be set free from sin and come to know in truth that Jesus was sent from God:
 
@@ -5283,7 +5285,11 @@ When a physician tells someone with a broken leg to rest up and not walk on that
 
 > **[Matthew 7:23](https://www.biblegateway.com/passage/?search=Matthew%207%3A23&version=ESV)** - And then will I declare to them, I never knew you; depart from me, you workers of lawlessness. (ESV)
 
-If a person thinks that they are "doing good" but they haven't done good in God's sight, but they keep working anyway without stopping, then that isn't going to go well for them. To receive the gift of righteousness where past sins are forgiven, a person needs to "stop working". So bring your history of bad deeds to Jesus, sure, but to receive the gift of forgiveness, one needs to have faith in Jesus Christ and to have "stopped" working. That doesn't mean a permament cessation of doing deeds, though (**[John 14:12](https://www.biblegateway.com/passage/?search=John%2014%3A12&version=ESV)**, **[John 4:32-34](https://www.biblegateway.com/passage/?search=John%204%3A32-34&version=ESV)**):
+If a person thinks that they are "doing good" but they haven't done good in God's sight, but they keep working anyway without stopping, then that isn't going to go well for them.
+
+> **[Proverbs 13:16](https://www.biblegateway.com/passage/?search=Proverbs%2013%3A16&version=ESV)** - In everything the prudent acts with knowledge, but a fool flaunts his folly. (ESV)
+
+To receive the gift of righteousness where past sins are forgiven, a person needs to "stop working". So bring your history of bad deeds to Jesus, sure, but to receive the gift of forgiveness, one needs to have faith in Jesus Christ and to have "stopped" working. That doesn't mean a permament cessation of doing deeds, though (**[John 14:12](https://www.biblegateway.com/passage/?search=John%2014%3A12&version=ESV)**, **[John 4:32-34](https://www.biblegateway.com/passage/?search=John%204%3A32-34&version=ESV)**):
 
 > **[Romans 4:4-5](https://www.biblegateway.com/passage/?search=Romans%204%3A4-5&version=ESV)** - Now to the one who works, his wages are not counted as a gift but as his due. And to the one who does not work but trusts him who justifies the ungodly, his faith is counted as righteousness, (ESV)
 
@@ -16236,6 +16242,8 @@ So in resting from our works, we remain ready and prepared to do good works oppo
 
 > **[Proverbs 3:27-28](https://www.biblegateway.com/passage/?search=Proverbs%203%3A27-28&version=ESV)** - Do not withhold good from those to whom it is due, when it is in your power to do it. Do not say to your neighbor, Go, and come again, tomorrow I will give it—when you have it with you. (ESV)
 
+> **[Deuteronomy 15:7-8](https://www.biblegateway.com/passage/?search=Deuteronomy%2015%3A7-8&version=ESV)** - If among you, one of your brothers should become poor, in any of your towns within your land that the LORD your God is giving you, you shall not harden your heart or shut your hand against your poor brother, but you shall open your hand to him and lend him sufficient for his need, whatever it may be. (ESV)
+
 > **[Psalms 37:21](https://www.biblegateway.com/passage/?search=Psalms%2037%3A21&version=ESV)** - The wicked borrows but does not pay back, but the righteous is generous and gives; (ESV)
 
 Being "generous" and "ready to share" are heart attitudes and as we practice these heart attitudes, the Scripture says we are laying up a good foundation for the future:
@@ -25994,7 +26002,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org7bc095f) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orged5cc51) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -30912,6 +30920,9 @@ Genuine agape loves the light. The Truth of God is light and is good and is not 
 > **[Romans 12:9](https://www.biblegateway.com/passage/?search=Romans%2012%3A9&version=ESV)** - Let love [&#8203;<sup>(G26 agapé)</sup>](G26) be genuine [&#8203;<sup>(G505 anupokritos)</sup>](G505). Abhor what is evil; hold fast to what is good. (ESV)
 
 I think it's fine to say, "I love Jesus and Jesus loves you" to people, if indeed you do love Jesus and if Jesus lives in you and you love that person with agape love.
+
+-   **Yeah, Bryce did good:** [youtube.com:  BRYCE IS AN ABSOLUTE LEGEND FOR THIS ONE ? {@ R3alism\_official }](https://www.youtube.com/shorts/tbgz3CRRBWY)
+
 And it's also, in that way, OK to say, "God loves you" because Jesus is the Son of God.
 
 In giving Jesus, in sending Jesus to us, and in Christ dying for us, God demonstrates His love for us (**[John 3:16](https://www.biblegateway.com/passage/?search=John%203%3A16&version=ESV)**, **[Romans 5:7-10](https://www.biblegateway.com/passage/?search=Romans%205%3A7-10&version=ESV)**).
@@ -33426,7 +33437,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org10d6dbc).
+I didn't know but it turned out to be the last day of my [sentence](#orge5a1a52).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -39983,7 +39994,20 @@ Satan's plan extinguished:
 
 ## Traditional Roman Catholic understanding
 
-The Roman Catholic view on this as John Barnett explains it is depressing, and really shortchanges the gospel in my view.
+-   **[youtube.com:  The Official Catholic view of Salvation {@ SanctusTheology }](https://www.youtube.com/watch?v=f7yrEI9BSdY):** The idea of grace then is vital to the
+    system of justification and man's
+    salvation as man cannot merit or work
+    toward salvation since it is beyond his
+    nature to do so without supernatural
+    grace from God. In fact, many
+    Protestants mistakenly believe the
+    Catholic position to be a "works"-based
+    salvation. But the Catholic Church
+    rejects this view as it was the heresy
+    of Pelagius.
+
+The Roman Catholic view on this as John Barnett explains in the following excerpt is depressing, and really shortchanges the gospel in my view.
+John Barnett is not a Roman Catholic, though.
 
 However, I think that we receive forgiveness of sin through trusting in Jesus's name as Son of God, Christ, Son of Man, and that through faith in His blood, continued faith in His blood, and walking in the Truth, walking in the light, confessing our sin, etc. Jesus' blood continues washing us. But this is done sincerely and in relationship with God. I believe we have to continue in the commandments of Christ.
 
@@ -62773,7 +62797,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org0ef9588)
+See: [33.4.1](#org71d1ccf)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -87054,7 +87078,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org0ef9588)
+See: [33.4.1](#org71d1ccf)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -89841,7 +89865,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#orgd7349c1) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org96aec5e) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -99506,7 +99530,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#orgd7349c1) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org96aec5e) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -101346,7 +101370,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org7575b22)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgbb23555)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

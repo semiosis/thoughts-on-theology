@@ -64,6 +64,9 @@ us into Christ (I Corinthians 1:30) but we must remain in Him (John 15:1-6):
   I John 4:6 - We are from God. Whoever knows God listens to us; whoever is not from God does not listen to us. By
   this we know the Spirit of truth and the spirit of error. (ESV)
 
+  III John 1:11 - Beloved, do not imitate evil but imitate good. Whoever does good is from God; whoever does evil
+  has not seen God. (ESV)
+
   I John 4:8,19-21 - Anyone who does not love does not know God, because God is love. We love because he first
   loved us. If anyone says, I love God, and hates his brother, he is a liar; for he who does not love his brother
   whom he has seen cannot love God whom he has not seen. And this commandment we have from him: whoever loves God
@@ -277,11 +280,11 @@ And to remain abiding within Jesus Christ's teachings including His commandmnts 
   know God; and that no man transgress and defraud his brother in the matter because the Lord is the avenger in
   all these things, just as we also told you before and solemnly warned you. For God has not called us for the
   purpose of impurity, but in sanctification. So, he who rejects this is not rejecting man but the God who gives
-  His Holy Spirit to you. Now as to the love of the brethren, you have no need for anyone to write to you, for*
-  you yourselves are taught by God to love one another;* for indeed you do practice it toward all the brethren who
-  are in all Macedonia. But we urge you, brethren, to excel still more, and to make it your ambition to lead a
-  quiet life and attend to your own business and work with your hands, just as we commanded you, so that you will
-  behave properly toward outsiders and not be in any need. (NASB)
+  His Holy Spirit to you. Now as to the love of the brethren, you have no need for anyone to write to you, for you
+  yourselves are taught by God to love one another; for indeed you do practice it toward all the brethren who are
+  in all Macedonia. But we urge you, brethren, to excel still more, and to make it your ambition to lead a quiet
+  life and attend to your own business and work with your hands, just as we commanded you, so that you will behave
+  properly toward outsiders and not be in any need. (NASB)
 
 I think that if a person isn't believing then they need to simply repent (change their mind) and believe, and
 continue to believe and hold fast to the truth of God's word, treasuring God's word and trusting it in their heart
@@ -9048,10 +9051,14 @@ but working for wages that will lead to death (Romans 6:23):
   (ESV)
 
 If a person thinks that they are "doing good" but they haven't done good in God's sight, but they keep working
-anyway without stopping, then that isn't going to go well for them. To receive the gift of righteousness where
-past sins are forgiven, a person needs to "stop working". So bring your history of bad deeds to Jesus, sure, but
-to receive the gift of forgiveness, one needs to have faith in Jesus Christ and to have "stopped" working. That
-doesn't mean a permament cessation of doing deeds, though (John 14:12, John 4:32-34):
+anyway without stopping, then that isn't going to go well for them.
+
+  Proverbs 13:16 - In everything the prudent acts with knowledge, but a fool flaunts his folly. (ESV)
+
+To receive the gift of righteousness where past sins are forgiven, a person needs to "stop working". So bring your
+history of bad deeds to Jesus, sure, but to receive the gift of forgiveness, one needs to have faith in Jesus
+Christ and to have "stopped" working. That doesn't mean a permament cessation of doing deeds, though (John 14:12,
+John 4:32-34):
 
   Romans 4:4-5 - Now to the one who works, his wages are not counted as a gift but as his due. And to the one who
   does not work but trusts him who justifies the ungodly, his faith is counted as righteousness, (ESV)
@@ -26013,6 +26020,10 @@ to us, as keeping a good conscience with God would require them to be done).
 
   Proverbs 3:27-28 - Do not withhold good from those to whom it is due, when it is in your power to do it. Do not
   say to your neighbor, Go, and come again, tomorrow I will give it—when you have it with you. (ESV)
+
+  Deuteronomy 15:7-8 - If among you, one of your brothers should become poor, in any of your towns within your
+  land that the LORD your God is giving you, you shall not harden your heart or shut your hand against your poor
+  brother, but you shall open your hand to him and lend him sufficient for his need, whatever it may be. (ESV)
 
   Psalms 37:21 - The wicked borrows but does not pay back, but the righteous is generous and gives; (ESV)
 
@@ -48917,8 +48928,12 @@ Genuine agape loves the light. The Truth of God is light and is good and is not 
   good. (ESV)
 
 I think it's fine to say, "I love Jesus and Jesus loves you" to people, if indeed you do love Jesus and if Jesus
-lives in you and you love that person with agape love. And it's also, in that way, OK to say, "God loves you"
-because Jesus is the Son of God.
+lives in you and you love that person with agape love.
+
+Yeah, Bryce did good
+youtube.com: BRYCE IS AN ABSOLUTE LEGEND FOR THIS ONE ? {@ R3alism_official }
+
+And it's also, in that way, OK to say, "God loves you" because Jesus is the Son of God.
 
 In giving Jesus, in sending Jesus to us, and in Christ dying for us, God demonstrates His love for us (John 3:16,
 Romans 5:7-10).
@@ -60034,8 +60049,14 @@ Satan's plan extinguished:
 
 3.19. Traditional Roman Catholic understanding
 
-The Roman Catholic view on this as John Barnett explains it is depressing, and really shortchanges the gospel in
-my view.
+youtube.com: The Official Catholic view of Salvation {@ SanctusTheology }
+The idea of grace then is vital to the system of justification and man's salvation as man cannot merit or work
+toward salvation since it is beyond his nature to do so without supernatural grace from God. In fact, many
+Protestants mistakenly believe the Catholic position to be a "works"-based salvation. But the Catholic Church
+rejects this view as it was the heresy of Pelagius.
+
+The Roman Catholic view on this as John Barnett explains in the following excerpt is depressing, and really
+shortchanges the gospel in my view. John Barnett is not a Roman Catholic, though.
 
 However, I think that we receive forgiveness of sin through trusting in Jesus's name as Son of God, Christ, Son of
 Man, and that through faith in His blood, continued faith in His blood, and walking in the Truth, walking in the
@@ -152054,11 +152075,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-27 Sun 22:39
+Date: 2026-12-28 Mon 20:53
 
 Author: Shane Mulligan
 
-Created: 2026-12-27 Sun 22:56
+Created: 2026-12-28 Mon 21:03
 
 Validate
 
