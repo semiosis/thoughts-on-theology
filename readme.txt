@@ -14709,6 +14709,7 @@ salvation comes their wife and to their children, to those calling them 'father'
   God, with angels, authorities, and powers having been subjected to him. (ESV)
 
 https://www.reddit.com/r/redeemedzoomer/comments/1xoo9kj/do_you_guys_consider_catholics_to_be_christians/
+
 I commented:
 
 u/mullikine (Non-Denominational)
@@ -152362,7 +152363,7 @@ Date: 2026-12-30 Wed 07:25
 
 Author: Shane Mulligan
 
-Created: 2026-12-30 Wed 08:18
+Created: 2026-12-30 Wed 09:51
 
 Validate
 
