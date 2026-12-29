@@ -310,9 +310,19 @@ God helps us as we hold the faith (Jude 1:20-21, Ephesians 2:4-10, Matthew 19:25
 
 Obedience without love for the truth is feigned (Psalms 81:12-15). Obedience without faith doesn't exist (Romans
 14:23). Faith without love for the truth is evil (Luke 6:45), demonic (James 2:19, Matthew 8:29) and accursed (I
-Corinthians 16:22). Love for good produces good and love for evil produces evil (Luke 6:45). Works without faith
-are evil and sinful (Romans 14:23). Works without obedience are evil and slothful (Matthew 25:24-30, Titus
-1:9-16).
+Corinthians 16:22).
+
+Without love for the truth (John 5:42-47) a person can't possibly have real faith. If obedience without love is
+feigned then to be obeying the gospel (Romans 10:14-21), to be having faith in Jesus Christ, requires love, and
+that's a treasuring agape love for God.
+
+  John 14:22-24 - Judas (not Iscariot) said to him, Lord, how is it that you will manifest yourself to us, and not
+  to the world? Jesus answered him, If anyone loves me, he will keep my word, and my Father will love him, and we
+  will come to him and make our home with him. Whoever does not love me does not keep my words. And the word that
+  you hear is not mine but the Father's who sent me. (ESV)
+
+Love for good produces good and love for evil produces evil (Luke 6:45). Works without faith are evil and sinful
+(Romans 14:23). Works without obedience are evil and slothful (Matthew 25:24-30, Titus 1:9-16).
 
 As a body without spirit is inanimate, faith without deeds is inanimate, as in "non-impactful" (James 2:26)
 because faith is the heart attitudes but the deeds are actions done with that faith, though I'd still say that it
@@ -793,10 +803,32 @@ of the Lord in hypocrisy, who lead foolish men astray.
 Faith is in the heart and confession is speaking the same as God. Justification is given to those who God commends
 as having faith in Jesus Christ and is a "here and now" thing for a "here and now" doing of faith (i.e. in the
 present tense believing in Jesus the Christ the Son of God) for God to see and for God to commend (rather than to
-commend oneself). If we are confessing and believing the same as God as regards Jesus Christ then that is what
-saving faith is. This is important because we must abide in Jesus Christ's teachings and so the person of Jesus
-Christ and His words are so vital to remain in agreement with. The faith is needed first and good resting or good
-deeds are produced while holding good faith. From faith in Jesus and His words we do what He says:
+commend oneself). If we are confessing and believing the same as God as regards Jesus Christ then we are being
+saved.
+
+If a person is "tuned in" to Jesus' voice (hearing and receiving, believing, accepting and treasuring His word),
+having "ears to hear" (someone who learns from Father God) and receiving God's word, coming to Jesus (Jn
+6:37,44,64-65), then that is saving faith:
+
+  John 6:45 - It is written in the Prophets, And they will all be taught by God. Everyone who has heard and
+  learned from the Father comes to me— (ESV)
+
+  Deuteronomy 29:4 - But to this day the LORD has not given you a heart to understand or eyes to see or ears to
+  hear. (ESV)
+
+  Mark 4:9-12 - And he said, He who has ears to hear, let him hear. And when he was alone, those around him with
+  the twelve asked him about the parables. And he said to them, To you has been given the secret of the kingdom of
+  God, but for those outside everything is in parables, so that they may indeed see but not perceive, and may
+  indeed hear but not understand, lest they should turn and be forgiven. (ESV)
+
+We must abide in Jesus Christ's teachings and so the person of Jesus Christ and His words are so vital to remain
+in agreement with:
+
+  II John 1:9 - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have God.
+  Whoever abides in the teaching has both the Father and the Son. (ESV)
+
+The faith in the heart is needed first and good resting or good deeds are produced while holding good faith. From
+faith in Jesus and His words we do what He says, producing good:
 
   Romans 10:3-11 - ^3 For, being ignorant of the righteousness that comes from God, and seeking to establish their
   own, they did not submit to God's righteousness. ^4 For Christ is the end ^(G5056 telos) of the law for
@@ -808,7 +840,14 @@ deeds are produced while holding good faith. From faith in Jesus and His words w
   faith that we proclaim); ^9 because, if you confess ^(G3670 homologēsēs; from homologeó: To confess, to
   acknowledge, to agree) with your mouth that Jesus is Lord and believe in your heart that God raised him from the
   dead, you will be saved. ^10 For with the heart one believes and is justified, and with the mouth one confesses
-  and is saved. ^11 For the Scripture says, “Everyone who believes in him will not be put to shame.” (ESV)
+  and is saved. ^11 For the Scripture says, “Everyone who believes (G4100 pisteuōn - is believing (verb)) in him
+  will not be put to shame.” (ESV)
+
+  I Peter 2:6-8 - For it stands in Scripture: Behold, I am laying in Zion a stone, a cornerstone chosen and
+  precious, and whoever believes (G4100 pisteuōn - is believing (verb)) in him will not be put to shame. So the
+  honor is for you who believe, but for those who do not believe, The stone that the builders rejected has become
+  the cornerstone, and A stone of stumbling, and a rock of offense. They stumble because they disobey the word, as
+  they were destined to do. (ESV)
 
   Deuteronomy 30:11-14 - For this commandment that I command you today is not too hard for you, neither is it far
   off. It is not in heaven, that you should say, Who will ascend to heaven for us and bring it to us, that we may
@@ -816,11 +855,10 @@ deeds are produced while holding good faith. From faith in Jesus and His words w
   it to us, that we may hear it and do it? But the word is very near you. It is in your mouth and in your heart,
   so that you can do it ^(H6213 la·‘a·śō·ṯōw: that you may do it). (ESV)
 
+  Luke 8:21 - But he answered them, My mother and my brothers are those who hear the word of God and do it. (ESV)
+
   Romans 10:4 - For Christ is the end of the law for righteousness to everyone who believes ^(G4100 pisteuonti;
   believing). (ESV)
-
-  II John 1:9 - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have God.
-  Whoever abides in the teaching has both the Father and the Son. (ESV)
 
   Hebrews 2:1 - Therefore we must pay much closer attention to what we have heard, lest we drift away from it.
   (ESV)
@@ -828,13 +866,40 @@ deeds are produced while holding good faith. From faith in Jesus and His words w
   John 14:12 - Truly, truly, I say to you, whoever believes in me will also do the works that I do; and greater
   works than these will he do, because I am going to the Father. (ESV)
 
-We need to be doers of what Jesus Christ says here. Being led by the spirit and not under the law, a person would
-be "seeking first the Kingdom of God and His righteousness" in preference to worrying about worldly concerns to
-make the flesh their strength, and so would prioritise by faith obeying Jesus Christ's commandments in reality
-over, say, "ironing a shirt". When the people of the world who are not believers who are anxious about tomorrow
-try to push their worries onto the Christian, the Christian should resist and instead by faith in Jesus Christ
-obey Jesus' commandment to not worry about tomorrow. Instead of worrying, the Christian should endeavour to not
-cease walking by faith, and endeavour to abide in Jesus Christ's teachings and commandments, even through
+Jesus Christ, the Son of Man (Daniel 7:13-14), spoke through the prophets. Jesus Christ's spirit was in the
+prophets who spoke (I Peter 1:8-11). The prophets who were also called "son of man" (Ezekiel 2) had the spirit of
+the Son of Man, Jesus Christ, inside them. Jesus spoke through the prophets and so someone who is truly believing
+the prophets' word is actually having faith in Jesus Christ's word (John 5:46, Luke 24:25). Consider how a person
+believing what Jesus spoke through the prophet Isaiah concerning Himself (I Peter 1:8-11*) in Isaiah 53:5 is
+having faith in the Messiah, even in the gospel (I Corinthians 15:1-8), trusting in Jesus Christ's word. So it's
+easy to see how God's people recorded in the Old Testament were justified through faith in Jesus.
+
+Some people thought it was a matter of works, though, rather than a present faith, and was the problem (Romans
+9:30-32).
+
+But to have justification right now for a present loving, trusting, faith in Jesus Christ and His word is only
+possible because of the shedding of Jesus' blood (Romans 5:9-10).
+
+  Romans 10:3-11 - ^3 For, being ignorant of the righteousness that comes from God, and seeking to establish their
+  own, they did not submit to God's righteousness. ^4 For Christ is the end ^(G5056 telos) of the law for
+  righteousness to everyone who believes. ^5 For Moses writes about the righteousness that is based on the law,
+  that the person who does ^(G4160 poiēsas; having done / having practiced) the commandments shall live by them.
+  ^6 But the righteousness based on faith says, “Do not say in your heart, ‘Who will ascend into heaven?’” (that
+  is, to bring Christ down) ^7 or “‘Who will descend into the abyss?’” (that is, to bring Christ up from the
+  dead). ^8 But what does it say? “The word is near you, in your mouth and in your heart” (that is, the word of
+  faith that we proclaim); ^9 because, if you confess ^(G3670 homologēsēs; from homologeó: To confess, to
+  acknowledge, to agree) with your mouth that Jesus is Lord and believe in your heart that God raised him from the
+  dead, you will be saved. ^10 For with the heart one believes and is justified, and with the mouth one confesses
+  and is saved. ^11 For the Scripture says, “Everyone who believes (G4100 pisteuōn - is believing (verb)) in him
+  will not be put to shame.” (ESV)
+
+We need to be doers (James 1:21-25) of what Jesus Christ says here. Being led by the spirit and not under the law,
+a person would be "seeking first the Kingdom of God and His righteousness" in preference to worrying about worldly
+concerns to make the flesh their strength, and so would prioritise by faith obeying Jesus Christ's commandments in
+reality over, say, "ironing a shirt". When the people of the world who are not believers who are anxious about
+tomorrow try to push their worries onto the Christian, the Christian should resist and instead by faith in Jesus
+Christ obey Jesus' commandment to not worry about tomorrow. Instead of worrying, the Christian should endeavour to
+not cease walking by faith, and endeavour to abide in Jesus Christ's teachings and commandments, even through
 temptation to make the flesh one's strength rather than make God one's strengh. God wants us to walk by the spirit
 (do the will of God which He has commanded us) and to leave the rest to Him which includes providing us with our
 material needs:
@@ -1341,6 +1406,35 @@ sin), but still need to continue walking by faith in the truth in order to enter
 
   I John 3:6 - No one who abides in him keeps on sinning; no one who keeps on sinning has either seen him or known
   him. (ESV)
+
+Getting a new heart and a new spirit, being born-again, happens through the resurrection of Jesus Christ:
+
+  Ezekiel 18:31 - Cast away from you all the transgressions that you have committed, and make yourselves a new
+  heart and a new spirit! Why will you die, O house of Israel? (ESV)
+
+  John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
+  believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
+  the world. (ESV)
+
+  John 3:3-10 - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom
+  of God. Nicodemus said to him, How can a man be born when he is old? Can he enter a second time into his
+  mother's womb and be born? Jesus answered, Truly, truly, I say to you, unless one is born of water and the
+  Spirit, he cannot enter the kingdom of God. That which is born of the flesh is flesh, and that which is born of
+  the Spirit is spirit. Do not marvel that I said to you, You must be born again. The wind blows where it wishes,
+  and you hear its sound, but you do not know where it comes from or where it goes. So it is with everyone who is
+  born of the Spirit. Nicodemus said to him, How can these things be? Jesus answered him, Are you the teacher of
+  Israel and yet you do not understand these things? (ESV)
+
+It's still grace from God that a person can be born-again of the spirit:
+
+  John 3:27 - John answered, A person cannot receive even one thing unless it is given him from heaven. (ESV)
+
+  Ezekiel 36:25-28 - I will sprinkle clean water on you, and you shall be clean from all your uncleannesses, and
+  from all your idols I will cleanse you. And I will give you a new heart, and a new spirit I will put within you.
+  And I will remove the heart of stone from your flesh and give you a heart of flesh. And I will put my Spirit
+  within you, and cause you to walk in my statutes and be careful to obey my rules. You shall dwell in the land
+  that I gave to your fathers, and you shall be my people, and I will be your God. (ESV)
 
 God draws a person to Jesus. Those people being drawn to Jesus have the love of God in them.
 
@@ -4995,6 +5089,16 @@ defeated death:
   I Peter 2:24 - He himself bore our sins in his body on the tree, that we might die to sin and live to
   righteousness. By his wounds you have been healed. (ESV)
 
+Jesus Christ's actions in going to the tree to be hanged, and then on that tree in Him taking the curse that goes
+to people who are under the law but do not to carry out perfect works of the law makes it possible now for anyone
+who believes in Him to receive the promised Spirit through faith. Jesus Christ is no longer on a tree, but He is
+reigning at the right hand of Father God:
+
+  Galatians 3:12-14 - But the law is not of faith, rather The one who does them shall live by them. Christ
+  redeemed us from the curse of the law by becoming a curse for us—for it is written, Cursed is everyone who is
+  hanged on a tree— so that in Christ Jesus the blessing of Abraham might come to the Gentiles, so that we might
+  receive the promised Spirit through faith. (ESV)
+
 That Jesus Christ is the Son of God entails the truth that Jesus Christ "takes after" God (Colossians 1:15).
 Believing that Jesus is the Son of God entails believing that Jesus' works were good, that Jesus practiced
 righteousness (John 14:31). A son of God practices righteousness. A child of the devil practices wickedness:
@@ -6019,6 +6123,35 @@ Father God drawing a person to Jesus coincides with a person being willing to co
   there are some of you who do not believe. (For Jesus knew from the beginning who those were who did not believe,
   and who it was who would betray him.) And he said, This is why I told you that no one can come to me unless it
   is granted him by the Father. (ESV)
+
+Getting a new heart and a new spirit, being born-again, happens through the resurrection of Jesus Christ:
+
+  Ezekiel 18:31 - Cast away from you all the transgressions that you have committed, and make yourselves a new
+  heart and a new spirit! Why will you die, O house of Israel? (ESV)
+
+  John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
+  yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
+  believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
+  the world. (ESV)
+
+  John 3:3-10 - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom
+  of God. Nicodemus said to him, How can a man be born when he is old? Can he enter a second time into his
+  mother's womb and be born? Jesus answered, Truly, truly, I say to you, unless one is born of water and the
+  Spirit, he cannot enter the kingdom of God. That which is born of the flesh is flesh, and that which is born of
+  the Spirit is spirit. Do not marvel that I said to you, You must be born again. The wind blows where it wishes,
+  and you hear its sound, but you do not know where it comes from or where it goes. So it is with everyone who is
+  born of the Spirit. Nicodemus said to him, How can these things be? Jesus answered him, Are you the teacher of
+  Israel and yet you do not understand these things? (ESV)
+
+It's still grace from God that a person can be born-again of the spirit:
+
+  John 3:27 - John answered, A person cannot receive even one thing unless it is given him from heaven. (ESV)
+
+  Ezekiel 36:25-28 - I will sprinkle clean water on you, and you shall be clean from all your uncleannesses, and
+  from all your idols I will cleanse you. And I will give you a new heart, and a new spirit I will put within you.
+  And I will remove the heart of stone from your flesh and give you a heart of flesh. And I will put my Spirit
+  within you, and cause you to walk in my statutes and be careful to obey my rules. You shall dwell in the land
+  that I gave to your fathers, and you shall be my people, and I will be your God. (ESV)
 
 God at some point in His Sovereign and wise plan, makes a person born again.
 
@@ -9731,7 +9864,8 @@ commandments:
   faith that we proclaim); ^9 because, if you confess ^(G3670 homologēsēs; from homologeó: To confess, to
   acknowledge, to agree) with your mouth that Jesus is Lord and believe in your heart that God raised him from the
   dead, you will be saved. ^10 For with the heart one believes and is justified, and with the mouth one confesses
-  and is saved. ^11 For the Scripture says, “Everyone who believes in him will not be put to shame.” (ESV)
+  and is saved. ^11 For the Scripture says, “Everyone who believes (G4100 pisteuōn - is believing (verb)) in him
+  will not be put to shame.” (ESV)
 
   I John 3:23 - And this is his commandment, that we believe in the name of his Son Jesus Christ and love one
   another, just as he has commanded us. (ESV)
@@ -10533,10 +10667,10 @@ kardia) of you (G4771 sou) Who (G5101 Tis) will ascend (G305 anabēsetai) into (
 Faith is in the heart and confession is speaking the same as God. Justification is given to those who God commends
 as having faith in Jesus Christ and is a "here and now" thing for a "here and now" doing of faith (i.e. in the
 present tense believing in Jesus the Christ the Son of God) for God to see and for God to commend (rather than to
-commend oneself). If we are confessing and believing the same as God as regards Jesus Christ then that is what
-saving faith is. This is important because we must abide in Jesus Christ's teachings and so the person of Jesus
-Christ and His words are so vital to remain in agreement with. The faith is needed first and good resting or good
-deeds are produced while holding good faith.
+commend oneself). If we are confessing and believing the same as God as regards Jesus Christ then we are being
+saved. This is important because we must abide in Jesus Christ's teachings and so the person of Jesus Christ and
+His words are so vital to remain in agreement with. The faith is needed first and good resting or good deeds are
+produced while holding good faith.
 
 Out of a loving faith in Jesus and His words a person becomes a "doer of the word".
 
@@ -15783,7 +15917,7 @@ Coming to Jesus doesn't have to take long. You can do it here and now:
   and in your heart (*that is, the word of faith that we proclaim); because, if you confess with your mouth that
   Jesus is Lord and believe in your heart that God raised him from the dead, you *will be saved. For with the
   heart one believes and is justified, and with the mouth one confesses and is saved. For the Scripture says,
-  Everyone who believes in him will not be put to shame. (ESV)
+  Everyone who believes (G4100 pisteuōn - is believing (verb)) in him will not be put to shame. (ESV)
 
   Acts 10:41-44 - not to all the people but to us who had been chosen by God as witnesses, who ate and drank with
   him after he rose from the dead. And he commanded us to preach to the people and to testify that he is the one
@@ -17470,7 +17604,7 @@ his own authority, empowered by Father God. Jesus lays down His life that He may
   and in your heart (that is, the word of faith that we proclaim); because, if you confess with your mouth that
   Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. For with the heart
   one believes and is justified, and with the mouth one confesses and is saved. For the Scripture says, Everyone
-  who believes in him will not be put to shame. (ESV)
+  who believes (G4100 pisteuōn - is believing (verb)) in him will not be put to shame. (ESV)
 
   Acts 26:8 - Why is it thought incredible by any of you that God raises the dead? (ESV)
 
@@ -19380,7 +19514,7 @@ while holding faith in Him:
   and in your heart (that is, the word of faith that we proclaim); because, if you confess with your mouth that
   Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. For with the heart
   one believes and is justified, and with the mouth one confesses and is saved. For the Scripture says, Everyone
-  who believes in him will not be put to shame. (ESV)
+  who believes (G4100 pisteuōn - is believing (verb)) in him will not be put to shame. (ESV)
 
   Isaiah 29:13-14 - And the Lord said: Because this people draw near with their mouth and honor me with their
   lips, while their hearts are far from me, and their fear of me is a commandment taught by men, therefore,
@@ -41747,13 +41881,65 @@ interpreter of the divine word.
 
   II Timothy 2:7 - Think over what I say, for the Lord will give you understanding in everything. (ESV)
 
+While the Scripture was written with inspiration from Holy Spirit (II Peter 1:21), the Scripture is also
+understood correctly by the guidance of Holy Spirit (John 16:13).
+
+God teaches a person who is hearing and doing His word. God teaches them by the guiding of His Holy Spirit.
+
+  I John 2:15-29 - ^15 Do not love the world or the things in the world. If anyone loves the world, the love of
+  the Father is not in him. ^16 For all that is in the world—the desires of the flesh and the desires of the eyes
+  and pride in possessions—is not from the Father but is from the world. ^17 And the world is passing away along
+  with its desires, but whoever does the will of God abides forever. ^18 Children, it is the last hour, and as you
+  have heard that antichrist is coming, so now many antichrists have come. Therefore we know that it is the last
+  hour. ^19 They went out from us, but they were not of us; for if they had been of us, they would have continued
+  with us. But they went out, that it might become plain that they all are not of us. ^20 But you have been
+  anointed by the Holy One, and you all have knowledge. ^21 I write to you, not because you do not know the truth,
+  but because you know it, and because no lie is of the truth. ^22 Who is the liar but he who denies that Jesus is
+  the Christ? This is the antichrist, he who denies the Father and the Son. ^23 No one who denies the Son has the
+  Father. Whoever confesses the Son has the Father also. ^24 Let what you heard from the beginning abide in you.
+  If what you heard from the beginning abides in you, then you too will abide in the Son and in the Father. ^25
+  And this is the promise that he made to us—eternal life. ^26 I write these things to you about those who are
+  trying to deceive you. ^27 But the anointing that you received from him abides in you, and you have no need that
+  anyone should teach you. But as his anointing teaches you about everything—and is true and is no lie, just as it
+  has taught you—abide in him. ^28 And now, little children, abide in him, so that when he appears we may have
+  confidence and not shrink from him in shame at his coming. ^29 If you know that he is righteous, you may be sure
+  that everyone who practices righteousness has been born of him. (ESV)
+
+This promise for the Helper, the Spirit of Truth to lead into all of the truth is not merely given for the
+original Apostles. This is obvious with the Apostle John instructing his disciples. But Jesus has also given this
+promise to those who keep His commandments (John 14:15-17):
+
+  I John 2:1,24-27 - My little children, I am writing these things to you so that you may not sin. But if anyone
+  does sin, we have an advocate with the Father, Jesus Christ the righteous. Let what you heard from the beginning
+  abide in you. If what you heard from the beginning abides in you, then you too will abide in the Son and in the
+  Father. And this is the promise that he made to us—eternal life. I write these things to you about those who are
+  trying to deceive you. But the anointing that you received from him abides in you, and you have no need that
+  anyone should teach you. But as his anointing teaches you about everything—and is true and is no lie, just as it
+  has taught you—abide in him. (ESV)
+
+  John 8:31-32 - So Jesus said to the Jews who had believed ^(G4100 pepisteukotas; having believed) in him, If you
+  abide ^(G3306 meinēte; remain, abide, stay, continue, dwell, endure) in my word, you are truly my disciples, and
+  you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
+  free. (ESV)
+
+  John 14:15-17 - If you love me, you will keep my commandments. And I will ask the Father, and he will give you
+  another Helper, to be with you forever, even the Spirit of truth, whom the world cannot receive, because it
+  neither sees him nor knows him. You know him, for he dwells with you and will be in you. (ESV)
+
+If a person wants this revelation then they need to remain in Jesus' word:
+
+  I John 5:20 - And we know that the Son of God has come and has given us understanding, so that we may know him
+  who is true; and we are in him who is true, in his Son Jesus Christ. He is the true God and eternal life. (ESV)
+
 For example, we know that salvation is though sanctification and faith in Christ (II Thessalonians 2:9-13), and
 sanctification is through faith in Christ (Acts 26:14-20), and that sanctification is also though obedience to
-Christ (I Peter 1:22-25, Hebrews 5:9). The Scripture says we are saved both through faith in Christ (Ephesians
-2:8-9) and through obedience to Christ (Hebrews 5:9). The Scripture is not lying, so while we might not understand
-how that works, we can lean not on our own understanding but trust the Scripture does not lie. We trust what God
-has spoken. And if we obey God, then His Holy Spirit will come to us, and if we love Jesus Christ and keep His
-commandments, Spirit of Truth will come to us and lead us into all the Truth (John 14:15-17).
+Christ (I Peter 1:22-25, Hebrews 5:9).
+
+The Scripture says we are saved both through faith in Christ (Ephesians 2:8-9) and through obedience to Christ
+(Hebrews 5:9). The Scripture is not lying, so while we might not understand how that works, we can lean not on our
+own understanding but trust the Scripture does not lie. We trust what God has spoken. And if we obey God, then His
+Holy Spirit will come to us, and if we love Jesus Christ and keep His commandments, Spirit of Truth will come to
+us and lead us into all the Truth (John 14:15-17).
 
 I strongly believe that no matter who baptised you, or which "denomination" we have been part of, that people need
 to have their own personal relationship with Jesus Christ, and the church should be leading people to grow in
@@ -50582,6 +50768,63 @@ follow Paul. Praise God you follow Peter. Because we are all one body. We're not
 different head.
 
 AMEN!!
+
+youtube.com: The Catholic vs . Protestant debate in * UNDER * 3 minutes {@ LakepointeChurch }
+
+Peter goes, "You are the Christ, the son of the living God." Now, Jesus responds saying this (Catholics take this
+very literally), "Blessed are you, Simon son of Jonah, for this was not revealed to you by flesh and blood, but by
+My Father in heaven. And I tell you that you are Peter, and on this rock I will build My church." What the
+Catholics do is they say Peter is the rock. What Protestants historically do is we say, "No, no, no, the
+confession that Peter made." So, when Jesus says, "On this rock," Jesus is going, "The confession that you just
+made, that's the rock on which I'll build my church." Now, I'm going to make a one-sentence argument for
+Protestantism really quick.
+
+Why I think the Protestant interpretation of that is correct is… If you take every single denomination that has
+ever existed, every Christian that's ever existed, Catholic, Protestant, Orthodox, and you stick them all in one
+room, there is one thing and one thing only they will all agree on, that Jesus was the Christ, the son of the
+living God. I So, I think there it is. That's right. That's the rock.
+
+Why I think the Protestant interpretation of that is correct is if you There is one thing and one thing only. If
+you take every single denomination that has ever existed, every Christian that's ever existed, Catholic,
+Protestant, Orthodox, and you stick them all in one room, there is one thing and one thing only they will all
+agree on, that Jesus was the Christ, the son of the living God. So, I think there it is. That's right. That's the
+rock.
+
+Peter's confession comes after Jesus asked, "But who do you say that I am?" and before he charges his disciples to
+tell no-one that He was the Christ, and so when Jesus says, "On this rock I will build my church" I believe that
+it is this truth that Jesus is the Christ the Son of the living God which is the rock. The context is Jesus'
+question and so it makes even more sense to me due the context that Jesus is referring to the correct answer to
+the question as being the rock on which His church is founded.
+
+  Matthew 16:13-20 - Now when Jesus came into the district of Caesarea Philippi, he asked his disciples, Who do
+  people say that the Son of Man is? And they said, Some say John the Baptist, others say Elijah, and others
+  Jeremiah or one of the prophets. He said to them, But who do you say that I am? Simon Peter replied, You are the
+  Christ, the Son of the living God. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For flesh and blood
+  has not revealed this to you, but my Father who is in heaven. And I tell you, you are Peter, and on this rock I
+  will build my church, and the gates of hell shall not prevail against it. I will give you the keys of the
+  kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth
+  shall be loosed in heaven. Then he strictly charged the disciples to tell no one that he was the Christ. (ESV)
+
+Furthermore, there are people such as this woman who received living water from Jesus who I certainly believe are
+a part of Jesus' church:
+
+  John 7:37-38 - On the last day of the feast, the great day, Jesus stood up and cried out, If anyone thirsts, let
+  him come to me and drink. Whoever believes in me, as the Scripture has said, Out of his heart will flow rivers
+  of living water. (ESV)
+
+  John 4:10 - Jesus answered her, If you knew the gift of God, and who it is that is saying to you, Give me a
+  drink, you would have asked him, and he would have given you living water. (ESV)
+
+  John 4:25-26 - The woman said to him, I know that Messiah is coming (he who is called Christ). When he comes, he
+  will tell us all things. Jesus said to her, I who speak to you am he. (ESV)
+
+And also Jesus said that His words are spirit and life. So with Peter's confession, it's the truth that "Jesus is
+the Christ the Son of God" which is the rock to be trusted in, I believe, that Jesus builds His church on.
+
+So while I suspect that the Roman Catholic church has actually understood this passage according to the flesh
+rather than the spirit with regards to the rock, I do imagine that there are many genuine followers of Jesus
+Christ who call themselves Roman Catholics who do indeed believe that Jesus is the Christ the Son of the Living
+God.
 
 John MacArthur is very convincing here
 youtube.com: John MacArthur Proves Peter Was Never The Pope {@ ETHANGELIST }
@@ -152075,11 +152318,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-28 Mon 20:53
+Date: 2026-12-29 Tue 21:14
 
 Author: Shane Mulligan
 
-Created: 2026-12-28 Mon 21:03
+Created: 2026-12-29 Tue 21:24
 
 Validate
 
