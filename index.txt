@@ -5942,9 +5942,9 @@ A believer dies and gets born-again:
   of Christ in them was indicating when he predicted the sufferings of Christ and the subsequent ^(G3326 meta,
   contingent) glories. (ESV)
 
-Though it's recorded that people have believed for a while but not stopped believing. So Jesus instructs to keep
-believing (remain) in His word. Some people say a person gets born-again immediately, but I don't think that's
-always the case:
+Though it's recorded that people have believed for a while but stopped believing. So Jesus instructs to keep
+believing (remain) in His word to be set free from slavery to sin. Some people say a person gets born-again
+immediately, but I don't think that's always the case:
 
   John 8:31-32 - So Jesus said to the Jews who had believed in him, If you abide in my word, you are truly my
   disciples, and you will know the truth, and the truth will set you free. (ESV)
@@ -152362,7 +152362,7 @@ Date: 2026-12-30 Wed 07:25
 
 Author: Shane Mulligan
 
-Created: 2026-12-30 Wed 07:56
+Created: 2026-12-30 Wed 08:18
 
 Validate
 
