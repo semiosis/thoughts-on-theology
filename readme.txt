@@ -870,15 +870,16 @@ Jesus Christ, the Son of Man (Daniel 7:13-14), spoke through the prophets. Jesus
 prophets who spoke (I Peter 1:8-11). The prophets who were also called "son of man" (Ezekiel 2) had the spirit of
 the Son of Man, Jesus Christ, inside them. Jesus spoke through the prophets and so someone who is truly believing
 the prophets' word is actually having faith in Jesus Christ's word (John 5:46, Luke 24:25). Consider how a person
-believing what Jesus spoke through the prophet Isaiah concerning Himself (I Peter 1:8-11*) in Isaiah 53:5 is
-having faith in the Messiah, even in the gospel (I Corinthians 15:1-8), trusting in Jesus Christ's word. So it's
-easy to see how God's people recorded in the Old Testament were justified through faith in Jesus.
+believing what Jesus spoke through the prophet Isaiah concerning Himself (I Peter 1:8-11) in Isaiah 53:5 is having
+faith in the Messiah, even in the gospel (I Corinthians 15:1-8), trusting in Jesus Christ's word. So it's easy to
+see how God's people recorded in the Old Testament were justified through faith in Jesus.
 
 Some people thought it was a matter of works, though, rather than a present faith, and was the problem (Romans
 9:30-32).
 
-But to have justification right now for a present loving, trusting, faith in Jesus Christ and His word is only
-possible because of the shedding of Jesus' blood (Romans 5:9-10).
+But to have justification right now for a present loving, trusting, faith in Jesus Christ (Galatians 2:15-21) and
+His word (John 5:24) is only possible because of the shedding of Jesus' blood (Romans 5:9-18, Romans 5:9-10,
+Romans 4:19-25).
 
   Romans 10:3-11 - ^3 For, being ignorant of the righteousness that comes from God, and seeking to establish their
   own, they did not submit to God's righteousness. ^4 For Christ is the end ^(G5056 telos) of the law for
@@ -5914,6 +5915,45 @@ born-again of the spirit at some point while they are believing in Jesus Christ:
   yet shall he live, and everyone who lives and believes in me shall never ^(G3756 οὐ) ^(G3361 μή) die. Do you
   believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into
   the world. (ESV)
+
+A believer dies and gets born-again and a born-again believer will never die:
+
+  John 11:25-27 - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die,
+  yet shall he live, and everyone who lives and believes in me shall never die. Do you believe this? She said to
+  him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into the world. (ESV)
+
+If someone was believing Jesus' words through the prophets such as here in Ezekiel 18 or Isaiah 53 then that makes
+them a believer and would be naturally inclined to receive Him as the Messiah (John 5:46).
+
+A believer dies and gets born-again:
+
+  Ezekiel 18:31 - Cast away from you all the transgressions that you have committed, and make yourselves a new
+  heart and a new spirit! Why will you die, O house of Israel? (ESV)
+
+  Romans 7:8-11 - But sin, seizing an opportunity through the commandment, produced in me all kinds of
+  covetousness. Apart from the law, sin lies dead. I was once alive apart from the law, but when the commandment
+  came, sin came alive and I died. The very commandment that promised life proved to be death to me. For sin,
+  seizing an opportunity through the commandment, deceived me and through it killed me. (ESV)
+
+  I Peter 1:8-11 - Though you have not seen him, you love him. Though you do not now see him, you believe in him
+  and rejoice with joy that is inexpressible and filled with glory, obtaining the outcome of your faith, the
+  salvation of your souls. Concerning this salvation, the prophets who prophesied about the grace that was to be
+  yours searched and inquired carefully, inquiring what person or time ^(G2540 kairós, appointed time) the Spirit
+  of Christ in them was indicating when he predicted the sufferings of Christ and the subsequent ^(G3326 meta,
+  contingent) glories. (ESV)
+
+Though it's recorded that people have believed for a while but not stopped believing. So Jesus instructs to keep
+believing (remain) in His word. Some people say a person gets born-again immediately, but I don't think that's
+always the case:
+
+  John 8:31-32 - So Jesus said to the Jews who had believed in him, If you abide in my word, you are truly my
+  disciples, and you will know the truth, and the truth will set you free. (ESV)
+
+  Luke 8:13 - And the ones on the rock are those who, when they hear the word, receive it with joy. But these have
+  no root; they believe for a while, and in time of testing fall away. (ESV)
+
+A person is born-again to be set free from sinning (i.e. to be set free from being enslaved to sin, set free from
+being enslaved to acting without faith) (John 8:31-32).
 
 The fruit of the Spirit is the fruit of believing:
 
@@ -152318,11 +152358,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-29 Tue 21:14
+Date: 2026-12-30 Wed 07:25
 
 Author: Shane Mulligan
 
-Created: 2026-12-29 Tue 21:24
+Created: 2026-12-30 Wed 07:56
 
 Validate
 

@@ -587,11 +587,11 @@ The faith in the heart is needed first and good resting or good deeds are produc
 
 > **[John 14:12](https://www.biblegateway.com/passage/?search=John%2014%3A12&version=ESV)** - Truly, truly, I say to you, whoever believes in me will also do the works that I do; and greater works than these will he do, because I am going to the Father. (ESV)
 
-Jesus Christ, the Son of Man (**[Daniel 7:13-14](https://www.biblegateway.com/passage/?search=Daniel%207%3A13-14&version=ESV)**), spoke through the prophets. Jesus Christ's spirit was in the prophets who spoke (**[I Peter 1:8-11](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A8-11&version=ESV)**). The prophets who were also called "son of man" (**[Ezekiel 2](https:www.biblegateway.compassage?search=Ezekiel%202&version=ESV)**) had the spirit of the Son of Man, Jesus Christ, inside them. Jesus spoke through the prophets and so someone who is truly believing the prophets' word is actually having faith in Jesus Christ's word (**[John 5:46](https://www.biblegateway.com/passage/?search=John%205%3A46&version=ESV)**, **[Luke 24:25](https://www.biblegateway.com/passage/?search=Luke%2024%3A25&version=ESV)). Consider how a person believing what Jesus spoke through the prophet Isaiah concerning Himself (**[I Peter 1:8-11](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A8-11&version=ESV)\*) in **[Isaiah 53:5](https://www.biblegateway.com/passage/?search=Isaiah%2053&version=ESV)** is having faith in the Messiah, even in the gospel (**[I Corinthians 15:1-8](https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A1-8&version=ESV)**), trusting in Jesus Christ's word. So it's easy to see how God's people recorded in the Old Testament were justified through faith in Jesus.
+Jesus Christ, the Son of Man (**[Daniel 7:13-14](https://www.biblegateway.com/passage/?search=Daniel%207%3A13-14&version=ESV)**), spoke through the prophets. Jesus Christ's spirit was in the prophets who spoke (**[I Peter 1:8-11](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A8-11&version=ESV)**). The prophets who were also called "son of man" (**[Ezekiel 2](https:www.biblegateway.compassage?search=Ezekiel%202&version=ESV)**) had the spirit of the Son of Man, Jesus Christ, inside them. Jesus spoke through the prophets and so someone who is truly believing the prophets' word is actually having faith in Jesus Christ's word (**[John 5:46](https://www.biblegateway.com/passage/?search=John%205%3A46&version=ESV)**, **[Luke 24:25](https://www.biblegateway.com/passage/?search=Luke%2024%3A25&version=ESV)**). Consider how a person believing what Jesus spoke through the prophet Isaiah concerning Himself (**[I Peter 1:8-11](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A8-11&version=ESV)**) in **[Isaiah 53:5](https://www.biblegateway.com/passage/?search=Isaiah%2053&version=ESV)** is having faith in the Messiah, even in the gospel (**[I Corinthians 15:1-8](https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A1-8&version=ESV)**), trusting in Jesus Christ's word. So it's easy to see how God's people recorded in the Old Testament were justified through faith in Jesus.
 
 Some people thought it was a matter of works, though, rather than a present faith, and was the problem (**[Romans 9:30-32](https://www.biblegateway.com/passage/?search=Romans%209%3A30-32&version=ESV)**).
 
-But to have justification right now for a present loving, trusting, faith in Jesus Christ and His word is only possible because of the shedding of Jesus' blood (**[Romans 5:9-10](https://www.biblegateway.com/passage/?search=Romans%205%3A9-10&version=ESV)**).
+But to have justification right now for a present loving, trusting, faith in Jesus Christ (**[Galatians 2:15-21](https://www.biblegateway.com/passage/?search=Galatians%202%3A15-21&version=ESV)**) and His word (**[John 5:24](https://www.biblegateway.com/passage/?search=John%205%3A24&version=ESV)**) is only possible because of the shedding of Jesus' blood (**[Romans 5:9-18](https://www.biblegateway.com/passage/?search=Romans%205%3A9-18&version=ESV)**, **[Romans 5:9-10](https://www.biblegateway.com/passage/?search=Romans%205%3A9-10&version=ESV)**, **[Romans 4:19-25](https://www.biblegateway.com/passage/?search=Romans%204%3A19-25&version=ESV)**).
 
 > **[Romans 10:3-11](https://www.biblegateway.com/passage/?search=Romans%2010%3A3-11&version=ESV)** - [&#8203;<sup>3</sup>](Romans 10:3 (ESV)) For, being ignorant of the righteousness that comes from God, and seeking to establish their own, they did not submit to God's righteousness. [&#8203;<sup>4</sup>](Romans 10:4 (ESV)) For Christ is the end [&#8203;<sup>(G5056 telos)</sup>](G5056) of the law for righteousness to everyone who believes. [&#8203;<sup>5</sup>](Romans 10:5 (ESV)) For Moses writes about the righteousness that is based on the law, that the person who does [&#8203;<sup>(G4160 poiēsas; having done / having practiced)</sup>](G4160) the commandments shall live by them. [&#8203;<sup>6</sup>](Romans 10:6 (ESV)) But the righteousness based on faith says, *“Do not say in your heart, ‘Who will ascend into heaven?’”* (that is, to bring Christ down) [&#8203;<sup>7</sup>](Romans 10:7 (ESV)) or *“‘Who will descend into the abyss?’”* (that is, to bring Christ up from the dead). [&#8203;<sup>8</sup>](Romans 10:8 (ESV)) But what does it say? *“The word is near you, in your mouth and in your heart”* (that is, the word of faith that we proclaim); [&#8203;<sup>9</sup>](Romans 10:9 (ESV)) because, if you confess [&#8203;<sup>(G3670 homologēsēs; from homologeó: To confess, to acknowledge, to agree)</sup>](G3670) with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. [&#8203;<sup>10</sup>](Romans 10:10 (ESV)) For with the heart one believes and is justified, and with the mouth one confesses and is saved. [&#8203;<sup>11</sup>](Romans 10:11 (ESV)) For the Scripture says, *“Everyone who believes [(G4100 pisteuōn - is believing (verb))](G4100) in him will not be put to shame.”* (ESV)
 
@@ -3524,6 +3524,28 @@ So a person who is "good seed in good soil" gets born-again and the born-again p
 A believer in Jesus Christ who is the "good seed in good soil" at some stage while they are believing dies and gets born-again in order to bear good fruit in Christ Jesus for God. And a born-again believer in Jesus Christ will never die. Notice how there is potentially a believer before and after getting born-again. A person gets born-again of the spirit at some point while they are believing in Jesus Christ:
 
 > **[John 11:25-27](https://www.biblegateway.com/passage/?search=John%2011%3A25-27&version=ESV)** - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die, yet shall he live, and everyone who lives and believes in me shall never [&#8203;<sup>(G3756 οὐ)</sup>](G3756) [&#8203;<sup>(G3361 μή)</sup>](G3361) die. Do you believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into the world. (ESV)
+
+A believer dies and gets born-again and a born-again believer will never die:
+
+> **[John 11:25-27](https://www.biblegateway.com/passage/?search=John%2011%3A25-27&version=ESV)** - Jesus said to her, I am the resurrection and the life. Whoever believes in me, though he die, yet shall he live, and everyone who lives and believes in me shall never die. Do you believe this? She said to him, Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into the world. (ESV)
+
+If someone was believing Jesus' words through the prophets such as here in **[Ezekiel 18](https://www.biblegateway.com/passage/?search=Ezekiel%2018&version=ESV)** or **[Isaiah 53](https://www.biblegateway.com/passage/?search=Isaiah%2053&version=ESV)** then that makes them a believer and would be naturally inclined to receive Him as the Messiah (**[John 5:46](https://www.biblegateway.com/passage/?search=John%205%3A46&version=ESV)**).
+
+A believer dies and gets born-again:
+
+> **[Ezekiel 18:31](https://www.biblegateway.com/passage/?search=Ezekiel%2018%3A31&version=ESV)** - Cast away from you all the transgressions that you have committed, and make yourselves a new heart and a new spirit! Why will you die, O house of Israel? (ESV)
+
+> **[Romans 7:8-11](https://www.biblegateway.com/passage/?search=Romans%207%3A8-11&version=ESV)** - But sin, seizing an opportunity through the commandment, produced in me all kinds of covetousness. Apart from the law, sin lies dead. I was once alive apart from the law, but when the commandment came, sin came alive and I died. The very commandment that promised life proved to be death to me. For sin, seizing an opportunity through the commandment, deceived me and through it killed me. (ESV)
+
+> **[I Peter 1:8-11](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A8-11&version=ESV)** - **Though you have not seen him, you love him. Though you do not now see him, you believe in him** and rejoice with joy that is inexpressible and filled with glory, obtaining the outcome of your faith, the salvation of your souls. Concerning this salvation, **the prophets who prophesied about the grace that was to be yours searched and inquired carefully**, inquiring what person or time [&#8203;<sup>(G2540 kairós, appointed time)</sup>](G2540) the Spirit of Christ in them was indicating when he predicted the sufferings of Christ and the subsequent [&#8203;<sup>(G3326 meta, contingent)</sup>](G3326) glories. (ESV)
+
+Though it's recorded that people have believed for a while but not stopped believing. So Jesus instructs to keep believing (remain) in His word. Some people say a person gets born-again immediately, but I don't think that's always the case:
+
+> **[John 8:31-32](https://www.biblegateway.com/passage/?search=John%208%3A31-32&version=ESV)** - So Jesus said to the Jews who had believed in him, If you abide in my word, you are truly my disciples, and you will know the truth, and the truth will set you free. (ESV)
+
+> **[Luke 8:13](https://www.biblegateway.com/passage/?search=Luke%208%3A13&version=ESV)** - And the ones on the rock are those who, when they hear the word, receive it with joy. But these have no root; they believe for a while, and in time of testing fall away. (ESV)
+
+A person is born-again to be set free from sinning (i.e. to be set free from being enslaved to sin, set free from being enslaved to acting without faith) (**[John 8:31-32](https://www.biblegateway.com/passage/?search=John%208%3A31-32&version=ESV)**).
 
 The fruit of the Spirit is the fruit of believing:
 
@@ -26083,7 +26105,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orgded660e) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org20a7287) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -33584,7 +33606,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org027aa14).
+I didn't know but it turned out to be the last day of my [sentence](#org022d984).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -62944,7 +62966,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org6cb4a84)
+See: [33.4.1](#org65d6fcc)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -87225,7 +87247,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org6cb4a84)
+See: [33.4.1](#org65d6fcc)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -90012,7 +90034,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org51203dd) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#orge9e4cc0) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -99677,7 +99699,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org51203dd) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#orge9e4cc0) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -101517,7 +101539,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org7014f86)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgb59943a)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
