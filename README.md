@@ -550,6 +550,8 @@ If a person does good from faith in Jesus Christ and His words and commandments 
 
 > **[Hebrews 3:12-13](https://www.biblegateway.com/passage/?search=Hebrews%203%3A12-13&version=ESV)** - Take care, brothers, lest there be in any of you an evil, unbelieving heart, leading you to fall away from the living God. But exhort one another every day, as long as it is called today, that none of you may be hardened by the deceitfulness of sin. (ESV)
 
+> **[Psalms 101:7](https://www.biblegateway.com/passage/?search=Psalms%20101%3A7&version=ESV)** - He who practices deceit shall not dwell within my house; He who speaks falsehood shall not maintain his position before me. (NASB)
+
 -   **[Polycarp 6:3](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Let us therefore so serve Him with fear and all reverence, as He
     himself gave commandment and the Apostles who preached the Gospel to
     us and the prophets who proclaimed beforehand the coming of our Lord;
@@ -1983,6 +1985,10 @@ A person can't just appeal to God for mercy to only go back to sinning, and thin
 > **[James 1:14-15](https://www.biblegateway.com/passage/?search=James%201%3A14-15&version=ESV)** - But each person is tempted when he is lured and enticed by his own desire. Then desire when it has conceived gives birth to sin, and sin when it is fully grown brings forth death. (ESV)
 
 > **[James 5:19-20](https://www.biblegateway.com/passage/?search=James%205%3A19-20&version=ESV)** - My brothers, if anyone among you wanders from the truth and someone brings him back, let him know that whoever brings back a sinner from his wandering will save his soul from death and will cover a multitude of sins. (ESV)
+
+> **[Hebrews 3:12-13](https://www.biblegateway.com/passage/?search=Hebrews%203%3A12-13&version=ESV)** - Take care, brothers, lest there be in any of you an evil, unbelieving heart, leading you to fall away from the living God. But exhort one another every day, as long as it is called today, that none of you may be hardened by the deceitfulness of sin. (ESV)
+
+> **[Psalms 101:7](https://www.biblegateway.com/passage/?search=Psalms%20101%3A7&version=ESV)** - He who practices deceit shall not dwell within my house; He who speaks falsehood shall not maintain his position before me. (NASB)
 
 After coming to faith in Jesus, we must continue in faith in Jesus, continuing to abide in Jesus Christ. Whoever is truly in Him is essentially holding faith in Him which means when they do a deed it's done out of a trust in and a love for the truth of God. If someone hates Jesus then they don't love God. Whoever loves God must also love their brother. If someone hates Jesus then they are not abiding in Him. Someone not abiding in Jesus is cast out and must repent and return to the truth if they are to not perish:
 
@@ -26105,7 +26111,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org427b681) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org43c40ed) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -33606,7 +33612,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#orga761589).
+I didn't know but it turned out to be the last day of my [sentence](#org891c8ce).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -62966,7 +62972,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org2c7788f)
+See: [33.4.1](#org5bdb659)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -87247,7 +87253,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org2c7788f)
+See: [33.4.1](#org5bdb659)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -90034,7 +90040,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#orge659a81) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org475506c) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -99699,7 +99705,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#orge659a81) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org475506c) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -101539,7 +101545,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org72e81fa)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#orgd23f3b8)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
@@ -102888,6 +102894,18 @@ So much for an overly simplified "once saved always saved" because the way some 
 > **[John 3:14-19](https://www.biblegateway.com/passage/?search=John%203%3A14-19&version=ESV)** - And as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up: That whosoever believeth in him should not perish, but have eternal life. For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life. For God sent not his Son into the world to condemn the world; but that the world through him might be saved. He that believeth on him is not condemned: **but he that believeth not is condemned already, because he hath not believed in the name of the only begotten Son of God**. And this is the condemnation, that light is come into the world, and men loved darkness rather than [&#8203;<sup>(G3123 mallon, rather/more than, in preference to, instead of)</sup>](G3123) light, because their deeds were evil. (KJV)
 
 > **[Mark 16:16](https://www.biblegateway.com/passage/?search=Mark%2016%3A16&version=ESV)** - Whoever believes and is baptized will be saved, but whoever does not believe will be condemned. (ESV)
+
+But **[John 8:31-47](https://www.biblegateway.com/passage/?search=John%208%3A31-47&version=ESV)** shows by example that while it's possible for a person to have been a believer in Jesus and no longer be, Jesus has also instructed those disbelievers that if they remain in His word, they will know the truth and the truth will set free from committing sin. While disbeliving in Jesus those Jews were condemned, as Jesus has said that anyone who is disbelieving is condemned. But it seems that "once condemned" doesn't mean "always condemned".
+
+> **[John 8:31-47](https://www.biblegateway.com/passage/?search=John%208%3A31-47&version=ESV)** - [&#8203;<sup>31</sup>](John 8:31 (ESV)) So Jesus said to the Jews who had believed ([G4100 pepisteukotas: having believed](G4100) ['V-RPA-AMP past tense'](https://biblehub.com/grammar/v-rpa-amp.htm)) in him, If you abide in my word, you are truly my disciples, [&#8203;<sup>32</sup>](John 8:32 (ESV)) and you will know the truth, and the truth will set you free. [&#8203;<sup>33</sup>](John 8:33 (ESV)) They answered him, We are offspring of Abraham and have never been enslaved to anyone. How is it that you say, You will become free? [&#8203;<sup>34</sup>](John 8:34 (ESV)) Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to sin. [&#8203;<sup>35</sup>](John 8:35 (ESV)) The slave does not remain in the house forever; the son remains forever. [&#8203;<sup>36</sup>](John 8:36 (ESV)) So if the Son sets you free, you will be free indeed. [&#8203;<sup>37</sup>](John 8:37 (ESV)) I know that you are offspring of Abraham; yet you seek to kill me because my word finds no place in you. [&#8203;<sup>38</sup>](John 8:38 (ESV)) I speak of what I have seen with my Father, and you do what you have heard from your father. [&#8203;<sup>39</sup>](John 8:39 (ESV)) They answered him, Abraham is our father. Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, [&#8203;<sup>40</sup>](John 8:40 (ESV)) but now you seek to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. [&#8203;<sup>41</sup>](John 8:41 (ESV)) You are doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even God. [&#8203;<sup>42</sup>](John 8:42 (ESV)) Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own accord, but he sent me. [&#8203;<sup>43</sup>](John 8:43 (ESV)) Why do you not understand what I say? It is because you cannot bear to hear my word. [&#8203;<sup>44</sup>](John 8:44 (ESV)) You are of your father the devil, and your will is to do your father's desires. He was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out of his own character, for he is a liar and the father of lies. [&#8203;<sup>45</sup>](John 8:45 (ESV)) But because I tell the truth, you do not believe me. [&#8203;<sup>46</sup>](John 8:46 (ESV)) Which one of you convicts me of sin? If I tell the truth, why do you not believe me? [&#8203;<sup>47</sup>](John 8:47 (ESV)) Whoever is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
+
+> **[John 8:34-35,36,42,51](https://www.biblegateway.com/passage/?search=John%208%3A34-35%2C36%2C42%2C51&version=ESV)** - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to sin. The slave does not remain in the house forever; the son remains forever. So if the Son sets you free, you will be free indeed. Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own accord, but he sent me. Truly, truly, I say to you, if anyone keeps my word, he will never see death. (ESV)
+
+But it's clear that faith is something that a believer must continue to have in order to remain in God's house:
+
+> **[Hebrews 3:12-13](https://www.biblegateway.com/passage/?search=Hebrews%203%3A12-13&version=ESV)** - Take care, brothers, lest there be in any of you an evil, unbelieving heart, leading you to fall away from the living God. But exhort one another every day, as long as it is called today, that none of you may be hardened by the deceitfulness of sin. (ESV)
+
+> **[Psalms 101:7](https://www.biblegateway.com/passage/?search=Psalms%20101%3A7&version=ESV)** - He who practices deceit shall not dwell within my house; He who speaks falsehood shall not maintain his position before me. (NASB)
 
 Jesus' sheep (those who trust and obey Jesus and love Jesus) will never perish.
 

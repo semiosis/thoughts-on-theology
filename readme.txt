@@ -794,6 +794,9 @@ John 1:11, Luke 6:45) they are not doing evil.
   fall away from the living God. But exhort one another every day, as long as it is called today, that none of you
   may be hardened by the deceitfulness of sin. (ESV)
 
+  Psalms 101:7 - He who practices deceit shall not dwell within my house; He who speaks falsehood shall not
+  maintain his position before me. (NASB)
+
 Polycarp 6:3
 Let us therefore so serve Him with fear and all reverence, as He himself gave commandment and the Apostles who
 preached the Gospel to us and the prophets who proclaimed beforehand the coming of our Lord; being zealous as
@@ -3521,6 +3524,13 @@ come from a lack of faith:
   James 5:19-20 - My brothers, if anyone among you wanders from the truth and someone brings him back, let him
   know that whoever brings back a sinner from his wandering will save his soul from death and will cover a
   multitude of sins. (ESV)
+
+  Hebrews 3:12-13 - Take care, brothers, lest there be in any of you an evil, unbelieving heart, leading you to
+  fall away from the living God. But exhort one another every day, as long as it is called today, that none of you
+  may be hardened by the deceitfulness of sin. (ESV)
+
+  Psalms 101:7 - He who practices deceit shall not dwell within my house; He who speaks falsehood shall not
+  maintain his position before me. (NASB)
 
 After coming to faith in Jesus, we must continue in faith in Jesus, continuing to abide in Jesus Christ. Whoever
 is truly in Him is essentially holding faith in Him which means when they do a deed it's done out of a trust in
@@ -145634,6 +145644,46 @@ So much for an overly simplified "once saved always saved" because the way some 
   Mark 16:16 - Whoever believes and is baptized will be saved, but whoever does not believe will be condemned.
   (ESV)
 
+But John 8:31-47 shows by example that while it's possible for a person to have been a believer in Jesus and no
+longer be, Jesus has also instructed those disbelievers that if they remain in His word, they will know the truth
+and the truth will set free from committing sin. While disbeliving in Jesus those Jews were condemned, as Jesus
+has said that anyone who is disbelieving is condemned. But it seems that "once condemned" doesn't mean "always
+condemned".
+
+  John 8:31-47 - ^31 So Jesus said to the Jews who had believed (G4100 pepisteukotas: having believed 'V-RPA-AMP
+  past tense') in him, If you abide in my word, you are truly my disciples, ^32 and you will know the truth, and
+  the truth will set you free. ^33 They answered him, We are offspring of Abraham and have never been enslaved to
+  anyone. How is it that you say, You will become free? ^34 Jesus answered them, Truly, truly, I say to you,
+  everyone who commits sin is a slave to sin. ^35 The slave does not remain in the house forever; the son remains
+  forever. ^36 So if the Son sets you free, you will be free indeed. ^37 I know that you are offspring of Abraham;
+  yet you seek to kill me because my word finds no place in you. ^38 I speak of what I have seen with my Father,
+  and you do what you have heard from your father. ^39 They answered him, Abraham is our father. Jesus said to
+  them, If you were Abraham's children, you would be doing what Abraham did, ^40 but now you seek to kill me, a
+  man who has told you the truth that I heard from God. This is not what Abraham did. ^41 You are doing what your
+  father did. They said to him, We were not born of sexual immorality. We have one Father—even God. ^42 Jesus said
+  to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own
+  accord, but he sent me. ^43 Why do you not understand what I say? It is because you cannot bear to hear my word.
+  ^44 You are of your father the devil, and your will is to do your father's desires. He was a murderer from the
+  beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out
+  of his own character, for he is a liar and the father of lies. ^45 But because I tell the truth, you do not
+  believe me. ^46 Which one of you convicts me of sin? If I tell the truth, why do you not believe me? ^47 Whoever
+  is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
+
+  John 8:34-35,36,42,51 - Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to
+  sin. The slave does not remain in the house forever; the son remains forever. So if the Son sets you free, you
+  will be free indeed. Jesus said to them, If God were your Father, you would love me, for I came from God and I
+  am here. I came not of my own accord, but he sent me. Truly, truly, I say to you, if anyone keeps my word, he
+  will never see death. (ESV)
+
+But it's clear that faith is something that a believer must continue to have in order to remain in God's house:
+
+  Hebrews 3:12-13 - Take care, brothers, lest there be in any of you an evil, unbelieving heart, leading you to
+  fall away from the living God. But exhort one another every day, as long as it is called today, that none of you
+  may be hardened by the deceitfulness of sin. (ESV)
+
+  Psalms 101:7 - He who practices deceit shall not dwell within my house; He who speaks falsehood shall not
+  maintain his position before me. (NASB)
+
 Jesus' sheep (those who trust and obey Jesus and love Jesus) will never perish.
 
   John 6:37 - All that the Father gives me will come to me, and whoever comes to me I will never cast out. (ESV)
@@ -152359,11 +152409,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-30 Wed 07:25
+Date: 2026-12-30 Wed 16:02
 
 Author: Shane Mulligan
 
-Created: 2026-12-30 Wed 09:51
+Created: 2026-12-30 Wed 16:13
 
 Validate
 
