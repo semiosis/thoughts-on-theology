@@ -26121,7 +26121,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org0d0a83f) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org9372d47) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -28268,15 +28268,36 @@ When we are in God's rest, God continues working in us:
 
 > **[Hebrews 13:20-21](https://www.biblegateway.com/passage/?search=Hebrews%2013%3A20-21&version=ESV)** - Now may the God of peace who brought again from the dead our Lord Jesus, the great shepherd of the sheep, by the blood of the eternal covenant, **equip you with everything good that you may do his will, working in us that which is pleasing in his sight, through Jesus Christ**, to whom be glory forever and ever. Amen. (ESV)
 
-Remember that weeds are removed from God's Kingdom.
+There is a way in which the wicked certainly do not serve God:
+
+> **[Malachi 3:18](https://www.biblegateway.com/passage/?search=Malachi%203%3A18&version=ESV)** - Then once more you shall see the distinction between the righteous and the wicked, between one who serves God and one who does not serve him. (ESV)
+
+> **[Romans 16:17-20](https://www.biblegateway.com/passage/?search=Romans%2016%3A17-20&version=ESV)** - I appeal to you, brothers, to watch out for those who cause divisions and create obstacles contrary to the doctrine that you have been taught; avoid them. **For such persons do not serve our Lord Christ,** but their own appetites, and by smooth talk and flattery they deceive the hearts of the naive. For your obedience is known to all, so that I rejoice over you, but I want you to be wise as to what is good and innocent as to what is evil. The God of peace will soon crush Satan under your feet. The grace of our Lord Jesus Christ be with you. (ESV)
+
+And there is a way in which the wicked do serve God.
+While God uses all things, one way the wicked serve God is by going to hell at the end of the age to be burned:
+
+> **[Psalms 119:90-91](https://www.biblegateway.com/passage/?search=Psalms%20119%3A90-91&version=ESV)** - Your faithfulness endures to all generations; you have established the earth, and it stands fast. By your appointment they stand this day, for all things are your servants. (ESV)
+
+Remember that weeds are removed from God's Kingdom:
 
 > **[Matthew 13:24-30](https://www.biblegateway.com/passage/?search=Matthew%2013%3A24-30&version=ESV)** - He put another parable before them, saying, The kingdom of heaven may be compared to a man who sowed good seed in his field, but while his men were sleeping, his enemy came and sowed weeds among the wheat and went away. So when the plants came up and bore grain, then the weeds appeared also. And the servants of the master of the house came and said to him, Master, did you not sow good seed in your field? How then does it have weeds? He said to them, An enemy has done this. So the servants said to him, Then do you want us to go and gather them? But he said, No, lest in gathering the weeds you root up the wheat along with them. Let both grow together until the harvest, and at harvest time I will tell the reapers, Gather the weeds first and bind them in bundles to be burned, but gather the wheat into my barn. (ESV)
 
-> **[Matthew 13:37-42](https://www.biblegateway.com/passage/?search=Matthew%2013%3A37-42&version=ESV)** - He answered, The one who sows the good seed is the Son of Man. The field is the world, and the good seed is the children of the kingdom. The weeds are the sons of the evil one, and the enemy who sowed them is the devil. The harvest is the close of the age, and the reapers are angels. Just as the weeds are gathered and burned with fire, so will it be at the close of the age. The Son of Man will send his angels, and they will gather out of his kingdom all causes of sin and all law-breakers (G4160 poiountas 3588 tēn G458 anomian; practicing lawlessness), and throw them into the fiery furnace. In that place there will be weeping and gnashing of teeth. (ESV)
+> **[Matthew 13:37-42](https://www.biblegateway.com/passage/?search=Matthew%2013%3A37-42&version=ESV)** - He answered, The one who sows the good seed is the Son of Man. The field is the world, and the good seed is the children of the kingdom. The weeds are the sons of the evil one, and the enemy who sowed them is the devil. The harvest is the close of the age, and the reapers are angels. Just as the weeds are gathered and burned with fire, so will it be at the close of the age. The Son of Man will send his angels, and they will gather out of his kingdom all causes of sin and all law-breakers {[(G4160 poiountas)](G4160) [(G3588 tēn)](G3588) [(G458 anomian)](G458); practicing lawlessness}, and throw them into the fiery furnace. In that place there will be weeping and gnashing of teeth. (ESV)
 
-At the close of the age we want to have believed the gospel and we want to be serving Christ and abiding in His love, doing God's will, practicing Christ's commandments:
+> **[Psalms 37:9-11](https://www.biblegateway.com/passage/?search=Psalms%2037%3A9-11&version=ESV)** - For the evildoers shall be cut off, but those who wait for the LORD shall inherit the land. In just a little while, the wicked will be no more; though you look carefully at his place, he will not be there. But the meek shall inherit the land and delight themselves in abundant peace. (ESV)
+
+We want to be found (**[Luke 12:42-49](https://www.biblegateway.com/passage/?search=Luke%2012%3A42-49&version=ESV)**) believing the gospel (that is, Jesus Christ and God's word spoken through Him) and we want to be serving Christ and abiding in His love, doing God's will, practicing Christ's commandments for confidence (**[I John 4:17](https://www.biblegateway.com/passage/?search=1%20John%204%3A17&version=ESV)**):
 
 > **[Matthew 13:49](https://www.biblegateway.com/passage/?search=Matthew%2013%3A49&version=ESV)** - So it will be at the close of the age. The angels will come out and separate the evil from the righteous (ESV)
+
+We want to be eagerly wating for Him, hoping in Him, hoping in His appearing with love for Him, having loved His appearing already and with love for Him presently:
+
+> **[Hebrews 9:27-28](https://www.biblegateway.com/passage/?search=Hebrews%209%3A27-28&version=ESV)** - And just as it is appointed for man to die once, and after that comes judgment, so Christ, having been offered once to bear the sins of many, will appear a second time, not to deal with sin but to save those who are eagerly waiting for him. (ESV)
+
+> **[II Timothy 4:6-9](https://www.biblegateway.com/passage/?search=2%20Timothy%204%3A6-9&version=ESV)** - For I am already being poured out as a drink offering, and the time of my departure has come. I have fought the good fight, I have finished the race, I have kept the faith. Henceforth there is laid up for me the crown of righteousness, which the Lord, the righteous judge, will award to me on that Day, and not only to me but also to all who have loved his appearing. Do your best to come to me soon.
+
+> **[Titus 2:11-14](https://www.biblegateway.com/passage/?search=Titus%202%3A11-14&version=ESV)** - For the grace of God has appeared, bringing salvation for all people, training us to renounce ungodliness and worldly passions, and to live self-controlled, upright, and godly lives in the present age, waiting for our blessed hope, the appearing of the glory of our great God and Savior Jesus Christ, who gave himself for us to redeem us from all lawlessness and to purify for himself a people for his own possession who are zealous for good works. (ESV)
 
 I think entering into the Kingdom of heaven as a child of God is entering into God's rest. Entering into God's rest is resting in the spirit of Truth.
 
@@ -33629,7 +33650,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#orgbbbd73a).
+I didn't know but it turned out to be the last day of my [sentence](#org79f99e8).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -62989,7 +63010,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org5834664)
+See: [33.4.1](#orgd11c510)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -82836,6 +82857,39 @@ Wars must happen, but if we want to avoid wars or want God's protection if wars 
 
 > **[Job 5:19-20](https://www.biblegateway.com/passage/?search=Job%205%3A19-20&version=ESV)** - He will deliver you from six troubles; in seven no evil shall touch you. In famine he will redeem you from death, and in war from the power of the sword. (ESV)
 
+There is a way in which the wicked certainly do not serve God:
+
+> **[Malachi 3:18](https://www.biblegateway.com/passage/?search=Malachi%203%3A18&version=ESV)** - Then once more you shall see the distinction between the righteous and the wicked, between one who serves God and one who does not serve him. (ESV)
+
+> **[Romans 16:17-20](https://www.biblegateway.com/passage/?search=Romans%2016%3A17-20&version=ESV)** - I appeal to you, brothers, to watch out for those who cause divisions and create obstacles contrary to the doctrine that you have been taught; avoid them. **For such persons do not serve our Lord Christ,** but their own appetites, and by smooth talk and flattery they deceive the hearts of the naive. For your obedience is known to all, so that I rejoice over you, but I want you to be wise as to what is good and innocent as to what is evil. The God of peace will soon crush Satan under your feet. The grace of our Lord Jesus Christ be with you. (ESV)
+
+And there is a way in which the wicked do serve God.
+While God uses all things, one way the wicked serve God is by going to hell at the end of the age to be burned:
+
+> **[Psalms 119:90-91](https://www.biblegateway.com/passage/?search=Psalms%20119%3A90-91&version=ESV)** - Your faithfulness endures to all generations; you have established the earth, and it stands fast. By your appointment they stand this day, for all things are your servants. (ESV)
+
+Remember that weeds are removed from God's Kingdom:
+
+> **[Matthew 13:24-30](https://www.biblegateway.com/passage/?search=Matthew%2013%3A24-30&version=ESV)** - He put another parable before them, saying, The kingdom of heaven may be compared to a man who sowed good seed in his field, but while his men were sleeping, his enemy came and sowed weeds among the wheat and went away. So when the plants came up and bore grain, then the weeds appeared also. And the servants of the master of the house came and said to him, Master, did you not sow good seed in your field? How then does it have weeds? He said to them, An enemy has done this. So the servants said to him, Then do you want us to go and gather them? But he said, No, lest in gathering the weeds you root up the wheat along with them. Let both grow together until the harvest, and at harvest time I will tell the reapers, Gather the weeds first and bind them in bundles to be burned, but gather the wheat into my barn. (ESV)
+
+> **[Matthew 13:37-42](https://www.biblegateway.com/passage/?search=Matthew%2013%3A37-42&version=ESV)** - He answered, The one who sows the good seed is the Son of Man. The field is the world, and the good seed is the children of the kingdom. The weeds are the sons of the evil one, and the enemy who sowed them is the devil. The harvest is the close of the age, and the reapers are angels. Just as the weeds are gathered and burned with fire, so will it be at the close of the age. The Son of Man will send his angels, and they will gather out of his kingdom all causes of sin and all law-breakers {[(G4160 poiountas)](G4160) [(G3588 tēn)](G3588) [(G458 anomian)](G458); practicing lawlessness}, and throw them into the fiery furnace. In that place there will be weeping and gnashing of teeth. (ESV)
+
+> **[Psalms 37:9-11](https://www.biblegateway.com/passage/?search=Psalms%2037%3A9-11&version=ESV)** - For the evildoers shall be cut off, but those who wait for the LORD shall inherit the land. In just a little while, the wicked will be no more; though you look carefully at his place, he will not be there. But the meek shall inherit the land and delight themselves in abundant peace. (ESV)
+
+We want to be found (**[Luke 12:42-49](https://www.biblegateway.com/passage/?search=Luke%2012%3A42-49&version=ESV)**) believing the gospel (that is, Jesus Christ and God's word spoken through Him) and we want to be serving Christ and abiding in His love, doing God's will, practicing Christ's commandments for confidence (**[I John 4:17](https://www.biblegateway.com/passage/?search=1%20John%204%3A17&version=ESV)**):
+
+> **[Matthew 13:49](https://www.biblegateway.com/passage/?search=Matthew%2013%3A49&version=ESV)** - So it will be at the close of the age. The angels will come out and separate the evil from the righteous (ESV)
+
+> **[Matthew 13:49](https://www.biblegateway.com/passage/?search=Matthew%2013%3A49&version=ESV)** - So it will be at the close of the age. The angels will come out and separate the evil from the righteous (ESV)
+
+We want to be eagerly wating for Him, hoping in Him, hoping in His appearing with love for Him, having loved His appearing already and with love for Him presently:
+
+> **[Hebrews 9:27-28](https://www.biblegateway.com/passage/?search=Hebrews%209%3A27-28&version=ESV)** - And just as it is appointed for man to die once, and after that comes judgment, so Christ, having been offered once to bear the sins of many, will appear a second time, not to deal with sin but to save those who are eagerly waiting for him. (ESV)
+
+> **[II Timothy 4:6-9](https://www.biblegateway.com/passage/?search=2%20Timothy%204%3A6-9&version=ESV)** - For I am already being poured out as a drink offering, and the time of my departure has come. I have fought the good fight, I have finished the race, I have kept the faith. Henceforth there is laid up for me the crown of righteousness, which the Lord, the righteous judge, will award to me on that Day, and not only to me but also to all who have loved his appearing. Do your best to come to me soon.
+
+> **[Titus 2:11-14](https://www.biblegateway.com/passage/?search=Titus%202%3A11-14&version=ESV)** - For the grace of God has appeared, bringing salvation for all people, training us to renounce ungodliness and worldly passions, and to live self-controlled, upright, and godly lives in the present age, waiting for our blessed hope, the appearing of the glory of our great God and Savior Jesus Christ, who gave himself for us to redeem us from all lawlessness and to purify for himself a people for his own possession who are zealous for good works. (ESV)
+
 A Christian must resist doing evil, resist committing sin, while entrusting themselves to God:
 
 > **[I Thessalonians 4:3-8](https://www.biblegateway.com/passage/?search=1%20Thessalonians%204%3A3-8&version=ESV)** - For this is the will of God, your sanctification: that you abstain from sexual immorality; that each one of you know how to control his own body in holiness and honor, not in the passion of lust like the Gentiles who do not know God; that no one transgress and wrong his brother in this matter, because the Lord is an avenger in all these things, as we told you beforehand and solemnly warned you. For God has not called us for impurity, but in holiness. Therefore whoever disregards this, disregards not man but God, who gives his Holy Spirit to you. (ESV)
@@ -87270,7 +87324,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org5834664)
+See: [33.4.1](#orgd11c510)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -90057,7 +90111,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#orgf52f5eb) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org5c522a5) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -99722,7 +99776,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#orgf52f5eb) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org5c522a5) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -101562,7 +101616,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org0f5e82c)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org0ac7178)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

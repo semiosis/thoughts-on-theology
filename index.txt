@@ -45628,7 +45628,25 @@ When we are in God's rest, God continues working in us:
   working in us that which is pleasing in his sight, through Jesus Christ, to whom be glory forever and ever.
   Amen. (ESV)
 
-Remember that weeds are removed from God's Kingdom.
+There is a way in which the wicked certainly do not serve God:
+
+  Malachi 3:18 - Then once more you shall see the distinction between the righteous and the wicked, between one
+  who serves God and one who does not serve him. (ESV)
+
+  Romans 16:17-20 - I appeal to you, brothers, to watch out for those who cause divisions and create obstacles
+  contrary to the doctrine that you have been taught; avoid them. For such persons do not serve our Lord Christ,
+  but their own appetites, and by smooth talk and flattery they deceive the hearts of the naive. For your
+  obedience is known to all, so that I rejoice over you, but I want you to be wise as to what is good and innocent
+  as to what is evil. The God of peace will soon crush Satan under your feet. The grace of our Lord Jesus Christ
+  be with you. (ESV)
+
+And there is a way in which the wicked do serve God. While God uses all things, one way the wicked serve God is by
+going to hell at the end of the age to be burned:
+
+  Psalms 119:90-91 - Your faithfulness endures to all generations; you have established the earth, and it stands
+  fast. By your appointment they stand this day, for all things are your servants. (ESV)
+
+Remember that weeds are removed from God's Kingdom:
 
   Matthew 13:24-30 - He put another parable before them, saying, The kingdom of heaven may be compared to a man
   who sowed good seed in his field, but while his men were sleeping, his enemy came and sowed weeds among the
@@ -45643,15 +45661,38 @@ Remember that weeds are removed from God's Kingdom.
   the good seed is the children of the kingdom. The weeds are the sons of the evil one, and the enemy who sowed
   them is the devil. The harvest is the close of the age, and the reapers are angels. Just as the weeds are
   gathered and burned with fire, so will it be at the close of the age. The Son of Man will send his angels, and
-  they will gather out of his kingdom all causes of sin and all law-breakers (G4160 poiountas 3588 tēn G458
-  anomian; practicing lawlessness), and throw them into the fiery furnace. In that place there will be weeping and
-  gnashing of teeth. (ESV)
+  they will gather out of his kingdom all causes of sin and all law-breakers {(G4160 poiountas) (G3588 tēn) (G458
+  anomian); practicing lawlessness}, and throw them into the fiery furnace. In that place there will be weeping
+  and gnashing of teeth. (ESV)
 
-At the close of the age we want to have believed the gospel and we want to be serving Christ and abiding in His
-love, doing God's will, practicing Christ's commandments:
+  Psalms 37:9-11 - For the evildoers shall be cut off, but those who wait for the LORD shall inherit the land. In
+  just a little while, the wicked will be no more; though you look carefully at his place, he will not be there.
+  But the meek shall inherit the land and delight themselves in abundant peace. (ESV)
+
+We want to be found (Luke 12:42-49) believing the gospel (that is, Jesus Christ and God's word spoken through Him)
+and we want to be serving Christ and abiding in His love, doing God's will, practicing Christ's commandments for
+confidence (I John 4:17):
 
   Matthew 13:49 - So it will be at the close of the age. The angels will come out and separate the evil from the
   righteous (ESV)
+
+We want to be eagerly wating for Him, hoping in Him, hoping in His appearing with love for Him, having loved His
+appearing already and with love for Him presently:
+
+  Hebrews 9:27-28 - And just as it is appointed for man to die once, and after that comes judgment, so Christ,
+  having been offered once to bear the sins of many, will appear a second time, not to deal with sin but to save
+  those who are eagerly waiting for him. (ESV)
+
+  II Timothy 4:6-9 - For I am already being poured out as a drink offering, and the time of my departure has come.
+  I have fought the good fight, I have finished the race, I have kept the faith. Henceforth there is laid up for
+  me the crown of righteousness, which the Lord, the righteous judge, will award to me on that Day, and not only
+  to me but also to all who have loved his appearing. Do your best to come to me soon.
+
+  Titus 2:11-14 - For the grace of God has appeared, bringing salvation for all people, training us to renounce
+  ungodliness and worldly passions, and to live self-controlled, upright, and godly lives in the present age,
+  waiting for our blessed hope, the appearing of the glory of our great God and Savior Jesus Christ, who gave
+  himself for us to redeem us from all lawlessness and to purify for himself a people for his own possession who
+  are zealous for good works. (ESV)
 
 I think entering into the Kingdom of heaven as a child of God is entering into God's rest. Entering into God's
 rest is resting in the spirit of Truth.
@@ -118437,6 +118478,75 @@ righteously:
   Job 5:19-20 - He will deliver you from six troubles; in seven no evil shall touch you. In famine he will redeem
   you from death, and in war from the power of the sword. (ESV)
 
+There is a way in which the wicked certainly do not serve God:
+
+  Malachi 3:18 - Then once more you shall see the distinction between the righteous and the wicked, between one
+  who serves God and one who does not serve him. (ESV)
+
+  Romans 16:17-20 - I appeal to you, brothers, to watch out for those who cause divisions and create obstacles
+  contrary to the doctrine that you have been taught; avoid them. For such persons do not serve our Lord Christ,
+  but their own appetites, and by smooth talk and flattery they deceive the hearts of the naive. For your
+  obedience is known to all, so that I rejoice over you, but I want you to be wise as to what is good and innocent
+  as to what is evil. The God of peace will soon crush Satan under your feet. The grace of our Lord Jesus Christ
+  be with you. (ESV)
+
+And there is a way in which the wicked do serve God. While God uses all things, one way the wicked serve God is by
+going to hell at the end of the age to be burned:
+
+  Psalms 119:90-91 - Your faithfulness endures to all generations; you have established the earth, and it stands
+  fast. By your appointment they stand this day, for all things are your servants. (ESV)
+
+Remember that weeds are removed from God's Kingdom:
+
+  Matthew 13:24-30 - He put another parable before them, saying, The kingdom of heaven may be compared to a man
+  who sowed good seed in his field, but while his men were sleeping, his enemy came and sowed weeds among the
+  wheat and went away. So when the plants came up and bore grain, then the weeds appeared also. And the servants
+  of the master of the house came and said to him, Master, did you not sow good seed in your field? How then does
+  it have weeds? He said to them, An enemy has done this. So the servants said to him, Then do you want us to go
+  and gather them? But he said, No, lest in gathering the weeds you root up the wheat along with them. Let both
+  grow together until the harvest, and at harvest time I will tell the reapers, Gather the weeds first and bind
+  them in bundles to be burned, but gather the wheat into my barn. (ESV)
+
+  Matthew 13:37-42 - He answered, The one who sows the good seed is the Son of Man. The field is the world, and
+  the good seed is the children of the kingdom. The weeds are the sons of the evil one, and the enemy who sowed
+  them is the devil. The harvest is the close of the age, and the reapers are angels. Just as the weeds are
+  gathered and burned with fire, so will it be at the close of the age. The Son of Man will send his angels, and
+  they will gather out of his kingdom all causes of sin and all law-breakers {(G4160 poiountas) (G3588 tēn) (G458
+  anomian); practicing lawlessness}, and throw them into the fiery furnace. In that place there will be weeping
+  and gnashing of teeth. (ESV)
+
+  Psalms 37:9-11 - For the evildoers shall be cut off, but those who wait for the LORD shall inherit the land. In
+  just a little while, the wicked will be no more; though you look carefully at his place, he will not be there.
+  But the meek shall inherit the land and delight themselves in abundant peace. (ESV)
+
+We want to be found (Luke 12:42-49) believing the gospel (that is, Jesus Christ and God's word spoken through Him)
+and we want to be serving Christ and abiding in His love, doing God's will, practicing Christ's commandments for
+confidence (I John 4:17):
+
+  Matthew 13:49 - So it will be at the close of the age. The angels will come out and separate the evil from the
+  righteous (ESV)
+
+  Matthew 13:49 - So it will be at the close of the age. The angels will come out and separate the evil from the
+  righteous (ESV)
+
+We want to be eagerly wating for Him, hoping in Him, hoping in His appearing with love for Him, having loved His
+appearing already and with love for Him presently:
+
+  Hebrews 9:27-28 - And just as it is appointed for man to die once, and after that comes judgment, so Christ,
+  having been offered once to bear the sins of many, will appear a second time, not to deal with sin but to save
+  those who are eagerly waiting for him. (ESV)
+
+  II Timothy 4:6-9 - For I am already being poured out as a drink offering, and the time of my departure has come.
+  I have fought the good fight, I have finished the race, I have kept the faith. Henceforth there is laid up for
+  me the crown of righteousness, which the Lord, the righteous judge, will award to me on that Day, and not only
+  to me but also to all who have loved his appearing. Do your best to come to me soon.
+
+  Titus 2:11-14 - For the grace of God has appeared, bringing salvation for all people, training us to renounce
+  ungodliness and worldly passions, and to live self-controlled, upright, and godly lives in the present age,
+  waiting for our blessed hope, the appearing of the glory of our great God and Savior Jesus Christ, who gave
+  himself for us to redeem us from all lawlessness and to purify for himself a people for his own possession who
+  are zealous for good works. (ESV)
+
 A Christian must resist doing evil, resist committing sin, while entrusting themselves to God:
 
   I Thessalonians 4:3-8 - For this is the will of God, your sanctification: that you abstain from sexual
@@ -152449,11 +152559,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-30 Wed 20:27
+Date: 2026-12-31 Thu 09:27
 
 Author: Shane Mulligan
 
-Created: 2026-12-30 Wed 20:35
+Created: 2026-12-31 Thu 09:30
 
 Validate
 
