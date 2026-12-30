@@ -809,9 +809,9 @@ present tense believing in Jesus the Christ the Son of God) for God to see and f
 commend oneself). If we are confessing and believing the same as God as regards Jesus Christ then we are being
 saved.
 
-If a person is "tuned in" to Jesus' voice (hearing and receiving, believing, accepting and treasuring His word),
-having "ears to hear" (someone who learns from Father God) and receiving God's word, coming to Jesus (Jn
-6:37,44,64-65), then that is saving faith:
+If a person is "tuned in" to Jesus' voice (hearing and receiving, believing, accepting and treasuring His word.
+See: John 18:37, John 10:27), having "ears to hear" (someone who learns from Father God) and receiving God's word,
+coming to Jesus (Jn 6:37,44,64-65), then that is saving faith:
 
   John 6:45 - It is written in the Prophets, And they will all be taught by God. Everyone who has heard and
   learned from the Father comes to me— (ESV)
@@ -1440,7 +1440,17 @@ It's still grace from God that a person can be born-again of the spirit:
   within you, and cause you to walk in my statutes and be careful to obey my rules. You shall dwell in the land
   that I gave to your fathers, and you shall be my people, and I will be your God. (ESV)
 
-God draws a person to Jesus. Those people being drawn to Jesus have the love of God in them.
+And it's by God's grace that a person can be drawn to Jesus at all:
+
+  Deuteronomy 29:4 - But to this day the LORD has not given you a heart to understand or eyes to see or ears to
+  hear. (ESV)
+
+God draws a person to Jesus (Jn 6:37,44,64-65) and they come as they are learning from God (John 6:45) willingly
+(John 5:39-40). Those people being drawn to Jesus have the love of God in them which means they receive, accept
+and hold on to God's actual words and treasure them.
+
+  John 14:24 - Whoever does not love me does not keep my words. And the word that you hear is not mine but the
+  Father's who sent me. (ESV)
 
 Father God drawing a person to Jesus coincides with a person being willing (John 5:40) to come and coincides with
 having faith and doing what is true (John 3:19-21) (such as repentance from sin, giving alms etc.).
@@ -152409,11 +152419,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-30 Wed 16:02
+Date: 2026-12-30 Wed 19:13
 
 Author: Shane Mulligan
 
-Created: 2026-12-30 Wed 16:13
+Created: 2026-12-30 Wed 19:23
 
 Validate
 
