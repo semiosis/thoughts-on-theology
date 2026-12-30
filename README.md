@@ -15685,6 +15685,58 @@ We must be abiding in Jesus' commandments to love Jesus and love Jesus to abide 
 
 > **[I John 2:23](https://www.biblegateway.com/passage/?search=1%20John%202%3A23&version=ESV)** - No one who denies the Son has the Father. Whoever confesses the Son has the Father also. (ESV)
 
+-   **[youtube.com:  Things are about to get weird in 2027 {@ Jett . franzen }](https://www.youtube.com/watch?v=9qTPwcdfgNM):** I commented, 
+    Jett, I empathise with GenZ on the challenges they face. I'm a born-again Christian and I believe it's the duty of Christians to share the gospel with the next generation ([Matthew 5:14](https://www.biblegateway.com/passage/?search=Matthew%205%3A14&version=ESV), [Matthew 28:18-20](https://www.biblegateway.com/passage/?search=Matthew%2028%3A18-20&version=ESV)).
+    
+    Watching a bit of your earlier video this morning (The harsh reality Gen Z is facing), I took a few notes because I wanted to respond. Here is my response.
+    
+    The machine isn't actually smarter than a person who trusts God's word and a machine can't make use of God's word like a human can. God has made promises which are claimable only by human beings. Here is one such promise:
+    
+    > **[John 14:15-17](https://www.biblegateway.com/passage/?search=John%2014%3A15-17&version=ESV)** - If you love me, you will keep my commandments. And I will ask the Father, and he will give you another Helper, to be with you forever, even the Spirit of truth, whom the world cannot receive, because it neither sees him nor knows him. You know him, for he dwells with you and will be in you. (ESV)
+    
+    God's word is the truth and is this "metaphysical  truth" which carries over from generation to generation. One of God's names is the Rock of Ages. Think the rock of truth to be trusted which is an everlasting rock.
+    
+    Likewise, there is a generational aspect to God's judgement. It's looking like we're in that kind of season. Whether or not it is ultimate judgement or the end of an age or generation, it's looking like those times, where those who are saved are those who love the truth and in so doing don't fall for the deception ([II Thessalonians 2:11-14](https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A11-14&version=ESV)).
+    
+    > **[Matthew 13:38-43](https://www.biblegateway.com/passage/?search=Matthew%2013%3A38-43&version=ESV)** - The field is the world, and the good seed is the children of the kingdom. The weeds are the sons of the evil one, and the enemy who sowed them is the devil. The harvest is the close of the age, and the reapers are angels. Just as the weeds are gathered and burned with fire, so will it be at the close of the age. The Son of Man will send his angels, and they will gather out of his kingdom all causes of sin and all law-breakers (G458 anomian; wicked i.e. those who hate righteousness, those who prefer evil to Jesus Christ), and throw them into the fiery furnace. In that place there will be weeping and gnashing of teeth. Then the righteous will shine like the sun in the kingdom of their Father. He who has ears, let him hear. (ESV)
+    
+    A person is delivered from the evil age:
+    
+    > **[Galatians 1:3-5](https://www.biblegateway.com/passage/?search=Galatians%201%3A3-5&version=ESV)** - Grace to you and peace from God our Father and the Lord Jesus Christ, who gave himself for our sins to deliver us from the present evil age, according to the will of our God and Father, to whom be the glory forever and ever. Amen. (ESV)
+    
+    God is our deliverer from this generation (Consider if you were stuck in Sodom and wanted to escape - God can make that happen. God can pull a person out of the sinful generation):
+    
+    > **[Acts 2:40](https://www.biblegateway.com/passage/?search=Acts%202%3A40&version=ESV)** - And with many other words he bore witness and continued to exhort them, saying, Save yourselves from this crooked generation. (ESV)
+    
+    The thing about God's word is that it needs to be applied/done in reality from the heart. God sees all hearts, motivations, desires and intentions. God see the reason why anyone does anything. So doing God's word in reality is doing it for God to see. No-one can cheat God. God knows who is trusting in him in reality in their head, heart and conscience, who is actually doing the truth ([Psalms 138:6-8](https://www.biblegateway.com/passage/?search=Psalms%20138%3A6-8&version=ESV), [II Timothy 2:19](https://www.biblegateway.com/passage/?search=2%20Timothy%202%3A19&version=ESV), [Nahum 1:7](https://www.biblegateway.com/passage/?search=Nahum%201%3A7&version=ESV), [John 10:27](https://www.biblegateway.com/passage/?search=John%2010%3A27&version=ESV), [John 3:19-21](https://www.biblegateway.com/passage/?search=John%203%3A19-21&version=ESV)). There's no need to prove yourself to other mere mortals, but we should seek to please God by believing what He has spoken and acting on it as if it's really true. And of supreme eternal consequence is whether or not a person is trusting God with respect to what He has spoken of and through His Son Jesus Christ.
+    
+    > **[Nahum 1:7](https://www.biblegateway.com/passage/?search=Nahum%201%3A7&version=ESV)** - Good is Jehovah for a strong place in a day of distress. And He knoweth those trusting in Him. (YLT)
+    
+    > **[John 10:27](https://www.biblegateway.com/passage/?search=John%2010%3A27&version=ESV)** - My sheep hear my voice, and I know them, and they follow me. (ESV)
+    
+    > **[John 18:37](https://www.biblegateway.com/passage/?search=John%2018%3A37&version=ESV)** - Then Pilate said to him, So you are a king? Jesus answered, You say that I am a king. For this purpose I was born and for this purpose I have come into the world—to bear witness to the truth. Everyone who is of the truth listens to my voice. (ESV)
+    
+    Those who love God's Truth (not the world) and continue in the love of the Truth, those who persist in faith in Jesus Christ will have Jesus Christ manifest to them, they will see Jesus Christ and receive eternal life. And the world, not being grounded in a love of reality/truth will no longer see Jesus. We want to live so we want to not be cut off from Jesus, so we want to continue to trust and obey Jesus. So those who love Jesus, keeping His commandments will receive the Helper, Holy Spirit, who will come to live in them. But the world can't receive Holy Spirit, Spirit of Truth:
+    
+    > **[John 14:18-21](https://www.biblegateway.com/passage/?search=John%2014%3A18-21&version=ESV)** - I will not leave you as orphans; I will come to you. Yet a little while and the world will see me no more, but you will see me. Because I live, you also will live. In that day you will know that I am in my Father, and you in me, and I in you. Whoever has my commandments and keeps them, he it is who loves me. And he who loves me will be loved by my Father, and I will love him and manifest myself to him. (ESV)
+    
+    > **[John 14:15-17](https://www.biblegateway.com/passage/?search=John%2014%3A15-17&version=ESV)** - If you love me, you will keep my commandments. And I will ask the Father, and he will give you another Helper, to be with you forever, even the Spirit of truth, whom the world cannot receive, because it neither sees him nor knows him. You know him, for he dwells with you and will be in you. (ESV)
+    
+    > **[John 14:15-17](https://www.biblegateway.com/passage/?search=John%2014%3A15-17&version=ESV)** - If you love me, you will keep my commandments. And I will ask the Father, and he will give you another Helper, to be with you forever, even the Spirit of truth, whom the world cannot receive, because it neither sees him nor knows him. You know him, for he dwells with you and will be in you. (ESV)
+    
+    > **[I John 2:15-17](https://www.biblegateway.com/passage/?search=1%20John%202%3A15-17&version=ESV)** - Do not love the world or the things in the world. If anyone loves the world, the love of the Father is not in him. For all that is in the world—the desires of the flesh and the desires of the eyes and pride in possessions—is not from the Father but is from the world. And the world is passing away along with its desires, but whoever does the will of God abides forever. (ESV)
+    
+    > **[I John 3:23-24](https://www.biblegateway.com/passage/?search=1%20John%203%3A23-24&version=ESV)** - And this is his commandment, that we believe in the name of his Son Jesus Christ and love one another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this we know that he abides in us, by the Spirit whom he has given us. (ESV)
+    
+    > **[Psalms 37:27](https://www.biblegateway.com/passage/?search=Psalms%2037%3A27&version=ESV)** - Turn away from evil and do good; so shall you dwell forever. (ESV)
+    
+    I made mention to one of your videos  in my Bible study document:
+    <https://semiosis.github.io/>
+    
+    I made a journal entry on it labelled <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-04-22 Wed 08:10&gt;</span></span>.
+    
+    I pray you find your strength in God and your refuge in His name. His name is a mighty fortress.
+
 If I were to have had input into this conversation with Joe Rogan, I would say that it's vital to love Jesus Christ and keep His commandments so that we have Holy Spirit (who is the Spirit of Truth), abiding in us so that we will continue to be able to see Jesus Christ, no matter what else happens in the future, because no created thing, not even an AI can separate us from the love of God that is in Christ Jesus:
 
 -   **[youtube.com:  Joe Rogan Questioned About JESUS , Then This Happens { Finally !} {@ Daily\_Dose\_Of\_Wisdom } @time: 4 min 14 sec](https://youtube.com/watch?v=UCNjyZi6YGY&t=254):** Joe Rogan said, "Here's the thing, if He came back
@@ -26121,7 +26173,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org9372d47) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org565fb61) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -33650,7 +33702,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#org79f99e8).
+I didn't know but it turned out to be the last day of my [sentence](#orgec14cdc).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -63010,7 +63062,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#orgd11c510)
+See: [33.4.1](#orgce69ae2)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -87324,7 +87376,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#orgd11c510)
+See: [33.4.1](#orgce69ae2)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -90111,7 +90163,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org5c522a5) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org44329e6) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -99776,7 +99828,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org5c522a5) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org44329e6) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -101616,7 +101668,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org0ac7178)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org847a59f)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
