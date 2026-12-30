@@ -7591,6 +7591,13 @@ Walking righteously, a person would not be inventing wicked thoughts. Rather, th
 thinking of ways to please God with the willing intention ^(G2309 ēthelēsan) of maybe doing something hoping to
 please God in their actions out of faith in God's word.
 
+  Romans 1:11-15 - For I long to see you, that I may impart to you some spiritual gift to strengthen you— that is,
+  that we may be mutually encouraged by each other's faith, both yours and mine. I want you to know, brothers,
+  that I have often intended to come to you (but thus far have been prevented), in order that I may reap some
+  harvest among you as well as among the rest of the Gentiles. I am under obligation both to Greeks and to
+  barbarians, both to the wise and to the foolish. So I am eager to preach the gospel to you also who are in Rome.
+  (ESV)
+
 blueletterbible.org: G2309 - thelo - Strong's Greek Lexicon {KJV}
 To will, have in mind, intend: 1) to be resolved or determined, to purpose, 2) to desire, to wish, 3) to lovew to
 like to do a thing, be fond of doing, 4) to take delight in, have pleasure
@@ -12209,6 +12216,13 @@ The believer embarked to the vineyard with the intention of doing the will of hi
   into the kingdom of God before you. For John came to you in the way of righteousness, and you did not believe
   him, but the tax collectors and the prostitutes believed him. And even when you saw it, you did not afterward
   change your minds and believe him. (ESV)
+
+  Romans 1:11-15 - For I long to see you, that I may impart to you some spiritual gift to strengthen you— that is,
+  that we may be mutually encouraged by each other's faith, both yours and mine. I want you to know, brothers,
+  that I have often intended to come to you (but thus far have been prevented), in order that I may reap some
+  harvest among you as well as among the rest of the Gentiles. I am under obligation both to Greeks and to
+  barbarians, both to the wise and to the foolish. So I am eager to preach the gospel to you also who are in Rome.
+  (ESV)
 
 Loving God and one another is our duty:
 
@@ -47720,8 +47734,24 @@ amenable to correction from Christ because the Holy Spirit teaches those who are
 
 So if a person would work employment to earn in order to contribute if they could, but can't because they're
 unable to because they're prevented from working for some reason, then it's wrong to prohibit that person from
-eating on the basis of II Thes 3:10. And that's where in this verse, I think the KJV does not accurately convey
-the intended meaning of the Scripture in modern English.
+eating on the basis of II Thes 3:10. And that's where in this verse (II Thessalonians 3:10), I think the KJV does
+not accurately convey the intended meaning of the Scripture in modern English. But certainly the NKJV seems to
+convey the wrong meaning in modern English.
+
+The Apostle Paul was willing to do his duty/obligation, but evidently in situations had been prevented from doing
+what he had intended to do (Romans 1:11-15). Besides having this clear example, it's also made clear by a word
+study that it's actually the person's willingness rather than ability to carry out the work that counts (II
+Thessalonians 3:10):
+
+  Romans 1:11-15 - For I long to see you, that I may impart to you some spiritual gift to strengthen you— that is,
+  that we may be mutually encouraged by each other's faith, both yours and mine. I want you to know, brothers,
+  that I have often intended to come to you (but thus far have been prevented), in order that I may reap some
+  harvest among you as well as among the rest of the Gentiles. I am under obligation both to Greeks and to
+  barbarians, both to the wise and to the foolish. So I am eager to preach the gospel to you also who are in Rome.
+  (ESV)
+
+  II Thessalonians 3:10 - For even when we were with you, we would give you this command: If anyone is not willing
+  ^(G2309 thelei; is willing) to work, let him not eat. (ESV)
 
 Any type of obedience that doesn't come from the love of the truth is feigned and not real obedience:
 
@@ -152419,11 +152449,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-30 Wed 19:13
+Date: 2026-12-30 Wed 20:27
 
 Author: Shane Mulligan
 
-Created: 2026-12-30 Wed 19:23
+Created: 2026-12-30 Wed 20:35
 
 Validate
 

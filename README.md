@@ -4504,6 +4504,8 @@ In loving Jesus with a true faith that loves the truth, a person loves righteous
 Walking righteously, a person would not be inventing wicked thoughts. Rather, the righteous may, for example, be thinking of ways to
 please God with the willing [intention](https://www.kingjamesbibledictionary.com/StrongsNo/G2309/Love) [&#8203;<sup>(G2309 ēthelēsan)</sup>](G2309) of maybe doing something hoping to please God in their actions out of faith in God's word.
 
+> **[Romans 1:11-15](https://www.biblegateway.com/passage/?search=Romans%201%3A11-15&version=ESV)** - For I long to see you, that I may impart to you some spiritual gift to strengthen you— that is, that we may be mutually encouraged by each other's faith, both yours and mine. I want you to know, brothers, that **I have often intended to come to you (but thus far have been prevented),** in order that I may reap some harvest among you as well as among the rest of the Gentiles. **I am under obligation** both to Greeks and to barbarians, both to the wise and to the foolish. **So I am eager** to preach the gospel to you also who are in Rome. (ESV)
+
 -   **[blueletterbible.org: G2309 - thelo - Strong's Greek Lexicon {KJV}](https://www.blueletterbible.org/lexicon/g2309/kjv/tr/0-1/):** To will, have in mind, intend: 1) to be resolved or determined, to purpose, 2) to desire, to wish, 3) to lovew to like to do a thing, be fond of doing, 4) to take delight in, have pleasure
 
 -   **[Acts 7:39](https://biblehub.com/interlinear/acts/7-39.htm) (Interlinear):** to whom not
@@ -8337,6 +8339,8 @@ The gospel of God, the words of God, even that God has spoken through Jesus, tel
 The believer embarked to the vineyard with the intention of doing the will of his master:
 
 > **[Matthew 21:24-32](https://www.biblegateway.com/passage/?search=Matthew%2021%3A24-32&version=ESV)** - Jesus answered them, I also will ask you one question, and if you tell me the answer, then I also will tell you by what authority I do these things. The baptism of John, from where did it come? From heaven or from man? And they discussed it among themselves, saying, If we say, From heaven, he will say to us, Why then did you not believe him? But if we say, From man, we are afraid of the crowd, for they all hold that John was a prophet. So they answered Jesus, We do not know. And he said to them, Neither will I tell you by what authority I do these things. What do you think? A man had two sons. And he went to the first and said, Son, go and work in the vineyard today. And he answered, I will not, but afterward he changed his mind and went. And he went to the other son and said the same. And he answered, I go, sir, but did not go. Which of the two did the will of his father? They said, The first. Jesus said to them, Truly, I say to you, the tax collectors and the prostitutes go into the kingdom of God before you. For John came to you in the way of righteousness, and you did not believe him, but the tax collectors and the prostitutes believed him. And even when you saw it, you did not afterward change your minds and believe him. (ESV)
+
+> **[Romans 1:11-15](https://www.biblegateway.com/passage/?search=Romans%201%3A11-15&version=ESV)** - For I long to see you, that I may impart to you some spiritual gift to strengthen you— that is, that we may be mutually encouraged by each other's faith, both yours and mine. I want you to know, brothers, that **I have often intended to come to you (but thus far have been prevented),** in order that I may reap some harvest among you as well as among the rest of the Gentiles. **I am under obligation** both to Greeks and to barbarians, both to the wise and to the foolish. **So I am eager** to preach the gospel to you also who are in Rome. (ESV)
 
 Loving God and one another is our duty:
 
@@ -26117,7 +26121,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org54dc881) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org0d0a83f) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -29436,9 +29440,9 @@ I'm not KJV-only but I trust in Jesus and I trust that God justifies the one who
     
     > **[II Thessalonians 3:10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A10&version=ESV)** - For even when we were with you, we would give you this command: If anyone is not willing [&#8203;<sup>(G2309 thelei; is willing)</sup>](G2309) to work, let him not eat. (ESV)
     
-    > **[II Thessalonians 3:10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A10&version=ESV)** - For even when we were with you, this we commanded you, that if any would not work, neither should he eat. (KJV)
+    > **[II Thessalonians 3:10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A10&version=KJV)** - For even when we were with you, this we commanded you, that if any would not work, neither should he eat. (KJV)
     
-    > **[II Thessalonians 3:10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A10&version=ESV)** - For even when we were with you, we commanded you this: If anyone will not work, neither shall he eat. (NKJV)
+    > **[II Thessalonians 3:10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A10&version=NKJV)** - For even when we were with you, we commanded you this: If anyone will not work, neither shall he eat. (NKJV)
     
     What about the disabled person who can no longer work, or the person who cannot continue working in their profession, or for Paul who said "who is a soldier at his own expense"? Would a person deprive them also of food because they will not work?
     The best translation for [II Th 3:10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A10&version=ESV) out of the 3 I represented I believe is the ESV and that is because even if the original intent of the people who translated the Scripture into the KJV was to convey a **willingness** to work rather than **currently working to earn**, people these days read it through the lens of modern English. The NKJV seems less accurate than the KJV because at least the KJV can be understood to mean "would if they could", because it says "if any would not work", but the NKJV says "will not work" and that could be mistakenly understood as a "works-based" reliance on the success of their own work (or completing works successfully) lest they be not allowed to eat rather than "faith-based" 'the precept is good' and I want to do what God wants me to do.
@@ -29450,8 +29454,15 @@ I'm not KJV-only but I trust in Jesus and I trust that God justifies the one who
     The original meaning of the Scripture (what God intended to convey) is the Truth.
     When I want accuracy, I look into the Greek, and I also try to be a "doer" of the word, maintaining faith and love for the truth, and being amenable to correction from Christ because the Holy Spirit teaches those who are abiding in Jesus' teachings.
     
-    So if a person **would** work employment to earn in order to contribute if they could, but can't because they're unable to because they're prevented from working for some reason, then it's wrong to prohibit that person from eating on the basis of II Thes 3:10.
-    And that's where in this verse, I think the KJV does not accurately convey the intended meaning of the Scripture in modern English.
+    So if a person **would** work employment to earn in order to contribute if they could, but can't because they're unable to because they're prevented from working for some reason, then it's wrong to prohibit that person from eating on the basis of [II Thes 3:10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A10&version=ESV).
+    And that's where in this verse (**[II Thessalonians 3:10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A10&version=KJV)**), I think the KJV does not accurately convey the intended meaning of the Scripture in modern English. But certainly the NKJV seems to convey the wrong meaning in modern English.
+    
+    The Apostle Paul was willing to do his duty/obligation, but evidently in situations had been prevented from doing what he had intended to do (**[Romans 1:11-15](https://www.biblegateway.com/passage/?search=Romans%201%3A11-15&version=ESV)**).
+    Besides having this clear example, it's also made clear by a word study that it's actually the person's willingness rather than ability to carry out the work that counts (**[II Thessalonians 3:10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A10&version=ESV)**):
+    
+    > **[Romans 1:11-15](https://www.biblegateway.com/passage/?search=Romans%201%3A11-15&version=ESV)** - For I long to see you, that I may impart to you some spiritual gift to strengthen you— that is, that we may be mutually encouraged by each other's faith, both yours and mine. I want you to know, brothers, that **I have often intended to come to you (but thus far have been prevented),** in order that I may reap some harvest among you as well as among the rest of the Gentiles. **I am under obligation** both to Greeks and to barbarians, both to the wise and to the foolish. **So I am eager** to preach the gospel to you also who are in Rome. (ESV)
+    
+    > **[II Thessalonians 3:10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A10&version=ESV)** - For even when we were with you, we would give you this command: If anyone is not willing [&#8203;<sup>(G2309 thelei; is willing)</sup>](G2309) to work, let him not eat. (ESV)
     
     Any type of obedience that doesn't come from the love of the truth is feigned and not real obedience:
     
@@ -33618,7 +33629,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#orgd384fbe).
+I didn't know but it turned out to be the last day of my [sentence](#orgbbbd73a).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -62978,7 +62989,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#orgdafc50f)
+See: [33.4.1](#org5834664)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -87259,7 +87270,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#orgdafc50f)
+See: [33.4.1](#org5834664)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -90046,7 +90057,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org1f2a5fd) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#orgf52f5eb) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -99711,7 +99722,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org1f2a5fd) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#orgf52f5eb) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -101551,7 +101562,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org6fc259c)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org0f5e82c)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
