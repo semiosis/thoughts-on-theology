@@ -535,6 +535,22 @@ faith which precedes being born-again then look like? I think it looks like "con
   you will know the truth ^(G225 alētheia; truth, reality; i.e. walking in reality), and the truth will set you
   free. (ESV)
 
+  II John 1:4 - I rejoiced greatly to find some of your children walking in the truth, just as we were commanded
+  by the Father. (ESV)
+
+  John 3:19-21 - And this is the judgment: the light has come into the world, and people loved the darkness rather
+  than the light because their deeds were evil. For everyone who does wicked things hates the light and does not
+  come to the light, lest his deeds should be exposed. But whoever does what is true comes to the light, so that
+  it may be clearly seen that his deeds have been carried out in God. (ESV)
+
+  II John 1:5-9 - And now I ask you, dear lady—not as though I were writing you a new commandment, but the one we
+  have had from the beginning—that we love one another. And this is love, that we walk according to his
+  commandments; this is the commandment, just as you have heard from the beginning, so that you should walk in it.
+  For many deceivers have gone out into the world, those who do not confess the coming of Jesus Christ in the
+  flesh. Such a one is the deceiver and the antichrist. Watch yourselves, so that you may not lose what we have
+  worked for, but may win a full reward. Everyone who goes on ahead and does not abide in the teaching of Christ,
+  does not have God. Whoever abides in the teaching has both the Father and the Son. (ESV)
+
 A person needs to continue in Jesus' word and they will know the truth and the truth will set them free from
 committing sin. It's possible that the believing of God's word in connection with being convicted of sin because
 all have sinned, a believer dies and because they were also believing in Jesus Christ, they get born-again.
@@ -20292,7 +20308,7 @@ One's previous parents (Hebrews 12:9), if they are born-again Christians would n
 in the Lord. Walking by the spirt, a person would properly refer to them as one's "brother and sister", rather
 than "father and mother". Walking by the flesh, a person would still refer to them as "father and mother".
 
-We need to be those who walk by the spirit, walk in the truth, in reality ^(G225 alētheia):
+We need to be those who walk by the spirit, walk in the truth, in reality ^(G225 alētheia) (II John 1:4):
 
   John 3:21 - The [one] however practicing ^(G4160 poiōn; doing) the truth ^(G225 alētheian) comes ^(G2064
   erchetai) to the Light ^(G5457 phōs) that may be manifest ^(G5319 phanerōthē) his works ^(G2041 erga) that in
@@ -25498,8 +25514,8 @@ motivations, desires and intentions. God see the reason why anyone does anything
 is doing it for God to see. No-one can cheat God. God knows who is trusting in him in reality in their head, heart
 and conscience, who is actually doing the truth (Psalms 138:6-8, II Timothy 2:19, Nahum 1:7, John 10:27, John
 3:19-21). There's no need to prove yourself to other mere mortals, but we should seek to please God by believing
-what He has spoken and acting on it as if it's really true. And of supreme eternal consequence is whether or not a
-person is trusting God with respect to what He has spoken of and through His Son Jesus Christ.
+what He has spoken and acting on it as if it's really true (II John 1:4). And of supreme eternal consequence is
+whether or not a person is trusting God with respect to what He has spoken of and through His Son Jesus Christ.
 
   Nahum 1:7 - Good is Jehovah for a strong place in a day of distress. And He knoweth those trusting in Him. (YLT)
 
@@ -25558,6 +25574,9 @@ I pray you find your strength in God and your refuge in His name. His name is a 
   For what is exalted among men is an abomination in the sight of God. (ESV)
 
   Nahum 1:7 - Good is Jehovah for a strong place in a day of distress. And He knoweth those trusting in Him. (YLT)
+
+  II John 1:4 - I rejoiced greatly to find some of your children walking in the truth, just as we were commanded
+  by the Father. (ESV)
 
   John 6:40 - For this is the will of my Father, that everyone who looks on ^(G2334 theōrōn; is beholding;
   V-PPA-NMS) the Son and believes in him should have eternal life, and I will raise him up on the last day. (ESV)
@@ -152739,11 +152758,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2027-01-01 Fri 18:14
+Date: 2027-01-01 Fri 19:40
 
 Author: Shane Mulligan
 
-Created: 2027-01-01 Fri 19:02
+Created: 2027-01-01 Fri 20:04
 
 Validate
 
