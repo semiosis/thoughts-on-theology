@@ -41,11 +41,11 @@ In trusting Jesus and His words, we are led by Him. And it's **very** important 
 
 > **[II Timothy 2:19](https://www.biblegateway.com/passage/?search=2%20Timothy%202%3A19&version=ESV)** - But God's firm foundation stands, bearing this seal: The Lord knows those who are his, and, Let everyone who names the name of the Lord depart from iniquity. (ESV)
 
+> **[Luke 16:15](https://www.biblegateway.com/passage/?search=Luke%2016%3A15&version=ESV)** - And he said to them, You are those who justify yourselves before men, but God knows your hearts. For what is exalted among men is an abomination in the sight of God. (ESV)
+
 > **[John 10:25-26](https://www.biblegateway.com/passage/?search=John%2010%3A25-26&version=ESV)** - Jesus answered them, I told you, and you do not believe. The works that I do in my Father's name bear witness about me, but you do not believe because you are not part of my flock. (ESV)
 
 > **[John 16:2-3](https://www.biblegateway.com/passage/?search=John%2016%3A2-3&version=ESV)** - They will put you out of the synagogues. Indeed, the hour is coming when whoever kills you will think he is offering service to God. And they will do these things **because they have not known the Father, nor me.** (ESV)
-
-> **[John 3:3](https://www.biblegateway.com/passage/?search=John%203%3A3&version=ESV)** - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God. (ESV)
 
 Father God's commandment for us is to hold faith (actively be trusting) in the name of Jesus Christ His Son and love one another as we've been commanded to (**[Matthew 22:36-40](https://www.biblegateway.com/passage/?search=Matthew%2022%3A36-40&version=ESV)**, **[I John 5:2](https://www.biblegateway.com/passage/?search=1%20John%205%3A2&version=ESV)**) and this commandment is eternal life (**[John 12:44-50](https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV)**, **[Luke 10:25-28](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-28&version=ESV)**), and God helps us to fulfill this (**[Romans 8:3-4](https://www.biblegateway.com/passage/?search=Romans%208%3A3-4&version=ESV)**). As we by faith that loves God's word obey Jesus Christ for a sincere love of our family in Christ (**[I Peter 1:22](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A22&version=ESV)**), God sanctifies us to love Him with our whole heart (**[Romans 6:22](https://www.biblegateway.com/passage/?search=Romans%206%3A22&version=ESV)**, **[Deuteronomy 30:6](https://www.biblegateway.com/passage/?search=Deuteronomy%2030%3A6&version=ESV)**):
 
@@ -236,6 +236,8 @@ What does Jesus mean here by "tasting/seeing death" (**[John 8:51-52](https://ww
 > **[John 8:52](https://www.biblegateway.com/passage/?search=John%208%3A52&version=ESV)** - [&#8203;<sup>52</sup>](John 8:52 (ESV)) The Jews said to him, “Now we know that you have a demon! Abraham died, as did the prophets, yet you say, ‘If anyone keeps my word, he will never taste [(G1089 geusētai)](G1089) death [(G2288 thanatou)](G2288).’ (ESV)
 
 > **[I Corinthians 15:55-56](https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A55-56&version=ESV)** - O death, where is your victory? O death, where is your sting? The sting of death is sin, and the power of sin is the law. (ESV)
+
+> **[John 3:3](https://www.biblegateway.com/passage/?search=John%203%3A3&version=ESV)** - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God. (ESV)
 
 A person is saved through faith in Jesus Christ and this means that they have become lovingly, trutingly obedient to Him:
 
@@ -6305,27 +6307,229 @@ so they are most suredly going to hell)
 no matter where in God's creation a person might find themselves presently. Rather, a person should whereever they find themselves be having faith in Jesus Christ and His resurrection, that Jesus Christ rose from the dead, and be confessing Him with their mouth, that He is Lord.
 That person believing in Jesus Christ in the heart has an assurance that things will work out (that they will be saved/are being saved) if they have that faith in Jesus Christ in their heart, confessing Jesus Christ with their mouth. This is how I'm presently interpretting these verses:
 
--   **[Romans 10:6](https://biblehub.com/interlinear/romans/10-6.htm) (Interlinear):** - (G3588 hē)
-    but (G1161 de)
-    of (G1537 ek)
-    faith (G4102 pisteōs)
-    righteousness (G1343 dikaiosynē)
-    thus (G3779 houtōs)
-    speaks (G3004 legei)
-    not (G3361 Mē)
-    You should say (G3004 eipēs)
-    in (G1722 en)
-    the (G3588 tē)
-    heart (G2588 kardia)
-    of you (G4771 sou)
-    Who (G5101 Tis)
-    will ascend (G305 anabēsetai)
-    into (G1519 eis) - (G3588 ton)
-    heaven (G3772 ouranon)
-    that (G3778 tout’)
-    is (G1510 estin)
-    Christ (G5547 Christon)
-    to bring down (G2609 katagagein)
+-   **[Romans 10:6](https://biblehub.com/interlinear/romans/10-6.htm) (Interlinear):** <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+    
+    
+    <colgroup>
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    
+    <col  class="org-left" />
+    </colgroup>
+    <thead>
+    <tr>
+    <th scope="col" class="org-left">Strongs Code</th>
+    <th scope="col" class="org-left">Transliteration</th>
+    <th scope="col" class="org-left">Greek</th>
+    <th scope="col" class="org-left">Translation</th>
+    <th scope="col" class="org-left">Grammar</th>
+    </tr>
+    </thead>
+    
+    <tbody>
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">hē</td>
+    <td class="org-left">ἡ</td>
+    <td class="org-left">-</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-nfs.htm">Art-NFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1161/kjv/tr/0-1/">G1161</a></td>
+    <td class="org-left">de</td>
+    <td class="org-left">δὲ</td>
+    <td class="org-left">but</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/conj.htm">Conj</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1537/kjv/tr/0-1/">G1537</a></td>
+    <td class="org-left">ek</td>
+    <td class="org-left">ἐκ</td>
+    <td class="org-left">of</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g4102/kjv/tr/0-1/">G4102</a></td>
+    <td class="org-left">pisteōs</td>
+    <td class="org-left">πίστεως</td>
+    <td class="org-left">faith</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-gfs.htm">N-GFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1343/kjv/tr/0-1/">G1343</a></td>
+    <td class="org-left">dikaiosynē</td>
+    <td class="org-left">δικαιοσύνη ,</td>
+    <td class="org-left">righteousness</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-nfs.htm">N-NFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3779/kjv/tr/0-1/">G3779</a></td>
+    <td class="org-left">houtōs</td>
+    <td class="org-left">οὕτως</td>
+    <td class="org-left">thus</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/adv.htm">Adv</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3004/kjv/tr/0-1/">G3004</a></td>
+    <td class="org-left">legei</td>
+    <td class="org-left">λέγει :</td>
+    <td class="org-left">speaks</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-pia-3s.htm">V-PIA-3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3361/kjv/tr/0-1/">G3361</a></td>
+    <td class="org-left">Mē</td>
+    <td class="org-left">Μὴ</td>
+    <td class="org-left">not</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/adv.htm">Adv</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3004/kjv/tr/0-1/">G3004</a></td>
+    <td class="org-left">eipēs</td>
+    <td class="org-left">εἴπῃς</td>
+    <td class="org-left">You should say</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-asa-2s.htm">V-ASA-2S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1722/kjv/tr/0-1/">G1722</a></td>
+    <td class="org-left">en</td>
+    <td class="org-left">ἐν</td>
+    <td class="org-left">in</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">tē</td>
+    <td class="org-left">τῇ</td>
+    <td class="org-left">the</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-dfs.htm">Art-DFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2588/kjv/tr/0-1/">G2588</a></td>
+    <td class="org-left">kardia</td>
+    <td class="org-left">καρδίᾳ</td>
+    <td class="org-left">heart</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-dfs.htm">N-DFS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g4771/kjv/tr/0-1/">G4771</a></td>
+    <td class="org-left">sou</td>
+    <td class="org-left">σου ,</td>
+    <td class="org-left">of you</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/ppro-g2s.htm">PPro-G2S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5101/kjv/tr/0-1/">G5101</a></td>
+    <td class="org-left">Tis</td>
+    <td class="org-left">Τίς</td>
+    <td class="org-left">Who</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/ipro-nms.htm">IPro-NMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g305/kjv/tr/0-1/">G305</a></td>
+    <td class="org-left">anabēsetai</td>
+    <td class="org-left">ἀναβήσεται</td>
+    <td class="org-left">will ascend</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-fim-3s.htm">V-FIM-3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1519/kjv/tr/0-1/">G1519</a></td>
+    <td class="org-left">eis</td>
+    <td class="org-left">εἰς</td>
+    <td class="org-left">into</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/prep.htm">Prep</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3588/kjv/tr/0-1/">G3588</a></td>
+    <td class="org-left">ton</td>
+    <td class="org-left">τὸν</td>
+    <td class="org-left">-</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/art-ams.htm">Art-AMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3772/kjv/tr/0-1/">G3772</a></td>
+    <td class="org-left">ouranon</td>
+    <td class="org-left">οὐρανόν ?</td>
+    <td class="org-left">heaven</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-ams.htm">N-AMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g3778/kjv/tr/0-1/">G3778</a></td>
+    <td class="org-left">tout’</td>
+    <td class="org-left">τοῦτ’</td>
+    <td class="org-left">that</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/dpro-nns.htm">DPro-NNS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g1510/kjv/tr/0-1/">G1510</a></td>
+    <td class="org-left">estin</td>
+    <td class="org-left">ἔστιν ,</td>
+    <td class="org-left">is</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-pia-3s.htm">V-PIA-3S</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g5547/kjv/tr/0-1/">G5547</a></td>
+    <td class="org-left">Christon</td>
+    <td class="org-left">Χριστὸν</td>
+    <td class="org-left">Christ</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/n-ams.htm">N-AMS</a></td>
+    </tr>
+    
+    
+    <tr>
+    <td class="org-left"><a href="https://www.blueletterbible.org/lexicon/g2609/kjv/tr/0-1/">G2609</a></td>
+    <td class="org-left">katagagein</td>
+    <td class="org-left">καταγαγεῖν .</td>
+    <td class="org-left">to bring down</td>
+    <td class="org-left"><a href="https://biblehub.com/grammar/v-ana.htm">V-ANA</a></td>
+    </tr>
+    </tbody>
+    </table>
 
 > **[Luke 16:15](https://www.biblegateway.com/passage/?search=Luke%2016%3A15&version=ESV)** - And he said to them, You are those who justify yourselves before men, but God knows your hearts. For what is exalted among men is an abomination in the sight of God. (ESV)
 
@@ -6442,6 +6646,8 @@ Sanctification is always salvific because sanctification is by faith in Jesus (*
 If a person by faith in Jesus Christ keeps His instruction to "not worry about tomorrow", for example, while enduring suffering, that is sanctifying. If Jesus instructed it then to keep the instruction by faith in Jesus Christ while enduring suffering is sanctifying:
 
 > **[Matthew 6:30-34](https://www.biblegateway.com/passage/?search=Matthew%206%3A30-34&version=ESV)** - But if God so clothes the grass of the field, which today is alive and tomorrow is thrown into the oven, will he not much more clothe you, O you of little faith? Therefore do not be anxious, saying, What shall we eat? or What shall we drink? or What shall we wear? For the Gentiles seek after all these things, and your heavenly Father knows that you need them all. But seek first the kingdom of God and his righteousness, and all these things will be added to you. Therefore do not be anxious about tomorrow, for tomorrow will be anxious for itself. Sufficient for the day is its own trouble. (ESV)
+
+> **[Revelation of John 7:9-17](https://www.biblegateway.com/passage/?search=Revelation%207%3A9-17&version=ESV)** - [&#8203;<sup>9</sup>](Revelation of John 7:9 (ESV)) After this I looked, and behold, a great multitude that no one could number, from every nation, from all tribes and peoples and languages, standing before the throne and before the Lamb, clothed in white robes, with palm branches in their hands, [&#8203;<sup>10</sup>](Revelation of John 7:10 (ESV)) and crying out with a loud voice, “Salvation belongs to our God who sits on the throne, and to the Lamb!” [&#8203;<sup>11</sup>](Revelation of John 7:11 (ESV)) And all the angels were standing around the throne and around the elders and the four living creatures, and they fell on their faces before the throne and worshiped God, [&#8203;<sup>12</sup>](Revelation of John 7:12 (ESV)) saying, “Amen! Blessing and glory and wisdom and thanksgiving and honor and power and might be to our God forever and ever! Amen.” [&#8203;<sup>13</sup>](Revelation of John 7:13 (ESV)) Then one of the elders addressed me, saying, “Who are these, clothed in white robes, and from where have they come?” [&#8203;<sup>14</sup>](Revelation of John 7:14 (ESV)) I said to him, “Sir, you know.” And he said to me, **“These are the ones coming out of the great tribulation. They have washed their robes and made them white in the blood of the Lamb.** [&#8203;<sup>15</sup>](Revelation of John 7:15 (ESV)) Therefore they are before the throne of God, and serve him day and night in his temple; and he who sits on the throne will shelter them with his presence. [&#8203;<sup>16</sup>](Revelation of John 7:16 (ESV)) They shall hunger no more, neither thirst anymore; the sun shall not strike them, nor any scorching heat. [&#8203;<sup>17</sup>](Revelation of John 7:17 (ESV)) For the Lamb in the midst of the throne will be their shepherd, and he will guide them to springs of living water, and God will wipe away every tear from their eyes.” (ESV)
 
 We should endeavour to be mindful of Jesus Christ's commandments rather than to be earthly minded and to not deter others from practicing Jesus Christ's commandments. After all, we need to be led by the spirit to not be under the law (**[Galatians 5:18-25](https://www.biblegateway.com/passage/?search=Galatians%205%3A18-25&version=ESV)**):
 
@@ -15722,8 +15928,6 @@ We must be abiding in Jesus' commandments to love Jesus and love Jesus to abide 
     
     > **[John 14:15-17](https://www.biblegateway.com/passage/?search=John%2014%3A15-17&version=ESV)** - If you love me, you will keep my commandments. And I will ask the Father, and he will give you another Helper, to be with you forever, even the Spirit of truth, whom the world cannot receive, because it neither sees him nor knows him. You know him, for he dwells with you and will be in you. (ESV)
     
-    > **[John 14:15-17](https://www.biblegateway.com/passage/?search=John%2014%3A15-17&version=ESV)** - If you love me, you will keep my commandments. And I will ask the Father, and he will give you another Helper, to be with you forever, even the Spirit of truth, whom the world cannot receive, because it neither sees him nor knows him. You know him, for he dwells with you and will be in you. (ESV)
-    
     > **[I John 2:15-17](https://www.biblegateway.com/passage/?search=1%20John%202%3A15-17&version=ESV)** - Do not love the world or the things in the world. If anyone loves the world, the love of the Father is not in him. For all that is in the world—the desires of the flesh and the desires of the eyes and pride in possessions—is not from the Father but is from the world. And the world is passing away along with its desires, but whoever does the will of God abides forever. (ESV)
     
     > **[I John 3:23-24](https://www.biblegateway.com/passage/?search=1%20John%203%3A23-24&version=ESV)** - And this is his commandment, that we believe in the name of his Son Jesus Christ and love one another, just as he has commanded us. Whoever keeps his commandments abides in him, and he in them. And by this we know that he abides in us, by the Spirit whom he has given us. (ESV)
@@ -15736,6 +15940,24 @@ We must be abiding in Jesus' commandments to love Jesus and love Jesus to abide 
     I made a journal entry on it labelled <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-04-22 Wed 08:10&gt;</span></span>.
     
     I pray you find your strength in God and your refuge in His name. His name is a mighty fortress.
+
+> **[Psalms 78:5-8](https://www.biblegateway.com/passage/?search=Psalms%2078%3A5-8&version=ESV)** - He established a testimony in Jacob and appointed a law in Israel, which he commanded our fathers to teach to their children, that the next generation might know them, the children yet unborn, and arise and tell them to their children, so that they should set their hope in God and not forget the works of God, but keep his commandments; and that they should not be like their fathers, a stubborn and rebellious generation, a generation whose heart was not steadfast, whose spirit was not faithful to God. (ESV)
+
+> **[Psalms 48:12-14](https://www.biblegateway.com/passage/?search=Psalms%2048%3A12-14&version=ESV)** - Walk about Zion, go around her, number her towers, consider well her ramparts, go through her citadels, that you may tell the next generation that this is God, our God forever and ever. He will guide us forever. (ESV)
+
+> **[Proverbs 18:10](https://www.biblegateway.com/passage/?search=Proverbs%2018%3A10&version=ESV)** - The name of Jehovah is a strong tower: the righteous run to him, and are safe. (NHEBJE)
+
+> **[Luke 16:15](https://www.biblegateway.com/passage/?search=Luke%2016%3A15&version=ESV)** - And he said to them, You are those who justify yourselves before men, but God knows your hearts. For what is exalted among men is an abomination in the sight of God. (ESV)
+
+> **[Nahum 1:7](https://www.biblegateway.com/passage/?search=Nahum%201%3A7&version=ESV)** - Good is Jehovah for a strong place in a day of distress. And He knoweth those trusting in Him. (YLT)
+
+> **[John 6:40](https://www.biblegateway.com/passage/?search=John%206%3A40&version=ESV)** - For this is the will of my Father, that everyone who looks on [&#8203;<sup>(G2334 theōrōn; is beholding; V-PPA-NMS)</sup>](G2334) the Son and believes in him should have eternal life, and I will raise him up on the last day. (ESV)
+
+> **[John 20:30-31](https://www.biblegateway.com/passage/?search=John%2020%3A30-31&version=ESV)** - Now Jesus did many other signs in the presence of the disciples, which are not written in this book; but these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in his name. (ESV)
+
+> **[I John 5:10-13](https://www.biblegateway.com/passage/?search=1%20John%205%3A10-13&version=ESV)** - Whoever believes ([G4100 pisteuōn](https://biblehub.com/greek/pisteuo_n_4100.htm) - *is believing (verb)*) in the Son of God has the testimony in himself. Whoever does not believe God has made him a liar, because he has not believed in the testimony that God has borne concerning his Son. And this is the testimony, that God gave us eternal life, and this life is in his Son. Whoever has the Son has life; whoever does not have the Son of God does not have life. I write these things to you who believe in the name of the Son of God that you may know that you have eternal life. (ESV)
+
+> **[John 9:35-39](https://www.biblegateway.com/passage/?search=John%209%3A35-39&version=ESV)** - Jesus heard that they had cast him out, and having found him he said, *“Do you believe in the Son of Man?”* He answered, *“And who is he, sir, that I may believe in him?”* Jesus said to him, *“You have seen him, and it is he who is speaking to you.”* He said, *“Lord, I believe,”* and he worshiped him. Jesus said, *“For judgment I came into this world, that those who do not see may see, and those who see may become blind.”* (ESV)
 
 If I were to have had input into this conversation with Joe Rogan, I would say that it's vital to love Jesus Christ and keep His commandments so that we have Holy Spirit (who is the Spirit of Truth), abiding in us so that we will continue to be able to see Jesus Christ, no matter what else happens in the future, because no created thing, not even an AI can separate us from the love of God that is in Christ Jesus:
 
@@ -17690,7 +17912,7 @@ Jesus Christ has to be our greatest agape love. We certainly must prefer Jesus t
 
 > **[Colossians 3:4](https://www.biblegateway.com/passage/?search=Colossians%203%3A4&version=ESV)** - When Christ who is your life appears, then you also will appear with him in glory. (ESV)
 
-> **[Revelation of John 2:1-5](https://www.biblegateway.com/passage/?search=Revelation%202%3A1-5&version=NASB)** - “To the angel of the church in Ephesus write: The One who holds the seven stars in His right hand, the One who walks among the seven golden lampstands, says this: ‘I know your deeds and your toil and perseverance, and that you cannot tolerate evil men, and you put to the test those who call themselves apostles, and they are not, and you found them to be false; and you have perseverance and have endured for My name’s sake, and have not grown weary. But I have this against you, that you have left your first (G4413 protos) love (G26 **agape**). Therefore remember from where you have fallen, and repent and do the deeds you did at first; or else I am coming to you and will remove your lampstand out of its place&#x2013;unless you repent. (NASB)
+> **[Revelation of John 2:1-5](https://www.biblegateway.com/passage/?search=Revelation%202%3A1-5&version=NASB)** - “To the angel of the church in Ephesus write: The One who holds the seven stars in His right hand, the One who walks among the seven golden lampstands, says this: ‘I know your deeds and your toil and perseverance, and that you cannot tolerate evil men, and you put to the test those who call themselves apostles, and they are not, and you found them to be false; and you have perseverance and have endured for My name’s sake, and have not grown weary. But I have this against you, that you have left your first [(G4413 protos)](G4413) love [(G26 agape)](G26). Therefore remember from where you have fallen, and repent and do the deeds you did at first; or else I am coming to you and will remove your lampstand out of its place&#x2013;unless you repent. (NASB)
 
 > **[John 3:14-19](https://www.biblegateway.com/passage/?search=John%203%3A14-19&version=ESV)** - And as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up: That whosoever believeth in him should not perish, but have eternal life. For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life. For God sent not his Son into the world to condemn the world; but that the world through him might be saved. He that believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed in the name of the only begotten Son of God. And this is the condemnation, that light is come into the world, and men loved darkness rather than [&#8203;<sup>(G3123 mallon, rather/more than, in preference to, instead of)</sup>](G3123) light, because their deeds were evil. (KJV)
 
@@ -21926,7 +22148,7 @@ We must love our family in Christ:
 
 > **[Luke 8:21](https://www.biblegateway.com/passage/?search=Luke%208%3A21&version=ESV)** - But he answered them, My mother and my brothers are those who hear the word of God and do it. (ESV)
 
-Good deeds come out of sincerely obeying Jesus Christ out of faith in Him. Jesus commanded us to love one another as He loved us and He commanded us to love our family in Christ as a must. We must love our family in Christ. The deeds will come from a genuine love from the heart:
+Good deeds come out of sincerely obeying Jesus Christ out of faith in Him. Jesus commanded us to love one another as He loved us and He commanded us to love our family in Christ as a must. We must love our family in Christ. The deeds will come from a genuine love in the truth from the heart:
 
 > **[I John 3:14-20](https://www.biblegateway.com/passage/?search=1%20John%203%3A14-20&version=ESV)** - We know that we have passed out of death into life, because we love (**[agapōmen](https://biblehub.com/interlinear/1_john/3-14.htm)**) the brothers. Whoever does not love abides in death. Everyone who hates his brother is a murderer, and you know that no murderer has eternal life abiding in him. By this we know love, that he laid down his life for us, and we ought to lay down our lives for the brothers. But if anyone has the world's goods and sees his brother in need, yet closes his heart against him, how does God's love abide in him? Little children, let us not love in word or talk but in deed and in truth. By this we shall know that we are of the truth and reassure our heart before him; for whenever our heart condemns us, God is greater than our heart, and he knows everything. (ESV)
 
@@ -24319,6 +24541,14 @@ In the family of faith, we ultimately share all things, and since all we have be
 
 > **[I John 3:17-18](https://www.biblegateway.com/passage/?search=1%20John%203%3A17-18&version=ESV)** - But if anyone has the world's goods and sees his brother in need, yet closes his heart against him, how does God's love abide in him? Little children, let us not love in word or talk but in deed and in truth. (ESV)
 
+The amount should be "sufficient for their need":
+
+> **[Deuteronomy 15:7-8](https://www.biblegateway.com/passage/?search=Deuteronomy%2015%3A7-8&version=ESV)** - If among you, one of your brothers should become poor, in any of your towns within your land that the LORD your God is giving you, you shall not harden your heart or shut your hand against your poor brother, but you shall open your hand to him and lend him sufficient for his need, whatever it may be. (ESV)
+
+> **[Proverbs 3:28](https://www.biblegateway.com/passage/?search=Proverbs%203%3A28&version=ESV)** - Do not say to your neighbor, Go, and come again, tomorrow I will give it—when you have it with you. (ESV)
+
+> **[Proverbs 3:27-28](https://www.biblegateway.com/passage/?search=Proverbs%203%3A27-28&version=ESV)** - Do not withhold good from those to whom it is due, when it is in your power to do it. Do not say to your neighbor, Go, and come again, tomorrow I will give it—when you have it with you. (ESV)
+
 Also those who are in Christ we should treat as family, and I think it's right to share evenly with our wider family, even in a survival situation:
 
 > **[I Timothy 5:1-2](https://www.biblegateway.com/passage/?search=1%20Timothy%205%3A1-2&version=ESV)** - Do not rebuke an older man but encourage him as you would a father. Treat younger men like brothers, older women like mothers, younger women like sisters, in all purity. (ESV)
@@ -26173,7 +26403,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org565fb61) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org8a76401) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -33702,7 +33932,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#orgec14cdc).
+I didn't know but it turned out to be the last day of my [sentence](#orgacf799b).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -63062,7 +63292,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#orgce69ae2)
+See: [33.4.1](#orge7e1ef7)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -87376,7 +87606,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#orgce69ae2)
+See: [33.4.1](#orge7e1ef7)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -90163,7 +90393,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org44329e6) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#org872f3b8) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -99828,7 +100058,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org44329e6) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#org872f3b8) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -101668,7 +101898,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org847a59f)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org2ec368e)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.

@@ -81,15 +81,15 @@ us into Christ (I Corinthians 1:30) but we must remain in Him (John 15:1-6):
   II Timothy 2:19 - But God's firm foundation stands, bearing this seal: The Lord knows those who are his, and,
   Let everyone who names the name of the Lord depart from iniquity. (ESV)
 
+  Luke 16:15 - And he said to them, You are those who justify yourselves before men, but God knows your hearts.
+  For what is exalted among men is an abomination in the sight of God. (ESV)
+
   John 10:25-26 - Jesus answered them, I told you, and you do not believe. The works that I do in my Father's name
   bear witness about me, but you do not believe because you are not part of my flock. (ESV)
 
   John 16:2-3 - They will put you out of the synagogues. Indeed, the hour is coming when whoever kills you will
   think he is offering service to God. And they will do these things because they have not known the Father, nor
   me. (ESV)
-
-  John 3:3 - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom of
-  God. (ESV)
 
 Father God's commandment for us is to hold faith (actively be trusting) in the name of Jesus Christ His Son and
 love one another as we've been commanded to (Matthew 22:36-40, I John 5:2) and this commandment is eternal life
@@ -461,6 +461,9 @@ a believer in Jesus but because they believe in Him then they don't stay dead. J
 
   I Corinthians 15:55-56 - O death, where is your victory? O death, where is your sting? The sting of death is
   sin, and the power of sin is the law. (ESV)
+
+  John 3:3 - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom of
+  God. (ESV)
 
 A person is saved through faith in Jesus Christ and this means that they have become lovingly, trutingly obedient
 to Him:
@@ -10717,10 +10720,33 @@ will be saved/are being saved) if they have that faith in Jesus Christ in their 
 with their mouth. This is how I'm presently interpretting these verses:
 
 Romans 10:6 (Interlinear)
-- (G3588 hē) but (G1161 de) of (G1537 ek) faith (G4102 pisteōs) righteousness (G1343 dikaiosynē) thus (G3779
-houtōs) speaks (G3004 legei) not (G3361 Mē) You should say (G3004 eipēs) in (G1722 en) the (G3588 tē) heart (G2588
-kardia) of you (G4771 sou) Who (G5101 Tis) will ascend (G305 anabēsetai) into (G1519 eis) - (G3588 ton) heaven
-(G3772 ouranon) that (G3778 tout’) is (G1510 estin) Christ (G5547 Christon) to bring down (G2609 katagagein)
+
+───────────────────────────────────────────────────────────────────────
+Strongs Code  Transliteration     Greek       Translation    Grammar
+───────────────────────────────────────────────────────────────────────
+G3588         hē               ἡ             -               Art-NFS
+G1161         de               δὲ            but             Conj
+G1537         ek               ἐκ            of              Prep
+G4102         pisteōs          πίστεως       faith           N-GFS
+G1343         dikaiosynē       δικαιοσύνη ,  righteousness   N-NFS
+G3779         houtōs           οὕτως         thus            Adv
+G3004         legei            λέγει :       speaks          V-PIA-3S
+G3361         Mē               Μὴ            not             Adv
+G3004         eipēs            εἴπῃς         You should say  V-ASA-2S
+G1722         en               ἐν            in              Prep
+G3588         tē               τῇ            the             Art-DFS
+G2588         kardia           καρδίᾳ        heart           N-DFS
+G4771         sou              σου ,         of you          PPro-G2S
+G5101         Tis              Τίς           Who             IPro-NMS
+G305          anabēsetai       ἀναβήσεται    will ascend     V-FIM-3S
+G1519         eis              εἰς           into            Prep
+G3588         ton              τὸν           -               Art-AMS
+G3772         ouranon          οὐρανόν ?     heaven          N-AMS
+G3778         tout’            τοῦτ’         that            DPro-NNS
+G1510         estin            ἔστιν ,       is              V-PIA-3S
+G5547         Christon         Χριστὸν       Christ          N-AMS
+G2609         katagagein       καταγαγεῖν .  to bring down   V-ANA
+───────────────────────────────────────────────────────────────────────
 
   Luke 16:15 - And he said to them, You are those who justify yourselves before men, but God knows your hearts.
   For what is exalted among men is an abomination in the sight of God. (ESV)
@@ -10971,6 +10997,21 @@ Christ while enduring suffering is sanctifying:
   your heavenly Father knows that you need them all. But seek first the kingdom of God and his righteousness, and
   all these things will be added to you. Therefore do not be anxious about tomorrow, for tomorrow will be anxious
   for itself. Sufficient for the day is its own trouble. (ESV)
+
+  Revelation of John 7:9-17 - ^9 After this I looked, and behold, a great multitude that no one could number, from
+  every nation, from all tribes and peoples and languages, standing before the throne and before the Lamb, clothed
+  in white robes, with palm branches in their hands, ^10 and crying out with a loud voice, “Salvation belongs to
+  our God who sits on the throne, and to the Lamb!” ^11 And all the angels were standing around the throne and
+  around the elders and the four living creatures, and they fell on their faces before the throne and worshiped
+  God, ^12 saying, “Amen! Blessing and glory and wisdom and thanksgiving and honor and power and might be to our
+  God forever and ever! Amen.” ^13 Then one of the elders addressed me, saying, “Who are these, clothed in white
+  robes, and from where have they come?” ^14 I said to him, “Sir, you know.” And he said to me, “These are the
+  ones coming out of the great tribulation. They have washed their robes and made them white in the blood of the
+  Lamb. ^15 Therefore they are before the throne of God, and serve him day and night in his temple; and he who
+  sits on the throne will shelter them with his presence. ^16 They shall hunger no more, neither thirst anymore;
+  the sun shall not strike them, nor any scorching heat. ^17 For the Lamb in the midst of the throne will be their
+  shepherd, and he will guide them to springs of living water, and God will wipe away every tear from their eyes.”
+  (ESV)
 
 We should endeavour to be mindful of Jesus Christ's commandments rather than to be earthly minded and to not deter
 others from practicing Jesus Christ's commandments. After all, we need to be led by the spirit to not be under the
@@ -25484,10 +25525,6 @@ Spirit, Spirit of Truth:
   another Helper, to be with you forever, even the Spirit of truth, whom the world cannot receive, because it
   neither sees him nor knows him. You know him, for he dwells with you and will be in you. (ESV)
 
-  John 14:15-17 - If you love me, you will keep my commandments. And I will ask the Father, and he will give you
-  another Helper, to be with you forever, even the Spirit of truth, whom the world cannot receive, because it
-  neither sees him nor knows him. You know him, for he dwells with you and will be in you. (ESV)
-
   I John 2:15-17 - Do not love the world or the things in the world. If anyone loves the world, the love of the
   Father is not in him. For all that is in the world—the desires of the flesh and the desires of the eyes and
   pride in possessions—is not from the Father but is from the world. And the world is passing away along with its
@@ -25504,6 +25541,41 @@ I made mention to one of your videos in my Bible study document: https://semiosi
 I made a journal entry on it labelled <2026-04-22 Wed 08:10>.
 
 I pray you find your strength in God and your refuge in His name. His name is a mighty fortress.
+
+  Psalms 78:5-8 - He established a testimony in Jacob and appointed a law in Israel, which he commanded our
+  fathers to teach to their children, that the next generation might know them, the children yet unborn, and arise
+  and tell them to their children, so that they should set their hope in God and not forget the works of God, but
+  keep his commandments; and that they should not be like their fathers, a stubborn and rebellious generation, a
+  generation whose heart was not steadfast, whose spirit was not faithful to God. (ESV)
+
+  Psalms 48:12-14 - Walk about Zion, go around her, number her towers, consider well her ramparts, go through her
+  citadels, that you may tell the next generation that this is God, our God forever and ever. He will guide us
+  forever. (ESV)
+
+  Proverbs 18:10 - The name of Jehovah is a strong tower: the righteous run to him, and are safe. (NHEBJE)
+
+  Luke 16:15 - And he said to them, You are those who justify yourselves before men, but God knows your hearts.
+  For what is exalted among men is an abomination in the sight of God. (ESV)
+
+  Nahum 1:7 - Good is Jehovah for a strong place in a day of distress. And He knoweth those trusting in Him. (YLT)
+
+  John 6:40 - For this is the will of my Father, that everyone who looks on ^(G2334 theōrōn; is beholding;
+  V-PPA-NMS) the Son and believes in him should have eternal life, and I will raise him up on the last day. (ESV)
+
+  John 20:30-31 - Now Jesus did many other signs in the presence of the disciples, which are not written in this
+  book; but these are written so that you may believe that Jesus is the Christ, the Son of God, and that by
+  believing you may have life in his name. (ESV)
+
+  I John 5:10-13 - Whoever believes (G4100 pisteuōn - is believing (verb)) in the Son of God has the testimony in
+  himself. Whoever does not believe God has made him a liar, because he has not believed in the testimony that God
+  has borne concerning his Son. And this is the testimony, that God gave us eternal life, and this life is in his
+  Son. Whoever has the Son has life; whoever does not have the Son of God does not have life. I write these things
+  to you who believe in the name of the Son of God that you may know that you have eternal life. (ESV)
+
+  John 9:35-39 - Jesus heard that they had cast him out, and having found him he said, “Do you believe in the Son
+  of Man?” He answered, “And who is he, sir, that I may believe in him?” Jesus said to him, “You have seen him,
+  and it is he who is speaking to you.” He said, “Lord, I believe,” and he worshiped him. Jesus said, “For
+  judgment I came into this world, that those who do not see may see, and those who see may become blind.” (ESV)
 
 If I were to have had input into this conversation with Joe Rogan, I would say that it's vital to love Jesus
 Christ and keep His commandments so that we have Holy Spirit (who is the Spirit of Truth), abiding in us so that
@@ -35500,7 +35572,7 @@ We must love our family in Christ:
 
 Good deeds come out of sincerely obeying Jesus Christ out of faith in Him. Jesus commanded us to love one another
 as He loved us and He commanded us to love our family in Christ as a must. We must love our family in Christ. The
-deeds will come from a genuine love from the heart:
+deeds will come from a genuine love in the truth from the heart:
 
   I John 3:14-20 - We know that we have passed out of death into life, because we love (agapōmen) the brothers.
   Whoever does not love abides in death. Everyone who hates his brother is a murderer, and you know that no
@@ -39991,6 +40063,18 @@ love our family in Christ, it's evil to not be a "good Samaritan" to those in th
   I John 3:17-18 - But if anyone has the world's goods and sees his brother in need, yet closes his heart against
   him, how does God's love abide in him? Little children, let us not love in word or talk but in deed and in
   truth. (ESV)
+
+The amount should be "sufficient for their need":
+
+  Deuteronomy 15:7-8 - If among you, one of your brothers should become poor, in any of your towns within your
+  land that the LORD your God is giving you, you shall not harden your heart or shut your hand against your poor
+  brother, but you shall open your hand to him and lend him sufficient for his need, whatever it may be. (ESV)
+
+  Proverbs 3:28 - Do not say to your neighbor, Go, and come again, tomorrow I will give it—when you have it with
+  you. (ESV)
+
+  Proverbs 3:27-28 - Do not withhold good from those to whom it is due, when it is in your power to do it. Do not
+  say to your neighbor, Go, and come again, tomorrow I will give it—when you have it with you. (ESV)
 
 Also those who are in Christ we should treat as family, and I think it's right to share evenly with our wider
 family, even in a survival situation:
@@ -152655,11 +152739,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2026-12-31 Thu 12:18
+Date: 2027-01-01 Fri 18:14
 
 Author: Shane Mulligan
 
-Created: 2026-12-31 Thu 12:24
+Created: 2027-01-01 Fri 19:02
 
 Validate
 
