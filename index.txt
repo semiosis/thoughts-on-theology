@@ -896,6 +896,11 @@ believing what Jesus spoke through the prophet Isaiah concerning Himself (I Pete
 faith in the Messiah, even in the gospel (I Corinthians 15:1-8), trusting in Jesus Christ's word. So it's easy to
 see how God's people recorded in the Old Testament were justified through faith in Jesus.
 
+  Isaiah 52:13-15 - Behold, my servant shall act wisely; he shall be high and lifted up, and shall be exalted. As
+  many were astonished at you— his appearance was so marred, beyond human semblance, and his form beyond that of
+  the children of mankind— so shall he sprinkle many nations; kings shall shut their mouths because of him; for
+  that which has not been told them they see, and that which they have not heard they understand. (ESV)
+
 Some people thought it was a matter of works, though, rather than a present faith, and was the problem (Romans
 9:30-32).
 
@@ -3219,6 +3224,67 @@ necessary for eternal life (Galatians 6:7-10, John 8:34-35,36,42,51, Mark 10:17-
 
   John 14:12 - Truly, truly, I say to you, whoever believes in me will also do the works that I do; and greater
   works than these will he do, because I am going to the Father. (ESV)
+
+While turning away from sin is necessary for salvation, and while we are instructed to "flee" (G5343 phygein) from
+the wrath to come (Luke 3:4-14), and "flee" (G5343 pheugete) from sexual immorality (I Corinthians 6:9-20), and to
+"flee" (G5343 pheugete) from idolatry (I Corinthians 10:14), and to "flee" (G5343 pheuge) youthful passions (II
+Timothy 2:22), and to "flee" (G5343 pheuge) harmful desires (I Timothy 6:9-11), God has promised to support us as
+we do so ("for you shall not go out in haste"):
+
+  Isaiah 52:4-15 - For thus says the Lord Jehovah, "My people went down at the first into Egypt to live there: and
+  the Assyrian has oppressed them without cause. "Now therefore, what do I do here," says Jehovah, "seeing that my
+  people are taken away for nothing? Those who rule over them mock," says Jehovah, "and my name continually all
+  the day is blasphemed. Therefore my people shall know my name. Therefore they shall know in that day that I am
+  he who speaks; behold, it is I." How beautiful on the mountains are the feet of him who brings good news, who
+  publishes peace, who brings good news of good, who publishes salvation, who says to Zion, "Your God reigns!" The
+  voice of your watchmen! they lift up the voice, together do they sing; for they shall see eye to eye, when
+  Jehovah returns to Zion. Break forth into joy, sing together, you waste places of Jerusalem; for Jehovah has
+  comforted his people, he has redeemed Jerusalem. Jehovah has made bare his holy arm in the eyes of all the
+  nations; and all the ends of the earth have seen the salvation of our God. Depart, depart, go out from there,
+  touch no unclean thing! Go out of the midst of her! Cleanse yourselves, you who bear the vessels of Jehovah. For
+  you shall not go out in haste, neither shall you go by flight: for Jehovah will go before you; and the God of
+  Israel will be your rear guard. Behold, my servant shall deal wisely, he shall be exalted and lifted up, and
+  shall be very high. Just as many were astonished at you (his appearance was marred more than any man, and his
+  form more than the sons of men), so shall he sprinkle many nations; kings shall shut their mouths at him: for
+  that which had not been told them shall they see; and that which they had not heard shall they understand.
+  (NHEBJE)
+
+  I John 3:1-11 - See what kind of love the Father has given to us, that we should be called children of God; and
+  so we are. The reason why the world does not know us is that it did not know him. Beloved, we are God's children
+  now, and what we will be has not yet appeared; but we know that when he appears we shall be like him, because we
+  shall see him as he is. And everyone who thus hopes in him purifies himself as he is pure. Everyone who makes a
+  practice of sinning also practices lawlessness; sin is lawlessness. You know that he appeared to take away sins,
+  and in him there is no sin. No one who abides in him keeps on sinning; no one who keeps on sinning has either
+  seen him or known him. Little children, let no one deceive you. Whoever practices righteousness is righteous, as
+  he is righteous. Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the
+  beginning. The reason the Son of God appeared was to destroy the works of the devil. No one born of God makes a
+  practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of
+  God. By this it is evident who are the children of God, and who are the children of the devil: whoever does not
+  practice righteousness is not of God, nor is the one who does not love his brother. For this is the message that
+  you have heard from the beginning, that we should love one another. (ESV)
+
+  II Corinthians 6:17-18 - Therefore go out from their midst, and be separate from them, says the Lord, and touch
+  no unclean thing; then I will welcome you, and I will be a father to you, and you shall be sons and daughters to
+  me, says the Lord Almighty.” (ESV)
+
+  II Samuel 7:14 - I will be to him a father, and he shall be to me a son. When he commits iniquity, I will
+  discipline him with the rod of men, with the stripes of the sons of men, (ESV)
+
+  Hebrews 12:5-11 - And have you forgotten the exhortation that addresses you as sons? “My son, do not regard
+  lightly the discipline of the Lord, nor be weary when reproved by him. For the Lord disciplines the one he
+  loves, and chastises every son whom he receives.” It is for discipline that you have to endure. God is treating
+  you as sons. For what son is there whom his father does not discipline? If you are left without discipline, in
+  which all have participated, then you are illegitimate children and not sons. Besides this, we have had earthly
+  fathers who disciplined us and we respected them. Shall we not much more be subject to the Father of spirits and
+  live? For they disciplined us for a short time as it seemed best to them, but he disciplines us for our good,
+  that we may share his holiness. For the moment all discipline seems painful rather than pleasant, but later it
+  yields the peaceful fruit of righteousness to those who have been trained by it. (ESV)
+
+  I Timothy 6:9-11 - But those who desire to be rich fall into temptation, into a snare, into many senseless and
+  harmful desires that plunge people into ruin and destruction. For the love of money is a root of all kinds of
+  evils. It is through this craving that some have wandered away from the faith and pierced themselves with many
+  pangs. But as for you, O man of God, flee these things. Pursue righteousness, godliness, faith, love,
+  steadfastness, gentleness. (ESV)
 
 Notice how these commandments (Mark 10:17-21) when kept involve abstaining from doing works of lawlessness
 (Matthew 7:23) and involve "doing no wrong" (i.e. having stopped committing sin) (Romans 13:8-10):
@@ -53500,6 +53566,30 @@ youtube.com: The Irish Blessing - over 300 churches from our island sing a bless
 Christ be with you; Christ within you; Christ behind you; Christ before you; Christ beside you; Christ to win you;
 Christ to comfort and restore you; Christ beneath you; Christ above you; Christ in quiet; Christ in danger; Christ
 in hearts of all that love you; Christ in mouth of friend and stranger; AMEN!!; AMEN!!
+
+While turning away from sin is necessary for salvation, and while we are instructed to "flee" (G5343 phygein) from
+the wrath to come (Luke 3:4-14), and "flee" (G5343 pheugete) from sexual immorality (I Corinthians 6:9-20), and to
+"flee" (G5343 pheugete) from idolatry (I Corinthians 10:14), and to "flee" (G5343 pheuge) youthful passions (II
+Timothy 2:22), and to "flee" (G5343 pheuge) harmful desires (I Timothy 6:9-11), God has promised to support us as
+we do so ("for you shall not go out in haste"):
+
+  Isaiah 52:4-15 - For thus says the Lord Jehovah, "My people went down at the first into Egypt to live there: and
+  the Assyrian has oppressed them without cause. "Now therefore, what do I do here," says Jehovah, "seeing that my
+  people are taken away for nothing? Those who rule over them mock," says Jehovah, "and my name continually all
+  the day is blasphemed. Therefore my people shall know my name. Therefore they shall know in that day that I am
+  he who speaks; behold, it is I." How beautiful on the mountains are the feet of him who brings good news, who
+  publishes peace, who brings good news of good, who publishes salvation, who says to Zion, "Your God reigns!" The
+  voice of your watchmen! they lift up the voice, together do they sing; for they shall see eye to eye, when
+  Jehovah returns to Zion. Break forth into joy, sing together, you waste places of Jerusalem; for Jehovah has
+  comforted his people, he has redeemed Jerusalem. Jehovah has made bare his holy arm in the eyes of all the
+  nations; and all the ends of the earth have seen the salvation of our God. Depart, depart, go out from there,
+  touch no unclean thing! Go out of the midst of her! Cleanse yourselves, you who bear the vessels of Jehovah. For
+  you shall not go out in haste, neither shall you go by flight: for Jehovah will go before you; and the God of
+  Israel will be your rear guard. Behold, my servant shall deal wisely, he shall be exalted and lifted up, and
+  shall be very high. Just as many were astonished at you (his appearance was marred more than any man, and his
+  form more than the sons of men), so shall he sprinkle many nations; kings shall shut their mouths at him: for
+  that which had not been told them shall they see; and that which they had not heard shall they understand.
+  (NHEBJE)
 
 We need to be doing Father God's will from a faithful and obedient heart. Also, I think that Jesus' ongoing work
 does save and His ongoing work is based on His prior work.
@@ -152758,11 +152848,11 @@ teaching.
 Download
 PDF, TEXT, MARKDOWN, ORG, semiosis.github.io
 
-Date: 2027-01-01 Fri 19:40
+Date: 2027-01-02 Sat 09:33
 
 Author: Shane Mulligan
 
-Created: 2027-01-01 Fri 20:04
+Created: 2027-01-02 Sat 09:41
 
 Validate
 
