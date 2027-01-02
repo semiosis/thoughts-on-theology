@@ -1180,6 +1180,10 @@ We should then have Noah-like faith in God and in Jesus Christ His Son with the 
     > **[I John 3:23](https://www.biblegateway.com/passage/?search=1%20John%203%3A23&version=ESV)** - And this is his commandment, that we believe in the name of his Son Jesus Christ and love one another, just as he has commanded us. (ESV)
     
     > **[John 12:44-50](https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV)** - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me. And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me may not remain in darkness. If anyone hears my words and does not keep them, I do not judge him; for I did not come to judge the world but to save the world. The one who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last day. For I have not spoken on my own authority, but **the Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me.** (ESV)
+    
+    > **[Romans 2:6-11](https://www.biblegateway.com/passage/?search=Romans%202%3A6-11&version=ESV)** - He will render to each one according to his works: to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life; but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and fury. There will be tribulation and distress for every human being who does evil, the Jew first and also the Greek, but glory and honor and peace for everyone who does good, the Jew first and also the Greek. For God shows no partiality. (ESV)
+    
+    > **[Colossians 3:22-25](https://www.biblegateway.com/passage/?search=Colossians%203%3A22-25&version=ESV)** - Slaves, obey in everything those who are your earthly masters, not by way of eye-service, as people-pleasers, but with sincerity of heart, fearing the Lord. Whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the inheritance as your reward. You are serving the Lord Christ. For the wrongdoer will be paid back for the wrong he has done, and there is no partiality. (ESV)
 
 > **[John 12:46](https://www.biblegateway.com/passage/?search=John%2012%3A46&version=ESV)** - I have come into the world as light, so that whoever believes in me may not remain in darkness. (ESV)
 
@@ -1855,7 +1859,15 @@ It's imperative, no matter how much we've been attempting to work for God, that 
 </tbody>
 </table>
 
-The cessation of working/deeding [&#8203;<sup>(G2038 ergazomenō; working)</sup>](G2038) in [Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV) is a differnet type of working to the work [&#8203;<sup>(G2038 ergazesthai)</sup>](G2038) in II Thessalonians 3:10 because in Romans 4:5 it is a cessation of working to stop doing bad works, and into a state of rest that is recognising one's ungodliness, and history of ungodly deeds, but having faith in Jesus, and that is relying on the righteousness of God in Christ Jesus alone. But having received this forgiveness does not mean at all mean a permanent cessation of working or doing deeds for wages (**[John 4:32-34](https://www.biblegateway.com/passage/?search=John%204%3A32-34&version=ESV)**). Ongoing deeds, even in obedience are both guaranteed (**[John 14:12](https://www.biblegateway.com/passage/?search=John%2014%3A12&version=ESV)**), even though it is God working in us, and sowing to the Spirit rather than to the flesh ongoingly, continuing on abstaining from sin, is absolutely necessary for eternal life (**[Galatians 6:7-10](https://www.biblegateway.com/passage/?search=Galatians%206%3A7-10&version=ESV)**, **[John 8:34-35,36,42,51](https://www.biblegateway.com/passage/?search=John%208%3A34-35%2C36%2C42%2C51&version=ESV)**, **[Mark 10:17-21](https://www.biblegateway.com/passage/?search=Mark%2010%3A17-21&version=ESV)**):
+The cessation of working/deeding [&#8203;<sup>(G2038 ergazomenō; working)</sup>](G2038) in [Romans 4:5](https://www.biblegateway.com/passage/?search=Romans%204%3A5&version=ESV) is a differnet type of working to the work [&#8203;<sup>(G2038 ergazesthai)</sup>](G2038) in II Thessalonians 3:10 because in Romans 4:5 it is a cessation of working to stop doing bad works, and into a state of rest that is recognising one's ungodliness, and history of ungodly deeds, but having faith in Jesus, and that is relying on the righteousness of God in Christ Jesus alone. But having received this forgiveness does not mean at all mean a permanent cessation of working or doing deeds for wages (**[John 4:32-34](https://www.biblegateway.com/passage/?search=John%204%3A32-34&version=ESV)**):
+
+> **[Romans 16:7-8](https://www.biblegateway.com/passage/?search=Romans%2016%3A7-8&version=ESV)** - Greet Andronicus and Junia, my kinsmen and my fellow prisoners. They are well known to the apostles, and they were in Christ before me. Greet Ampliatus, my beloved in the Lord. (ESV)
+
+> **[Colossians 3:22-25](https://www.biblegateway.com/passage/?search=Colossians%203%3A22-25&version=ESV)** - Slaves, obey in everything those who are your earthly masters, not by way of eye-service, as people-pleasers, but with sincerity of heart, fearing the Lord. Whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the inheritance as your reward. You are serving the Lord Christ. For the wrongdoer will be paid back for the wrong he has done, and there is no partiality. (ESV)
+
+> **[Romans 2:6-11](https://www.biblegateway.com/passage/?search=Romans%202%3A6-11&version=ESV)** - He will render to each one according to his works: to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life; but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and fury. There will be tribulation and distress for every human being who does evil, the Jew first and also the Greek, but glory and honor and peace for everyone who does good, the Jew first and also the Greek. For God shows no partiality. (ESV)
+
+Ongoing deeds, even in obedience are both guaranteed (**[John 14:12](https://www.biblegateway.com/passage/?search=John%2014%3A12&version=ESV)**), even though it is God working in us, and sowing to the Spirit rather than to the flesh ongoingly, continuing on abstaining from sin, is absolutely necessary for eternal life (**[Galatians 6:7-10](https://www.biblegateway.com/passage/?search=Galatians%206%3A7-10&version=ESV)**, **[John 8:34-35,36,42,51](https://www.biblegateway.com/passage/?search=John%208%3A34-35%2C36%2C42%2C51&version=ESV)**, **[Mark 10:17-21](https://www.biblegateway.com/passage/?search=Mark%2010%3A17-21&version=ESV)**):
 
 > **[Proverbs 12:3](https://www.biblegateway.com/passage/?search=Proverbs%2012%3A3&version=ESV)** - No one is established by wickedness, but the root of the righteous will never be moved. (ESV)
 
@@ -4619,6 +4631,8 @@ At the end of sanctification, obeying the truth for a sincere love of our family
 > **[Romans 6:22-23](https://www.biblegateway.com/passage/?search=Romans%206%3A22-23&version=ESV)** - But now that you have been set free from sin and have become slaves of God, the fruit you get leads to sanctification and its end, eternal life. For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord. (ESV)
 
 > **[Romans 2:6-11](https://www.biblegateway.com/passage/?search=Romans%202%3A6-11&version=ESV)** - He will render to each one according to his works [&#8203;<sup>(G2041 erga; deeds)</sup>](G2041): to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life; but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and fury. There will be tribulation and distress for every human being who does [&#8203;<sup>(G2716 katergazomenou)</sup>](G2716) evil, the Jew first and also the Greek, but glory and honor and peace for everyone who does [&#8203;<sup>(G2038 ergazomenō; is working for payment)</sup>](G2038) good, the Jew first and also the Greek. For God shows no partiality. (ESV)
+
+> **[Colossians 3:22-25](https://www.biblegateway.com/passage/?search=Colossians%203%3A22-25&version=ESV)** - Slaves, obey in everything those who are your earthly masters, not by way of eye-service, as people-pleasers, but with sincerity of heart, fearing the Lord. Whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the inheritance as your reward. You are serving the Lord Christ. For the wrongdoer will be paid back for the wrong he has done, and there is no partiality. (ESV)
 
 > **[I John 3:13-16](https://www.biblegateway.com/passage/?search=1%20John%203%3A13-16&version=ESV)** - Do not be surprised, brothers, that the world hates you. <ins>We know that we have passed out of death into life, because we love the brothers.</ins> Whoever does not love abides in death. Everyone who hates his brother is a murderer, and you know that no murderer has eternal life abiding in him. By this we know love, that he laid down his life for us, and we ought to lay down our lives for the brothers. (ESV)
 
@@ -14494,6 +14508,12 @@ From the love of Jesus we should have a good expectation for the future. Death i
 
 > **[Proverbs 13:21](https://www.biblegateway.com/passage/?search=Proverbs%2013%3A21&version=ESV)** - Disaster pursues sinners, but the righteous are rewarded with good. (ESV)
 
+> **[Malachi 3:13-18](https://www.biblegateway.com/passage/?search=Malachi%203%3A13-18&version=ESV)** - Your words have been hard against me, says the LORD. But you say, How have we spoken against you? You have said, It is vain to serve God. What is the profit of our keeping his charge or of walking as in mourning before the LORD of hosts? And now we call the arrogant blessed. Evildoers not only prosper but they put God to the test and they escape. Then those who feared the LORD spoke with one another. The LORD paid attention and heard them, and a book of remembrance was written before him of those who feared the LORD and esteemed his name. They shall be mine, says the LORD of hosts, in the day when I make up my treasured possession, and I will spare them as a man spares his son who serves him. Then once more you shall see the distinction between the righteous and the wicked, between one who serves God and one who does not serve him. (ESV)
+
+> **[Romans 2:6-11](https://www.biblegateway.com/passage/?search=Romans%202%3A6-11&version=ESV)** - He will render to each one according to his works: to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life; but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and fury. There will be tribulation and distress for every human being who does evil, the Jew first and also the Greek, but glory and honor and peace for everyone who does good, the Jew first and also the Greek. For God shows no partiality. (ESV)
+
+> **[Colossians 3:22-25](https://www.biblegateway.com/passage/?search=Colossians%203%3A22-25&version=ESV)** - Slaves, obey in everything those who are your earthly masters, not by way of eye-service, as people-pleasers, but with sincerity of heart, fearing the Lord. Whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the inheritance as your reward. You are serving the Lord Christ. For the wrongdoer will be paid back for the wrong he has done, and there is no partiality. (ESV)
+
 > **[James 1:12](https://www.biblegateway.com/passage/?search=James%201%3A12&version=ESV)** - Blessed is the man who remains steadfast under trial, for when he has stood the test he will receive the crown of life, which God has promised to those who love him. (ESV)
 
 > **[James 2:5](https://www.biblegateway.com/passage/?search=James%202%3A5&version=ESV)** - Listen, my beloved brothers, has not God chosen those who are poor in the world to be rich in faith and heirs of the kingdom, which he has promised to those who love him? (ESV)
@@ -14918,6 +14938,8 @@ False obedience is where there is no love for God in the heart:
 That faith that is not based on one's past works is a presently trusting faith (**[John 14:1](https://www.biblegateway.com/passage/?search=John%2014%3A1&version=ESV)**, **[Romans 8:1-4](https://www.biblegateway.com/passage/?search=Romans%208%3A1-4&version=ESV)**) that will produce good deeds naturally:
 
 > **[Romans 2:6-11](https://www.biblegateway.com/passage/?search=Romans%202%3A6-11&version=ESV)** - He will render to each one according to his works [&#8203;<sup>(G2041 erga; deeds)</sup>](G2041): to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life; but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and fury. There will be tribulation and distress for every human being who does [&#8203;<sup>(G2716 katergazomenou)</sup>](G2716) evil, the Jew first and also the Greek, but glory and honor and peace for everyone who does [&#8203;<sup>(G2038 ergazomenō; is working for payment)</sup>](G2038) good, the Jew first and also the Greek. For God shows no partiality. (ESV)
+
+> **[Colossians 3:22-25](https://www.biblegateway.com/passage/?search=Colossians%203%3A22-25&version=ESV)** - Slaves, obey in everything those who are your earthly masters, not by way of eye-service, as people-pleasers, but with sincerity of heart, fearing the Lord. Whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the inheritance as your reward. You are serving the Lord Christ. For the wrongdoer will be paid back for the wrong he has done, and there is no partiality. (ESV)
 
 > **[Galatians 6:7-10](https://www.biblegateway.com/passage/?search=Galatians%206%3A7-10&version=ESV)** - Do not be deceived: God is not mocked, for whatever one sows, that will he also reap. For the one who sows to his own flesh will from the flesh reap corruption, but the one who sows to the Spirit will from the Spirit reap eternal life. And let us not grow weary of doing good, for in due season we will reap, if we do not give up. So then, as we have opportunity, let us do good to everyone, and especially to those who are of the household of faith. (ESV)
 
@@ -26433,7 +26455,7 @@ I strongly believe that no matter who baptised you, or which "denomination" we h
 
 ## The order of salvation
 
-I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#orge3122de) and I want my theology to be 'raw and real', and always Scriptural.
+I plan on adhering to what the Word of God says, even if it offends other Christians when it comes to contentious topics as the [order of salvation](https://en.wikipedia.org/wiki/Ordo_salutis), or [salvation by obedience](#org3af389b) and I want my theology to be 'raw and real', and always Scriptural.
 
 The gospel in a nutshell:
 
@@ -34202,7 +34224,7 @@ On <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-13 Mon&gt
 
 I responded like this, "My faith is in the Word of God. Jesus Christ and His finished works is the cornerstone of my faith, and keeping and doing his commandments is the foundation of my faith. I obey Righteousness because I obey Jesus. I believe in the Truth because I believe in Jesus."
 
-I didn't know but it turned out to be the last day of my [sentence](#orgfdd4228).
+I didn't know but it turned out to be the last day of my [sentence](#org2324917).
 
 -   **Watch:** [youtube.com: FULL REMARKS: President Trump Speaks At White House Easter Prayer Service And Dinner {@ForbesBreakingNews}](https://www.youtube.com/watch?v=m__JDReWKQY)
 
@@ -44278,7 +44300,7 @@ But my identity is in Christ and not in the world.
 
 > **[Colossians 2:13-14](https://www.biblegateway.com/passage/?search=Colossians%202%3A13-14&version=ESV)** - And you, who were dead in your trespasses and the uncircumcision of your flesh, God made alive together with him, having forgiven us all our trespasses, by canceling the record of debt that stood against us with its legal demands. This he set aside, nailing it to the cross. (ESV)
 
-So yes, the righteous does give, and pay back what is borrowed, but as far as our legal standing with God goes, our debt was paid, God puts us into Christ and we are made new. He gives us a clean slate in Christ. I've been made new and clean and born-again. Therefore, I have a righteous standing with God. But the principle of the righteous paying back what they borrow and being generous and giving remains. So going forward, debt paid, we must still practice righteousness:
+So yes, the righteous does give, and *endeavours to* pay back what is borrowed, but as far as our legal standing with God goes, our debt was paid, God puts us into Christ and we are made new. He gives us a clean slate in Christ. I've been made new and clean and born-again. Therefore, I have a righteous standing with God. But the principle of the righteous paying back what they borrow and being generous and giving remains. So going forward, debt paid, we must still practice righteousness:
 
 > **[Psalms 37:21](https://www.biblegateway.com/passage/?search=Psalms%2037%3A21&version=ESV)** - The wicked borrows but does not pay back, but the righteous is generous and gives; (ESV)
 
@@ -44286,7 +44308,7 @@ So yes, the righteous does give, and pay back what is borrowed, but as far as ou
 
 We love in the knowledge we have already **been** loved first when God sent Jesus Christ to pay for our sin with His blood. I was born-again of the Spirit and regenerated on [2 April 2022](https://web.archive.org/web/20220402091720/https://mullikine.github.io/posts/astral-projection/).
 
-That's how we are found **in** God, by accepting that He loved us first through Jesus Christ, and God puts us into Him.
+That's how we are found **in** God, by accepting that He loved us first through Jesus Christ, and God soverignly puts us into Him.
 
 > **[John 13:6-7](https://www.biblegateway.com/passage/?search=John%2013%3A6-7&version=ESV)** - He came to Simon Peter, who said to him, Lord, do you wash my feet? Jesus answered him, What I am doing you do not understand now, but afterward you will understand. (ESV)
 
@@ -60514,6 +60536,8 @@ We must stop doing evil and do what God wants of us, which is to have faith in J
 
 > **[Romans 2:6-11](https://www.biblegateway.com/passage/?search=Romans%202%3A6-11&version=ESV)** - He will render to each one according to his works: **to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life**; but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and fury. There will be tribulation and distress for **every human being who does evil**, the Jew first and also the Greek, but glory and honor and peace for everyone who does good, the Jew first and also the Greek. For God shows no partiality. (ESV)
 
+> **[Colossians 3:22-25](https://www.biblegateway.com/passage/?search=Colossians%203%3A22-25&version=ESV)** - Slaves, obey in everything those who are your earthly masters, not by way of eye-service, as people-pleasers, but with sincerity of heart, fearing the Lord. Whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the inheritance as your reward. You are serving the Lord Christ. For the wrongdoer will be paid back for the wrong he has done, and there is no partiality. (ESV)
+
 Eternal judgement:
 
 > **[Hebrews 6:2](https://www.biblegateway.com/passage/?search=Hebrews%206%3A2&version=ESV)** - and of instruction about washings, the laying on of hands, the resurrection of the dead, and eternal judgment.
@@ -63566,7 +63590,7 @@ And I do not believe the following verse necessarily is merely talking about jus
 
 > **[Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke%2010%3A25-37&version=ESV)** - And behold, a lawyer stood up to put him to the test, saying, Teacher, what shall I do to inherit eternal life? He said to him, What is written in the Law? How do you read it? And he answered, **You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. And he said to him**, <ins>You have answered correctly</ins>; **do this, and you will live**. But he, *desiring to justify himself*, said to Jesus, And who is my neighbor? Jesus replied, A man was going down from Jerusalem to Jericho, and he fell among robbers, who stripped him and beat him and departed, leaving him half dead. Now by chance a priest was going down that road, and when he saw him he passed by on the other side. So likewise a Levite, when he came to the place and saw him, passed by on the other side. But a Samaritan, as he journeyed, came to where he was, and when he saw him, **he had compassion**. He went to him and bound up his wounds, pouring on oil and wine. Then he set him on his own animal and brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper, saying, <ins>Take care of him, and whatever more you spend, I will repay you when I come back</ins>. Which of these three, do you think, *proved to be a neighbor* to the man who fell among the robbers? He said, <ins>The one who showed him</ins> **mercy**. And Jesus said to him, **You go, and do likewise.** (ESV)
 
-See: [33.4.1](#org52e3ab3)
+See: [33.4.1](#org6f452c8)
 
 -   **[Polycarp 2:1](https://www.earlychristianwritings.com/text/polycarp-lightfoot.html):** Wherefore [gird up your loins](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A13&version=ESV) and serve God in fear and truth,
     forsaking the vain and empty talking and the error of the many, for
@@ -87880,7 +87904,7 @@ To be raised up as a child of Abraham, bear fruit in keeping with repentance. We
 
 > **[Luke 3:8](https://www.biblegateway.com/passage/?search=Luke%203%3A8&version=ESV)** - <ins>Bear fruits in keeping with repentance.</ins> And do not begin to say to yourselves, We have Abraham as our father. For I tell you, <ins>God is able from these stones to raise up children for Abraham.</ins>
 
-See: [33.4.1](#org52e3ab3)
+See: [33.4.1](#org6f452c8)
 
 To be regarded as a child of Abraham, a person must fall into one of 2 categories:
 
@@ -90667,7 +90691,7 @@ Jesus can subject all things to Himself. By that power, Jesus will transform our
     
     > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
     
-    [Sinning believers](#org8b811a4) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+    [Sinning believers](#orgdda9bef) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
     
     Peter's confession is absolutely True and is an imperishable truth! We want to be in the truth, so we believe the truth.
     
@@ -100220,6 +100244,8 @@ Glory and honor and peace for everyone who does good, the Jew first and also the
 
 > **[Romans 2:6-11](https://www.biblegateway.com/passage/?search=Romans%202%3A6-11&version=ESV)** - <ins>He will render to each one according to his works:</ins> to those who <ins>by patience in well-doing seek for glory and honor and immortality, he will give eternal life;</ins> but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and fury. There will be tribulation and distress for every human being who does evil, the Jew first and also the Greek, **but glory and honor and peace for everyone who does good, the Jew first and also the Greek. For God shows no partiality.** (ESV)
 
+> **[Colossians 3:22-25](https://www.biblegateway.com/passage/?search=Colossians%203%3A22-25&version=ESV)** - Slaves, obey in everything those who are your earthly masters, not by way of eye-service, as people-pleasers, but with sincerity of heart, fearing the Lord. Whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the inheritance as your reward. You are serving the Lord Christ. For the wrongdoer will be paid back for the wrong he has done, and there is no partiality. (ESV)
+
 God judges:
 
 > **[Revelation of John 14:7](https://www.biblegateway.com/passage/?search=Revelation%2014%3A7&version=ESV)** - And he said with a loud voice, Fear God and give him glory, because the hour of his judgment has come, and worship him who made heaven and earth, the sea and the springs of water. (ESV)
@@ -100332,7 +100358,7 @@ We should take a page from Nebuchadnezzar, and obey Jesus to strengthen our brot
 
 > **[Daniel 4:34-37](https://www.biblegateway.com/passage/?search=Daniel%204%3A34-37&version=ESV)** - At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation; all the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, What have you done? At the same time my reason returned to me, and for the glory of my kingdom, my majesty and splendor returned to me. My counselors and my lords sought me, and I was established in my kingdom, and still more greatness was added to me. Now I, Nebuchadnezzar, praise and extol and honor the King of heaven, for all his works are right and his ways are just; and those who walk in pride he is able to humble. (ESV)
 
-[Sinning believers](#org8b811a4) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
+[Sinning believers](#orgdda9bef) will still experience tribulation. Believers who are unrepentant from sin are probably not true trusters of Jesus or are rebellious even in face of hearing the gospel and maybe even experience the literal place Hades (the bad part). I could be wrong, but I don't want to test God. It's a bad idea to put Christ to the test. Jesus is the Judge.
 
 > **[Matthew 16:15-19](https://www.biblegateway.com/passage/?search=Matthew%2016%3A15-19&version=ESV)** - He said to them, But who do you say that I am? Simon Peter replied, **You are the Christ, the Son of the living God**. And Jesus answered him, Blessed are you, Simon Bar-Jonah! For <ins>flesh and blood has not revealed this to you, but my Father who is in heaven</ins>. And I tell you, you are Peter, and **on this rock I will build my church, and the gates of hell [(G86 hadés)](https://www.blueletterbible.org/lexicon/g86/kjv/tr/0-1/) shall not prevail against it**. I will give you the keys of the kingdom of heaven, and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. (ESV)
 
@@ -100448,6 +100474,14 @@ Believers who have obeyed the gospel and are living to serve Christ
 will enter the Kingdom of God while on Earth and inherit eternal life and not experience the place of torment in Hades, but go straight to heaven.
 
 > **[Romans 2:6-11](https://www.biblegateway.com/passage/?search=Romans%202%3A6-11&version=ESV)** - He will render to each one according to his works: to those who by patience in well-doing seek for glory and honor and immortality, he will give eternal life; but for those who are self-seeking and do not obey the truth, but obey unrighteousness, there will be wrath and fury. There will be **tribulation and distress for every human being who does evil, the Jew first and also the Greek**, but glory and honor and peace for everyone who does good, the Jew first and also the Greek. For God shows no partiality. (ESV)
+
+> **[Colossians 3:22-25](https://www.biblegateway.com/passage/?search=Colossians%203%3A22-25&version=ESV)** - Slaves, obey in everything those who are your earthly masters, not by way of eye-service, as people-pleasers, but with sincerity of heart, fearing the Lord. Whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the inheritance as your reward. You are serving the Lord Christ. For the wrongdoer will be paid back for the wrong he has done, and there is no partiality. (ESV)
+
+> **[Romans 14:17-18](https://www.biblegateway.com/passage/?search=Romans%2014%3A17-18&version=ESV)** - For the kingdom of God is not a matter of eating and drinking but of righteousness and peace and joy in the Holy Spirit. Whoever thus serves Christ is acceptable to God and approved by men. (ESV)
+
+> **[I Corinthians 15:50-55](https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A50-55&version=ESV)** - I tell you this, brothers: flesh and blood cannot inherit the kingdom of God, nor does the perishable inherit the imperishable. Behold! I tell you a mystery. We shall not all sleep, but we shall all be changed, in a moment, in the twinkling of an eye, at the last trumpet. For the trumpet will sound, and the dead will be raised imperishable, and we shall be changed. For this perishable body must put on the imperishable, and this mortal body must put on immortality. When the perishable puts on the imperishable, and the mortal puts on immortality, then shall come to pass the saying that is written: Death is swallowed up in victory. O death, where is your victory? O death, where is your sting? (ESV)
+
+> **[Matthew 25:33-37](https://www.biblegateway.com/passage/?search=Matthew%2025%3A33-37&version=ESV)** - And he will place the sheep on his right, but the goats on the left. Then the King will say to those on his right, Come, you who are blessed by my Father, inherit the kingdom prepared for you from the foundation of the world. For I was hungry and you gave me food, I was thirsty and you gave me drink, I was a stranger and you welcomed me, I was naked and you clothed me, I was sick and you visited me, I was in prison and you came to me. Then the righteous will answer him, saying, Lord, when did we see you hungry and feed you, or thirsty and give you drink? (ESV)
 
 
 ### Those who are not repentant from sin, and who do not trust Jesus (do not want to be saved) will go to the second death, the Lake of Fire
@@ -102172,7 +102206,7 @@ So I believe that Jesus, (Yeshua, Joshua) is one of God's names, Jesus being God
 
 Jesus (Yeshua, Iēsous) and Jehovah (Yahweh) all refer to God's name (**[onoma](https://biblehub.com/greek/3686.htm)**).
 
-I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org9f125db)
+I have a section here on theology to do with God's name: [semiosis.github.io: Thoughts on Faith and Judgement - Jehovah is Almighty God, Creator of Heaven and Earth](#org3960495)
 
 When I was born-again of the Spirit on 2 April 2022, I called out to Jesus to save me.
 Nothing has changed with regards to who is my Lord and Saviour and God and King.
